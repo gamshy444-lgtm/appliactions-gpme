@@ -222,3 +222,6 @@ Tout ce qui a été dit et décidé, dans l'ordre. On s'en sert pour réviser en
 - 28/11 ~15h40 : O1 publiée via vidIQ → YouTube https://www.youtube.com/watch?v=yM4C2LXFEro · Instagram https://www.instagram.com/reel/DgSfGlCBVI-/ . TikTok en attente (confirmation musique à accepter par Wilfried). Facebook non connecté (Meta Business Suite ne marche pas pour lui).
 - vidIQ : 5 brouillons prêts (P1 28/11 19h, O3 30/11 12h30, O4 30/11 19h, O2 1/12 12h30, P2 2/12 19h) pour Insta + YouTube, en attente de son feu vert. Limite vidIQ gratuit : 3 uploads YouTube/jour.
 - 15h46 : test Metricool FB+TikTok seul → ERREUR quota. Solution proposée : connecteur Buffer (gratuit, 3 réseaux) pour Facebook + TikTok ; TikTok aussi possible via vidIQ dès que Wilfried accepte la confirmation musique.
+- 15h52 : programmé via vidIQ → Instagram : P1 28/11 19h, O3 30/11 12h30, O4 30/11 19h, O2 1/12 12h30, P2 2/12 19h. YouTube : P1 + O3 envoyés (quota gratuit 3/jour atteint) ; O4, O2, P2 YouTube à publier demain 9h15 (rappel programmé).
+- Metricool : O2 et P2 passés en brouillon (éviter doublons si quota revient le 1/12).
+- Buffer : compte créé par Wilfried, mais le connecteur n'est pas chargé dans cette session → TikTok + Facebook via Buffer = nouvelle session. TikTok via vidIQ = attend sa confirmation musique.
