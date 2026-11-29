@@ -225,3 +225,7 @@ Tout ce qui a été dit et décidé, dans l'ordre. On s'en sert pour réviser en
 - 15h52 : programmé via vidIQ → Instagram : P1 28/11 19h, O3 30/11 12h30, O4 30/11 19h, O2 1/12 12h30, P2 2/12 19h. YouTube : P1 + O3 envoyés (quota gratuit 3/jour atteint) ; O4, O2, P2 YouTube à publier demain 9h15 (rappel programmé).
 - Metricool : O2 et P2 passés en brouillon (éviter doublons si quota revient le 1/12).
 - Buffer : compte créé par Wilfried, mais le connecteur n'est pas chargé dans cette session → TikTok + Facebook via Buffer = nouvelle session. TikTok via vidIQ = attend sa confirmation musique.
+## 29 nov.
+- YouTube via vidIQ : O4, O2, P2 envoyés ce matin. Constat : vidIQ a publié les YouTube TOUT DE SUITE (pas à l'heure prévue) → P1 https://www.youtube.com/watch?v=EZMHDOQlnK0 · O3 https://www.youtube.com/watch?v=yPSRTbTQJCk · O4 https://www.youtube.com/watch?v=SvPH0xzBJb0 (+ O2, P2 en cours). YouTube secondaire, pas grave, mais à savoir.
+- Instagram : P1 publié 28/11 19h https://www.instagram.com/reel/DgS2mHcOHNh/ ; O3, O4, O2, P2 programmés.
+- TikTok + Facebook : Wilfried les programme lui-même (prompts donnés pour Claude navigateur / TikTok Studio / Meta Business Suite).
