@@ -229,3 +229,9 @@ Tout ce qui a été dit et décidé, dans l'ordre. On s'en sert pour réviser en
 - YouTube via vidIQ : O4, O2, P2 envoyés ce matin. Constat : vidIQ a publié les YouTube TOUT DE SUITE (pas à l'heure prévue) → P1 https://www.youtube.com/watch?v=EZMHDOQlnK0 · O3 https://www.youtube.com/watch?v=yPSRTbTQJCk · O4 https://www.youtube.com/watch?v=SvPH0xzBJb0 (+ O2, P2 en cours). YouTube secondaire, pas grave, mais à savoir.
 - Instagram : P1 publié 28/11 19h https://www.instagram.com/reel/DgS2mHcOHNh/ ; O3, O4, O2, P2 programmés.
 - TikTok + Facebook : Wilfried les programme lui-même (prompts donnés pour Claude navigateur / TikTok Studio / Meta Business Suite).
+
+## 13 déc. 2026 — Nouveau format humour « Et si X était président ? »
+- Idée de Wilfried : série humour, « Et si … était président, il se passerait quoi ? ». Cibles citées : « la Flèche », « Michu » (sans doute Michou), « Joël » (TikToker du moment). Références à trouver là où on parle beaucoup d'eux.
+- Wilfried va envoyer un prompt de montage. J'ai listé ce qu'il me faut (noms et comptes exacts, références, ton, voix, format, lignes rouges).
+- Points d'attention : ce sont de vraies personnes, donc parodie clairement annoncée, pas de fausses citations présentées comme vraies, pas de deepfake, et leurs photos ou clips ne sont pas libres de droits.
+- Technique : le nouveau conteneur n'a plus la librairie de rendu lemo-opuscar (plugin, hors repo). Il faudra la réinstaller avant de rendre.
