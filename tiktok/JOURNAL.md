@@ -235,3 +235,12 @@ Tout ce qui a été dit et décidé, dans l'ordre. On s'en sert pour réviser en
 - Wilfried va envoyer un prompt de montage. J'ai listé ce qu'il me faut (noms et comptes exacts, références, ton, voix, format, lignes rouges).
 - Points d'attention : ce sont de vraies personnes, donc parodie clairement annoncée, pas de fausses citations présentées comme vraies, pas de deepfake, et leurs photos ou clips ne sont pas libres de droits.
 - Technique : le nouveau conteneur n'a plus la librairie de rendu lemo-opuscar (plugin, hors repo). Il faudra la réinstaller avant de rendre.
+
+## 13 déc. 2026 — 1re vidéo « Et si… président » : Michou
+- Format : top 5 parodique « pourquoi Michou ferait un bon président », avec un vrai mécanisme politique à chaque blague (âge minimum 18 ans, 500 parrainages d'élus, hémicycle, gauche/RN, Premier ministre, dette, cohabitation). « Parodie » affiché dans le titre et le bandeau.
+- Références : 25 ans (né le 2 oct. 2001, TheTVDB), 10 M d'abonnés (Ouest-France), 3e de Danse avec les stars 2021 avec Elsa Bois, Inoxtag et l'Everest, vidéo « 24 h menotté ». Laissé de côté : sa vie privée (séparation, santé de sa mère).
+- Voix : ElevenLabs ne marche plus pour Wilfried → voix « Nicolas – Narrator » via vidIQ (14 crédits ; il en reste environ 148). assets.vidiq.com ajouté au réseau de l'environnement pour télécharger la voix.
+- Moteur : lemo-opuscar perdu avec l'ancien conteneur → remplacé par historia/render/ (render.mjs avec Playwright pour les événements, les images et la vidéo, core/lib.js, core/audio/sfx.py). Même moteur Historia v4.
+- Photos : 2 de Michou et 1 d'Inoxtag (CC-BY, captures YouTube), plus Everest, Matignon, menottes, salle de bal, mairie et les photos du pool. Retiré : « Inoxtag en 2023 » (on y voit un blond, risque de confusion avec Michou).
+- QC : 44,7 s, 0 écran noir, 0 image figée, −14 LUFS. Fichier : historia/michou/historia_michou.mp4.
+- À faire : La Flèche et Joël. Wilfried doit me dire qui c'est exactement (pseudos).

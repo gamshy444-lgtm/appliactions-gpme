@@ -11,7 +11,7 @@ for wdt in ("1920", "1280", "960", "800", "640", ""):
     if 'image' in kind: break
     time.sleep(3)
 if 'image' not in kind: print('FAIL', dest, kind[:40]); os.remove(dest); sys.exit(1)
-if 'PNG' in kind: subprocess.run(["/tmp/claude-0/-home-user-appliactions-gpme/f633cfba-3a7c-5966-874e-0eee0a44e957/scratchpad/bin/ffmpeg", "-y", "-loglevel", "error", "-i", dest, "-q:v", "2", dest + '.tmp.jpg']); os.replace(dest + '.tmp.jpg', dest)
+if 'PNG' in kind: subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", dest, "-q:v", "2", dest + '.tmp.jpg']); os.replace(dest + '.tmp.jpg', dest)
 page = subprocess.run(["curl", "-sL", "-m", "30", "-A", UA, f"https://commons.wikimedia.org/wiki/File:{q}"], capture_output=True, text=True).stdout
 lic = re.findall(r'class="licensetpl_short[^"]*"[^>]*>([^<]+)<', page)
 auth = re.search(r'id="fileinfotpl_aut"[^>]*>.*?</td>\s*<td[^>]*>(.*?)</td>', page, re.S)
