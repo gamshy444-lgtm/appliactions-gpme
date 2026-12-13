@@ -244,3 +244,12 @@ Tout ce qui a été dit et décidé, dans l'ordre. On s'en sert pour réviser en
 - Photos : 2 de Michou et 1 d'Inoxtag (CC-BY, captures YouTube), plus Everest, Matignon, menottes, salle de bal, mairie et les photos du pool. Retiré : « Inoxtag en 2023 » (on y voit un blond, risque de confusion avec Michou).
 - QC : 44,7 s, 0 écran noir, 0 image figée, −14 LUFS. Fichier : historia/michou/historia_michou.mp4.
 - À faire : La Flèche et Joël. Wilfried doit me dire qui c'est exactement (pseudos).
+
+## 13 déc. 2026 — Changement d'identité : Historia devient fun
+- Wilfried : « on change tout ». Ton plus drôle, pour un public plus jeune. Fini le très sérieux. Format : top 5 « Et si X était président » construit sur ses références (« refs »).
+- 1re vidéo de ce format : **La Flèche 92** (personnage mème de TikTok, hashtags #lafleche92 #fologo92). Références vérifiées en regardant 2 vidéos via vidIQ : « Mayonnaise sacoche », « Je suis un mec des States », « deux pièces de 2, une pièce de 1… un billet gris, t'as capté ? », « Tu rends l'argent ? », « Les choses simples : une poêle, cordon bleu, la petite gazinière, fromage hamburger », « C'est trop bon », « dinguerie ».
+- Laissé de côté pour le jeune public : ses bagarres, la prison, les coups. Pas de photo de lui (rien de libre de droits) → photos des objets de ses mèmes + stickers emoji + bulles BD avec ses répliques.
+- Moteur : episode.js de lafleche avec `emoji` (stickers qui rebondissent) et `quote` (bulle BD), sons « boing » et « pop », photos plus lumineuses. Bandeau : « On rigole… et t'apprends un truc ».
+- Garder un vrai fond : la mallette du président, le voyage officiel, le budget, la dette (plus de 3 000 Md€), le dîner d'État.
+- Voix Nicolas via vidIQ (28 crédits). QC : 48,1 s, 0 écran noir, 0 image figée, −14 LUFS, audio 44,1 kHz. Fichier : historia/lafleche/historia_lafleche.mp4.
+- Bug corrigé sur Michou : l'audio en 96 kHz était muet sur téléphone → 44,1 kHz.
