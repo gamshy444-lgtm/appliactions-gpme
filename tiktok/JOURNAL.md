@@ -305,3 +305,5 @@ Tout ce qui a été dit et décidé, dans l'ordre. On s'en sert pour réviser en
 - Emojis → icônes néon dessinées (voiture, billets, trophée, combiné, flèche).
 - Rétention : voix ×1.18 (37,2 s → 34,1 s), punch-in caméra plus fort à chaque réplique (1.16 → 1), dérive caméra +65 %, hook lisible dès la 1ʳᵉ frame (texte n'est plus coupé), sous-titres violets éclaircis.
 - Ce qui va moins bien : 3ᵉ retouche du même sujet sans l'avoir posté. 34 s reste long (les gagnants font 15–20 s). La seule vraie donnée de rétention viendra des stats TikTok.
+- Retour de Wilfried sur la planche : « reprend celui-là » → on revient au violet #9B5CFF + bonhomme blanc (version validée visuellement). On garde : voix ×1.18 (34 s), punch caméra plus fort, hook non coupé, icônes néon. Le jaune×violet-clair est abandonné.
+- Leçon : je lui montre une planche AVANT de lancer un rendu de 8 min, il choisit sur image.
