@@ -265,3 +265,13 @@ Tout ce qui a été dit et décidé, dans l'ordre. On s'en sert pour réviser en
 - Moteur : motiv/m1/stick.js (bonhommes à poses articulées, objets, sous-titres mot par mot avec mots-clés en couleur, coupes franches, petit zoom à chaque coupe). Beat lo-fi original à 92 BPM généré dans mix.py (Am7-Fmaj7-Cmaj7-G7, la batterie monte à « Alors commence petit »).
 - Wilfried : « change toute la DA » → nouvelle identité motivation : noir #0E0E10, orange feu #FF5A1F, crème #F4EFE6, jaune #FFB800, police Montserrat Black. Fini le vert et le violet d'Historia.
 - Voix « Victoria » via vidIQ (14 crédits ; il en reste environ 71). QC : 32,7 s, 0 image figée, −14 LUFS, 44,1 kHz. Fichier : motiv/m1/motivation_01.mp4.
+
+## 14 déc — nuit : recherche argent/mindset + « Prompt maître ultime »
+- Recherche vidIQ (10 crédits) : en FR, ce qui explose le plus = **argent × mentalité en animation sans visage** (@rang.un « futurs millionnaires » 328x, @mindsetandupgrade « 7 jours » 389x, @lecodede.largent4 « le petit dernier finit le plus riche » 115x, @goldendigital.sn « salaire le 25, plus rien le 5 » 110x).
+- Voix « Toi et ton pote, même salaire » (Victoria, 36 s, 14 crédits) générée → tiktok/motiv/m2/voice/voix.mp3.
+- Wilfried a interrompu et collé le « PROMPT MAÎTRE ULTIME » : photoréaliste, cinématographique, nouvelle palette (#090909, #F5FF00, #FF6A00, #FFFFFF, #303238), motivation uniquement.
+- Faits vérifiés :
+  - vidéo IA photoréaliste de 30 s = **180 crédits** ;
+  - solde = **47 crédits** (recharge le 4 janv.) → impossible ; un seul plan de 4 s = 24 crédits.
+  - La référence (@1plusquotidien) est en **bonhommes 2D**, pas en photoréaliste : le prompt contredit sa propre référence.
+- Recadrage : c'est le **5e changement de direction en 48 h** (humour → motivation → bâtons → nouvelle DA → argent → photoréaliste), avec 0 vidéo postée et 0 stat. À choisir maintenant puis tenir 10 vidéos.
