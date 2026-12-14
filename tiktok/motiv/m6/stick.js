@@ -5,7 +5,7 @@ let GLOW = 0; // neon mode: >0 draws a glow pass + a hot core
 const RED = OR;
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), seg = (t, a, b) => clamp((t - a) / (b - a)), lerp = (a, b, k) => a + (b - a) * k;
 const eo = x => 1 - Math.pow(1 - clamp(x), 3), back = (x, s = 1.7) => { x = clamp(x); if (x <= 0) return 0; const c = s + 1; return 1 + c * Math.pow(x - 1, 3) + s * Math.pow(x - 1, 2); };
-const D = Math.PI / 180, F = (w, px) => `${w} ${px}px "M"`, FU = (w, px) => `${w} ${px}px "U"`;
+const D = Math.PI / 180, F = (w, px) => `${w} ${px}px "M"`, FU = (w, px) => `${w} ${Math.round(px * 1.05)}px "M"`;
 let WORDS = [], DUR = 0, S = [], EV = [];
 
 // ---------- primitives ----------
@@ -56,7 +56,7 @@ function stamp(s, x, y, k, bg, fg, rot = -.08, px = 110) { if (k <= 0) return; c
 
 
 // ---------- neon text ----------
-function ntxt(s, x, y, font, col, g = 1, al = 'center') { ctx.save(); ctx.font = font; ctx.textAlign = al; ctx.textBaseline = 'middle'; ctx.shadowColor = col; ctx.shadowBlur = 50 * g; ctx.fillStyle = col; ctx.fillText(s, x, y); ctx.shadowBlur = 18 * g; ctx.fillText(s, x, y); ctx.shadowBlur = 0; ctx.fillStyle = core(col); ctx.globalAlpha = .55; ctx.fillText(s, x, y); ctx.restore(); }
+function ntxt(s, x, y, font, col, g = 1, al = 'center') { ctx.save(); ctx.font = font; ctx.textAlign = al; ctx.textBaseline = 'middle'; const px = parseFloat(font.split(' ')[1]) || 60; if (g > 0) { ctx.shadowColor = col; ctx.shadowBlur = 26 * g; ctx.globalAlpha = .75; ctx.fillStyle = col; ctx.fillText(s, x, y); ctx.globalAlpha = 1; ctx.shadowBlur = 0; } ctx.lineJoin = 'round'; ctx.lineWidth = Math.max(4, px * .09); ctx.strokeStyle = 'rgba(0,0,0,.85)'; ctx.strokeText(s, x, y); ctx.fillStyle = col === OR ? '#C9B3FF' : col; ctx.fillText(s, x, y); ctx.restore(); }
 function sign(s, x, y, px, col, on) { // neon sign that flickers on
   const fl = on >= 1 ? 1 : (Math.sin(on * 70) > .2 ? on : .08); ctx.save(); ctx.globalAlpha = .12; txt(s, x, y, FU(900, px), col); ctx.restore(); if (fl > .1) { ctx.save(); ctx.globalAlpha = clamp(fl); ntxt(s, x, y, FU(900, px), col, 1.2); ctx.restore(); } }
 function ntag(s, x, y, col, k = 1, px = 40) { if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.scale(k, k); ctx.font = F(900, px); const w = ctx.measureText(s).width + 50; GLOW = 1; ln([[-w / 2, -px * .9], [w / 2, -px * .9], [w / 2, px * .9], [-w / 2, px * .9], [-w / 2, -px * .9]], col, 6); ntxt(s, 0, 3, F(900, px), col, .6); ctx.restore(); }
@@ -82,7 +82,7 @@ function nophone(x, y, k) { ctx.save(); ctx.translate(x, y); ctx.scale(k, k); ln
 // ---------- "Ton toi du futur t'appelle" — split call ----------
 const SPD = 1.18, HOOK = 2.2;
 let BL = null;
-function bloom() { if (!BL) { BL = document.createElement('canvas'); BL.width = W / 4; BL.height = H / 4; } const b = BL.getContext('2d'); b.clearRect(0, 0, BL.width, BL.height); b.filter = 'brightness(1.35) blur(7px)'; b.drawImage(cv, 0, 0, BL.width, BL.height); ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = .32; ctx.imageSmoothingEnabled = true; ctx.drawImage(BL, 0, 0, W, H); ctx.globalAlpha = .18; ctx.filter = 'blur(2px)'; ctx.drawImage(BL, 0, -6, W, 12 * 0 + H); ctx.restore(); ctx.filter = 'none';
+function bloom() { if (!BL) { BL = document.createElement('canvas'); BL.width = W / 4; BL.height = H / 4; } const b = BL.getContext('2d'); b.clearRect(0, 0, BL.width, BL.height); b.filter = 'brightness(1.35) blur(7px)'; b.drawImage(cv, 0, 0, BL.width, BL.height); ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = .22; ctx.imageSmoothingEnabled = true; ctx.drawImage(BL, 0, 0, W, H); ctx.globalAlpha = .18; ctx.filter = 'blur(2px)'; ctx.drawImage(BL, 0, -6, W, 12 * 0 + H); ctx.restore(); ctx.filter = 'none';
   // anamorphic streaks on brightest rows
   ctx.save(); ctx.globalCompositeOperation = 'lighter'; for (const y of STREAKS) { const g = ctx.createLinearGradient(0, 0, W, 0); g.addColorStop(0, 'rgba(170,110,255,0)'); g.addColorStop(.5, 'rgba(215,190,255,.18)'); g.addColorStop(1, 'rgba(170,110,255,0)'); ctx.fillStyle = g; ctx.fillRect(0, y - 2, W, 4); } ctx.restore(); STREAKS = []; }
 let STREAKS = [];
@@ -90,7 +90,7 @@ function lightSweep(t, t0, col) { const q = seg(t, t0, t0 + .55); if (q <= 0 || 
 function rgbSplit(a) { if (a <= 0) return; const o = 14 * a; ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = .35 * a; ctx.filter = 'sepia(1) saturate(8) hue-rotate(-50deg)'; ctx.drawImage(cv, -o, 0); ctx.filter = 'sepia(1) saturate(8) hue-rotate(150deg)'; ctx.drawImage(cv, o, 0); ctx.restore(); ctx.filter = 'none'; }
 function beams(col, a = 1) { ctx.save(); ctx.globalCompositeOperation = 'lighter'; for (let k = 0; k < 3; k++) { const x = 300 + k * 240 + Math.sin(performance.now() * 0) * 0; const g = ctx.createLinearGradient(x, 0, x, 820); g.addColorStop(0, (col === OR || col === LV) ? `rgba(155,92,255,${.22 * a})` : col === YE ? `rgba(245,255,0,${.22 * a})` : `rgba(255,255,255,${.10 * a})`); g.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = g; ctx.beginPath(); ctx.moveTo(x - 30, 0); ctx.lineTo(x + 30, 0); ctx.lineTo(x + 170, 820); ctx.lineTo(x - 170, 820); ctx.closePath(); ctx.fill(); } ctx.restore(); }
 
-let LINES = [];
+let LINES = [], CAP = false;
 const TOP = [0, 900], BOT = [1020, 900]; // panel y, h
 function panel(y0, h, col, fn, a = 1) { ctx.save(); ctx.globalAlpha = a; ctx.beginPath(); ctx.roundRect(28, y0 + 14, W - 56, h - 28, 36); ctx.clip(); ctx.fillStyle = '#0D0D0F'; ctx.fillRect(0, y0, W, h); const g = ctx.createRadialGradient(540, y0 + h * .7, 30, 540, y0 + h * .7, 700); g.addColorStop(0, (col === OR || col === LV) ? 'rgba(155,92,255,.16)' : col === YE ? 'rgba(245,255,0,.14)' : 'rgba(255,255,255,.07)'); g.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = g; ctx.fillRect(0, y0, W, h); ctx.translate(0, y0); beams(col, .9); fn(); ctx.restore(); STREAKS.push(y0 + 40); ctx.save(); ctx.globalAlpha = a; GLOW = .8; ctx.beginPath(); ctx.roundRect(28, y0 + 14, W - 56, h - 28, 36); ctx.strokeStyle = col; ctx.lineWidth = 5; ctx.shadowColor = col; ctx.shadowBlur = 24; ctx.stroke(); ctx.restore(); }
 function couch(x, y, col) { GLOW = .7; ln([[x - 230, y], [x - 230, y - 120], [x + 230, y - 120], [x + 230, y]], col, 8); ln([[x - 260, y - 60], [x - 260, y - 190], [x + 260, y - 190], [x + 260, y - 60]], col, 8); ln([[x - 210, y], [x + 210, y]], col, 8); }
@@ -135,15 +135,15 @@ function caption(t) { const L = [...LINES].reverse().find(l => t >= l.a - .05); 
   for (const w of ws) { const s = w.w.toUpperCase(), ww = ctx.measureText(s).width; if (lw + ww > maxW && lines[lines.length - 1].length) { lines.push([]); lw = 0; } lines[lines.length - 1].push({ s, ww, t: w.t }); lw += ww + sp; }
   let cr = 0; lines.forEach((Ln, r) => { if (Ln.length && t >= Ln[0].t - .05) cr = r; }); const pg = Math.floor(cr / 2) * 2; const show = lines.slice(pg, pg + 2), col = L.who === 'F' ? (LINES.indexOf(L) === 13 ? YE : OR) : WH; const cy = 960; rr(60, cy - (show.length * px * .62) - 40, W - 120, show.length * px * 1.2 + 70, 30, 'rgba(9,9,9,.88)', col, 3);
   label(L.who === 'F' ? 'MOI · 2031' : 'MOI · 2026', 90, cy - show.length * px * .62 - 40, col);
-  show.forEach((Ln, i) => { const tot = Ln.reduce((a, b) => a + b.ww, 0) + sp * (Ln.length - 1); let x = W / 2 - tot / 2; const y = cy - (show.length - 1) * px * .6 + i * px * 1.2 + 14; for (const w of Ln) { const k = eo(seg(t, w.t - .05, w.t + .1)); const bz = 1 + .22 * (1 - eo(seg(t, w.t - .02, w.t + .16))) * (t >= w.t - .02 ? 1 : 0); ctx.save(); ctx.globalAlpha = .25 + .75 * k; ctx.translate(x + w.ww / 2, y); ctx.scale(bz, bz); ctx.translate(-(x + w.ww / 2), -y); if (L.who === 'F') ntxt(w.s, x + w.ww / 2, y, font, col, (col === YE ? .1 : .35) * k); else txt(w.s, x + w.ww / 2, y, font, WH); ctx.restore(); x += w.ww + sp; } }); }
-function render(t) {
+  show.forEach((Ln, i) => { const tot = Ln.reduce((a, b) => a + b.ww, 0) + sp * (Ln.length - 1); let x = W / 2 - tot / 2; const y = cy - (show.length - 1) * px * .6 + i * px * 1.2 + 14; for (const w of Ln) { const k = eo(seg(t, w.t - .05, w.t + .1)); const bz = 1 + .1 * (1 - eo(seg(t, w.t - .02, w.t + .16))) * (t >= w.t - .02 ? 1 : 0); ctx.save(); ctx.globalAlpha = .55 + .45 * k; ctx.translate(x + w.ww / 2, y); ctx.scale(bz, bz); ctx.translate(-(x + w.ww / 2), -y); ntxt(w.s, x + w.ww / 2, y, font, L.who === 'F' ? (col === YE ? YE : '#C9B3FF') : WH, 0); ctx.restore(); x += w.ww + sp; } }); }
+function render(t) { CAP = false;
   ctx.setTransform(1, 0, 0, 1, 0, 0); GLOW = 0; ctx.fillStyle = BK; ctx.fillRect(0, 0, W, H);
   let i = -1; for (let k = 0; k < LINES.length; k++) if (t >= LINES[k].a - .08) i = k; const u = (i < 0 ? t : Math.max(0, t - LINES[i].a)) * SPD; const ur = u / SPD;
   const END = LINES[LINES.length - 1].b + .2;
   if (t < HOOK) { // HOOK: interdiction + incoming-call strobe + fast zoom
     world(t, OR, 1.3); const strobe = Math.sin(t * 14) > 0 ? 1 : 0; ctx.fillStyle = `rgba(155,92,255,${.10 * strobe})`; ctx.fillRect(0, 0, W, H);
     const z = lerp(1.55, 1.0, eo(seg(t, 0, .45))) * lerp(1, 1.1, seg(t, .45, HOOK)); phoneScreen(540, 1330, z * .95, t, t, t > 1.05);
-    const k = 1 + .1 * (1 - eo(seg(t, 0, .2))); ctx.save(); ctx.translate(540, 360); ctx.scale(k, k); ntxt('NE RACCROCHE', 0, 0, FU(900, 74), WH, .35); ntxt('PAS.', 0, 130, FU(900, 160), YE, 1.1); ctx.restore();
+    const k = 1 + .1 * (1 - eo(seg(t, 0, .2))); ctx.save(); ctx.translate(540, 360); ctx.scale(k, k); ntxt('NE RACCROCHE', 0, 0, FU(900, 92), WH, .35); ntxt('PAS.', 0, 130, FU(900, 160), YE, 1.1); ctx.restore();
     if (t > .9) { const k2 = pop(t, .9); ctx.save(); ctx.translate(540, 600); ctx.scale(k2, k2); ntxt('— TOI, EN 2031', 0, 0, F(900, 50), OR, .8); ctx.restore(); }
     lightSweep(t, 0, OR); glitch(t, t < .3 ? 1 : (t > HOOK - .2 ? seg(t, HOOK - .2, HOOK) : 0));
   } else if (t < END) {
@@ -162,11 +162,11 @@ function render(t) {
     if (i >= 2 && ur < .07) rgbSplit(.45 * (1 - ur / .07));
     lightSweep(t, LINES[fi].a, LINES[fi].who === 'F' ? OR : WH);
     if (tk11 > .5) { ctx.fillStyle = `rgba(245,255,0,${.25 * (1 - seg(u, 3.4, 3.8))})`; ctx.fillRect(0, 0, W, H); }
-    caption(t);
+    CAP = true;
   } else { // END: call ended
     const v = t - END; world(t, YE, .8); ntxt('APPEL TERMINÉ', 540, 520, F(900, 60), '#A9ACB5', .2); const k = pop(v, .3); ctx.save(); ctx.translate(540, 900); ctx.scale(k, k); ntxt('IL TE RAPPELLE', 0, 0, FU(900, 96), WH, .4); ntxt('DANS 5 ANS.', 0, 130, FU(900, 110), YE, 1.2); ctx.restore(); const k2 = pop(v, 1.4); ctx.save(); ctx.translate(540, 1300); ctx.scale(k2, k2); txt('QU’EST-CE QU’IL VA TE DIRE ?', 0, 0, F(900, 50), WH); ctx.restore(); if (v > 1.6) icon('down', 540, 1420 + 14 * Math.sin(t * 6), 1, YE); if (v > 2.4) phoneScreen(540, 1650, .35, t, 0, false);
   }
-  GLOW = 0; ctx.setTransform(1, 0, 0, 1, 0, 0); bloom(); grain(t); ctx.fillStyle = YE; ctx.shadowColor = YE; ctx.shadowBlur = 16; ctx.fillRect(0, 0, W * clamp(t / DUR), 6); ctx.shadowBlur = 0;
+  GLOW = 0; ctx.setTransform(1, 0, 0, 1, 0, 0); bloom(); grain(t); if (CAP) caption(t); ctx.fillStyle = YE; ctx.shadowColor = YE; ctx.shadowBlur = 16; ctx.fillRect(0, 0, W * clamp(t / DUR), 6); ctx.shadowBlur = 0;
 }
 (async () => {
   LINES = await (await fetch('lines.json')).json(); DUR = (await (await fetch('meta.json')).json()).dur;
