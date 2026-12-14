@@ -253,3 +253,7 @@ Tout ce qui a été dit et décidé, dans l'ordre. On s'en sert pour réviser en
 - Garder un vrai fond : la mallette du président, le voyage officiel, le budget, la dette (plus de 3 000 Md€), le dîner d'État.
 - Voix Nicolas via vidIQ (28 crédits). QC : 48,1 s, 0 écran noir, 0 image figée, −14 LUFS, audio 44,1 kHz. Fichier : historia/lafleche/historia_lafleche.mp4.
 - Bug corrigé sur Michou : l'audio en 96 kHz était muet sur téléphone → 44,1 kHz.
+
+## 14 déc. 2026 — Nouveau pivot : vidéos de motivation
+- Wilfried : « on va tout changer depuis le début, on va créer des vidéos de motivation ». Il va envoyer les hooks.
+- Point de vigilance que je lui ai signalé : 3e changement d'identité en 2 jours (politique → humour/fun → motivation), sans avoir mesuré les résultats de Michou ni de La Flèche (ni postées, ni stats).
