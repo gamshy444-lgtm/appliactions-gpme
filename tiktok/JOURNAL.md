@@ -290,3 +290,6 @@ Tout ce qui a été dit et décidé, dans l'ordre. On s'en sert pour réviser en
   1. On copie la **structure** des vidéos qui marchent, pas l'idée qu'on s'en fait.
   2. Hook = texte dès l'image 1.
   3. Format court (15-20 s), pas 35 s de voix.
+- Nouveau « PROMPT MAÎTRE » (dossier de production en 24 parties : tournage, acteurs, formats à 2 personnes). Il démarre par « analyse les vidéos de référence que je te fournis », mais **aucune vidéo n'a été jointe**.
+- Recadrage : c'est le 3e prompt maître en 24 h et le 6e changement de direction. 4 vidéos sont prêtes, **0 postée**. La v3 en écran partagé (m4) suit déjà la structure des vidéos qui marchent : à poster.
+- En attente : les vidéos de référence de Wilfried (fichiers MP4 de préférence).
