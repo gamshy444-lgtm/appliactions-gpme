@@ -320,3 +320,4 @@ Tout ce qui a été dit et décidé, dans l'ordre. On s'en sert pour réviser en
 - m6 typo refaite (Montserrat + contour noir, sous-titres au-dessus du bloom) → validée.
 - Effets « premium » testés → **refusés** (« garde la première »). Leçon : quand la base plaît, on améliore la lisibilité, on n'ajoute pas d'effets.
 - Lisibilité : plus de glitch ni de balayage lumineux au début ; flash ↓ ; dégradé sombre derrière le titre ; « APPEL ENTRANT » en blanc ; mots pas encore dits plus visibles ; espaces entre mots ↑ (fini « C'ESTEXACTEMENTCE ») ; LUNDI, TROP TARD POUR MOI, APPEL TERMINÉ et la question finale agrandis et éclaircis.
+- Post Metricool FB Reel + YT Short du 15/12 18:40 : vidéo remplacée par la version lisible (nouvel id 467086297), avec l'accord de Wilfried.
