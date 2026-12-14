@@ -9,7 +9,7 @@ Règles : hook = interdiction ou fait choc (HOOKS.md), ~400 caractères (≈ 25�
 F : Ne valide pas ce panier. C'est toi, dans cinq ans.
 P : Quoi ?! C'est juste cinquante euros…
 F : Cinquante euros par semaine. Tu sais combien ça fait en cinq ans ? Treize mille.
-P : Treize mille euros ?!
+P : Attends… treize mille euros ?!
 F : C'était l'apport pour mon appart. Je l'ai pas.
 P : Je fais quoi ?
 F : Ce soir, vire dix euros sur un compte à part. Chaque semaine. Sans y toucher.
