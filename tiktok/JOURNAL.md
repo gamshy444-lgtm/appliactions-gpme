@@ -321,3 +321,11 @@ Tout ce qui a été dit et décidé, dans l'ordre. On s'en sert pour réviser en
 - Effets « premium » testés → **refusés** (« garde la première »). Leçon : quand la base plaît, on améliore la lisibilité, on n'ajoute pas d'effets.
 - Lisibilité : plus de glitch ni de balayage lumineux au début ; flash ↓ ; dégradé sombre derrière le titre ; « APPEL ENTRANT » en blanc ; mots pas encore dits plus visibles ; espaces entre mots ↑ (fini « C'ESTEXACTEMENTCE ») ; LUNDI, TROP TARD POUR MOI, APPEL TERMINÉ et la question finale agrandis et éclaircis.
 - Post Metricool FB Reel + YT Short du 15/12 18:40 : vidéo remplacée par la version lisible (nouvel id 467086297), avec l'accord de Wilfried.
+
+## 14/12 — Ép. 01 « L'argent » avec les nouveaux outils
+- Voix : Chatterbox multilingue (gratuit, MIT, local). Défaut connu : il « hallucine » sur les répliques courtes (bruits ajoutés, mots déformés : « peigneur », « T'as mille »). → Contrôle automatique Whisper : chaque prise est retranscrite, gardée seulement si le texte entendu = le texte écrit.
+- Réplique changée pour être prononçable : « Treize mille ?! » → « Attends… treize mille euros ?! ».
+- Bruitages : banque earshot (sons rendus depuis de vrais enregistrements) au lieu des sons codés (MIX=mix_real).
+- Moteur de la série : typo/lisibilité de m6 portée ; bug sous-titres corrigé (« à » et ponctuation disparaissaient).
+- Real SFX (Clipwing) : récupéré mais inutilisable sans bibliothèque de sons ; real-sound + Freesound/Mixkit = piste suivante.
+- VoiceStudio : appli de bureau ; son moteur OmniVoice (voice design par description) installé, à tester.
