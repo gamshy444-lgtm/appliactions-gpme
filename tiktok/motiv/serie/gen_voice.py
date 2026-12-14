@@ -20,12 +20,18 @@ def master(y, who, f):
              'acompressor=threshold=-20dB:ratio=3:attack=4:release=90:makeup=2,aecho=0.85:0.4:14|27:0.07|0.04') if who == 'P' else \
             'highpass=f=300,lowpass=f=3600,equalizer=f=1400:t=q:w=1:g=4,acompressor=threshold=-24dB:ratio=5:attack=2:release=60:makeup=4,acrusher=bits=11:mix=0.25'
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f, '-af', chain, '-ar', str(SR), g], check=True); y, _ = librosa.load(g, sr=SR); return y
+def synth_cbx(t, who, k):
+    """Chatterbox take made beforehand by cbx_lines.py (whole line, natural prosody). F = same person 5 years older: a semitone lower + phone."""
+    y, _ = librosa.load(os.path.join(out, f'l{k:02d}.cbx.wav'), sr=SR); y, _ = librosa.effects.trim(y, top_db=35)
+    if who == 'F': y = librosa.effects.pitch_shift(y, sr=SR, n_steps=-1)
+    return master(y, who, os.path.join(out, f'l{k:02d}.raw.wav'))
 def synth(t, who, k):
     """ElevenLabs-style: each sentence gets its own intonation (question up, shock fast, hesitation slow), natural pauses, studio mastering."""
     voice = os.environ.get('VOICE_' + who, 'fr-FR-RemyMultilingualNeural')
     base_r, base_p = (4, -10) if who == 'F' else (9, 0)
     if who == 'F' and os.environ.get('FPITCH'): base_p = int(os.environ['FPITCH'])
-    segs = [s.strip() for s in re.findall(r'[^.?!…]+[.?!…]*', t) if re.search(r'\w', s)]
+    if os.environ.get('ENGINE') == 'cbx': y = synth_cbx(t, who, k); segs = []
+    else: segs = [s.strip() for s in re.findall(r'[^.?!…]+[.?!…]*', t) if re.search(r'\w', s)]
     rng = np.random.default_rng(k); parts = []
     for j, s in enumerate(segs):
         r, p_, v = base_r + int(rng.integers(-3, 4)), base_p, 0
@@ -35,7 +41,7 @@ def synth(t, who, k):
         if k == 0 and j == 0: r, v = r + 8, 10  # hook: urgent
         y = tts(s, voice, r, p_, v, os.path.join(out, f'l{k:02d}_{j}.mp3'))
         parts += [y, np.zeros(int(PAUSE.get(s[-1], .2) * SR))]
-    y = np.concatenate(parts[:-1]); y = master(y, who, os.path.join(out, f'l{k:02d}.raw.wav'))
+    if segs: y = np.concatenate(parts[:-1]); y = master(y, who, os.path.join(out, f'l{k:02d}.raw.wav'))
     y, _ = librosa.effects.trim(y, top_db=40)
     y = y / (np.abs(y).max() + 1e-9) * .9
     w = os.path.join(out, f'l{k:02d}.wav'); sf.write(w, y, SR)

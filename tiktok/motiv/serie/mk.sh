@@ -6,7 +6,7 @@ mkdir -p $D; cp $S/engine/index.html $D/; cat $S/engine/base.js $S/engine/scene.
 cp $D/voice/lines.json $D/voice/meta.json $D/
 case "$2" in
   stills) cd $R && node render.mjs $D still ${@:3} | tail -1 ;;
-  video) cd $R && node render.mjs $D events | tail -1 && LIB=$PWD python3 $S/engine/mix.py $D | tail -1 && node render.mjs $D video --fps 30 --workers 4 2>&1 | tail -1 && \
+  video) cd $R && node render.mjs $D events | tail -1 && LIB=$PWD python3 $S/engine/${MIX:-mix}.py $D | tail -1 && node render.mjs $D video --fps 30 --workers 4 2>&1 | tail -1 && \
     ffmpeg -y -loglevel error -i $D/out/video.mp4 -i $D/out/mix.wav -map 0:v -map 1:a -c:v copy -af "loudnorm=I=-14:TP=-1.5:LRA=11" -ar 44100 -c:a aac -b:a 192k -shortest -movflags +faststart $S/videos/toi_du_futur_$N.mp4 && \
     ffmpeg -i $S/videos/toi_du_futur_$N.mp4 -vf "blackdetect=d=0.3:pix_th=0.1,freezedetect=n=0.003:d=1.5" -af ebur128 -f null - 2>&1 | grep -E "black_start|freeze_start|^    I:" ; echo "ep$N ok $(ffprobe -v error -show_entries format=duration -of csv=p=0 $S/videos/toi_du_futur_$N.mp4)s" ;;
 esac
