@@ -298,3 +298,10 @@ Tout ce qui a été dit et décidé, dans l'ordre. On s'en sert pour réviser en
 - Wilfried a envoyé une **transcription de leçons sur les hooks** → enregistrée dans tiktok/HOOKS.md. Appliquée tout de suite : « Allô ? C'est qui ? » (hook à 100 vues) remplacé par « Raccroche pas… j'ai une mauvaise nouvelle » + téléphone en glitch.
 - **Motivation #5 livrée** : m6/motivation_05_futur_appelle.mp4 (40,1 s), écran d'appel 2031/2026, match cut, changement de couleur du futur. Contrôle qualité OK après correction d'un plantage et de cadrages.
 - Point de vigilance : 40 s, c'est plus long que les 15-20 s qui marchent. Le dialogue le justifie, mais **le % regardé sera l'indicateur clé**.
+
+## 2026-12-14 — Motivation #5 v3 (jaune × violet, plus rapide)
+- Demandes : « change le orange → couleur vraiment complémentaire du jaune », « emoji pas premium », « jaune et violet en couleur », « le plus dynamique possible, accélère ».
+- Fait : violet électrique #5B4BFF (opposé exact du jaune #F5FF00 sur le cercle chromatique) + violet clair #A99FFF pour le « présent ». Plus d'orange, plus de rouge, plus de blanc néon : le bonhomme passe de violet à JAUNE quand il change = la couleur raconte l'histoire.
+- Emojis → icônes néon dessinées (voiture, billets, trophée, combiné, flèche).
+- Rétention : voix ×1.18 (37,2 s → 34,1 s), punch-in caméra plus fort à chaque réplique (1.16 → 1), dérive caméra +65 %, hook lisible dès la 1ʳᵉ frame (texte n'est plus coupé), sous-titres violets éclaircis.
+- Ce qui va moins bien : 3ᵉ retouche du même sujet sans l'avoir posté. 34 s reste long (les gagnants font 15–20 s). La seule vraie donnée de rétention viendra des stats TikTok.
