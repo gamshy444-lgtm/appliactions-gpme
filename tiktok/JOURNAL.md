@@ -307,3 +307,9 @@ Tout ce qui a été dit et décidé, dans l'ordre. On s'en sert pour réviser en
 - Ce qui va moins bien : 3ᵉ retouche du même sujet sans l'avoir posté. 34 s reste long (les gagnants font 15–20 s). La seule vraie donnée de rétention viendra des stats TikTok.
 - Retour de Wilfried sur la planche : « reprend celui-là » → on revient au violet #9B5CFF + bonhomme blanc (version validée visuellement). On garde : voix ×1.18 (34 s), punch caméra plus fort, hook non coupé, icônes néon. Le jaune×violet-clair est abandonné.
 - Leçon : je lui montre une planche AVANT de lancer un rendu de 8 min, il choisit sur image.
+- Retour : « elle bouge un peu trop, on voit pas bien les emoji, regarde tous les problèmes ». Audit image par image (68 images) → corrigé :
+  1. caméra calmée (punch 1.16→1.06, dérive 30→6 px, vibration téléphone ÷2, dédoublement RGB divisé par 2 et 2× plus court) ;
+  2. icônes ×1.28 + halo jaune, apparaissent toutes en 1 s au lieu de 2 s, plus coupées ;
+  3. BUG sous-titres : sur les phrases longues seule la FIN s'affichait (« Ça dépend. Là, », « Pour que la prochaine » jamais visibles) → pagination par 2 lignes qui suit la voix ;
+  4. trait parasite à travers le bonhomme sur « PAS LUNDI » supprimé ;
+  5. sous-titres jaunes surexposés → glow réduit.
