@@ -92,7 +92,7 @@ function render(t) { CAP = false;
     if (lineSc(fi, false)[0] === 'action' && u > .3 && u < .8) { ctx.fillStyle = `rgba(245,255,0,${.22 * (1 - seg(u, .35, .8))})`; ctx.fillRect(0, 0, W, H); }
     CAP = true;
   } else {
-    const v = t - END, e = EP.end || ['IL TE RAPPELLE', 'DANS 5 ANS.', 'QU’EST-CE QU’IL VA TE DIRE ?']; world(t, YE, .8); ntxt('APPEL TERMINÉ', 540, 520, FU(900, 60), WH, .3); const k = pop(v, .3); ctx.save(); ctx.translate(540, 900); ctx.scale(k, k); ntxt(e[0], 0, 0, FU(900, fit(e[0], 96, 960)), WH, .4); ntxt(e[1], 0, 130, FU(900, fit(e[1], 110, 960)), YE, 1.2); ctx.restore(); const k2 = pop(v, 1.4); ctx.save(); ctx.translate(540, 1300); ctx.scale(k2, k2); ntxt(e[2], 0, 0, FU(900, fit(e[2], 56, 900)), WH, .3); ctx.restore(); if (v > 1.6) icon('down', 540, 1420 + 14 * Math.sin(t * 6), 1, YE); if (v > 2.4) phoneScreen(540, 1650, .35, t, 0, false);
+    const v = t - END, e = EP.end || ['ELLE TE RAPPELLE', 'DANS 5 ANS.', 'QU’EST-CE QU’ELLE VA TE DIRE ?']; world(t, YE, .8); ntxt('APPEL TERMINÉ', 540, 520, FU(900, 60), WH, .3); const k = pop(v, .3); ctx.save(); ctx.translate(540, 900); ctx.scale(k, k); ntxt(e[0], 0, 0, FU(900, fit(e[0], 96, 960)), WH, .4); ntxt(e[1], 0, 130, FU(900, fit(e[1], 110, 960)), YE, 1.2); ctx.restore(); const k2 = pop(v, 1.4); ctx.save(); ctx.translate(540, 1300); ctx.scale(k2, k2); ntxt(e[2], 0, 0, FU(900, fit(e[2], 56, 900)), WH, .3); ctx.restore(); if (v > 1.6) icon('down', 540, 1420 + 14 * Math.sin(t * 6), 1, YE); if (v > 2.4) phoneScreen(540, 1650, .35, t, 0, false);
   }
   GLOW = 0; ctx.setTransform(1, 0, 0, 1, 0, 0); bloom(); grain(t); if (CAP) caption(t); ctx.fillStyle = YE; ctx.shadowColor = YE; ctx.shadowBlur = 16; ctx.fillRect(0, 0, W * clamp(t / DUR), 6); ctx.shadowBlur = 0;
 }
