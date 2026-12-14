@@ -1,0 +1,72 @@
+{
+ "hook": [
+  "N'ABANDONNE PAS",
+  "CETTE SEMAINE."
+ ],
+ "lines": [
+  {
+   "bot": [
+    "couch",
+    "sad"
+   ]
+  },
+  {
+   "bot": [
+    "word",
+    "3 MOIS",
+    "WH",
+    "shrug"
+   ]
+  },
+  {
+   "top": [
+    "cross",
+    "rocket"
+   ]
+  },
+  {
+   "bot": [
+    "stand",
+    "shrug"
+   ]
+  },
+  {
+   "top": [
+    "icons",
+    [
+     [
+      "rocket",
+      "YE"
+     ]
+    ],
+    "shock"
+   ]
+  },
+  {
+   "bot": [
+    "stand",
+    "shock"
+   ]
+  },
+  {
+   "top": [
+    "gray",
+    "IL A EU MA VIE"
+   ]
+  },
+  {
+   "bot": [
+    "action",
+    "JE CONTINUE."
+   ]
+  },
+  {
+   "top": [
+    "win"
+   ],
+   "bot": [
+    "checks"
+   ]
+  }
+ ]
+}

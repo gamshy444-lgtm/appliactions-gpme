@@ -1,0 +1,73 @@
+{
+ "hook": [
+  "NE DIS",
+  "PAS OUI."
+ ],
+ "lines": [
+  {
+   "bot": [
+    "stand",
+    "stand"
+   ]
+  },
+  {
+   "bot": [
+    "icons",
+    [
+     [
+      "people",
+      "WH"
+     ]
+    ],
+    "shrug"
+   ]
+  },
+  {
+   "top": [
+    "word",
+    "OUI À TOUS. NON À TOI.",
+    "OR",
+    "couch"
+   ]
+  },
+  {
+   "bot": [
+    "stand",
+    "shrug"
+   ]
+  },
+  {
+   "top": [
+    "gray",
+    "LA VIE DES AUTRES"
+   ]
+  },
+  {
+   "bot": [
+    "stand",
+    "shock"
+   ]
+  },
+  {
+   "bot": [
+    "action",
+    "« PAS CETTE FOIS. »"
+   ]
+  },
+  {
+   "bot": [
+    "stand",
+    "shrug"
+   ]
+  },
+  {
+   "top": [
+    "win"
+   ],
+   "bot": [
+    "stand",
+    "up"
+   ]
+  }
+ ]
+}

@@ -163,7 +163,7 @@ P : Quoi ?! Le petit moi ?
 F : T'es devenu footballeur ? Astronaute ? Riche ?
 P : Euh… non. Je travaille dans un bureau.
 F : Mais t'es heureux, au moins ?
-P : …
+P : Je… je sais pas.
 F : Promets-moi un truc. Fais un seul de mes rêves.
 P : Lequel ?
 F : Celui qui te fait encore sourire quand t'y penses.
