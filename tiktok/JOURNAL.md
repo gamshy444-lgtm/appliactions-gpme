@@ -275,3 +275,9 @@ Tout ce qui a été dit et décidé, dans l'ordre. On s'en sert pour réviser en
   - solde = **47 crédits** (recharge le 4 janv.) → impossible ; un seul plan de 4 s = 24 crédits.
   - La référence (@1plusquotidien) est en **bonhommes 2D**, pas en photoréaliste : le prompt contredit sa propre référence.
 - Recadrage : c'est le **5e changement de direction en 48 h** (humour → motivation → bâtons → nouvelle DA → argent → photoréaliste), avec 0 vidéo postée et 0 stat. À choisir maintenant puis tenir 10 vidéos.
+- Wilfried a choisi « Bonhommes argent » → planches m2 faites, puis « pas assez bon, plus premium, rajoute des néons » + « trouve un sujet très intéressant, relie bien ».
+- Nouveau sujet : **la règle du 1 %** (maths vérifiables). Voix Nicolas, 14 crédits ; l'appel a été interrompu mais débité, voix récupérée via jobs_list.
+- **Motivation #2 livrée** : tiktok/motiv/m3/motivation_02_un_pourcent.mp4, 34,9 s, moteur néon (halo, grille, grain), musique originale cinématique, contrôle qualité OK (−14 LUFS, 44,1 kHz, 0 noir, 0 figé). Packaging dans m3/PACKAGING.md.
+- m2 (argent, « même salaire ») : voix + planches en stock, pas exporté.
+- Crédits vidIQ : 33 (≈2 voix) jusqu'au 4 janv.
+- Mieux : sujet clair et vérifiable, histoire bouclée, rendu premium. Moins bien : on change encore de direction sans avoir rien posté.
