@@ -257,3 +257,11 @@ Tout ce qui a été dit et décidé, dans l'ordre. On s'en sert pour réviser en
 ## 14 déc. 2026 — Nouveau pivot : vidéos de motivation
 - Wilfried : « on va tout changer depuis le début, on va créer des vidéos de motivation ». Il va envoyer les hooks.
 - Point de vigilance que je lui ai signalé : 3e changement d'identité en 2 jours (politique → humour/fun → motivation), sans avoir mesuré les résultats de Michou ni de La Flèche (ni postées, ni stats).
+
+## 14 déc. 2026 — Motivation #1 (bonhommes bâtons)
+- Wilfried a envoyé une directive « vidéo motivation cinématographique », avec pour référence un TikTok de @1plusquotidien. Analyse vidIQ : la référence n'est PAS cinématographique. C'est du motion design 2D en bonhommes bâtons (noir/cyan/crème, coupes toutes les 1 à 2 s, voix féminine punchy, sujet jalousie en couple avec insultes). Question posée → il a d'abord choisi un mélange, puis « que les bonhommes bâtons ».
+- Test Canva d'image cinéma : marche, mais l'export ne donne qu'une vignette de 112 px → abandonné pour ce format.
+- Vidéo « Tu dis que t'as pas le temps ?! » : 3 h de téléphone par jour = 1 095 h par an, ce qu'on peut faire avec 1 000 h, la motivation est un invité qui part avant le dessert, la discipline habite chez toi, 10 minutes aujourd'hui, pas lundi, le toi dans 1 an, CTA abonnement et partage « au pote qui dit je commence lundi ». Pas d'insultes.
+- Moteur : motiv/m1/stick.js (bonhommes à poses articulées, objets, sous-titres mot par mot avec mots-clés en couleur, coupes franches, petit zoom à chaque coupe). Beat lo-fi original à 92 BPM généré dans mix.py (Am7-Fmaj7-Cmaj7-G7, la batterie monte à « Alors commence petit »).
+- Wilfried : « change toute la DA » → nouvelle identité motivation : noir #0E0E10, orange feu #FF5A1F, crème #F4EFE6, jaune #FFB800, police Montserrat Black. Fini le vert et le violet d'Historia.
+- Voix « Victoria » via vidIQ (14 crédits ; il en reste environ 71). QC : 32,7 s, 0 image figée, −14 LUFS, 44,1 kHz. Fichier : motiv/m1/motivation_01.mp4.
