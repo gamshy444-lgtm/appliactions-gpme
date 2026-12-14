@@ -12,5 +12,13 @@ for k, (who, t) in enumerate(lines):
     f = os.path.join(out, f'l{k:02d}.cbx.wav')
     if os.path.exists(f): continue
     # F = you in 5 years: calmer, weightier. P = you today: livelier, reactive.
-    wav = m.generate(t, language_id='fr', exaggeration=.4 if who == 'F' else .62, cfg_weight=.45 if who == 'F' else .35, temperature=.75)
-    ta.save(f, wav, m.sr); print(k, who, flush=True)
+    # garde-fou : Chatterbox « hallucine » sur les répliques courtes (bruits après la phrase) ou avale des mots.
+    # On vise ~13 caractères/s ; hors de [0.65x, 1.5x] → nouvel essai (graine différente), on garde le plus proche.
+    exp = len(t) / 13 + .35; best = None
+    for s in range(6):
+        torch.manual_seed(7 + 101 * s)
+        wav = m.generate(t, language_id='fr', exaggeration=.4 if who == 'F' else .62, cfg_weight=.45 if who == 'F' else .35, temperature=.7)
+        d = wav.shape[-1] / m.sr; err = abs(d / exp - 1)
+        if best is None or err < best[0]: best = (err, wav, d)
+        if .65 * exp <= d <= 1.5 * exp: break
+    ta.save(f, best[1], m.sr); print(k, who, round(best[2], 2), 's attendu', round(exp, 2), 'essais', s + 1, flush=True)
