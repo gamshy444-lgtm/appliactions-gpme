@@ -12,10 +12,13 @@ lines = [(m.group(1), m.group(2).strip()) for m in re.finditer(r'^([FP]) : (.+)$
 def synth(t, who, k):
     f = os.path.join(out, f'l{k:02d}.raw.wav')
     ls = '0.95' if who == 'F' else '0.9'
-    subprocess.run(['python3', '-m', 'piper', '-m', MODEL, '--length-scale', ls, '--sentence-silence', '0.1', '-f', f], input=t.replace('…', ',').encode(), check=True, capture_output=True)
-    y, sr = librosa.load(f, sr=SR); y, _ = librosa.effects.trim(y, top_db=35)
+    import edge_tts, asyncio
+    voice = os.environ.get('VOICE', 'fr-FR-HenriNeural'); m = f.replace('.wav', '.mp3')
+    kw = dict(rate='+6%', pitch='-6Hz') if who == 'F' else dict(rate='+10%', pitch='+0Hz')
+    if who == 'F' and os.environ.get('FPITCH'): kw['pitch'] = os.environ['FPITCH']
+    asyncio.run(edge_tts.Communicate(t, voice, proxy=os.environ.get('HTTPS_PROXY'), **kw).save(m))
+    y, sr = librosa.load(m, sr=SR); y, _ = librosa.effects.trim(y, top_db=35)
     if who == 'F':
-        y = librosa.effects.pitch_shift(y, sr=SR, n_steps=float(os.environ.get('FPITCH', '-1.5')))
         y = sosfilt(butter(4, [280, 3800], 'bandpass', fs=SR, output='sos'), y); y = np.tanh(y * 2.2) / np.tanh(2.2)
     iv = librosa.effects.split(y, top_db=38, frame_length=1024, hop_length=256); parts = [y[iv[0][0]:iv[0][1]]]
     for (s0, e0), (s1, e1) in zip(iv[:-1], iv[1:]): parts += [np.zeros(min(s1 - e0, int(.2 * SR))), y[s1:e1]]

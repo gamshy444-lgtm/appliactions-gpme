@@ -2,7 +2,7 @@
 # usage: mk.sh NN [voice|stills|video]  — builds episode NN from SCRIPTS.md + epNN/ep.json
 set -e; S=$(cd "$(dirname "$0")" && pwd); N=$1; D=$S/ep$N; R=$S/../../historia/render
 mkdir -p $D; cp $S/engine/index.html $D/; cat $S/engine/base.js $S/engine/scene.js > $D/stick.js; ln -sfn ../../m6/fonts $D/fonts
-[ "$N" = "15" ] && export FPITCH=4; [ -f $D/voice/voix.wav ] || python3 $S/gen_voice.py $N $D/voice 2>/dev/null | tail -1
+[ "$N" = "15" ] && export FPITCH=+40Hz; [ -f $D/voice/voix.wav ] || python3 $S/gen_voice.py $N $D/voice 2>/dev/null | tail -1
 cp $D/voice/lines.json $D/voice/meta.json $D/
 case "$2" in
   stills) cd $R && node render.mjs $D still ${@:3} | tail -1 ;;
