@@ -313,3 +313,10 @@ Tout ce qui a été dit et décidé, dans l'ordre. On s'en sert pour réviser en
   3. BUG sous-titres : sur les phrases longues seule la FIN s'affichait (« Ça dépend. Là, », « Pour que la prochaine » jamais visibles) → pagination par 2 lignes qui suit la voix ;
   4. trait parasite à travers le bonhomme sur « PAS LUNDI » supprimé ;
   5. sous-titres jaunes surexposés → glow réduit.
+
+## 14/12 — m6 : typo, test « premium » refusé, lisibilité
+- Série 15 épisodes « Ton toi du futur t'appelle » : moteur prêt (motiv/serie). Voix : Piper refusée → tests edge-tts (8 voix, comparatif envoyé). **En attente : choix de la voix.**
+- Planification FB/YT de l'ép. 01 refusée par Wilfried → on ne programme rien sans son OK.
+- m6 typo refaite (Montserrat + contour noir, sous-titres au-dessus du bloom) → validée.
+- Effets « premium » testés → **refusés** (« garde la première »). Leçon : quand la base plaît, on améliore la lisibilité, on n'ajoute pas d'effets.
+- Lisibilité : plus de glitch ni de balayage lumineux au début ; flash ↓ ; dégradé sombre derrière le titre ; « APPEL ENTRANT » en blanc ; mots pas encore dits plus visibles ; espaces entre mots ↑ (fini « C'ESTEXACTEMENTCE ») ; LUNDI, TROP TARD POUR MOI, APPEL TERMINÉ et la question finale agrandis et éclaircis.
