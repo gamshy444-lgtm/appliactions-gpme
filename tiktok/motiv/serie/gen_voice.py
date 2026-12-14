@@ -48,11 +48,31 @@ def synth(t, who, k):
     s = os.path.join(out, f'l{k:02d}.txt'); open(s, 'w').write(t)
     j = os.path.join(out, f'l{k:02d}.json'); subprocess.run(['python3', os.path.join(HERE, '../../historia/tools/falign.py'), w, s, j], check=True, capture_output=True)
     return y, json.load(open(j))
+def respell(t, ws, d):
+    """Sous-titres = le texte ÉCRIT (ponctuation, mots d'une lettre comme « à »), calé sur les temps de l'aligneur.
+    Les mots que l'aligneur a perdus prennent un temps interpolé entre leurs voisins."""
+    import difflib, unicodedata
+    toks = []
+    for x in t.split():
+        if toks and not re.search(r'\w', x): toks[-1] += ' ' + x  # « ?! », « … » collés au mot d'avant
+        else: toks.append(x)
+    n = lambda s: ''.join(c for c in unicodedata.normalize('NFD', s.lower()) if c.isalnum())
+    tm = [None] * len(toks)
+    sm = difflib.SequenceMatcher(None, [n(x) for x in toks], [n(w['w']) for w in ws], autojunk=False)
+    for a0, b0, sz in sm.get_matching_blocks():
+        for j in range(sz): tm[a0 + j] = ws[b0 + j]['t']
+    known = [(i, v) for i, v in enumerate(tm) if v is not None] or [(0, 0.0)]
+    for i in range(len(toks)):
+        if tm[i] is None:
+            prv = max([k for k in known if k[0] < i], default=(-1, 0.0), key=lambda k: k[0])
+            nxt = min([k for k in known if k[0] > i], default=(len(toks), d * .95), key=lambda k: k[0])
+            tm[i] = prv[1] + (nxt[1] - prv[1]) * (i - prv[0]) / (nxt[0] - prv[0])
+    return [{'w': x, 't': v} for x, v in zip(toks, tm)]
 pos = .2; chunks = [np.zeros(int(.2 * SR))]; L = []
 for k, (who, t) in enumerate(lines):
     y, al = synth(t, who, k); d = len(y) / SR
     ws = al if isinstance(al, list) else al.get('words', al)
-    words = [{'w': w['w'], 't': round(pos + w['t'], 3)} for w in ws]
+    words = [{'w': w['w'], 't': round(pos + w['t'], 3)} for w in respell(t, ws, d)]
     L.append({'who': who, 'a': round(pos, 3), 'b': round(pos + d, 3), 'txt': t, 'words': words})
     chunks += [y, np.zeros(int(.14 * SR))]; pos += d + .14
 v = np.concatenate(chunks); sf.write(os.path.join(out, 'voix.wav'), v, SR)

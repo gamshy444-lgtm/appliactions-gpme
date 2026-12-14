@@ -58,22 +58,23 @@ function lineSc(i, top) { const L = (EP.lines || [])[i] || {}; return (top ? L.t
 function state(i, u) { // panel colours: future violet → gray (regret) → yellow (win); present white → yellow after action
   let tc = OR, bc = WH; for (let k = 0; k <= i; k++) { const ts = lineSc(k, true)[0], bs = lineSc(k, false)[0]; if (ts === 'gray') tc = GR; if (ts === 'win') tc = (k < i || u > .9) ? YE : GR; if (bs === 'action' || bs === 'checks') bc = (k < i || u > .35) ? YE : bc; }
   return [tc, bc]; }
-function caption(t) { const L = [...LINES].reverse().find(l => t >= l.a - .05); if (!L || t > L.b + .35) return; const ws = L.words.filter(w => /\w/.test(w.w));
-  const px = 62, font = F(900, px); ctx.font = font; const lines = [[]]; let lw = 0; const sp = px * .3, maxW = W - 180;
+function caption(t) { const L = [...LINES].reverse().find(l => t >= l.a - .05); if (!L || t > L.b + .35) return; const ws = L.words.filter(w => /[\p{L}\p{N}]/u.test(w.w));
+  const px = 62, font = F(900, px); ctx.font = font; const lines = [[]]; let lw = 0; const sp = px * .4, maxW = W - 180;
   for (const w of ws) { const s = w.w.toUpperCase(), ww = ctx.measureText(s).width; if (lw + ww > maxW && lines[lines.length - 1].length) { lines.push([]); lw = 0; } lines[lines.length - 1].push({ s, ww, t: w.t }); lw += ww + sp; }
   let cr = 0; lines.forEach((Ln, r) => { if (Ln.length && t >= Ln[0].t - .05) cr = r; }); const pg = Math.floor(cr / 2) * 2; const show = lines.slice(pg, pg + 2), last = LINES.indexOf(L) === LINES.length - 1, col = L.who === 'F' ? (last ? YE : OR) : WH; const cy = 960; rr(60, cy - (show.length * px * .62) - 40, W - 120, show.length * px * 1.2 + 70, 30, 'rgba(9,9,9,.88)', col, 3);
   label(L.who === 'F' ? 'MOI · ' + EP.year : 'MOI · 2026', 90, cy - show.length * px * .62 - 40, col);
-  show.forEach((Ln, i) => { const tot = Ln.reduce((a, b) => a + b.ww, 0) + sp * (Ln.length - 1); let x = W / 2 - tot / 2; const y = cy - (show.length - 1) * px * .6 + i * px * 1.2 + 14; for (const w of Ln) { const k = eo(seg(t, w.t - .05, w.t + .1)); const bz = 1 + .22 * (1 - eo(seg(t, w.t - .02, w.t + .16))) * (t >= w.t - .02 ? 1 : 0); ctx.save(); ctx.globalAlpha = .25 + .75 * k; ctx.translate(x + w.ww / 2, y); ctx.scale(bz, bz); ctx.translate(-(x + w.ww / 2), -y); if (L.who === 'F') ntxt(w.s, x + w.ww / 2, y, font, col, (col === YE ? .1 : .35) * k); else txt(w.s, x + w.ww / 2, y, font, WH); ctx.restore(); x += w.ww + sp; } }); }
-function render(t) {
+  show.forEach((Ln, i) => { const tot = Ln.reduce((a, b) => a + b.ww, 0) + sp * (Ln.length - 1); let x = W / 2 - tot / 2; const y = cy - (show.length - 1) * px * .6 + i * px * 1.2 + 14; for (const w of Ln) { const k = eo(seg(t, w.t - .05, w.t + .1)); const bz = 1 + .05 * (1 - eo(seg(t, w.t - .02, w.t + .16))) * (t >= w.t - .02 ? 1 : 0); ctx.save(); ctx.globalAlpha = .72 + .28 * k; ctx.translate(x + w.ww / 2, y); ctx.scale(bz, bz); ctx.translate(-(x + w.ww / 2), -y); ntxt(w.s, x + w.ww / 2, y, font, L.who === 'F' ? (col === YE ? YE : '#C9B3FF') : WH, 0); ctx.restore(); x += w.ww + sp; } }); }
+let CAP = false;
+function render(t) { CAP = false;
   ctx.setTransform(1, 0, 0, 1, 0, 0); GLOW = 0; ctx.fillStyle = BK; ctx.fillRect(0, 0, W, H);
   let i = -1; for (let k = 0; k < LINES.length; k++) if (t >= LINES[k].a - .08) i = k; const u = i < 0 ? t : Math.max(0, t - LINES[i].a);
   const END = LINES[LINES.length - 1].b + .2;
   if (t < HOOK) {
-    world(t, OR, 1.3); const strobe = Math.sin(t * 14) > 0 ? 1 : 0; ctx.fillStyle = `rgba(155,92,255,${.10 * strobe})`; ctx.fillRect(0, 0, W, H);
-    const z = lerp(1.55, 1.0, eo(seg(t, 0, .45))) * lerp(1, 1.1, seg(t, .45, HOOK)); phoneScreen(540, 1330, z * .95, t, t, t > 1.05);
+    world(t, OR, 1.3); const strobe = Math.sin(t * 14) > 0 ? 1 : 0; ctx.fillStyle = `rgba(155,92,255,${.04 * strobe})`; ctx.fillRect(0, 0, W, H);
+    const z = lerp(1.2, 1.0, eo(seg(t, 0, .45))) * lerp(1, 1.1, seg(t, .45, HOOK)); phoneScreen(540, 1330, z * .95, t, t, t > 1.05); const dk = ctx.createLinearGradient(0, 0, 0, 760); dk.addColorStop(0, 'rgba(0,0,0,.7)'); dk.addColorStop(.75, 'rgba(0,0,0,.45)'); dk.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = dk; ctx.fillRect(0, 0, W, 760);
     const k = 1 + .1 * (1 - eo(seg(t, 0, .2))); ctx.save(); ctx.translate(540, 360); ctx.scale(k, k); ntxt(EP.hook[0], 0, 0, FU(900, fit(EP.hook[0], 74, 860)), WH, .35); ntxt(EP.hook[1], 0, 130, FU(900, fit(EP.hook[1], 150, 860)), YE, 1.1); ctx.restore();
     if (t > .9) { const k2 = pop(t, .9); ctx.save(); ctx.translate(540, 600); ctx.scale(k2, k2); ntxt(EP.tag || '— TOI, EN 2031', 0, 0, F(900, 50), OR, .8); ctx.restore(); }
-    lightSweep(t, 0, OR); glitch(t, t < .3 ? 1 : (t > HOOK - .2 ? seg(t, HOOK - .2, HOOK) : 0));
+    glitch(t, t > HOOK - .2 ? seg(t, HOOK - .2, HOOK) : 0);
   } else if (t < END) {
     const fi = Math.max(i, 0), Lc = LINES[fi], dur = Lc.b - Lc.a, sp = seg(t, HOOK, HOOK + .3); const z = lerp(1.06, 1, eo(seg(u, 0, .3)));
     const mv = [1, -1][fi % 2] * 6 * Math.sin(u * 1.0), focusTop = Lc.who === 'F', spec = (EP.lines || [])[fi] || {};
@@ -89,11 +90,11 @@ function render(t) {
     if (i >= 1 && u < .07) rgbSplit(.45 * (1 - u / .07));
     lightSweep(t, Lc.a, focusTop ? OR : WH);
     if (lineSc(fi, false)[0] === 'action' && u > .3 && u < .8) { ctx.fillStyle = `rgba(245,255,0,${.22 * (1 - seg(u, .35, .8))})`; ctx.fillRect(0, 0, W, H); }
-    caption(t);
+    CAP = true;
   } else {
-    const v = t - END, e = EP.end || ['IL TE RAPPELLE', 'DANS 5 ANS.', 'QU’EST-CE QU’IL VA TE DIRE ?']; world(t, YE, .8); ntxt('APPEL TERMINÉ', 540, 520, F(900, 60), '#A9ACB5', .2); const k = pop(v, .3); ctx.save(); ctx.translate(540, 900); ctx.scale(k, k); ntxt(e[0], 0, 0, FU(900, fit(e[0], 96, 960)), WH, .4); ntxt(e[1], 0, 130, FU(900, fit(e[1], 110, 960)), YE, 1.2); ctx.restore(); const k2 = pop(v, 1.4); ctx.save(); ctx.translate(540, 1300); ctx.scale(k2, k2); txt(e[2], 0, 0, F(900, 50), WH); ctx.restore(); if (v > 1.6) icon('down', 540, 1420 + 14 * Math.sin(t * 6), 1, YE); if (v > 2.4) phoneScreen(540, 1650, .35, t, 0, false);
+    const v = t - END, e = EP.end || ['IL TE RAPPELLE', 'DANS 5 ANS.', 'QU’EST-CE QU’IL VA TE DIRE ?']; world(t, YE, .8); ntxt('APPEL TERMINÉ', 540, 520, FU(900, 60), WH, .3); const k = pop(v, .3); ctx.save(); ctx.translate(540, 900); ctx.scale(k, k); ntxt(e[0], 0, 0, FU(900, fit(e[0], 96, 960)), WH, .4); ntxt(e[1], 0, 130, FU(900, fit(e[1], 110, 960)), YE, 1.2); ctx.restore(); const k2 = pop(v, 1.4); ctx.save(); ctx.translate(540, 1300); ctx.scale(k2, k2); ntxt(e[2], 0, 0, FU(900, fit(e[2], 56, 900)), WH, .3); ctx.restore(); if (v > 1.6) icon('down', 540, 1420 + 14 * Math.sin(t * 6), 1, YE); if (v > 2.4) phoneScreen(540, 1650, .35, t, 0, false);
   }
-  GLOW = 0; ctx.setTransform(1, 0, 0, 1, 0, 0); bloom(); grain(t); ctx.fillStyle = YE; ctx.shadowColor = YE; ctx.shadowBlur = 16; ctx.fillRect(0, 0, W * clamp(t / DUR), 6); ctx.shadowBlur = 0;
+  GLOW = 0; ctx.setTransform(1, 0, 0, 1, 0, 0); bloom(); grain(t); if (CAP) caption(t); ctx.fillStyle = YE; ctx.shadowColor = YE; ctx.shadowBlur = 16; ctx.fillRect(0, 0, W * clamp(t / DUR), 6); ctx.shadowBlur = 0;
 }
 (async () => {
   LINES = await (await fetch('lines.json')).json(); DUR = (await (await fetch('meta.json')).json()).dur; EP = await (await fetch('ep.json')).json(); EP.year = EP.year || '2031';

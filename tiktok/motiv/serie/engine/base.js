@@ -5,7 +5,7 @@ let GLOW = 0; // neon mode: >0 draws a glow pass + a hot core
 const RED = OR;
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), seg = (t, a, b) => clamp((t - a) / (b - a)), lerp = (a, b, k) => a + (b - a) * k;
 const eo = x => 1 - Math.pow(1 - clamp(x), 3), back = (x, s = 1.7) => { x = clamp(x); if (x <= 0) return 0; const c = s + 1; return 1 + c * Math.pow(x - 1, 3) + s * Math.pow(x - 1, 2); };
-const D = Math.PI / 180, F = (w, px) => `${w} ${px}px "M"`, FU = (w, px) => `${w} ${px}px "U"`;
+const D = Math.PI / 180, F = (w, px) => `${w} ${px}px "M"`, FU = (w, px) => `${w} ${Math.round(px * 1.05)}px "M"`;
 let WORDS = [], DUR = 0, S = [], EV = [];
 
 // ---------- primitives ----------
@@ -56,7 +56,7 @@ function stamp(s, x, y, k, bg, fg, rot = -.08, px = 110) { if (k <= 0) return; c
 
 
 // ---------- neon text ----------
-function ntxt(s, x, y, font, col, g = 1, al = 'center') { ctx.save(); ctx.font = font; ctx.textAlign = al; ctx.textBaseline = 'middle'; ctx.shadowColor = col; ctx.shadowBlur = 50 * g; ctx.fillStyle = col; ctx.fillText(s, x, y); ctx.shadowBlur = 18 * g; ctx.fillText(s, x, y); ctx.shadowBlur = 0; ctx.fillStyle = core(col); ctx.globalAlpha = .55; ctx.fillText(s, x, y); ctx.restore(); }
+function ntxt(s, x, y, font, col, g = 1, al = 'center') { ctx.save(); ctx.font = font; ctx.textAlign = al; ctx.textBaseline = 'middle'; const px = parseFloat(font.split(' ')[1]) || 60; if (g > 0) { ctx.shadowColor = col; ctx.shadowBlur = 26 * g; ctx.globalAlpha = .75; ctx.fillStyle = col; ctx.fillText(s, x, y); ctx.globalAlpha = 1; ctx.shadowBlur = 0; } ctx.lineJoin = 'round'; ctx.lineWidth = Math.max(4, px * .09); ctx.strokeStyle = 'rgba(0,0,0,.85)'; ctx.strokeText(s, x, y); ctx.fillStyle = col === OR ? '#C9B3FF' : col; ctx.fillText(s, x, y); ctx.restore(); }
 function sign(s, x, y, px, col, on) { // neon sign that flickers on
   const fl = on >= 1 ? 1 : (Math.sin(on * 70) > .2 ? on : .08); ctx.save(); ctx.globalAlpha = .12; txt(s, x, y, FU(900, px), col); ctx.restore(); if (fl > .1) { ctx.save(); ctx.globalAlpha = clamp(fl); ntxt(s, x, y, FU(900, px), col, 1.2); ctx.restore(); } }
 function ntag(s, x, y, col, k = 1, px = 40) { if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.scale(k, k); ctx.font = F(900, px); const w = ctx.measureText(s).width + 50; GLOW = 1; ln([[-w / 2, -px * .9], [w / 2, -px * .9], [w / 2, px * .9], [-w / 2, px * .9], [-w / 2, -px * .9]], col, 6); ntxt(s, 0, 3, F(900, px), col, .6); ctx.restore(); }
@@ -82,7 +82,7 @@ function nophone(x, y, k) { ctx.save(); ctx.translate(x, y); ctx.scale(k, k); ln
 // ---------- "Ton toi du futur t'appelle" — split call ----------
 
 let BL = null;
-function bloom() { if (!BL) { BL = document.createElement('canvas'); BL.width = W / 4; BL.height = H / 4; } const b = BL.getContext('2d'); b.clearRect(0, 0, BL.width, BL.height); b.filter = 'brightness(1.35) blur(7px)'; b.drawImage(cv, 0, 0, BL.width, BL.height); ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = .32; ctx.imageSmoothingEnabled = true; ctx.drawImage(BL, 0, 0, W, H); ctx.globalAlpha = .18; ctx.filter = 'blur(2px)'; ctx.drawImage(BL, 0, -6, W, 12 * 0 + H); ctx.restore(); ctx.filter = 'none';
+function bloom() { if (!BL) { BL = document.createElement('canvas'); BL.width = W / 4; BL.height = H / 4; } const b = BL.getContext('2d'); b.clearRect(0, 0, BL.width, BL.height); b.filter = 'brightness(1.35) blur(7px)'; b.drawImage(cv, 0, 0, BL.width, BL.height); ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = .22; ctx.imageSmoothingEnabled = true; ctx.drawImage(BL, 0, 0, W, H); ctx.globalAlpha = .18; ctx.filter = 'blur(2px)'; ctx.drawImage(BL, 0, -6, W, 12 * 0 + H); ctx.restore(); ctx.filter = 'none';
   // anamorphic streaks on brightest rows
   ctx.save(); ctx.globalCompositeOperation = 'lighter'; for (const y of STREAKS) { const g = ctx.createLinearGradient(0, 0, W, 0); g.addColorStop(0, 'rgba(170,110,255,0)'); g.addColorStop(.5, 'rgba(215,190,255,.18)'); g.addColorStop(1, 'rgba(170,110,255,0)'); ctx.fillStyle = g; ctx.fillRect(0, y - 2, W, 4); } ctx.restore(); STREAKS = []; }
 let STREAKS = [];
@@ -96,6 +96,6 @@ function panel(y0, h, col, fn, a = 1) { ctx.save(); ctx.globalAlpha = a; ctx.beg
 function couch(x, y, col) { GLOW = .7; ln([[x - 230, y], [x - 230, y - 120], [x + 230, y - 120], [x + 230, y]], col, 8); ln([[x - 260, y - 60], [x - 260, y - 190], [x + 260, y - 190], [x + 260, y - 60]], col, 8); ln([[x - 210, y], [x + 210, y]], col, 8); }
 function floor(y, col) { GLOW = .4; ln([[60, y], [W - 60, y]], col, 4); }
 function label(s, x, y, col) { ctx.save(); ctx.font = F(900, 34); const w = ctx.measureText(s).width + 40; rr(x, y - 26, w, 52, 26, 'rgba(0,0,0,.6)', col, 3); txt(s, x + w / 2, y + 2, F(900, 34), col); ctx.restore(); }
-function phoneScreen(x, y, s, t, u, accepted) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); const vib = accepted ? 0 : Math.sin(t * 80) * 3 * (Math.sin(t * 6) > 0 ? 1 : 0); ctx.translate(vib, 0); GLOW = 1; ln([[-200, -380], [200, -380], [200, 380], [-200, 380], [-200, -380]], WH, 12); txt('APPEL ENTRANT', 0, -260, F(800, 34), '#A9ACB5'); ntxt('MOI', 0, -150, FU(900, 90), OR, 1); txt(EP.year || '2031', 0, -60, FU(900, 56), WH); ring(0, 80, 70 + (accepted ? 0 : 10 * Math.sin(t * 10)), OR, 8); icon('handset', 0, 80, 1.5, WH); if (accepted) ntxt('CONNECTÉ', 0, 260, F(900, 40), '#5CFF7A', .6); else { ring(-110, 270, 40, OR, 6); ring(110, 270, 40, '#5CFF7A', 6); } ctx.restore(); }
+function phoneScreen(x, y, s, t, u, accepted) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); const vib = accepted ? 0 : Math.sin(t * 80) * 3 * (Math.sin(t * 6) > 0 ? 1 : 0); ctx.translate(vib, 0); GLOW = 1; ln([[-200, -380], [200, -380], [200, 380], [-200, 380], [-200, -380]], WH, 12); txt('APPEL ENTRANT', 0, -260, F(900, 34), WH); ntxt('MOI', 0, -150, FU(900, 90), OR, 1); txt(EP.year || '2031', 0, -60, FU(900, 56), WH); ring(0, 80, 70 + (accepted ? 0 : 10 * Math.sin(t * 10)), OR, 8); icon('handset', 0, 80, 1.5, WH); if (accepted) ntxt('CONNECTÉ', 0, 260, F(900, 40), '#5CFF7A', .6); else { ring(-110, 270, 40, OR, 6); ring(110, 270, 40, '#5CFF7A', 6); } ctx.restore(); }
 
 function glitch(t, amt) { if (amt <= 0) return; for (let i = 0; i < 7; i++) { const r = mulb(Math.floor(t * 24) * 13 + i); if (r[0] > amt) continue; const y = r[1] * H, h = 20 + r[2] * 90; ctx.drawImage(cv, 0, y, W, h, (r[3] - .5) * 90, y, W, h); } ctx.fillStyle = `rgba(155,92,255,${.08 * amt})`; ctx.fillRect(0, 0, W, H); }

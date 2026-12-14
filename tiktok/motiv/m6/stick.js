@@ -130,7 +130,7 @@ function present(i, u, t) { // bottom panel content (floor at 800)
   else stick(540, 800, i >= 12 ? .6 : .78, i >= 12 ? 'five' : 'stand', col, { t, face: 'happy', fc: BK });
   if (i === 11 && u > 3.4) ntxt('TOI, SI.', 540, 640, FU(900, 90), YE, 1.2);
 }
-function caption(t) { const L = [...LINES].reverse().find(l => t >= l.a - .05); if (!L || t > L.b + .35) return; const ws = L.words.filter(w => /\w/.test(w.w));
+function caption(t) { const L = [...LINES].reverse().find(l => t >= l.a - .05); if (!L || t > L.b + .35) return; const ws = L.words.filter(w => /[\p{L}\p{N}]/u.test(w.w));
   const px = 62, font = F(900, px); ctx.font = font; const lines = [[]]; let lw = 0; const sp = px * .4, maxW = W - 180;
   for (const w of ws) { const s = w.w.toUpperCase(), ww = ctx.measureText(s).width; if (lw + ww > maxW && lines[lines.length - 1].length) { lines.push([]); lw = 0; } lines[lines.length - 1].push({ s, ww, t: w.t }); lw += ww + sp; }
   let cr = 0; lines.forEach((Ln, r) => { if (Ln.length && t >= Ln[0].t - .05) cr = r; }); const pg = Math.floor(cr / 2) * 2; const show = lines.slice(pg, pg + 2), col = L.who === 'F' ? (LINES.indexOf(L) === 13 ? YE : OR) : WH; const cy = 960; rr(60, cy - (show.length * px * .62) - 40, W - 120, show.length * px * 1.2 + 70, 30, 'rgba(9,9,9,.88)', col, 3);
