@@ -281,3 +281,5 @@ Tout ce qui a été dit et décidé, dans l'ordre. On s'en sert pour réviser en
 - m2 (argent, « même salaire ») : voix + planches en stock, pas exporté.
 - Crédits vidIQ : 33 (≈2 voix) jusqu'au 4 janv.
 - Mieux : sujet clair et vérifiable, histoire bouclée, rendu premium. Moins bien : on change encore de direction sans avoir rien posté.
+- Retour : « mauvais hook, plus stimulant » → v2 : on ouvre sur 0,03 contre ×37,8 (extraits de la voix existante), rythme ×1,1, pulsation dès 0 s. 0 crédit. Contrôle qualité OK (35,6 s, −13,8 LUFS).
+- Leçon retenue : **le chiffre choc doit être dans la 1re seconde**, jamais une phrase d'intro (« Un pour cent. C'est rien » = vide).

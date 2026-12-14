@@ -1,5 +1,5 @@
 # Motivation #2 — La règle du 1 %
-Fichier : motivation_02_un_pourcent.mp4 (34,9 s, 1080x1920, 30 i/s, H.264 + AAC 44,1 kHz, −14 LUFS)
+Fichier : motivation_02_un_pourcent.mp4 (v2 hook, 35,6 s, 1080x1920, 30 i/s, H.264 + AAC 44,1 kHz, −14 LUFS)
 
 ## Analyse de la référence (@1plusquotidien, regardée via vidIQ)
 - Animation 2D de bonhommes bâtons, fond sombre, sous-titres mot par mot, coupes franches. Ce n'est pas du photoréaliste.
@@ -33,3 +33,9 @@ Fichier : motivation_02_un_pourcent.mp4 (34,9 s, 1080x1920, 30 i/s, H.264 + AAC 
 - Hashtags : #motivation #discipline #developpementpersonnel #mindset #habitudes
 - Commentaire à épingler : Écris ton 1 % d'aujourd'hui en commentaire 👇 On fait le point dans 30 jours.
 - Musique : composition originale intégrée → ne pas ajouter de son TikTok par-dessus.
+
+## v2 — hook refait (retour de Wilfried : « mauvais hook, plus stimulant »)
+- 0–1,7 s : « Zéro virgule zéro trois » → 0,03 orange qui glitche + impact.
+- 1,7–3,6 s : « Tu es trente-sept fois meilleur » → coupe franche, ×37,8 jaune qui explose.
+- 3,6 s : « Un pour cent » donne la clé. Technique de l'annonce par anticipation : le résultat d'abord, l'explication ensuite.
+- Voix accélérée ×1,1, animations accélérées ×1,1, pulsation dès 0 s. 0 crédit dépensé.

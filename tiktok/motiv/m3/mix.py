@@ -8,7 +8,7 @@ E = json.load(open(os.path.join(HERE, 'events.json'))); DUR = E['dur']; N = int(
 ev = lambda ty: [e['t'] for e in E['ev'] if e['type'] == ty]
 mus = np.zeros((N, 2)); fx = np.zeros((N, 2))
 BPM = 88; B = 60 / BPM; mf = lambda m: 440 * 2 ** ((m - 69) / 12)
-T_PIANO, T_PULSE, T_DRUMS, T_CALM = 3.0, 8.2, 20.9, 30.3
+T_PIANO = ev('m_start')[0]; T_PULSE = 0.0; T_DRUMS = ev('riser')[0] + 1.55; T_CALM = ev('stamp')[0]; T_TICK = T_PIANO + 11.3
 def pad(f, d):
     tt = t_(d); w = sum(np.sin(2 * np.pi * f * (1 + dt) * tt + p) for dt, p in ((-.004, 0), (0, 1), (.004, 2))) + .4 * sum(np.sin(2 * np.pi * 2 * f * (1 + dt) * tt) for dt in (-.003, .003))
     return lp(w, 1400) * np.minimum(1, tt / .9) * np.minimum(1, (d - tt) / .9 + .05)
@@ -30,11 +30,11 @@ while t < DUR:
             if T_PIANO <= tk < DUR - .8: add(mus, piano(mf(m)), tk, .16 if tk < T_CALM else .12, -.25 + .5 * (k % 2))
     for b in range(4):
         tb = t + b * B
-        if T_PULSE <= tb < T_CALM: add(mus, kick(), tb, .55 if tb < T_DRUMS else .95, 0)
+        if T_PULSE <= tb < T_CALM: add(mus, kick(), tb, (.7 if tb < T_PIANO else .5) if tb < T_DRUMS else .95, 0)
         if T_DRUMS <= tb < T_CALM:
             if b in (1, 3): add(mus, snare(), tb, .45, .05)
             for h in range(4): add(mus, tick(), tb + h * B / 4, .10 if h % 2 else .16, .3)
-        elif 15.2 <= tb < T_DRUMS:
+        elif T_TICK <= tb < T_DRUMS:
             for h in range(2): add(mus, tick(), tb + h * B / 2, .08, .3)
     t += L; bar += 1
 fade = np.ones(N); i0 = int((DUR - 1.2) * SR); fade[i0:] = np.linspace(1, 0, N - i0); fin = np.minimum(1, np.arange(N) / (SR * .6)); mus *= (fade * fin)[:, None]
@@ -50,6 +50,7 @@ for e in E['ev']:
     elif ty == 'riser': add(fx, riser(1.7), t, .35, 0)
     elif ty == 'boom': add(fx, thump(1, 36), t, 1, 0); add(fx, crash(.9), t, .22, 0)
     elif ty == 'down': add(fx, down(1.4), t, .3, 0)
+    elif ty == 'hit': add(fx, thump(1, 40), t, .9, 0); add(fx, crash(.5), t, .15, 0)
     elif ty == 'glitch': add(fx, glitch(), t, .35, 0)
     elif ty == 'pop': add(fx, pop(1), t, .4, 0); add(fx, ding(1), t, .12, 0)
     elif ty == 'build':
@@ -57,7 +58,7 @@ for e in E['ev']:
     elif ty == 'strike': add(fx, whoosh(.3, 1), t, .4, 0)
     elif ty == 'stamp': add(fx, thump(1, 60), t, .8, 0)
     elif ty == 'click': add(fx, click(1, 1), t, .6, 0); add(fx, ding(1), t + .05, .25, 0)
-v, sr = sf.read(os.path.join(HERE, 'voice', 'voix_final.wav')); v = v.mean(1) if v.ndim > 1 else v
+v, sr = sf.read(os.path.join(HERE, 'voice', 'voix_hook.wav')); v = v.mean(1) if v.ndim > 1 else v
 v = compress(norm(v) * .9, thr=.25, ratio=3); v *= 10 ** (-16 / 20) / max(1e-6, np.sqrt((v[np.abs(v) > .02] ** 2).mean()))
 vox = np.zeros((N, 2)); add(vox, v, 0.0, .85, 0)
 ve = np.convolve(np.abs(vox[:, 0]), np.ones(4410) / 4410, 'same'); duck = 1 - .5 * np.clip(ve / (ve.max() * .2 + 1e-9), 0, 1)
