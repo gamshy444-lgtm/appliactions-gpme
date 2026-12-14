@@ -22,15 +22,15 @@ def master(y, who, f):
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f, '-af', chain, '-ar', str(SR), g], check=True); y, _ = librosa.load(g, sr=SR); return y
 def synth_cbx(t, who, k):
     """Chatterbox take made beforehand by cbx_lines.py (whole line, natural prosody). F = same person 5 years older: a semitone lower + phone."""
-    y, _ = librosa.load(os.path.join(out, f'l{k:02d}.cbx.wav'), sr=SR); y, _ = librosa.effects.trim(y, top_db=35)
-    if who == 'F': y = librosa.effects.pitch_shift(y, sr=SR, n_steps=-1)
+    eng = os.environ.get('ENGINE'); y, _ = librosa.load(os.path.join(out, f'l{k:02d}.{eng}.wav'), sr=SR); y, _ = librosa.effects.trim(y, top_db=35)
+    if who == 'F' and eng == 'cbx': y = librosa.effects.pitch_shift(y, sr=SR, n_steps=-1)  # omni : F a déjà sa propre voix
     return master(y, who, os.path.join(out, f'l{k:02d}.raw.wav'))
 def synth(t, who, k):
     """ElevenLabs-style: each sentence gets its own intonation (question up, shock fast, hesitation slow), natural pauses, studio mastering."""
     voice = os.environ.get('VOICE_' + who, 'fr-FR-RemyMultilingualNeural')
     base_r, base_p = (4, -10) if who == 'F' else (9, 0)
     if who == 'F' and os.environ.get('FPITCH'): base_p = int(os.environ['FPITCH'])
-    if os.environ.get('ENGINE') == 'cbx': y = synth_cbx(t, who, k); segs = []
+    if os.environ.get('ENGINE') in ('cbx', 'omni'): y = synth_cbx(t, who, k); segs = []
     else: segs = [s.strip() for s in re.findall(r'[^.?!…]+[.?!…]*', t) if re.search(r'\w', s)]
     rng = np.random.default_rng(k); parts = []
     for j, s in enumerate(segs):
