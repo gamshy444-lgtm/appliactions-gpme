@@ -29,29 +29,29 @@ F : Si tu les fais… quelqu'un qui monte les escaliers en courant.
 
 ## 03 — Le téléphone
 F : Pose ce téléphone. C'est toi, dans cinq ans.
-P : T'es sérieux ? Je regarde juste deux vidéos.
+P : T'es sérieuse ? Je regarde juste deux vidéos.
 F : Quatre heures par jour. Cinq ans. Tu sais ce que ça fait ?
 P : Non…
 F : Sept mille heures. Assez pour devenir pro dans n'importe quoi.
-P : Et toi, t'es devenu pro en quoi ?
+P : Et toi, t'es devenue pro en quoi ?
 F : En scroll.
 P : Je fais quoi ?
 F : Ce soir, une heure sans écran. Une seule. Et tu me rappelles.
 
 ## 04 — L'entourage
 F : Ne sors pas avec eux ce soir. C'est toi, dans cinq ans.
-P : C'est mes potes, frère.
+P : C'est mes potes, franchement.
 F : Je sais. Ils sont toujours au même endroit. Moi aussi.
 P : Tu veux que je les lâche ?
-F : Non. Je veux que tu trouves un seul pote qui t'élève.
+F : Non. Je veux que tu trouves une seule personne qui t'élève.
 P : Et s'il y en a pas ?
-F : Alors c'est toi qui deviens ce pote-là.
+F : Alors c'est toi qui deviens cette personne-là.
 
 ## 05 — Les parents
 F : Ne raccroche surtout pas. C'est toi, dans cinq ans.
 P : Qu'est-ce qui se passe ?
 F : Tu as reçu un appel de maman hier. Tu as laissé sonner.
-P : J'étais occupé…
+P : J'étais occupée…
 F : J'aimerais tellement entendre sa voix, aujourd'hui.
 P : Attends… quoi ?
 F : Rappelle-la. Ce soir. Juste pour dire que tu l'aimes.
@@ -76,7 +76,7 @@ F : Je sais. Moi, j'ai arrêté au troisième mois.
 P : Et alors ?
 F : Le quatrième, c'était celui où tout allait décoller.
 P : Comment tu le sais ?
-F : Parce que celui qui a continué… il a eu ma vie.
+F : Parce que celle qui a continué… elle a eu ma vie.
 P : Je continue.
 F : Juste un mois. Fais-moi confiance.
 
@@ -115,12 +115,12 @@ F : Après, tu n'auras plus d'excuse.
 
 ## 11 — La comparaison
 F : Arrête de regarder sa story. C'est toi, dans cinq ans.
-P : Il a vingt ans et il a déjà une voiture…
-F : Tu sais ce qu'il ne montre pas ? Le crédit.
-P : Quand même, lui il avance.
+P : Elle a vingt ans et elle a déjà une voiture…
+F : Tu sais ce qu'elle ne montre pas ? Le crédit.
+P : Quand même, elle, elle avance.
 F : Tu compares ton chapitre un à son chapitre vingt.
 P : Je fais quoi alors ?
-F : Compare-toi à toi d'hier. Seulement à lui.
+F : Compare-toi à toi d'hier. Seulement à elle.
 P : Et ça suffit ?
 F : C'est la seule course que tu peux gagner.
 
@@ -129,7 +129,7 @@ F : N'allume pas cette cigarette. C'est toi, dans cinq ans.
 P : C'est la dernière, promis.
 F : Tu l'as dit deux mille fois. J'ai compté.
 P : Et toi, tu as arrêté ?
-F : Le médecin m'a obligé. Trop tard pour mes poumons.
+F : Le médecin m'a obligée. Trop tard pour mes poumons.
 P : Attends… c'est grave ?
 F : Écrase-la. Maintenant. Et ne rachète pas de paquet demain.
 P : C'est dur…
@@ -139,7 +139,7 @@ F : Moins dur que ce que je vis.
 F : Ne dis pas oui. C'est toi, dans cinq ans.
 P : Mais il m'a demandé un service, je peux pas refuser.
 F : Tu dis oui à tout le monde. Et non à toi-même.
-P : Je veux juste être gentil.
+P : Je veux juste être gentille.
 F : Moi aussi. Résultat : j'ai vécu la vie des autres.
 P : Comment je dis non ?
 F : Une phrase : « Pas cette fois. » Point.
@@ -148,8 +148,8 @@ F : Alors c'est qu'il aimait ton oui, pas toi.
 
 ## 14 — La relation toxique
 F : Ne lui réponds pas. C'est toi, dans cinq ans.
-P : Elle s'excuse, elle a changé…
-F : Elle s'excuse depuis trois ans. Je suis encore là-dedans.
+P : Il s'excuse, il a changé…
+F : Il s'excuse depuis trois ans. Je suis encore là-dedans.
 P : Je l'aime quand même.
 F : Je sais. Mais tu ne t'aimes plus toi.
 P : Je fais quoi ?
@@ -159,10 +159,10 @@ F : Demain sera plus facile. Promis.
 
 ## 15 — Toi à 8 ans t'appelle
 F : Me raccroche pas. C'est toi, quand tu avais huit ans.
-P : Quoi ?! Le petit moi ?
-F : T'es devenu footballeur ? Astronaute ? Riche ?
+P : Quoi ?! La petite moi ?
+F : T'es devenue footballeuse ? Astronaute ? Riche ?
 P : Euh… non. Je travaille dans un bureau.
-F : Mais t'es heureux, au moins ?
+F : Mais t'es heureuse, au moins ?
 P : Je… je sais pas.
 F : Promets-moi un truc. Fais un seul de mes rêves.
 P : Lequel ?

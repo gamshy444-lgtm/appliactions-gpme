@@ -47,7 +47,7 @@
    ],
    "bot": [
     "word",
-    "1 POTE QUI T'ÉLÈVE",
+    "1 PERSONNE QUI T'ÉLÈVE",
     "WH"
    ]
   },
@@ -67,7 +67,7 @@
    ],
    "bot": [
     "action",
-    "DEVIENS CE POTE"
+    "DEVIENS CETTE PERSONNE"
    ]
   }
  ]

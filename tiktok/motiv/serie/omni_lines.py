@@ -18,6 +18,11 @@ def norm(s):
     s = unicodedata.normalize('NFD', s); return ''.join(c for c in s if c.isalnum() or c == ' ').split()
 def heard(w): return ' '.join(x.text for x in asr.transcribe(librosa.resample(w, orig_sr=SR, target_sr=16000), language='fr', beam_size=5)[0]).strip()
 ref = {}
+# Casting fixe pour toute la série : OMNI_REF_P / OMNI_REF_F = "chemin.wav|texte dit dans l'extrait"
+for w in 'PF':
+    r = os.environ.get('OMNI_REF_' + w)
+    if r and os.environ.get('OMNI_DESIGN_' + w) is None: ref[w] = tuple(r.split('|', 1))
+if os.environ.get('OMNI_DESIGN_F'): VOICE['F'] = os.environ['OMNI_DESIGN_F']  # ép. 15 : F = toi enfant, voix conçue à part
 for k, (who, t) in enumerate(lines):
     f = os.path.join(out, f'l{k:02d}.omni.wav'); best = None
     for s in range(6):
