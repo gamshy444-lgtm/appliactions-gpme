@@ -283,3 +283,10 @@ Tout ce qui a été dit et décidé, dans l'ordre. On s'en sert pour réviser en
 - Mieux : sujet clair et vérifiable, histoire bouclée, rendu premium. Moins bien : on change encore de direction sans avoir rien posté.
 - Retour : « mauvais hook, plus stimulant » → v2 : on ouvre sur 0,03 contre ×37,8 (extraits de la voix existante), rythme ×1,1, pulsation dès 0 s. 0 crédit. Contrôle qualité OK (35,6 s, −13,8 LUFS).
 - Leçon retenue : **le chiffre choc doit être dans la 1re seconde**, jamais une phrase d'intro (« Un pour cent. C'est rien » = vide).
+- Retour : « encore plus mauvais. Regarde les vidéos qui marchent et leur hook. Pas assez dynamique. Enlève la musique, je la mets moi-même. »
+- Recherche des meilleurs hooks (5 crédits, il en reste 28) : @jesuismexa « 1 % meilleur » 577 fois plus de vues que d'habitude (texte dès l'image 1, 12 s, pas de voix) ; @captivioo1, écran partagé Motivation/Discipline, 131 fois plus.
+- **Motivation #3 livrée** : m4/motivation_03_split_1pourcent.mp4, 16 s, écran partagé −1 %/+1 %, compteur de jours, une coupe toutes les ~1,2 s, bruitages seuls. Contrôle qualité OK.
+- Leçons :
+  1. On copie la **structure** des vidéos qui marchent, pas l'idée qu'on s'en fait.
+  2. Hook = texte dès l'image 1.
+  3. Format court (15-20 s), pas 35 s de voix.
