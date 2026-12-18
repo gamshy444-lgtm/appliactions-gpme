@@ -86,6 +86,15 @@ ESCALATION = obj({
     "target": {"type": "string", "enum": FIXABLE + ["none"]},
     "instruction": S, "justification": S})
 
+VOICE_SCRIPT = obj({
+    "characters": arr(obj({"name": S,
+                           "gender": {"type": "string", "enum": ["male", "female"]},
+                           "age": {"type": "string", "enum": ["child", "teenager", "young adult", "middle-aged", "elderly"]},
+                           "pitch": {"type": "string", "enum": ["very low pitch", "low pitch", "moderate pitch", "high pitch", "very high pitch"]},
+                           "style": {"type": "string", "enum": ["none", "whisper"]}, "notes": S})),
+    "lines": arr(obj({"scene": I, "speaker": S, "t": N, "subtitle": S, "spoken": S, "emotion": S})),
+    "changelog": CHANGELOG})
+
 BY_AGENT = {"researcher": RESEARCH, "strategist": CONCEPT, "storywriter": STORY,
             "dialogue": DIALOGUE, "creative_director": VISUALS, "video_producer": PRODUCTION,
-            "critic": CRITIQUE, "quality_control": QC, "orchestrator": ESCALATION}
+            "critic": CRITIQUE, "quality_control": QC, "orchestrator": ESCALATION, "voice_director": VOICE_SCRIPT}
