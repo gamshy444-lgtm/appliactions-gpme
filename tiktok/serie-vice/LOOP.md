@@ -36,9 +36,16 @@ DA de base : la vidéo postée (`la-cite-balance-ep1/video_ep1_47s_premium.mp4`)
 | Vidéo postée | doudoune courte matelassée bleu nuit, col fourrure blanche, top côtelé rose, pantalon satiné, baskets rose et blanc | — |
 | ep01 (v1, refusée) | robe bustier rouge + étole | costume crème « boîte » : jugé pas pro |
 | ep01 (v2) | corset satin rouge baleiné, mini-jupe drapée, manteau court fourrure blanche, sac matelassé noir chaîne or, collier diamants, talons rouges | Shaïna : corset ivoire bordé de perles, longue jupe satin champagne drapée, collier. Rayan : varsity cuir noir à manches crème + patch R, tee blanc, cargo noir, baskets chunky, tresses collées, cubaine |
+| ep01 (v3, actuelle) | mini-robe en sequins argent glacé qui scintillent, encolure Bardot en plumes blanches, ourlet en plumes, ceinture en strass, gants opéra satin noir à mi-bras, mini-sac matelassé noir, talons argent | inchangés |
 
 ## Proportions
 Personnages à taille réelle : environ 6,5 têtes de haut, cou fin, jambes longues (`makeGirl` et `makeBoy` par défaut). Le style ancien à grosse tête reste disponible avec `toon: 1`.
+
+## Kit premium (v3) : à garder pour tous les épisodes
+- **UI** (`engine/src/core.js`) : cartes en verre fumé avec bord dégradé et reflet qui passe. Tampons en pilule. SMS façon iMessage sombre (avatar à anneau dégradé, « en train d'écrire… », bulle dégradée bleu-violet, « Lu 00:01 »). Sondage avec titre « SONDAGE », barres dégradées lumineuses, coche verte et compteur de votes. Carte horloge. Bouton « ABONNE-TOI » dégradé.
+- **Sons** (`engine/make_sfx.py` → `sfx/lux_*.wav`) : whoosh filtré sur les coupes, impact avec souffle inversé + sub + réverbe sur les tampons, pop rond sur les étiquettes, 2 notes marimba pour les SMS, arpège scintillant pour la couronne et l'abonnement, tic-tac, montée + pops pour le sondage. Faits en code : quelqu'un doit les écouter une fois.
+- **Sondage** : placer `y` ≈ 1010, sous le visage.
+- **Robes** : un profil de jupe doit aller de bas en haut (sinon les faces sont tournées vers l'intérieur et l'avant devient invisible).
 
 ## Défauts connus à corriger au fil des épisodes
 - Têtes « boîte » : c'est le style avatar de la DA, on le garde. Mais les mecs ont la mâchoire carrée exprès.
@@ -49,3 +56,4 @@ Personnages à taille réelle : environ 6,5 têtes de haut, cou fin, jambes long
 - ep01 v2 rendue : `ep01/ep01_final.mp4` (1080x1920, 30 i/s, 43,0 s, -16,2 LUFS, 102 Mo). 7 analyses, moyenne de 5,0 à 7,8 (voir `ep01/qa/graph_qualite.png`).
   - Ce qui est mieux : la tenue de la reine (manteau fourrure + corset rouge), les tresses de Rayan, les proportions réelles, le cadrage buste.
   - Ce qui va moins bien : les figurants en blocs, les bras encore un peu « mannequin » au coude, le néon sans cédille, la tenue de Shaïna encore simple.
+- **ep01 v3** (2026-12-19) : nouvelle tenue de la reine, UI et sons premium. 11 analyses (moyenne 7,2 → 8,2). Corrigés en route : jupe invisible devant, ongles qui dépassaient des gants, ligne à la taille, sondage qui cachait le visage, étiquette coupée au bord, icônes grises. Les épaules en boule ne sont pas réglées en géométrie : elles sont cachées par l'étole.

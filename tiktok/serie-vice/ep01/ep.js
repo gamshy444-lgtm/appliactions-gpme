@@ -2,12 +2,12 @@
 // Tenues de CET épisode : la reine (Cookie) en robe satin rouge + étole fourrure blanche ; Shaïna en robe longue champagne ;
 // Rayan en costume crème oversize, chemise satin noire ouverte, perles + chaîne cubaine.
 // Tenues de CET épisode (v2, niveau « vidéo postée » : couches, coutures, matières)
-// Reine (Cookie) : corset satin rouge baleiné + mini-jupe froncée, manteau court fourrure blanche ouvert, sac matelassé noir chaîne or, collier diamants, talons rouges.
+// Reine (Cookie) v3 : mini-robe en sequins argent glacé (scintille), licou en strass, gants opéra satin noir, ras-de-cou diamants, mini-sac matelassé noir, talons argent.
 // Shaïna : corset ivoire bordé de perles + longue jupe satin champagne drapée, créoles or.
 // Rayan : varsity cuir noir manches crème + patch « R », tee blanc, cargo noir, baskets chunky, tresses collées.
-export const REINE = { skin: '#c68a5a', nails: '#c4001f', nailsMetal: 0.1, earrings: 'diamond',
-  face: { lips: ['#d4142c', '#8e0a1a', '#5a0610'], shadow: 'rgba(170,40,50,0.6)', shine: 'rgba(255,200,170,0.6)', glitter: 1 },
-  outfit: { type: 'corset', color: '#a3001a', sheen: '#ff5a6e', bone: '#4a0010', coat: '#f7f3ee', necklace: 1, bag: '#141414', straps: false, shoe: '#b0001c' } };
+export const REINE = { skin: '#c68a5a', nails: '#111111', nailsMetal: 0.1, earrings: 'diamond',
+  face: { lips: ['#b8243a', '#7a1424', '#4a0a14'], shadow: 'rgba(120,120,150,0.55)', shine: 'rgba(255,235,220,0.7)', glitter: 1 },
+  outfit: { type: 'dress', sequin: 1, color: '#cfd3dc', glow: '#e8f0ff', halter: 0, straps: false, gloves: '#0c0c0e', feathers: '#f4f1f6', boa: '#f4f1f6', belt: 0, necklace: 1, bag: '#0c0c0e', shoe: '#d9dce4' } };
 export const SHAINA = { skin: '#d9a47c', nailLen: 0.55, nails: '#f4d8d0', nailsMetal: 0.05, earrings: 'hoop',
   face: { iris: ['#a2a650', '#4a4a18'], lips: ['#e7a39c', '#c47c76', '#8a4a44'], freckles: 1, piercing: false, shadow: 'rgba(190,140,90,0.6)', shine: 'rgba(255,225,195,0.6)', blush: 'rgba(255,120,120,0.35)', mole: 1 },
   hair: { style: 'curls', color: '#2e1a10', tones: ['#3a2214', '#5a3520', '#7a4a26', '#2a170c', '#9a6232'], seed: 44 },
@@ -39,6 +39,7 @@ export function build(A) {
 let C_phone = null;
 
 export function frame(A, s, t, lt) {
+  for (const n of ['reineCite', 'reineFete', 'reineCh']) { const sq = A.C[n] && A.C[n].userData.seq; if (sq) { const k = Math.floor(t * 9); sq.userData.twinkle.offset.set((k * 0.37) % 1, (k * 0.61) % 1); } }
   const { C, pose, speaking, wt, clamp, ease } = A;
   const talk = speaking(s, t);
   if (s.set === 'cite') { const q = C.reineCite; const k = s.id === 'H2' ? clamp((t - wt(s, 'Clock') + 0.1) / 0.2) : s.id === 'H3' ? clamp((t - wt(s, 'Mago')) / 0.2) : 0;

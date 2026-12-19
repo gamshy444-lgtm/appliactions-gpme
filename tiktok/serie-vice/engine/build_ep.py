@@ -31,6 +31,7 @@ N = int(TOTAL * SR); voice = np.zeros(N, np.float32)
 v = load(os.path.join(D, "voix.mp3")); i0 = int(OFF * SR); voice[i0:i0 + len(v)] += v[:N - i0]
 SFX = {n[:-4]: load(os.path.join(HERE, "sfx", n)) for n in os.listdir(os.path.join(HERE, "sfx")) if n.endswith(".wav")}
 fx = np.zeros(N, np.float32); cues = []
+LP = json.load(open(os.path.join(HERE, "sfx", "lux_peaks.json")))
 def cue(name, at, db=0.0, peak=0.0):
     if at is None or name not in SFX: return
     snd = SFX[name] * (10 ** (db / 20)); a = int(max(0, at - peak) * SR); n = min(len(snd), N - a)
@@ -47,19 +48,19 @@ for s in shots:
     if s["set"] in EPJ.get("beds", {}): nm, db = EPJ["beds"][s["set"]]; bed(nm, s["start"], s["vend"], db)
     if s.get("city"):
         st = s["start"]; cue("reload", st + 0.55, -5); cue("whoosh_fast", st + 0.95, 2, 0.04); cue("slam", st + 1.32, 0, 0.2); cue("boom", st + 1.32, 2, 0.15)
-    elif s is not shots[0]: cue("swish_fast", s["start"], -6, 0.36)
+    elif s is not shots[0]: cue("lux_whoosh", s["start"] + 0.02, -5, LP["lux_whoosh"])
     for it in s.get("ui", []):
         t = wt(s, it["at"]); ty = it["type"]
         if t is None: continue
-        if ty == "stamp": cue("impact2", t + 0.02, -6, 0.29)
-        elif ty == "tag": cue("pop", t, 0)
-        elif ty == "sms": cue("notif", t, -4)
-        elif ty == "clock": cue("tick", t, -6)
-        elif ty == "crown": cue("purchase_chime", t, -8, 0.26)
-        elif ty == "poll": cue("pop", t, 2)
-        elif ty == "sub": cue("purchase_chime", t, -4, 0.26)
-        elif ty == "flash": cue("shutter", t, -4)
-        elif ty == "hit": cue("clack", t - 0.05, -2); cue("impact2", t + 0.25, -3, 0.29)
+        if ty == "stamp": cue("lux_hit", t + 0.03, -3, LP["lux_hit"])
+        elif ty == "tag": cue("lux_pop", t, -1, LP["lux_pop"])
+        elif ty == "sms": cue("lux_notif", t, -11, LP["lux_notif"])
+        elif ty == "clock": cue("lux_tick", t, 2, LP["lux_tick"])
+        elif ty == "crown": cue("lux_shimmer", t, -12, LP["lux_shimmer"])
+        elif ty == "poll": cue("lux_poll", t + 0.35, -6, LP["lux_poll"])
+        elif ty == "sub": cue("lux_shimmer", t, -9, LP["lux_shimmer"])
+        elif ty == "flash": cue("lux_flash", t, -5, LP["lux_flash"])
+        elif ty == "hit": cue("clack", t - 0.05, -4); cue("lux_hit", t + 0.25, -2, LP["lux_hit"])
     for nm, at, db, pk in s.get("sfx", []): cue(nm, wt(s, at), db, pk)
 mix = voice * 1.0 + fx * 0.40
 mix = (mix / max(np.max(np.abs(mix)), 1e-6) * 0.89).astype(np.float32)

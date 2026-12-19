@@ -34,7 +34,7 @@
     {"type": "hit", "at": "Magoooo"},
     {"type": "stamp", "at": "vice", "text": "QUE DU VICE", "color": "#ff2d55", "y": 250, "rot": 0.06}]},
   {"id": "P1", "a": 35.75, "b": 38.3, "set": "chambre", "ui": [
-    {"type": "poll", "at": "pire", "q": "LA PIRE, C'EST QUI ?", "a": "ELLE (LA REINE)", "b": "SHAÏNA LA BOUFFONNE", "pa": 61, "y": 520}]},
+    {"type": "poll", "at": "pire", "q": "LA PIRE, C'EST QUI ?", "a": "ELLE (LA REINE)", "b": "SHAÏNA LA BOUFFONNE", "pa": 61, "y": 1010}]},
   {"id": "W1", "a": 38.3, "b": 42.4, "set": "fenetre", "ui": [
     {"type": "stamp", "at": "après", "text": "LA VENGEANCE ?", "color": "#ff2d55", "y": 250, "rot": -0.07, "until": "Abonnez"},
     {"type": "sub", "at": "Abonnez"}]}

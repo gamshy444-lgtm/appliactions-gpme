@@ -100,3 +100,25 @@ function cornrows(head, hM, seed) {
   I.count = n; head.add(I);
   for (let i = 0; i < 6; i++) { const x = (i - 2.5) * 0.12; head.add(tube([new THREE.Vector3(x, -0.2, -0.5), new THREE.Vector3(x * 1.1, -0.45, -0.52), new THREE.Vector3(x * 1.15, -0.62, -0.46)], 0.028, hM, 8)); }
 }
+// ---------------- FILLE : robe mini en sequins (paillettes qui scintillent), gants opéra satin, licou en strass ----------------
+let SEQ = null;
+function sequinMat(base, glow) {
+  const T = canvasTex(512, 512, (c, w, h) => { c.fillStyle = base; c.fillRect(0, 0, w, h); const r = rng(5);
+    for (let y = 0; y < h + 10; y += 9) for (let x = (y / 9) % 2 ? 4.5 : 0; x < w + 10; x += 9) { const v = r(); c.fillStyle = v > 0.97 ? '#ffffff' : `rgba(${v > 0.5 ? 255 : 0},${v > 0.5 ? 255 : 0},${v > 0.5 ? 255 : 0},${0.08 + 0.25 * Math.abs(v - 0.5)})`;
+      c.beginPath(); c.arc(x, y, 4.2, 0, 7); c.fill(); } });
+  const E = canvasTex(512, 512, (c, w, h) => { c.fillStyle = '#000'; c.fillRect(0, 0, w, h); const r = rng(9);
+    for (let k = 0; k < 900; k++) { const x = r() * w, y = r() * h, a = r(); c.fillStyle = `rgba(255,255,255,${0.4 + 0.6 * a})`; c.beginPath(); c.arc(x, y, 2 + 2.5 * a, 0, 7); c.fill(); } });
+  for (const t_ of [T, E]) { t_.wrapS = t_.wrapT = THREE.RepeatWrapping; t_.repeat.set(4, 4); }
+  const m = new THREE.MeshPhysicalMaterial({ color: '#ffffff', map: T, bumpMap: T, bumpScale: 0.8, metalness: 0.55, roughness: 0.28, clearcoat: 1, clearcoatRoughness: 0.1,
+    iridescence: 0.6, iridescenceIOR: 1.5, emissive: glow || '#ffffff', emissiveMap: E, emissiveIntensity: 0.55, sheen: 0.6, sheenColor: new THREE.Color('#ffffff') });
+  m.userData.twinkle = E; return m; }
+function operaGloves(arms, col, skinM, nailM) {
+  const gm = new THREE.MeshPhysicalMaterial({ color: col, roughness: 0.3, clearcoat: 0.8, clearcoatRoughness: 0.25, sheen: 1, sheenColor: new THREE.Color('#5a5a66'), sheenRoughness: 0.3 });
+  for (const a of arms) { a.sh.add(new THREE.Mesh(new THREE.LatheGeometry(lathePts([[0, -0.53], [0.088, -0.51], [0.096, -0.38], [0.11, -0.2], [0.112, -0.17], [0, -0.17]]), 28), gm));
+    a.elbow.traverse((m) => { if (m.isMesh && m.material === nailM) m.visible = false; else if (m.isMesh && m.material === skinM) m.material = gm; });
+    const cuff = new THREE.Mesh(new THREE.TorusGeometry(0.112, 0.012, 8, 28), gm); cuff.rotation.x = Math.PI / 2; cuff.position.y = -0.18; cuff.scale.setScalar(0.98); a.sh.add(cuff); }
+  return gm; }
+function halterStrass(trunk) { const g = new THREE.Group(), n = 30, D = DIAM();
+  for (const s of [-1, 1]) { const cv = new THREE.CatmullRomCurve3([new THREE.Vector3(s * 0.17, 0.9, 0.27), new THREE.Vector3(s * 0.15, 1.08, 0.2), new THREE.Vector3(s * 0.12, 1.24, 0.05), new THREE.Vector3(s * 0.06, 1.33, -0.12)]);
+    for (let k = 0; k < n; k++) { const d = new THREE.Mesh(new THREE.OctahedronGeometry(0.017), D); d.position.copy(cv.getPoint(k / (n - 1))); d.rotation.set(k, k * 0.7, 0); g.add(d); } }
+  trunk.add(g); return g; }
