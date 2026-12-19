@@ -126,5 +126,37 @@
   "pauses_moy_s": 0.29,
   "pauses_longues": 4,
   "texte": "Dans ma ville, quand tu fais une cagnotte pour une copine, faut savoir compter ! Clock it ! Pour les vingt ans de Sabrina, j 'organise la cagnotte. 800 euros ! Oh ! Deux jours avant, j 'entends cette connasse au téléphone. Elle, c 'est une crevarde. Elle va tout garder. Elle a que du vis. Period ! Moi, une crevarde ? Ah non, ma belle ! Le jour J, je lui donne une enveloppe. Dedans, un ticket de bus et un mot. Pour que tu rentres chez toi, bouffonne. Et les 800 euros, je les ai donnés au secours populaire. Devant elle. Magou ! Que du vis ! En tort ou pas ? Dites -moi, Sabrina a porté plainte. Abonnez -vous !"
+ },
+ "clips/11_1505.mp3": {
+  "duree_s": 41.95,
+  "mots": 150,
+  "mots_par_s": 4.22,
+  "f0_mediane_hz": 262.3,
+  "f0_p10_p90": [
+   192.8,
+   400.0
+  ],
+  "expressivite_f0_demi_tons": 12.6,
+  "centroide_hz": 2264,
+  "dynamique_db": 15.5,
+  "pauses_moy_s": 0.3,
+  "pauses_longues": 1,
+  "texte": "Dans ma ville, je suis la meuf la plus belle ! Je suis la reine ! Et une reine, ça m 'en pas ! Clock it ! Alors j 'avoue, j 'ai pris le mec de ma meilleure amie. Le jour de ses fiançailles. Shaina, cette pauvre fille, elle me demande de pas trop me maquiller. Oh ! À moi ! Elle a que du vice ! Alors je suis venue en robes rouges. Period ! Son mec Ryan, il m 'a regardé toute la soirée. À minuit, il m 'écrit. T 'es libre ? Moi, pour toi, toujours. C 'est pas ma faute, s 'il a des yeux. Une reine, ça vole pas. Ça se fait choisir. Magou ! Que du vice ! Je suis la pire déconasse ou c 'est elle la bouffonne ? Dites -moi, est -ce que Shaina m 'a fait après ? Abonnez -vous !"
+ },
+ "clips/12_1507.mp3": {
+  "duree_s": 43.23,
+  "mots": 140,
+  "mots_par_s": 4.09,
+  "f0_mediane_hz": 250.0,
+  "f0_p10_p90": [
+   186.0,
+   390.2
+  ],
+  "expressivite_f0_demi_tons": 12.8,
+  "centroide_hz": 2115,
+  "dynamique_db": 17.8,
+  "pauses_moy_s": 0.42,
+  "pauses_longues": 10,
+  "texte": "Dans ma ville, je suis la plus belle ! Une reine, ça se cache pour personne ! Clock it ! Ma cousine Cyrine, elle me prend pas comme demoiselle d 'honneur. Oh ! Moi, elle a que du vis. Elle a peur que je lui vole la vedette. Bah oui, ma belle ! Period ! Alors je suis venue au mariage en robes blanches, avec un voile. Le photographe, il m 'a suivi toute la soirée. Et quand le DJ a dit, applaudissez la mariée, tout le monde s 'est tourné vers moi. Cyrine, elle a pleuré dans les toilettes. Une reine, ça s 'excuse pas. Magou ! Que du vis ! Je suis une connasse où elle avait qu 'à me prendre. Dites -moi, est -ce que ça Daron m 'a fait à la sortie ? Abonnez -vous !"
  }
 }

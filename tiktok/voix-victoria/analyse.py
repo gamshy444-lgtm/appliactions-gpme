@@ -16,7 +16,8 @@ def f0_track(a, fr=0.04):
         if c[k] / (c[0] + 1e-9) > 0.35: out.append(SR / k)
     return np.array(out)
 wm = WhisperModel("small", device="cpu", compute_type="int8")
-prof = {}
+import os
+prof = json.load(open("profil.json")) if os.path.exists("profil.json") else {}
 for f in sys.argv[1:]:
     a = load(f); dur = len(a) / SR
     segs, _ = wm.transcribe(a, language="fr", word_timestamps=True)
