@@ -43,3 +43,8 @@ Nom du fichier : « pvc » = Professional Voice Clone → voix d'une vraie perso
 - Texte complet : aucune phrase sautée (mieux que le clip 02).
 - « Vice » prononcé à l'anglaise → écrit « VIIIISSE » dans les textes suivants.
 - « soi-disant » compris « soit dix ans » : à vérifier à l'oreille.
+
+## Clip 04 : histoire B « téléphone de ma sœur », 42,2 s
+- Complet, rien de sauté. Le plus expressif (15,2 demi-tons, monte à 397 Hz), débit 4,2 mots/s.
+- ❌ Le hook sort « Dans LA ville » au lieu de « Dans MA ville ».
+- « VIIIISSE » sort « Vise » → abandonné, on passe à « que du vice » dans une phrase française.

@@ -1,50 +1,18 @@
 {
- "clips/01_ines_ep1.mp3": {
-  "duree_s": 81.4,
-  "mots": 249,
-  "mots_par_s": 4.14,
-  "f0_mediane_hz": 238.8,
+ "clips/04_histoire_B.mp3": {
+  "duree_s": 42.19,
+  "mots": 143,
+  "mots_par_s": 4.18,
+  "f0_mediane_hz": 231.9,
   "f0_p10_p90": [
-   170.2,
-   326.5
+   164.9,
+   397.1
   ],
-  "expressivite_f0_demi_tons": 11.3,
-  "centroide_hz": 1772,
-  "dynamique_db": 21.3,
+  "expressivite_f0_demi_tons": 15.2,
+  "centroide_hz": 2410,
+  "dynamique_db": 20.1,
   "pauses_moy_s": 0.33,
-  "pauses_longues": 15,
-  "texte": "Dans ma cité, une daronne de 74 ans m 'a raquettée. Moi, la poupcave. Attends, je te raconte. Baddies baddies ! Dans ma cité, tout le monde foulait à merde, wallah. Sauf moi. Jessica, elle clash son ex en live tous les jeudi. Zarma, elle l 'a oubliée. Samir, deux meufs. Même bâtiment, même wifi. Le boloce. Et Madame Rolande, la daronne du troisième, elle chauffe tout le monde de sa fenêtre. Elle sait même pas envoyer un vocal, la misquina. Moi, les embrouilles, j 'en fais pas. Je les vends. Baddies baddies ! La poupcave de la cité, c 'est moi. En scred. 40 000 abonnés. Même ma sœur, elle sait pas. T 'as un dossier ? Je le poupcave. Gratuit. Tu veux que je supprime ? 50 balles. Vite ? 100. Jessica m 'a payé pour poupcave Samir. Samir m 'a payé pour supprimer. Sa deuxième meuf m 'a payé pour remettre. Une publie, trois fois la maille. Mais Samir, il s 'est calmé. Plus de dossiers. Alors, j 'ai fabriqué le mien. Au grec, derrière lui, j 'ai pris son téléphone en photo. Poupcave. Doudounlila. Ongle dorée, 100 cm. Il y en a qu 'une dans toute la cité. Moi, je suis grillée. Le lendemain, nouvelle page. Inès la poupcave. Poupcave par le troisième gauche. J 'ai payé. Elle l 'a remise en ligne à la demande générale. La Hagra. Elle m 'a prise pour une niche tôt, la vieille. J 'ai le seum. Baddies baddies."
- },
- "clips/02_trash_fans_v4.mp3": {
-  "duree_s": 41.72,
-  "mots": 127,
-  "mots_par_s": 3.26,
-  "f0_mediane_hz": 238.8,
-  "f0_p10_p90": [
-   170.2,
-   381.0
-  ],
-  "expressivite_f0_demi_tons": 13.9,
-  "centroide_hz": 2122,
-  "dynamique_db": 17.4,
-  "pauses_moy_s": 0.21,
-  "pauses_longues": 1,
-  "texte": "Wesh ! Dans ma ville, toutes ces connasses, elles sont fanes de moi ! Elles ont que du vis ! Parce que moi, je suis la queen ! China, cette connasse, elle a acheté ma doudoune ! Alors qu 'elle a même pas de tal ! En 4 fois la pauvre ! Gra -gra ! Ma Eva, la mytho, elle a copié ma coiffure ! Alors qu 'elle a même pas les cheveux ! Un brocoli ! Flop ! Lina, la crevarde, elle me suit sur 3 comptes ! Normal ! Moi, je suis une bête ! Les poubelles, c 'est mon défilé ! Gra -gra -gra ! Le compte -coup qui fan officiel, c 'est moi qui les crée ! Bomb de connasse ! Mago !"
- },
- "clips/03_mariage_A.mp3": {
-  "duree_s": 46.11,
-  "mots": 138,
-  "mots_par_s": 3.86,
-  "f0_mediane_hz": 242.4,
-  "f0_p10_p90": [
-   163.3,
-   381.0
-  ],
-  "expressivite_f0_demi_tons": 14.7,
-  "centroide_hz": 2126,
-  "dynamique_db": 20.5,
-  "pauses_moy_s": 0.34,
-  "pauses_longues": 2,
-  "texte": "Dans ma ville, ma meilleure anime a volé mon mec. Alors moi, j 'ai volé son mariage. Clock it ! Shaina, ma sœur depuis la maternelle. Ryan, mon mec. Oh ! Il se voyait dans mon dos. Sur mon canapé. Vice ! Un an après, cette connasse, elle se marie avec lui. Et elle me demande d 'être son témoin. Period ! Moi, j 'ai dit oui, avec le sourire. Une queen, ça pardonne. Soit dix ans. Clock it ! Le jour du mariage, on me donne le micro. Et sur le grand écran, à la place des photos, j 'ai mis leurs messages, ceux de quand ils me trompaient, devant toute la famille. La daronne de Shaina, elle s 'est évanouie. Magoo ! Vice ! Alors, je suis en tort ou pas ? Dites -moi en commentaire."
+  "pauses_longues": 3,
+  "texte": "Dans la ville, quand ta petite -sœur t 'est dit « Je dors chez une copine ? » Oh ! C 'est jamais une copine. Clock it ! Ma sœur Inaya, 16 ans. Elle dit qu 'elle dors chez Noor, 3 fois par semaine. Vise ! Noor, elle habite au -dessus. Inaya, elle était jamais là. Period ! Alors un soir, elle laisse son téléphone sur la table. Je l 'ai pris. Je sais, c 'est pas bien. 30 messages de mon cœur. Oh ! Et la photo de profil de mon cœur ? C 'était mon ex. Je l 'ai dit à Madaron, devant toute la famille, au repas du dimanche. Magoo ! Vise ! J 'ai bien fait, ou je suis une poucave ? Dites -moi, parce que ce qu 'Inaya a fait le lendemain, abonnez -vous, ça va trop loin."
  }
 }
