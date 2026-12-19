@@ -8,13 +8,13 @@ Ad-libs baddie glissés entre les phrases : Vice · Periodt · Gra gra · Slay �
 **HOOK** [Cookie, lunettes de soleil qu'elle baisse]
 Dans ma ville, elles sont toutes fans de moi. Vice.
 
-Kenza, elle a acheté la même doudoune que moi. En plus petit. Elle a pas le budget. Gra gra.
+Shaïna, elle a acheté la même doudoune que moi. En plus petit. Elle a pas le budget. Gra gra.
 
-Jessica, elle a copié ma coiffure. Résultat : un brocoli sous la pluie. Flop.
+Maëva, elle a copié ma coiffure. Résultat : un brocoli sous la pluie. Flop.
 
-Inès, elle me suit sur trois comptes. Dont un qui s'appelle « Cookie_fan_officiel ». Flex.
+Lina, elle me suit sur trois comptes. Dont un qui s'appelle « Cookie_fan_officiel ». Flex.
 
-Même Rolande, elle a mis ma photo en fond d'écran. À 74 ans. Respect. Periodt.
+Même Madame Josiane, la voisine du 2e, elle a mis ma photo en fond d'écran. À 74 ans. Respect. Periodt.
 
 [Cookie marche au ralenti dans le hall]
 Moi je comprends. Je suis une bête. Quand je descends les poubelles, c'est un défilé.
