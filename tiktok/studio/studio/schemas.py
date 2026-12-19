@@ -87,11 +87,9 @@ ESCALATION = obj({
     "instruction": S, "justification": S})
 
 VOICE_SCRIPT = obj({
-    "characters": arr(obj({"name": S,
-                           "gender": {"type": "string", "enum": ["male", "female"]},
-                           "age": {"type": "string", "enum": ["child", "teenager", "young adult", "middle-aged", "elderly"]},
-                           "pitch": {"type": "string", "enum": ["very low pitch", "low pitch", "moderate pitch", "high pitch", "very high pitch"]},
-                           "style": {"type": "string", "enum": ["none", "whisper"]}, "notes": S})),
+    "characters": arr(obj({"name": S, "voice_design_prompt_en": S,
+                           "stability": {"type": "string", "enum": ["Creative", "Natural", "Robust"]},
+                           "voice_notes_fr": S})),
     "lines": arr(obj({"scene": I, "speaker": S, "t": N, "subtitle": S, "spoken": S, "emotion": S})),
     "changelog": CHANGELOG})
 

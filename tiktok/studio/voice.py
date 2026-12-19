@@ -32,13 +32,34 @@ def direct(run_dir, cfg):
     data, meta = llm("voice_director", A.system_prompt("voice_director"), json.dumps(ctx, ensure_ascii=False, indent=1),
                      A.schema("voice_director"), cfg["models"].get("voice_director", "sonnet"))
     (run_dir / "voice_script.json").write_text(json.dumps(data, ensure_ascii=False, indent=2))
+    export_elevenlabs(run_dir, data, st)
     print(f"✓ voice_director {meta['seconds']} s {meta['cost_usd']:.3f} $ — {len(data['lines'])} répliques")
     return data
+
+
+def export_elevenlabs(run_dir, vs, st):
+    """Fichier prêt à l'emploi pour ElevenLabs v3 : casting + répliques jouées, dans l'ordre."""
+    title = (st.get("production") or {}).get("title") or (st.get("story") or {}).get("title", "")
+    L = [f"# Voix ElevenLabs — {title}", "",
+         "Modèle : **Eleven v3** (indispensable pour les balises entre crochets [sighs], [laughs]…).",
+         "Colle chaque réplique `spoken` telle quelle ; la colonne sous-titre est le texte à l'écran.", "",
+         "## Casting (Voice Design)"]
+    for c in vs["characters"]:
+        L += ["", f"### {c['name']} — stabilité conseillée : {c['stability']}", c["voice_notes_fr"], "", "```", c["voice_design_prompt_en"], "```"]
+    L += ["", "## Répliques jouées (dans l'ordre)", ""]
+    for i, ln in enumerate(vs["lines"], 1):
+        L += [f"**{i:02d} · {ln['speaker']}** · scène {ln['scene']} · {ln['t']} s · _{ln['emotion']}_", "```", ln["spoken"], "```",
+              f"Sous-titre : {ln['subtitle']}", ""]
+    L += ["## Texte par personnage (pour générer d'un bloc)", ""]
+    for c in vs["characters"]:
+        L += [f"### {c['name']}", "```"] + [ln["spoken"] for ln in vs["lines"] if ln["speaker"] == c["name"]] + ["```", ""]
+    (run_dir / "VOIX_ELEVENLABS.md").write_text("\n".join(L))
+    print(f"✓ export → {run_dir / 'VOIX_ELEVENLABS.md'}")
 
 
 if __name__ == "__main__":
     run_dir = Path(sys.argv[1]).resolve()
     cfg = tomllib.loads((HERE / "config" / "studio.toml").read_text())
     direct(run_dir, cfg)
-    if "--script" not in sys.argv:
+    if "--omnivoice" in sys.argv:  # par défaut : script ElevenLabs seulement, pas de synthèse
         sys.exit(subprocess.call([OMNI_PY, str(HERE / "studio" / "synth.py"), str(run_dir)]))
