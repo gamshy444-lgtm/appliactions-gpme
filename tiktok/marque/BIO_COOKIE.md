@@ -17,7 +17,7 @@ Limite TikTok : 80 caractères. Chaque bio ci-dessous tient dedans.
    📩 Collab ? Écris en MP
 
 3. 🍪 Cookie | Dans ma cité
-   Les embrouilles du bâtiment, épisode par épisode 🎬
+   Les embrouilles du bâtiment 🎬
    📩 MP pour collab
 
 ## Nom du compte
