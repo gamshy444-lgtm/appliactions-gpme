@@ -147,7 +147,9 @@ function makeGirl(o = {}) {
     for (let k = 1; k < 5; k++) { const y = 0.3 + (0.88 * k) / 5, r = interp(jProf, y) + 0.004; const st = new THREE.Mesh(new THREE.TorusGeometry(r, 0.006, 4, 64), seam); st.rotation.x = Math.PI / 2; st.scale.y = 0.8; st.position.y = y; trunk.add(st); }
     const tape = box(0.045, 0.86, 0.03, seam, 0.01); tape.position.set(0, 0.72, 0.46); tape.rotation.x = -0.12; trunk.add(tape);
     const teeth = box(0.016, 0.84, 0.035, zipM, 0.005); teeth.position.set(0, 0.72, 0.475); teeth.rotation.x = -0.12; trunk.add(teeth);
-    const fr = furRing(0.4, 0.14, 0.86, Math.PI * 2, 6000, out.fur || '#ffffff', 77); fr.rotation.x = Math.PI / 2; fr.scale.y = 0.86; fr.position.y = 1.12; trunk.add(fr);
+    if (out.fur) { const fr = furRing(0.4, 0.14, 0.86, Math.PI * 2, 6000, out.fur, 77); fr.rotation.x = Math.PI / 2; fr.scale.y = 0.86; fr.position.y = 1.12; trunk.add(fr); }
+    else { const cl = new THREE.Mesh(new THREE.TorusGeometry(0.36, 0.11, 18, 56), puff); cl.rotation.x = Math.PI / 2; cl.scale.set(1, 0.82, 0.62); cl.position.y = 1.13; trunk.add(cl);
+      const cs = new THREE.Mesh(new THREE.TorusGeometry(0.36, 0.004, 4, 56), seam); cs.rotation.x = Math.PI / 2; cs.scale.y = 0.82; cs.position.y = 1.2; trunk.add(cs); }
     for (const s of [-1, 1]) {
       const sh = new THREE.Group(); sh.position.set(s * 0.6, 0.97, 0); trunk.add(sh);
       const sphere = new THREE.Mesh(new THREE.SphereGeometry(0.28, 22, 16), puff); sphere.scale.set(1, 0.95, 0.92); sh.add(sphere);
@@ -155,6 +157,7 @@ function makeGirl(o = {}) {
       const elbow = new THREE.Group(); elbow.position.y = -0.5; elbow.rotation.x = -0.18; sh.add(elbow);
       elbow.add(new THREE.Mesh(new THREE.SphereGeometry(0.235, 18, 12), puff));
       elbow.add(quilt([[0.235, -0.02], [0.22, -0.2], [0.19, -0.38]], -0.38, -0.02, 3, 0.04, 0, Math.PI * 2, puff, 32));
+      { const cuff = new THREE.Mesh(new THREE.CylinderGeometry(0.15, 0.115, 0.16, 20), top); cuff.position.y = -0.45; elbow.add(cuff); }
       const wrist = new THREE.Mesh(new THREE.CylinderGeometry(0.075, 0.085, 0.08, 12), skin); wrist.position.y = -0.5; elbow.add(wrist);
       const hand = girlHand(skin, nm, s, o.nailLen || 1); hand.position.y = -0.6; elbow.add(hand);
       P.arms.push({ sh, hand, s, elbow });
