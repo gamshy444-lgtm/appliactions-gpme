@@ -231,13 +231,16 @@ if VERSION == "40":
     cues[:] = [c for c in cues if not (c["t"] < 1.6 and c["sfx"] in ("whoosh", "impact"))]
     fx[:int(1.6 * SR)] = 0
     bed("city_people", 0, S["H0c"]["vend"], -3)
-    cue("whoosh_fast", 0.95, 2, 0.04); cue("slam", 1.32, 0, 0.2); cue("boom", 1.32, 2, 0.15)
+    cue("whoosh_fast", 0.95, 2, 0.04); cue("reload", 0.6, -2, 0.0); cue("slam", 1.32, 0, 0.2); cue("boom", 1.32, 2, 0.15)
+    try: cue("reload", wt("K11", "T'es") - 0.75, -3, 0.0)
+    except (_Skip, KeyError): pass
+    cue("reload", S["K16"]["start"], -3, 0.0)
     cue("pop", wt("H0b", "daronne"), 0); cue("cash", wt("R14", "80") + 0.2, -6, 2.2)
 # ---------- musique de fond (beat original, cf. music/beat.py) ----------
 if VERSION == "40":   # musique n°5 « intrigue » calée sur l'histoire (temps absolus de la vidéo)
     _ev = {"drop": 1.32, "sneak": S["I8"]["start"], "build": S["K11"]["start"], "hit": wt("K11", "T'es"),
            "dark": S["R14"]["start"], "sad": S["I15"]["start"], "cheh": S["K16"]["start"] + 0.75}
-    subprocess.run([sys.executable, os.path.join(HERE, "music", "beat5.py"), str(SR), str(TOTAL + 1), json.dumps(_ev)], check=True)
+    subprocess.run([sys.executable, os.path.join(HERE, "music", "beat6.py"), str(SR), str(TOTAL + 1), json.dumps(_ev)], check=True)
 else:
     subprocess.run([sys.executable, os.path.join(HERE, "music", "beat4.py" if VERSION == "40" else "beat.py"), str(SR), str(TOTAL + 1)], check=True)
 mus = np.load(os.path.join(HERE, "music", "beat.npy"))[:len(voice)]
