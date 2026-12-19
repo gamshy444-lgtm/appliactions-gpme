@@ -80,10 +80,12 @@ if VERSION == "40":   # montage court ~40 s : hook de jour + histoire essentiell
         ("H0c", "hook.mp3",   10.48, 13.06, "ines",    dict(set="hall", cam="medium")),
         ("I5",  "ines.mp3",   27.62, 32.30, "ines",    dict(set="room", cam="medium", baddies=[30.82])),
         ("I8",  "ines.mp3",   38.10, 42.10, "ines",    dict(set="room", cam="close", ui="prices")),
+        ("I3",  "ines.mp3",   16.30, 20.95, "ines",    dict(set="samir", cam="wide")),
         ("I9",  "ines.mp3",   43.55, 45.40, "ines",    dict(set="room", cam="medium", ui="payments", prop="moneyrain")),
         ("I10", "ines.mp3",   55.36, 58.75, "ines",    dict(set="grec", cam="wide")),
         ("K11", "kenza.mp3",   4.26,  8.20, "kenza",   dict(set="room", cam="close", ui="zoom", shake=True)),
         ("I12", "ines.mp3",   64.94, 66.25, "ines",    dict(set="room", cam="close")),
+        ("I4",  "ines.mp3",   21.18, 24.95, "ines",    dict(set="window_day", cam="medium", prop="phone")),
         ("R14", "rolande.mp3", 1.90,  5.40, "rolande", dict(set="window_night", cam="medium", prop="hand")),
         ("I15", "ines.mp3",   71.98, 75.10, "ines",    dict(set="rain", cam="close", mood="cry", sad=True)),
         ("K16", "kenza.mp3",   8.20,  9.74, "kenza",   dict(set="window_night_kenza", cam="close", ui="cheh")),
@@ -249,6 +251,10 @@ if VERSION == "40":
     for b_ in S["I5"].get("baddies", []): C_("clack", b_ - 0.05, -2); C_("impact2", b_ + 0.25, -3, 0.29)
     for w in ("dossier", "Gratuit", "50"): C_("pop", W("I8", w), 2)
     C_("purchase_chime", W("I9", "pay"), -6, 0.26); C_("cash", W("I9", "Samir", 0.3), -8, 2.2)
+    # Samir et Rolande présentés
+    bed("street", S["I3"]["start"], S["I3"]["vend"], -9); bed("street", S["I4"]["start"], S["I4"]["vend"], -10)
+    C_("swish_fast", S["I3"]["start"], -6, 0.36); C_("pop", W("I3", "deux"), 2); C_("pop", W("I3", "Même"), 2); C_("impact2", W("I3", "bolo"), -8, 0.29)
+    C_("window", S["I4"]["start"] - 0.1, -8); C_("shutter", W("I4", "chau"), -2); C_("shutter", W("I4", "monde", 0.3), -4)
     # le grec : la photo
     C_("whoosh", S["I10"]["start"], -4, 0.04); C_("shutter", W("I10", "photo"), 0); C_("notif", W("I10", "Poucav"), -2)
     # la révélation
