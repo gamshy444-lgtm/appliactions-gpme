@@ -355,3 +355,10 @@ Tout ce qui a été dit et décidé, dans l'ordre. On s'en sert pour réviser en
 - Bug trouvé : les aperçus envoyés avec musique étaient MUETS (mauvais format audio) → corrigé.
 - Reste : 107 s (idéal ≤ 90 s) → décision de Wilfried : couper du texte ou garder.
 - vidIQ : 11 crédits. Analyse vidéo de référence = 10 OU recherche niche = 5 → attendre son choix.
+
+## 19/12 (suite) — Analyse vidIQ + version 40 s
+- vidIQ : vidéo de référence analysée (10 crédits, il en reste 1) → la-cite-balance-ep1/REFERENCE_ANALYSE.md.
+- v3 (107 s) : cadrage qui change toutes les 1,6 s, sous-titres de 2 mots, bruitage à chaque coupe.
+- Demande de Wilfried : plus dynamique, plus clair au début, meilleurs décors, 40 s, nouvelle musique plus basse.
+- v40 (38,7 s, 12 plans) : hook de jour (façade en briques) avec des yeux qui épient à chaque fenêtre, trottoir en dalles + route, nouvelle musique (beat2 : drill rebondi, pizzicato, 808 glissée) à -3,5 dB par rapport à avant. Son -14,9 LUFS.
+- Coupé : Jessica/Samir/Rolande présentés, la page « 40 000 abonnés », Kenza « Wesh », la carte « 2 semaines plus tôt ». L'histoire reste compréhensible mais va très vite.

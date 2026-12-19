@@ -72,7 +72,23 @@ CLIPS = [
     ("I15", "ines.mp3",   71.98, 81.20, "ines",    dict(set="rain", cam="close", mood="cry", baddies=[79.58], sad=True)),
     ("K16", "kenza.mp3",   8.20,  9.74, "kenza",   dict(set="window_night_kenza", cam="close", ui="cheh")),
 ]
-GAP = 0.14
+VERSION = os.environ.get("VERSION", "40")
+if VERSION == "40":   # montage court ~40 s : hook de jour + histoire essentielle
+    CLIPS = [
+        ("H0a", "hook.mp3",    0.00,  2.98, "ines",    dict(set="hall", cam="close", city=True)),
+        ("H0b", "hook.mp3",    6.36, 10.50, "ines",    dict(set="hall", cam="close")),
+        ("H0c", "hook.mp3",   10.48, 13.06, "ines",    dict(set="hall", cam="medium")),
+        ("I5",  "ines.mp3",   27.62, 32.30, "ines",    dict(set="room", cam="medium", baddies=[30.82])),
+        ("I8",  "ines.mp3",   38.10, 42.10, "ines",    dict(set="room", cam="close", ui="prices")),
+        ("I9",  "ines.mp3",   43.55, 45.40, "ines",    dict(set="room", cam="medium", ui="payments", prop="moneyrain")),
+        ("I10", "ines.mp3",   55.36, 58.75, "ines",    dict(set="grec", cam="wide")),
+        ("K11", "kenza.mp3",   4.26,  8.20, "kenza",   dict(set="room", cam="close", ui="zoom", shake=True)),
+        ("I12", "ines.mp3",   64.94, 66.25, "ines",    dict(set="room", cam="close")),
+        ("R14", "rolande.mp3", 1.90,  5.40, "rolande", dict(set="window_night", cam="medium", prop="hand")),
+        ("I15", "ines.mp3",   71.98, 75.10, "ines",    dict(set="rain", cam="close", mood="cry", sad=True)),
+        ("K16", "kenza.mp3",   8.20,  9.74, "kenza",   dict(set="window_night_kenza", cam="close", ui="cheh")),
+    ]
+GAP = 0.14 if VERSION != "40" else 0.08
 EXTRA_GAP = {"I0c": 1.10}   # carte « 2 SEMAINES PLUS TÔT » après le cold open
 
 shots, subs, t = [], [], 0.15
@@ -92,8 +108,11 @@ for i, s in enumerate(shots):
     s["vend"] = shots[i + 1]["start"] if i + 1 < len(shots) else TOTAL
 shots[0]["start_vis"] = 0.0
 # Carte titre pendant le trou après I0c
-_ci = [s["id"] for s in shots].index("I0c")
-card = {"start": shots[_ci]["end"] + 0.05, "end": shots[_ci + 1]["start"], "text": "2 SEMAINES\nPLUS TÔT"}
+if "I0c" in [s["id"] for s in shots]:
+    _ci = [s["id"] for s in shots].index("I0c")
+    card = {"start": shots[_ci]["end"] + 0.05, "end": shots[_ci + 1]["start"], "text": "2 SEMAINES\nPLUS TÔT"}
+else:
+    card = {"start": -10, "end": -10, "text": ""}
 
 # ---------- mix audio ----------
 N = int(TOTAL * SR)
@@ -118,53 +137,107 @@ def bed(name, a, b, db):
     fx[i0:i1] += rep
 
 S = {s["id"]: s for s in shots}
-def wt(sid, word):  # temps du premier mot qui commence par word
+class _Skip(Exception): pass
+def wt(sid, word):
+    if sid not in S: raise _Skip  # temps du premier mot qui commence par word
     for w in S[sid]["words"]:
         if w["w"].lower().startswith(word.lower()): return w["s"]
     raise KeyError((sid, word))
 
-bed("rain", 0, S["I0c"]["vend"], -4)
-bed("rain", S["I15"]["start"] - 0.3, TOTAL, -4)
-bed("street", S["I1"]["start"], S["I4"]["vend"], -8)
-bed("street", S["I10"]["start"], S["I10"]["vend"], -8)
-cue("whoosh", S["H0a"]["start"] + 1.75, 0, 0.04); cue("impact", S["H0a"]["start"] + 2.25, 2, 0.13)   # plongeon ville -> Inès
-cue("impact2", wt("H0b", "74"), -6, 0.29)
+try:
+    bed("rain", 0, S["I0c"]["vend"], -4)
+except (_Skip, KeyError): pass
+try:
+    bed("rain", S["I15"]["start"] - 0.3, TOTAL, -4)
+except (_Skip, KeyError): pass
+try:
+    bed("street", S["I1"]["start"], S["I4"]["vend"], -8)
+except (_Skip, KeyError): pass
+try:
+    bed("street", S["I10"]["start"], S["I10"]["vend"], -8)
+except (_Skip, KeyError): pass
+try:
+    cue("whoosh", S["H0a"]["start"] + 1.75, 0, 0.04); cue("impact", S["H0a"]["start"] + 2.25, 2, 0.13)   # plongeon ville -> Inès
+except (_Skip, KeyError): pass
+try:
+    cue("impact2", wt("H0b", "74"), -6, 0.29)
+except (_Skip, KeyError): pass
 for s in shots:
     for b_ in s.get("baddies", []):
         cue("clack", b_ - 0.05, -2); cue("impact2", b_ + 0.25, -3 if not s.get("sad") else -14, 0.29)
-cue("notif", wt("R0", "En"), -4)                         # billets agités
-cue("scratch", card["start"], -4); cue("whoosh", card["end"] - 0.25, 0, 0.04)
-cue("notif", wt("I2", "Jessica"), -6); cue("notif", wt("I2", "live"), -8)
-cue("pop", wt("I3", "deux"), 4); cue("pop", wt("I3", "Même"), 4)
-cue("shutter", wt("I4", "chouffe"), -2); cue("shutter", wt("I4", "monde") + 0.3, -4)
-cue("whoosh", S["I5"]["start"] - 0.05, -2, 0.04)
-cue("pop", wt("I6", "40"), 4); cue("notif", wt("I6", "abonnés"), -6)
-cue("whoosh", S["K7"]["start"] - 0.1, 0, 0.04); cue("impact", S["K7"]["start"] + 0.02, -4, 0.13)
+try:
+    cue("notif", wt("R0", "En"), -4)                         # billets agités
+except (_Skip, KeyError): pass
+try:
+    cue("scratch", card["start"], -4); cue("whoosh", card["end"] - 0.25, 0, 0.04)
+except (_Skip, KeyError): pass
+try:
+    cue("notif", wt("I2", "Jessica"), -6); cue("notif", wt("I2", "live"), -8)
+except (_Skip, KeyError): pass
+try:
+    cue("pop", wt("I3", "deux"), 4); cue("pop", wt("I3", "Même"), 4)
+except (_Skip, KeyError): pass
+try:
+    cue("shutter", wt("I4", "chouffe"), -2); cue("shutter", wt("I4", "monde") + 0.3, -4)
+except (_Skip, KeyError): pass
+try:
+    cue("whoosh", S["I5"]["start"] - 0.05, -2, 0.04)
+except (_Skip, KeyError): pass
+try:
+    cue("pop", wt("I6", "40"), 4); cue("notif", wt("I6", "abonnés"), -6)
+except (_Skip, KeyError): pass
+try:
+    cue("whoosh", S["K7"]["start"] - 0.1, 0, 0.04); cue("impact", S["K7"]["start"] + 0.02, -4, 0.13)
+except (_Skip, KeyError): pass
 for w in ("dossier", "Gratuit", "50", "100"):
-    cue("pop", wt("I8", w), 4)
+    try: cue("pop", wt("I8", w), 4)
+    except (_Skip, KeyError): pass
 for w in ("Jessica", "Samir", "Sa"):
-    cue("cash", wt("I9", w) + 0.3, -6, 2.2)
-cue("coins", wt("I9", "trois"), -6)
-cue("shutter", wt("I10", "photo"), 0); cue("notif", wt("I10", "Poucav"), -2)
-cue("tick", S["K11"]["start"] - 0.1, -6)
-cue("beeps", wt("K11", "reflet"), -4); cue("impact", wt("K11", "T'es"), -2, 0.13)
+    try: cue("cash", wt("I9", w) + 0.3, -6, 2.2)
+    except (_Skip, KeyError): pass
+try:
+    cue("coins", wt("I9", "trois"), -6)
+except (_Skip, KeyError): pass
+try:
+    cue("shutter", wt("I10", "photo"), 0); cue("notif", wt("I10", "Poucav"), -2)
+except (_Skip, KeyError): pass
+try:
+    cue("tick", S["K11"]["start"] - 0.1, -6)
+except (_Skip, KeyError): pass
+try:
+    cue("beeps", wt("K11", "reflet"), -4); cue("impact", wt("K11", "T'es"), -2, 0.13)
+except (_Skip, KeyError): pass
 for w in ("Doudoune", "Ongles", "5", "Moi"):
-    cue("beeps", wt("I12", w), -8)
-cue("impact2", wt("I12", "grillée"), -4, 0.29)
-cue("whoosh", S["I13"]["start"], -2, 0.04); cue("notif", wt("I13", "Inès"), -4)
-cue("riser", wt("I13", "troisième") - 1.3, -6, 1.34); cue("window", S["R14"]["start"] - 0.2, -10)
-cue("cash", wt("I15", "payé") + 0.2, -8, 2.2)
-cue("impact", S["K16"]["start"] + 0.75, 0, 0.13)
+    try: cue("beeps", wt("I12", w), -8)
+    except (_Skip, KeyError): pass
+try:
+    cue("impact2", wt("I12", "grillée"), -4, 0.29)
+except (_Skip, KeyError): pass
+try:
+    cue("whoosh", S["I13"]["start"], -2, 0.04); cue("notif", wt("I13", "Inès"), -4)
+except (_Skip, KeyError): pass
+try:
+    cue("riser", wt("I13", "troisième") - 1.3, -6, 1.34); cue("window", S["R14"]["start"] - 0.2, -10)
+except (_Skip, KeyError): pass
+try:
+    cue("cash", wt("I15", "payé") + 0.2, -8, 2.2)
+except (_Skip, KeyError): pass
+try:
+    cue("impact", S["K16"]["start"] + 0.75, 0, 0.13)
+except (_Skip, KeyError): pass
 
+if VERSION == "40":
+    bed("street", 0, S["H0c"]["vend"], -10)
+    cue("pop", wt("H0b", "daronne"), 0); cue("cash", wt("R14", "80") + 0.2, -6, 2.2)
 # ---------- musique de fond (beat original, cf. music/beat.py) ----------
-subprocess.run([sys.executable, os.path.join(HERE, "music", "beat.py"), str(SR), str(TOTAL + 1)], check=True)
+subprocess.run([sys.executable, os.path.join(HERE, "music", "beat2.py" if VERSION == "40" else "beat.py"), str(SR), str(TOTAL + 1)], check=True)
 mus = np.load(os.path.join(HERE, "music", "beat.npy"))[:len(voice)]
 mus = np.pad(mus, (0, len(voice) - len(mus)))
 env = np.convolve(np.abs(voice), np.ones(int(0.05 * SR)) / int(0.05 * SR), mode="same")      # enveloppe de la voix
 duck = 1.0 - 0.55 * np.clip(env / (np.percentile(env, 90) + 1e-9), 0, 1)                      # la musique baisse sous la voix
 duck = np.convolve(duck, np.ones(int(0.12 * SR)) / int(0.12 * SR), mode="same")
 gate = np.ones_like(mus); i0, i1 = int(card["start"] * SR), int(card["end"] * SR); gate[i0:i1] = 0      # coupure sur le disque rayé
-mus = mus * duck * gate * 0.30
+mus = mus * duck * gate * (0.20 if VERSION == "40" else 0.30)
 # un « swish » discret sur chaque coupe et micro-coupe (référence : chaque transition a son bruitage)
 _cut_t = []
 for s_ in shots:
