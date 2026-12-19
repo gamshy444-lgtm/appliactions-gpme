@@ -145,3 +145,32 @@ Remplace la toute première réplique (« Dans ma cité, une daronne de 74 ans m
 [indignant] Moi. La poucave de la cité.
 [mischievously] Et reste jusqu'au bout, parce que la fin… t'es pas prêt.
 ```
+
+### Accroches plus fortes (rétention) — choisir UNE
+
+**1. Le paradoxe (recommandée)**
+```
+[whispers] Moi, la plus grosse poucave de la cité…
+[shocked] je me suis fait racketter par une mamie de 74 ans.
+[sassy] 80 balles. En liquide.
+```
+
+**2. Démarrage en plein drame**
+```
+[angry] 80 balles. En liquide. À une mamie de 74 ans.
+[indignant] Moi. La poucave de la cité.
+[mischievously] Bon… je te raconte depuis le début.
+```
+
+**3. La question**
+```
+[curious] T'as déjà vu une mamie de 74 ans racketter une baddie ?
+[sassy] Bah la baddie, c'était moi.
+```
+
+**4. Ta phrase, en plus court**
+```
+[sassy] Toutes les meufs de ma cité sont jalouses de moi…
+[dismissive] Mais flemme, wallah.
+[shocked] Parce qu'aujourd'hui, une mamie de 74 ans m'a rackettée.
+```
