@@ -4,38 +4,41 @@
  "shots": [
   {
    "id": "H1",
-   "set": "palier",
-   "show": [],
+   "set": "chambre",
    "cam": {
-    "pos": [
-     0.5,
-     2.2,
-     4.2
+    "on": "reineCh",
+    "a": [
+     0.9,
+     -0.2,
+     12.0
     ],
-    "pos2": [
-     0.35,
-     1.5,
-     1.4
+    "b": [
+     0.4,
+     -0.5,
+     6.6
     ],
-    "tgt": [
-     0.3,
-     0.6,
-     -1.9
-    ],
-    "fov": 40
+    "dy": 0.55
    },
    "ui": [
     {
      "type": "hook",
      "at": 0,
      "lines": [
-      "ELLE A LAISSÉ *ÇA*",
-      "DEVANT MA PORTE…"
+      "ELLE A LAISSÉ UNE BOÎTE",
+      "*DEVANT MA PORTE…*"
      ],
      "y": 300,
      "until": 2.2
     }
    ],
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "phone": 0.9,
+     "look": -0.12,
+     "tilt": 0.08
+    }
+   },
    "start": 0.0,
    "end": 2.38,
    "words": [
