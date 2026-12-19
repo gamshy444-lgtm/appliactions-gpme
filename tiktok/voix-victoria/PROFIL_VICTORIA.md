@@ -1,0 +1,24 @@
+# Voix « Victoria » (ElevenLabs) : profil, mis à jour à chaque clip reçu
+
+## Méthode
+1. Wilfried envoie un audio ElevenLabs (Victoria) + le texte utilisé.
+2. On le range dans clips/ (NN_nom.mp3) et on lance : python3 analyse.py clips/*.mp3
+3. Le profil ci-dessous et profil.json sont mis à jour : hauteur, débit, expressivité, timbre, pauses.
+4. Objectif : 10 à 30 min de voix propre (sans musique ni bruitages) avant d'essayer un clone local
+   (OmniVoice ou Chatterbox, déjà en cache), puis comparaison mesurée clone vs original.
+
+## Clip 01 : ines.mp3 (ép. 1 La Poucave), 81 s
+| Mesure | Valeur | Ce que ça veut dire |
+|---|---|---|
+| Hauteur médiane (F0) | 239 Hz | voix féminine jeune, plutôt aiguë |
+| Plage F0 (10–90 %) | 170 → 327 Hz | monte haut sur les vannes |
+| Expressivité | 11,3 demi-tons | très expressive (une voix plate fait 4 à 6) |
+| Débit | 4,1 mots/s quand elle parle | rapide, ton « potin » |
+| Pauses | 0,33 s en moyenne, 15 longues | coupe beaucoup, rythme haché |
+| Timbre (centroïde) | 1 770 Hz | voix claire, assez brillante |
+| Dynamique | 21 dB | grosses variations de volume (chuchote / crie) |
+
+## Ce qu'il faut pour un bon clone
+- Uniquement la voix, sans musique ni bruitages, en .mp3 ou .wav d'origine.
+- Varier les émotions : excitée, chuchotée, moqueuse, triste, en colère.
+- Toujours envoyer le texte exact avec l'audio (pour aligner mot à mot).
