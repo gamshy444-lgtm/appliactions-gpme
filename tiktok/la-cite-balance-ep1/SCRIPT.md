@@ -99,5 +99,5 @@ Elderly French woman, 74 years old, slow and soft voice, falsely sweet and polit
 - Bruitage d'impact + claquement d'ongles sur chaque « FLOKO FLOKO ! ».
 - « Cha-ching » sur les paiements, notifications de live, flash de capture pour Mme Rolande.
 - Scan « AGRANDIR x8 » avec bips au moment du reflet.
-- Pluie + silence brutal sur le dernier « clac ».
+- Pluie + silence brutal sur le dernier « floko ».
 - Légende : « Dans ma cité tout le monde balance… sauf moi 💅 » + #storytime #cité #drama
