@@ -527,7 +527,7 @@ const chunks = []; { let cur = [];
     cur.push(w); if (/[.!?]$/.test(w.w)) flush(); } flush(); }
 const COL = { ines: '#ffe14d', kenza: '#7dff8a', rolande: '#ff9ad5' };
 function strokeText(txt, x, y, size, fill, sw = 0.16) { ui.font = `900 ${size}px M`; ui.lineJoin = 'round'; ui.lineWidth = size * sw; ui.strokeStyle = '#000'; ui.strokeText(txt, x, y); ui.fillStyle = fill; ui.fillText(txt, x, y); }
-const TITLE = ['Dans ma cité tout le monde', 'poucave mais PAS moi'];
+const TITLE = [];   // pas de titre en haut de la vidéo
 function bold(txt_, x, y, size, maxW = 980, kind = 'white') {
   ui.font = `${size}px A`; const w = ui.measureText(txt_).width; if (w > maxW) { size *= maxW / w; ui.font = `${size}px A`; }
   ui.textAlign = 'center'; ui.textBaseline = 'middle'; ui.lineJoin = 'round'; ui.miterLimit = 2;
@@ -555,7 +555,7 @@ function hiColor(w) {
   return '#ffe14d';
 }
 function drawSubs(t) {
-  bold(TITLE[0], W / 2, 170, 92); bold(TITLE[1], W / 2, 282, 92);
+  TITLE.forEach((l, i) => bold(l, W / 2, 150 + i * 92, 78, 1000));
   if (!GROUPS) GROUPS = subGroups();
   let gi = -1; for (const g of GROUPS) { if (t >= g.s - 0.05) gi = g.i; else break; }
   if (gi < 0) return; const g = GROUPS[gi], nx = GROUPS[gi + 1];
