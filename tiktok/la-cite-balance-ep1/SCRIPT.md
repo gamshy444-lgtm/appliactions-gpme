@@ -53,12 +53,12 @@ Gimmick d'Inès : elle claque ses ongles dorés → **« BADDIES BADDIES ! »** 
 | 5 | Inès | Moi, les embrouilles, j'en fais pas. J'les vends. BADDIES BADDIES ! | Gros plan ongles + impact |
 | 6 | Inès | La Poucave de la Cité, c'est moi. En scred. Quarante mille abonnés. Même ma sœur, elle sait pas. | Compte « La Poucave de la Cité », 40 k |
 | 7 | Kenza | WESH, T'AS VU CE QU'A SORTI LA POUCAVE DE LA CITÉ ?! C'EST OUF ! | Kenza déboule dans la chambre |
-| 8 | Inès | T'as un dossier ? J'le poucave. Gratuit. Tu veux que j'supprime ? Cinquante balles. Vite ? Cent. | Tarifs à l'écran |
+| 8 | Inès | T'as un dossier ? J'le sors. Gratuit. Tu veux que j'supprime ? Cinquante balles. Vite ? Cent. | Tarifs à l'écran |
 | 9 | Inès | Jessica m'a payée pour poucave Samir. Samir m'a payée pour supprimer. Sa deuxième meuf m'a payée pour remettre. Une publi, trois fois la maille. | Billets qui tombent, « cha-ching » ×3 |
-| 10 | Inès | Mais Samir, il s'est calmé. Plus de dossiers. Alors j'ai fabriqué le mien. Au grec, derrière lui, j'ai pris son tel en photo. Poucavé. | Inès au grec, téléphone levé |
+| 10 | Inès | Mais Samir, il s'est calmé. Plus de dossiers. Alors j'ai fabriqué le mien. Au grec, derrière lui, j'ai pris son tel en photo. Et j'l'ai sorti. | Inès au grec, téléphone levé |
 | 11 | Kenza | Attends… c'est qui le reflet dans la vitre là ?! T'ES CRAMÉE ! | Zoom « AGRANDIR x8 » sur le reflet |
 | 12 | Inès | Doudoune lilas. Ongles dorés. Cinq centimètres. Y'en a qu'une dans toute la cité. Moi. J'suis grillée. | Reflet net : c'est Inès |
-| 13 | Inès | Le lendemain, nouvelle page : « Inès la Poucave ». Poucavée par… le 3e gauche. | Compte « Inès la Poucave », photo de Mme Rolande |
+| 13 | Inès | Le lendemain, nouvelle page : « Inès la Poucave ». Et devine qui l'a sortie… le 3e gauche. | Compte « Inès la Poucave », photo de Mme Rolande |
 | 14 | Mme Rolande | Pour supprimer, c'est quatre-vingts euros, ma chérie. En liquide. | Mme Rolande tend la main par la fenêtre |
 | 15 | Inès | J'ai payé. Elle l'a remise en ligne « à la demande générale ». La hagra. Elle m'a prise pour une michto, la vieille ? J'ai le seum. BADDIES… baddies. | Inès sous la pluie, ongles qui claquent mollement |
 | 16 | Kenza | CHEH ! | Kenza à la fenêtre, mort de rire |
@@ -83,11 +83,11 @@ Samir, deux meufs. Même bâtiment. Même Wi-Fi. [snorts] Le bolosse.
 Et Mme Rolande, la daronne du 3e, elle chouffe tout le monde de sa fenêtre. [sarcastic] Elle sait même pas envoyer un vocal, la miskina.
 [mischievously] Moi, les embrouilles, j'en fais pas… J'les vends. [excited] BADDIES BADDIES !
 La Poucave de la Cité, c'est moi. [whispers] En scred. Quarante mille abonnés. Même ma sœur, elle sait pas.
-[confident] T'as un dossier ? J'le poucave. Gratuit. Tu veux que j'supprime ? Cinquante balles. [mischievously] Vite ? Cent.
+[confident] T'as un dossier ? J'le sors. Gratuit. Tu veux que j'supprime ? Cinquante balles. [mischievously] Vite ? Cent.
 Jessica m'a payée pour poucave Samir. Samir m'a payée pour supprimer. Sa deuxième meuf m'a payée pour remettre. [laughs] Une publi, trois fois la maille.
-[annoyed] Mais Samir, il s'est calmé. Plus de dossiers. [mischievously] Alors j'ai fabriqué le mien. Au grec, derrière lui, j'ai pris son tel en photo. Poucavé.
+[annoyed] Mais Samir, il s'est calmé. Plus de dossiers. [mischievously] Alors j'ai fabriqué le mien. Au grec, derrière lui, j'ai pris son tel en photo. Et j'l'ai sorti.
 [nervous] Doudoune lilas. Ongles dorés. Cinq centimètres… Y'en a qu'une dans toute la cité. Moi. [sighs] J'suis grillée.
-[annoyed] Le lendemain, nouvelle page : « Inès la Poucave ». Poucavée par… [surprised] le 3e gauche.
+[annoyed] Le lendemain, nouvelle page : « Inès la Poucave ». Et devine qui l'a sortie… [surprised] le 3e gauche.
 [angry] J'ai payé. Elle l'a remise en ligne « à la demande générale ». La hagra ! Elle m'a prise pour une michto, la vieille ? [sighs] J'ai le seum. [sad] BADDIES… baddies.
 ```
 
