@@ -1,6 +1,6 @@
 # Dans ma cité : « Le fils du bâtiment B » (épisode Yanis)
 
-Durée visée : 50 à 55 s. Narratrice : Cookie (voix off, ton cité, posé).
+Durée : environ 64 s (166 mots). Plus d’1 min, ce qui compte pour la monétisation TikTok (Creator Rewards). Narratrice : Cookie (voix off, ton cité, posé).
 Même univers que l'ép. 1 (même cité, Rolande à sa fenêtre).
 
 ## Pourquoi cette histoire
