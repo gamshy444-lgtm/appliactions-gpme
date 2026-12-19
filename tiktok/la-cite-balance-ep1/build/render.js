@@ -9,12 +9,12 @@ const server = http.createServer((req, res) => {
   res.writeHead(200, { 'Content-Type': TYPES[path.extname(p)] || 'application/octet-stream' }); fs.createReadStream(p).pipe(res);
 });
 (async () => {
-  await new Promise(r => server.listen(8765, r));
+  await new Promise(r => server.listen(+(process.env.PORT || 8765), r));
   const browser = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
   const page = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
   page.on('console', m => { if (m.type() === 'error') console.error('PAGE', m.text()); });
   page.on('pageerror', e => console.error('PAGEERR', e.message));
-  await page.goto('http://localhost:8765/scene.html');
+  await page.goto(`http://localhost:${process.env.PORT || 8765}/scene.html`);
   await page.waitForFunction('window.READY === true', null, { timeout: 120000 });
   const mode = process.argv[2];
   if (mode === 'portrait') { // Inès en pied, sans texte, pour valider la silhouette
