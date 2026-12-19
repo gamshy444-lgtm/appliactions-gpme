@@ -244,6 +244,7 @@ duck = 1.0 - 0.55 * np.clip(env / (np.percentile(env, 90) + 1e-9), 0, 1)        
 duck = np.convolve(duck, np.ones(int(0.12 * SR)) / int(0.12 * SR), mode="same")
 gate = np.ones_like(mus); i0, i1 = int(card["start"] * SR), int(card["end"] * SR); gate[i0:i1] = 0      # coupure sur le disque rayé
 mus = mus * duck * gate * (0.18 if VERSION == "40" else 0.30)
+if os.environ.get("NOMUSIC"): mus = mus * 0   # version pour poser le son tendance dans TikTok
 # un « swish » discret sur chaque coupe et micro-coupe (référence : chaque transition a son bruitage)
 _cut_t = []
 for s_ in shots:
