@@ -1,0 +1,81 @@
+{
+ "hook": [
+  "NE SUPPRIME PAS",
+  "CETTE VIDÉO."
+ ],
+ "lines": [
+  {
+   "bot": [
+    "icons",
+    [
+     [
+      "phone",
+      "WH"
+     ]
+    ],
+    "phone"
+   ]
+  },
+  {
+   "bot": [
+    "icons",
+    [
+     [
+      "people",
+      "WH"
+     ]
+    ],
+    "stand",
+    "sad"
+   ]
+  },
+  {
+   "top": [
+    "word",
+    "0 POST",
+    "OR",
+    "couch"
+   ]
+  },
+  {
+   "bot": [
+    "stand",
+    "shrug"
+   ]
+  },
+  {
+   "top": [
+    "word",
+    "LA 100ᵉ, SI.",
+    "YE",
+    "couch"
+   ]
+  },
+  {
+   "bot": [
+    "stand",
+    "shock"
+   ]
+  },
+  {
+   "top": [
+    "gray",
+    "QUELQU'UN A PRIS MA PLACE"
+   ]
+  },
+  {
+   "bot": [
+    "action",
+    "JE POSTE."
+   ]
+  },
+  {
+   "top": [
+    "win"
+   ],
+   "bot": [
+    "checks"
+   ]
+  }
+ ]
+}

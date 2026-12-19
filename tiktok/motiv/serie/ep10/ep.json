@@ -1,0 +1,91 @@
+{
+ "hook": [
+  "NE RANGE PAS",
+  "CE CARNET."
+ ],
+ "lines": [
+  {
+   "bot": [
+    "icons",
+    [
+     [
+      "book",
+      "WH"
+     ]
+    ],
+    "stand"
+   ]
+  },
+  {
+   "bot": [
+    "icons",
+    [
+     [
+      "bulb",
+      "WH"
+     ]
+    ],
+    "shrug"
+   ]
+  },
+  {
+   "top": [
+    "count",
+    1000000,
+    " €"
+   ]
+  },
+  {
+   "bot": [
+    "stand",
+    "shock"
+   ]
+  },
+  {
+   "top": [
+    "gray",
+    "À CELUI QUI LA LANCE"
+   ]
+  },
+  {
+   "bot": [
+    "stand",
+    "shrug"
+   ]
+  },
+  {
+   "bot": [
+    "action",
+    "PARLES-EN À 1 PERSONNE"
+   ]
+  },
+  {
+   "bot": [
+    "icons",
+    [
+     [
+      "chat",
+      "YE"
+     ]
+    ],
+    "stand",
+    "happy"
+   ]
+  },
+  {
+   "top": [
+    "win"
+   ],
+   "bot": [
+    "icons",
+    [
+     [
+      "rocket",
+      "YE"
+     ]
+    ],
+    "up"
+   ]
+  }
+ ]
+}

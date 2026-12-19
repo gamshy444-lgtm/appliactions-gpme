@@ -1,0 +1,92 @@
+{
+ "hook": [
+  "N'APPUIE PAS",
+  "SUR SNOOZE."
+ ],
+ "lines": [
+  {
+   "bot": [
+    "icons",
+    [
+     [
+      "alarm",
+      "WH"
+     ]
+    ],
+    "stand",
+    "sad"
+   ]
+  },
+  {
+   "bot": [
+    "couch"
+   ]
+  },
+  {
+   "top": [
+    "count",
+    300,
+    " H"
+   ]
+  },
+  {
+   "bot": [
+    "word",
+    "10 MIN",
+    "WH",
+    "shrug"
+   ]
+  },
+  {
+   "top": [
+    "word",
+    "PROMESSE N°1",
+    "OR",
+    "couch"
+   ]
+  },
+  {
+   "bot": [
+    "stand",
+    "shrug"
+   ]
+  },
+  {
+   "bot": [
+    "action",
+    "RÉVEIL LOIN DU LIT"
+   ]
+  },
+  {
+   "top": [
+    "gray",
+    "TROP TARD POUR MOI"
+   ],
+   "bot": [
+    "icons",
+    [
+     [
+      "alarm",
+      "YE"
+     ]
+    ],
+    "up"
+   ]
+  },
+  {
+   "top": [
+    "win"
+   ],
+   "bot": [
+    "icons",
+    [
+     [
+      "trophy",
+      "YE"
+     ]
+    ],
+    "up"
+   ]
+  }
+ ]
+}

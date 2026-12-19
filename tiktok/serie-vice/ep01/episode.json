@@ -1,0 +1,42 @@
+{
+ "titre": "J'ai pris le mec de ma meilleure amie (Partie 1)",
+ "fix": {"China": "Shaïna", "Ryan": "Rayan", "m'en": "ment", "déconnasse": "des connasses", "Magoooo": "Magoooo", "est": "", "-ce": "ce"},
+ "beds": {"cite": ["city_people", -3], "fete": ["city_people", -13], "chambre": ["room_tone", -4], "fenetre": ["night_city", -5]},
+ "shots": [
+  {"id": "H1", "a": 0.0, "b": 2.95, "set": "cite", "city": true},
+  {"id": "H2", "a": 2.95, "b": 6.85, "set": "cite", "ui": [
+    {"type": "crown", "at": "reine", "who": "reineCite"},
+    {"type": "stamp", "at": "Clock", "text": "CLOCK IT", "color": "#ff5fb7", "y": 250, "rot": -0.1},
+    {"type": "hit", "at": "Clock"}]},
+  {"id": "F1", "a": 6.85, "b": 11.55, "set": "fete", "ui": [
+    {"type": "tag", "at": "meilleure", "who": "shaina", "text": "MA MEILLEURE AMIE"},
+    {"type": "stamp", "at": "fiançailles", "text": "FIANÇAILLES", "color": "#ffd23f", "y": 250, "rot": 0.06, "size": 100}]},
+  {"id": "F2", "a": 11.55, "b": 15.2, "set": "fete", "ui": [
+    {"type": "tag", "at": "Shaïna", "who": "shaina", "text": "SHAÏNA", "until": "demande"},
+    {"type": "sms", "at": "demande", "fromName": "Shaïna 💍", "avatar": "#c9a27a", "text": "Stp maquille-toi pas trop…"}]},
+  {"id": "Q1", "a": 15.2, "b": 17.9, "set": "chambre", "shake": true, "ui": [
+    {"type": "stamp", "at": "vice", "text": "QUE DU VICE", "color": "#ff2d55", "y": 250, "rot": -0.08},
+    {"type": "hit", "at": "vice"}]},
+  {"id": "F3", "a": 17.9, "b": 20.65, "set": "fete", "nocut": true, "ui": [
+    {"type": "flash", "at": "robe"},
+    {"type": "stamp", "at": "Period", "text": "PERIOD.", "color": "#ff5fb7", "y": 250, "rot": 0.07}]},
+  {"id": "F4", "a": 20.65, "b": 23.6, "set": "fete", "ui": [
+    {"type": "tag", "at": "Rayan", "who": "rayan", "text": "RAYAN", "sub": "(son fiancé)"}]},
+  {"id": "Q2", "a": 23.6, "b": 27.85, "set": "chambre", "ui": [
+    {"type": "clock", "at": "minuit", "text": "00:00", "y": 1080, "until": "T'es"},
+    {"type": "sms", "at": "T'es", "fromName": "Rayan", "avatar": "#4a2c1c", "status": "en ligne à 00:00", "text": "T'es libre ?"},
+    {"type": "sms", "at": "pour", "me": true, "text": "Pour toi, toujours 😘"}]},
+  {"id": "Q3", "a": 27.85, "b": 33.6, "set": "chambre", "ui": [
+    {"type": "crown", "at": "reine", "who": "reineCh"},
+    {"type": "flash", "at": "choisir"}]},
+  {"id": "H3", "a": 33.6, "b": 35.75, "set": "cite", "ui": [
+    {"type": "stamp", "at": "Magoooo", "text": "MAGOOOO", "color": "#ffd23f", "y": 250, "rot": -0.06, "size": 140, "until": "Que"},
+    {"type": "hit", "at": "Magoooo"},
+    {"type": "stamp", "at": "vice", "text": "QUE DU VICE", "color": "#ff2d55", "y": 250, "rot": 0.06}]},
+  {"id": "P1", "a": 35.75, "b": 38.3, "set": "chambre", "ui": [
+    {"type": "poll", "at": "pire", "q": "LA PIRE, C'EST QUI ?", "a": "ELLE (LA REINE)", "b": "SHAÏNA LA BOUFFONNE", "pa": 61, "y": 1010}]},
+  {"id": "W1", "a": 38.3, "b": 42.4, "set": "fenetre", "ui": [
+    {"type": "stamp", "at": "après", "text": "LA VENGEANCE ?", "color": "#ff2d55", "y": 250, "rot": -0.07, "until": "Abonnez"},
+    {"type": "sub", "at": "Abonnez"}]}
+ ]
+}

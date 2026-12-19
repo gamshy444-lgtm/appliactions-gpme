@@ -1,0 +1,83 @@
+{
+ "hook": [
+  "NE LUI",
+  "RÉPONDS PAS."
+ ],
+ "lines": [
+  {
+   "bot": [
+    "icons",
+    [
+     [
+      "msg",
+      "WH"
+     ]
+    ],
+    "phone"
+   ]
+  },
+  {
+   "bot": [
+    "icons",
+    [
+     [
+      "heart",
+      "WH"
+     ]
+    ],
+    "stand",
+    "sad"
+   ]
+  },
+  {
+   "top": [
+    "years",
+    "« PARDON »"
+   ]
+  },
+  {
+   "bot": [
+    "icons",
+    [
+     [
+      "heart",
+      "WH"
+     ]
+    ],
+    "stand",
+    "sad"
+   ]
+  },
+  {
+   "top": [
+    "gray",
+    "TU NE T'AIMES PLUS"
+   ]
+  },
+  {
+   "bot": [
+    "stand",
+    "shrug"
+   ]
+  },
+  {
+   "bot": [
+    "action",
+    "NE RÉPONDS PAS."
+   ]
+  },
+  {
+   "bot": [
+    "checks"
+   ]
+  },
+  {
+   "top": [
+    "win"
+   ],
+   "bot": [
+    "checks"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "lux_hit": 0.22,
+ "lux_pop": 0.004,
+ "lux_notif": 0.09,
+ "lux_whoosh": 0.26,
+ "lux_shimmer": 0.16,
+ "lux_tick": 0.002,
+ "lux_poll": 0.35,
+ "lux_flash": 0.01
+}
