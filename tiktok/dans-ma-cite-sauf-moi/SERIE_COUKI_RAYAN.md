@@ -12,6 +12,8 @@ La fin MAGOOOO VIIIICE reste, puis « Partie suivante » pour faire revenir les 
 
 [giggles] Lina, la pauvre, elle dort avec le sweat de son ex… il sent même plus rien ! Periodt !
 
+[excited] Inaya, la crevarde, elle poste « je vais bien » en noir et blanc… trois fois par jour ! Flop !
+
 [excited] Moi ? Mon ex Rayan, je m'en fous ! Une queen, ça pleure pas ! Clock it !!
 
 [whispers] … Sauf que ce soir, au grec… j'ai vu Rayan. Avec une meuf. [gasps] Et la meuf… c'était Shaïna. Ma meilleure amie.
