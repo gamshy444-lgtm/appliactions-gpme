@@ -253,7 +253,7 @@ if VERSION == "40":
     C_("purchase_chime", W("I9", "pay"), -6, 0.26); C_("cash", W("I9", "Samir", 0.3), -8, 2.2)
     # Samir et Rolande présentés
     bed("street", S["I3"]["start"], S["I3"]["vend"], -9); bed("street", S["I4"]["start"], S["I4"]["vend"], -10)
-    C_("swish_fast", S["I3"]["start"], -6, 0.36); C_("pop", W("I3", "deux"), 2); C_("pop", W("I3", "Même"), 2); C_("impact2", W("I3", "bolo"), -8, 0.29)
+    C_("swish_fast", S["I3"]["start"], -6, 0.36); C_("pop", W("I3", "deux"), 2); C_("pop", W("I3", "Même"), 2); C_("impact2", W("I3", "bolo"), -8, 0.29); C_("swish_fast", W("I3", "deux") - 0.15, -9, 0.3); C_("whoosh_fast", W("I3", "Le") - 0.12, -10, 0.3)
     C_("window", S["I4"]["start"] - 0.1, -8); C_("shutter", W("I4", "chau"), -2); C_("shutter", W("I4", "monde", 0.3), -4)
     # le grec : la photo
     C_("whoosh", S["I10"]["start"], -4, 0.04); C_("shutter", W("I10", "photo"), 0); C_("notif", W("I10", "Poucav"), -2)
@@ -295,17 +295,17 @@ _busy = [c["t"] for c in cues]
 _new = [x for x in _cut_t if x > 0.5 and all(abs(x - b_) > 0.35 for b_ in _busy)]
 if VERSION != "40" or os.environ.get("MUSIC"):
     for x in _new: cue("whoosh", x - 0.03, -15, 0.04)
-mix = voice * 1.0 + fx * 0.55 + mus
+mix = voice * 1.0 + fx * 0.40 + mus   # bruitages baissés (retour : son trop fort)
 peak = np.max(np.abs(mix)); mix = mix / max(peak, 1e-6) * 0.89
 mix = mix.astype(np.float32)   # f32le attendu par ffmpeg (sinon son muet et durée doublée)
 wav = os.path.join(HERE, "mix.wav")
 # loudnorm en 2 passes (1 passe tombait à -15,5 LUFS) ; un limiteur doux avant, pour laisser monter le niveau
 PRE = "alimiter=limit=0.7:attack=3:release=60:level=false,"
 m = subprocess.run(["ffmpeg", "-v", "info", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
-                    "-af", PRE + "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"],
+                    "-af", PRE + "loudnorm=I=-16:TP=-2:LRA=11:print_format=json", "-f", "null", "-"],
                    input=mix.tobytes(), capture_output=True, check=True).stderr.decode()
 st = json.loads(m[m.rindex("{"):m.rindex("}") + 1])
-ln = ("loudnorm=I=-14:TP=-1.5:LRA=11:linear=true:measured_I={input_i}:measured_TP={input_tp}:"
+ln = ("loudnorm=I=-16:TP=-2:LRA=11:linear=true:measured_I={input_i}:measured_TP={input_tp}:"
       "measured_LRA={input_lra}:measured_thresh={input_thresh}:offset={target_offset}").format(**st)
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
                 "-af", PRE + ln, "-ar", str(SR), wav], input=mix.tobytes(), check=True)

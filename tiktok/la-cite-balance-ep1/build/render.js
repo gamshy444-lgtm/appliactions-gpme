@@ -33,11 +33,11 @@ const server = http.createServer((req, res) => {
     const fps = 30, total = await page.evaluate('TOTAL');
     const a = parseFloat(process.argv[3] || 0), b = parseFloat(process.argv[4] || total);
     const out = path.join(ROOT, process.argv[5] || 'video_noaudio.mp4');
-    const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p', out], { stdio: ['pipe', 'inherit', 'inherit'] });
+    const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'slow', '-crf', '16', '-pix_fmt', 'yuv420p', out], { stdio: ['pipe', 'inherit', 'inherit'] });
     const n0 = Math.round(a * fps), n1 = Math.round(b * fps), t0 = Date.now();
     for (let n = n0; n < n1; n++) {
       await page.evaluate(`setTime(${(n / fps).toFixed(4)})`);
-      const buf = await page.screenshot({ type: 'jpeg', quality: 92 });
+      const buf = await page.screenshot({ type: 'jpeg', quality: 97 });
       if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
       if (n % 150 === 0) console.log(`frame ${n}/${n1}  ${((Date.now() - t0) / 1000).toFixed(0)}s`);
     }
