@@ -224,7 +224,7 @@ function applyCam(s, t, lt, base) {
 function shotAt(t) { for (const s of TL.shots) if (t < s.vend) return s; return TL.shots[TL.shots.length - 1]; }
 function speaking(s, t) { return s.words.some(w => t >= w.s - 0.02 && t <= w.e + 0.02) && Math.sin(t * 26) > -0.35; }
 const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
-const API = { THREE, scene, camera, C, SETS, SETCFG, buildSet, mk, makeGirl, makeBoy, makeChar, pose, attachPhone, citeSet, animCite, salleFete, chambreReine, windowScene, bouquet, cameraProp, djBooth, toilettes, facade, citeAround, sky, room, box, mat, satin, GOLD, DIAM, balloon, neonTex, canvasTex, rng, clamp, ease, back, wt, speaking, V3, ui, rr, txt, bold, crownIcon, headScreen, W, H, TL, sun, hemi, rim, fill, bloom, GRADE };
+const API = { THREE, scene, camera, C, SETS, SETCFG, buildSet, mk, makeGirl, makeBoy, makeChar, pose, attachPhone, citeSet, animCite, salleFete, chambreReine, windowScene, bouquet, cameraProp, djBooth, toilettes, palier, memoryBox, salleManger, grandEcran, chatTex, facade, citeAround, sky, room, box, mat, satin, GOLD, DIAM, balloon, neonTex, canvasTex, rng, clamp, ease, back, wt, speaking, V3, ui, rr, txt, bold, crownIcon, headScreen, W, H, TL, sun, hemi, rim, fill, bloom, GRADE };
 await EP.build(API);
 scene.traverse((o) => { if (o.isMesh && !o.material.transparent) { o.castShadow = true; o.receiveShadow = true; } });
 
