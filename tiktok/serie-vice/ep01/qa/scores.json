@@ -1,0 +1,10 @@
+{"criteres": ["Tenues premium", "Coupe du mec", "Proportions réelles", "Visages", "Décors / lumière", "Cadrage / lisibilité"],
+ "iterations": {
+  "1 base": [3, 3, 6, 7, 6, 5],
+  "2 tenues v2": [6, 4, 7, 7, 6, 5],
+  "3 jupe+manche": [6.5, 4, 7, 7.5, 6, 6],
+  "4 tresses+bouc": [6.5, 6.5, 7, 8, 6, 6],
+  "5 dans les décors": [7, 7, 7, 8, 7, 4],
+  "6 cadrage+fourrure": [7.5, 7, 7.5, 8, 7.5, 7],
+  "7 plans larges+tampons": [8, 7.5, 8, 8, 8, 7.5]},
+ "notes": {"1 base": "proportions réelles OK, tenues basiques (robe tube, costume « boîte »)", "2 tenues v2": "manteau fourrure, corset, varsity : gros saut ; jupe en « pneus »", "3 jupe+manche": "jupe drapée lisse ; tresses invisibles", "4 tresses+bouc": "tresses visibles, bouc propre, plus de marche au menton", "5 dans les décors": "gros plans trop serrés, fourrure en piquants", "6 cadrage+fourrure": "cadrage buste comme la vidéo postée, fourrure fine et dense", "7 plans larges+tampons": "entrée de la reine premium ; tampons remontés hors du visage"}}

@@ -1,0 +1,46 @@
+# La boucle « série vice » : refaire une vidéo de la même DA
+
+DA de base : la vidéo postée (`la-cite-balance-ep1/video_ep1_47s_premium.mp4`). On garde :
+- les sous-titres Anton 138 px, à y = 1400 (zone sûre TikTok), 1 à 2 mots, mot prononcé en rose qui saute ;
+- le plongeon sur la cité au début (« Dans ma ville »), avec le SLAM à 1,3 s ;
+- le petit zoom d'arrivée sur chaque plan, les micro-coupes toutes les 1,6 s (large → serré → décalé) ;
+- le punch-in, le flash et la secousse sur les mots forts (`hit`) ;
+- les tampons qui claquent (CLOCK IT, QUE DU VICE, MAGOOOO), les bulles de nom au-dessus des têtes ;
+- l'image premium : anti-crénelage 4x, étalonnage + vignette, ombres 4096, crf 16 ;
+- le son : bruitages seuls (pas de musique, tu poses le son tendance dans TikTok), -16 LUFS.
+
+## Les 6 étapes pour un nouvel épisode
+
+1. **Audio** : tu génères la voix (Victoria, ElevenLabs) et tu me l'envoies. Je la copie dans `serie-vice/epXX/voix.mp3`.
+2. **Mots + temps** : `python3 engine/transcribe.py epXX` → `words.json`.
+3. **Découpage** : `epXX/episode.json`. On y met les plans (début/fin en secondes, décor), les corrections de mots
+   (`fix`, par ex. « China » → « Shaïna ») et les éléments d'écran posés sur un mot :
+   `stamp`, `tag`, `sms`, `clock`, `crown`, `poll`, `sub`, `hit`, `flash`. Les bruitages se calent tout seuls.
+4. **Casting + tenues** : `epXX/ep.js`. On copie l'épisode précédent. Ensuite on change les tenues (obligatoire à chaque vidéo),
+   les décors qui changent et les caméras par plan.
+   - Meufs : `makeGirl` (tête de Cookie : yeux en amande, eye-liner, cils, gloss, baby hairs).
+     Paramètres : peau, yeux, lèvres, taches de rousseur, cheveux (`bun` = Cookie, `curls` = boucles métisses), tenue.
+   - Mecs : `makeBoy` (style basketteur fashion : grand, twists aux pointes décolorées, tatouages cou et mains, chaîne cubaine, perles, diamants).
+4b. **Contrôle : 7 analyses minimum** avant le rendu complet.
+   - `engine/qa.sh epXX itN` : planche du casting (plein pied face + dos + gros plans visages).
+   - `EP=epXX node engine/render.js stills …` : images dans les vrais décors.
+   - À chaque passage, je note 6 critères sur 10 dans `epXX/qa/scores.json` (tenues, coupe, proportions, visages, décors, cadrage), puis je trace le graphique `qa/graph_qualite.png`.
+   - On ne lance le rendu que si la moyenne atteint au moins 7,5 et qu'aucun critère n'est sous 7.
+5. **Rendu** : `engine/render_ep.sh epXX` → `epXX/epXX_final.mp4` (4 morceaux en parallèle, ~10 min).
+6. **QC** : 1080x1920, 30 i/s, durée 37–45 s, son -16 LUFS, sous-titres lisibles, rien sous les boutons TikTok. Je note les défauts dans le journal.
+
+## Tenues déjà utilisées (ne pas refaire la même)
+
+| Épisode | Cookie / la reine | Autres |
+|---|---|---|
+| Vidéo postée | doudoune courte matelassée bleu nuit, col fourrure blanche, top côtelé rose, pantalon satiné, baskets rose et blanc | — |
+| ep01 (v1, refusée) | robe bustier rouge + étole | costume crème « boîte » : jugé pas pro |
+| ep01 (v2) | corset satin rouge baleiné, mini-jupe drapée, manteau court fourrure blanche, sac matelassé noir chaîne or, collier diamants, talons rouges | Shaïna : corset ivoire bordé de perles, longue jupe satin champagne drapée, collier. Rayan : varsity cuir noir à manches crème + patch R, tee blanc, cargo noir, baskets chunky, tresses collées, cubaine |
+
+## Proportions
+Personnages à taille réelle : environ 6,5 têtes de haut, cou fin, jambes longues (`makeGirl` et `makeBoy` par défaut). Le style ancien à grosse tête reste disponible avec `toon: 1`.
+
+## Défauts connus à corriger au fil des épisodes
+- Têtes « boîte » : c'est le style avatar de la DA, on le garde. Mais les mecs ont la mâchoire carrée exprès.
+- Les figurants du fond sont encore les anciens bonhommes simples (blocs). À remplacer petit à petit par makeGirl/makeBoy.
+- Néon : la cédille de « Fiançailles » ne sort pas dans la police italique.
