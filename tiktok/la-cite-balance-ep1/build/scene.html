@@ -697,5 +697,33 @@ window.setTime = (t) => {
   return true;
 };
 scene.traverse((o) => { if (o.isMesh && !o.material.transparent) { o.castShadow = true; o.receiveShadow = true; } });
+// ---------- studio photo (photo de profil / bannière) ----------
+window.studio = (kind) => {
+  for (const k in SETS) SETS[k].visible = false;
+  if (!SETS.studio) {
+    buildSet('studio', (g) => {
+      const i = mk('inesStudio', 'ines'); g.add(i);
+      const key = new THREE.SpotLight('#fff4ea', 260, 30, 0.5, 0.6); key.position.set(4, 7, 8); key.target = i; g.add(key);
+      const rp = new THREE.PointLight('#ff3fa4', 90, 14); rp.position.set(-3.2, 5.2, -2.5); g.add(rp);
+      const rp2 = new THREE.PointLight('#9b5cff', 70, 14); rp2.position.set(3.4, 4.6, -2.8); g.add(rp2);
+      i.traverse((o) => { if (o.isMesh) o.castShadow = false; });
+    });
+  }
+  SETS.studio.visible = true;
+  const bg = canvasTex(1024, 1820, (c, w, h) => {
+    if (kind === 'pdp') { const gr = c.createRadialGradient(w / 2, h * 0.5, 40, w / 2, h * 0.5, w * 0.75); gr.addColorStop(0, '#ff5fb0'); gr.addColorStop(0.45, '#a0207a'); gr.addColorStop(1, '#2a0630'); c.fillStyle = gr; }
+    else c.fillStyle = '#00ff00';
+    c.fillRect(0, 0, w, h); });
+  bg.colorSpace = THREE.SRGBColorSpace; scene.background = bg; scene.fog = null;
+  hemi.intensity = 0.55; sun.intensity = 0.9; sun.color.set('#ffffff'); renderer.toneMappingExposure = 1.1;
+  const i = C.inesStudio; i.position.set(0, 0, 0); i.rotation.y = kind === 'pdp' ? 0.12 : -0.15;
+  pose(i, 1.3, { hips: kind !== 'pdp', raise: kind === 'banner' ? 1 : 0 });
+  P_face_open(i, kind);
+  if (kind === 'pdp') { camera.position.set(0.5, 4.35, 9.0); camera.fov = 38; camera.lookAt(0, 4.3, 0); }
+  else { camera.position.set(0.3, 3.4, 10.5); camera.fov = 38; camera.lookAt(0, 3.3, 0); }
+  camera.updateProjectionMatrix();
+  bloom.strength = kind === 'pdp' ? 0.35 : 0; composer.render(); ui.clearRect(0, 0, W, H); return true;
+};
+function P_face_open(ch, kind) { const P = ch.userData; if (P.face && P.tex) P.face.material.map = P.tex[kind === 'banner' ? 1 : 0]; }
 window.TOTAL = TL.total; window.READY = true;
 </script></body></html>

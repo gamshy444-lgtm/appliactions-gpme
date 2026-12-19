@@ -17,7 +17,12 @@ const server = http.createServer((req, res) => {
   await page.goto(`http://localhost:${process.env.PORT || 8765}/scene.html`);
   await page.waitForFunction('window.READY === true', null, { timeout: 120000 });
   const mode = process.argv[2];
-  if (mode === 'portrait') { // Inès en pied, sans texte, pour valider la silhouette
+  if (mode === 'studio') { // node render.js studio pdp|banner sortie.png
+    await page.evaluate(`studio('${process.argv[3]}')`);
+    const clip = process.argv[3] === 'pdp' ? { x: 0, y: 420, width: 1080, height: 1080 } : undefined;
+    await page.screenshot({ path: path.join(ROOT, process.argv[4]), type: 'png', clip }); console.log('studio', process.argv[3]);
+  } else if (mode === 'portrait') {
+ // Inès en pied, sans texte, pour valider la silhouette
     await page.addStyleTag({ content: 'canvas:nth-of-type(2){display:none!important}' });
     await page.evaluate(`setTime(${process.argv[3] || 12.5})`);
     await page.screenshot({ path: path.join(ROOT, 'stills', 'portrait.jpg'), type: 'jpeg', quality: 90 }); console.log('portrait');
