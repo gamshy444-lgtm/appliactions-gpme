@@ -687,11 +687,11 @@
  "cues": [
   {
    "sfx": "whoosh",
-   "t": 1.9
+   "t": 1.0
   },
   {
    "sfx": "impact",
-   "t": 2.4
+   "t": 1.45
   },
   {
    "sfx": "impact2",

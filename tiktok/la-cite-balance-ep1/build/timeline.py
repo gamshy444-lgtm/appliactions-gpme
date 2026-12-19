@@ -157,7 +157,7 @@ try:
     bed("street", S["I10"]["start"], S["I10"]["vend"], -8)
 except (_Skip, KeyError): pass
 try:
-    cue("whoosh", S["H0a"]["start"] + 1.75, 0, 0.04); cue("impact", S["H0a"]["start"] + 2.25, 2, 0.13)   # plongeon ville -> Inès
+    cue("whoosh", S["H0a"]["start"] + 0.85, 0, 0.04); cue("impact", S["H0a"]["start"] + 1.3, 2, 0.13)   # plongeon ville -> Inès
 except (_Skip, KeyError): pass
 try:
     cue("impact2", wt("H0b", "74"), -6, 0.29)
@@ -227,17 +227,17 @@ try:
 except (_Skip, KeyError): pass
 
 if VERSION == "40":
-    bed("street", 0, S["H0c"]["vend"], -10)
+    bed("street", 0, S["H0c"]["vend"], -6)
     cue("pop", wt("H0b", "daronne"), 0); cue("cash", wt("R14", "80") + 0.2, -6, 2.2)
 # ---------- musique de fond (beat original, cf. music/beat.py) ----------
-subprocess.run([sys.executable, os.path.join(HERE, "music", "beat2.py" if VERSION == "40" else "beat.py"), str(SR), str(TOTAL + 1)], check=True)
+subprocess.run([sys.executable, os.path.join(HERE, "music", "beat3.py" if VERSION == "40" else "beat.py"), str(SR), str(TOTAL + 1)], check=True)
 mus = np.load(os.path.join(HERE, "music", "beat.npy"))[:len(voice)]
 mus = np.pad(mus, (0, len(voice) - len(mus)))
 env = np.convolve(np.abs(voice), np.ones(int(0.05 * SR)) / int(0.05 * SR), mode="same")      # enveloppe de la voix
 duck = 1.0 - 0.55 * np.clip(env / (np.percentile(env, 90) + 1e-9), 0, 1)                      # la musique baisse sous la voix
 duck = np.convolve(duck, np.ones(int(0.12 * SR)) / int(0.12 * SR), mode="same")
 gate = np.ones_like(mus); i0, i1 = int(card["start"] * SR), int(card["end"] * SR); gate[i0:i1] = 0      # coupure sur le disque rayé
-mus = mus * duck * gate * (0.20 if VERSION == "40" else 0.30)
+mus = mus * duck * gate * (0.18 if VERSION == "40" else 0.30)
 # un « swish » discret sur chaque coupe et micro-coupe (référence : chaque transition a son bruitage)
 _cut_t = []
 for s_ in shots:

@@ -445,6 +445,43 @@ function windowScene(night, who) {
   return g;
 }
 
+
+// ---------- la cité autour (tours HLM, immeubles latéraux, ciel, arbres, voitures) ----------
+function winTex(base, seed) { return canvasTex(256, 256, (c, w, h) => { const r_ = rng(seed); c.fillStyle = base; c.fillRect(0, 0, w, h);
+  for (let y = 0; y < 4; y++) for (let x = 0; x < 4; x++) { const X = x * 64 + 14, Y = y * 64 + 12, lit = r_();
+    c.fillStyle = lit > 0.85 ? '#ffd9a0' : lit > 0.7 ? '#f7b9d8' : '#7fa6c8'; c.fillRect(X, Y, 36, 40);
+    c.fillStyle = 'rgba(255,255,255,0.35)'; c.fillRect(X, Y, 36, 6);
+    if (r_() > 0.6) { c.fillStyle = r_() > 0.5 ? '#ff8fc8' : '#f4efe6'; c.fillRect(X, Y, 12, 40); }   // rideau
+    c.fillStyle = 'rgba(0,0,0,0.25)'; c.fillRect(X - 4, Y + 42, 44, 6);                              // appui
+    if (r_() > 0.82) { c.fillStyle = '#ddd'; c.beginPath(); c.arc(X + 30, Y + 8, 7, 0, 7); c.fill(); }   // parabole
+  } }); }
+function tower(w, h, d, base, seed) { const t = winTex(base, seed); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(w / 4, h / 4);
+  const m = new THREE.MeshStandardMaterial({ map: t, roughness: 0.85 }); const g = new THREE.Group();
+  const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); b.position.y = h / 2; g.add(b);
+  const roof = box(w + 0.4, 0.5, d + 0.4, mat('#9a9590')); roof.position.y = h + 0.25; g.add(roof);
+  for (let i = 0; i < 3; i++) { const ant = box(0.12, 1.6, 0.12, mat('#555')); ant.position.set(-w / 3 + i * w / 3, h + 1.2, 0); g.add(ant); }
+  return g; }
+const skyTex = canvasTex(512, 512, (c, w, h) => { const gr = c.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#0f55c0'); gr.addColorStop(0.55, '#2f7fe0'); gr.addColorStop(1, '#7fb8f0'); c.fillStyle = gr; c.fillRect(0, 0, w, h);
+  const r_ = rng(3); for (let i = 0; i < 5; i++) { const x = 20 + i * 100 + r_() * 30, y = 90 + r_() * 160, s_ = 12 + r_() * 10; c.fillStyle = 'rgba(255,255,255,0.8)';
+    for (let k = 0; k < 6; k++) { c.beginPath(); c.arc(x + k * s_ * 0.55, y + Math.sin(k) * 8, s_ * (0.6 + 0.4 * Math.sin(k * 1.7) ** 2), 0, 7); c.fill(); } } });
+function citeAround(g) {
+  const sk = new THREE.Mesh(new THREE.PlaneGeometry(260, 130), new THREE.MeshBasicMaterial({ map: skyTex, fog: false })); sk.position.set(0, 25, -60); g.add(sk);
+  const r_ = rng(31), cols = ['#efe6d8', '#e6d6c4', '#f3ece2', '#dcc9b5'];
+  for (let i = 0; i < 9; i++) { const tw = tower(9 + r_() * 5, 26 + r_() * 22, 7, cols[i % 4], 40 + i); tw.position.set(-48 + i * 12 + r_() * 3, 0, -24 - r_() * 14); g.add(tw); }
+  for (const sx of [-1, 1]) for (let j = 0; j < 2; j++) { const tw = tower(10, 18 + j * 6, 9, sx < 0 ? '#e9dccb' : '#d97b5e', 60 + j + (sx > 0 ? 5 : 0));
+    tw.position.set(sx * 19, 0, -2 + j * 12); tw.rotation.y = sx * Math.PI / 2; g.add(tw); }
+  const grass = new THREE.Mesh(new THREE.PlaneGeometry(120, 60), mat('#6fae5a', { roughness: 1 })); grass.rotation.x = -Math.PI / 2; grass.position.set(0, -0.32, -30); g.add(grass);
+  for (const x of [-12, -7.5, 7.5, 12]) { const tr = new THREE.Group(); const tk = box(0.35, 2.6, 0.35, mat('#6b4a32')); tk.position.y = 1.3; tr.add(tk);
+    for (let k = 0; k < 4; k++) { const lf = new THREE.Mesh(new THREE.SphereGeometry(1.1 + (k % 2) * 0.3, 14, 12), mat(k % 2 ? '#4f9a45' : '#5fb04f', { roughness: 0.9 })); lf.position.set(Math.cos(k * 1.6) * 0.7, 3.2 + (k % 2) * 0.7, Math.sin(k * 1.6) * 0.6); tr.add(lf); }
+    tr.position.set(x, 0, 1.4); g.add(tr); }
+  for (const [x, c] of [[-10, '#ff7cc0'], [-4.5, '#f2f2f2'], [9.5, '#1d1d24']]) { const car = new THREE.Group();
+    const bd = box(3.8, 0.9, 1.7, mat(c, { metalness: 0.5, roughness: 0.25 }), 0.3); bd.position.y = 0.75; car.add(bd);
+    const cab = box(2.2, 0.75, 1.5, new THREE.MeshStandardMaterial({ color: '#223', metalness: 0.6, roughness: 0.1 }), 0.25); cab.position.set(-0.2, 1.5, 0); car.add(cab);
+    for (const wx of [-1.2, 1.2]) for (const wz of [-0.85, 0.85]) { const wh = new THREE.Mesh(new THREE.CylinderGeometry(0.38, 0.38, 0.3, 14), mat('#111')); wh.rotation.x = Math.PI / 2; wh.position.set(wx, 0.38, wz); car.add(wh); }
+    car.position.set(x, 0, 4.0); g.add(car); }
+  for (const x of [-15, 15]) { const lp = box(0.16, 5.5, 0.16, mat('#333')); lp.position.set(x, 2.75, 2.4); g.add(lp); const hd = box(1.0, 0.2, 0.35, mat('#333')); hd.position.set(x - Math.sign(x) * 0.4, 5.5, 2.4); g.add(hd); }
+}
+
 // ---------- scène ----------
 const scene = new THREE.Scene();
 const camera = new THREE.PerspectiveCamera(38, W / H, 0.1, 300);
@@ -475,7 +512,33 @@ buildSet('rain', (g) => { g.add(facade(true)); g.add(sky('#1a0f2e')); g.add(rain
   const npl = new THREE.PointLight('#ff3d8b', 22, 10); npl.position.set(-3.6, 4.2, -3.5); g.add(npl);
   for (const [x, z, r] of [[-1.5, 1.2, 1.1], [1.8, 0.4, 0.8], [0.3, 2.6, 1.4]]) { const pd = new THREE.Mesh(new THREE.CircleGeometry(r, 24), new THREE.MeshStandardMaterial({ color: '#2a3050', metalness: 0.9, roughness: 0.05 })); pd.rotation.x = -Math.PI / 2; pd.position.set(x, 0.02, z); pd.scale.y = 0.6; g.add(pd); }
   const inesWet = mk('inesWet', 'ines'); g.add(inesWet); const inesCry = mk('inesCry', 'ines', { cry: true }); g.add(inesCry); });
-buildSet('hall', (g) => { g.add(facade(false)); g.add(sky('#8ec9ff')); const i = mk('inesHall', 'ines'); g.add(i);
+buildSet('hall', (g) => { g.add(facade(false)); citeAround(g);
+  // immeuble : corniche, balcons fleuris, commerces en rez-de-chaussée, gouttières, clims, paraboles
+  const corn = box(27, 0.6, 1.6, mat('#efe6d8')); corn.position.set(0, 22.1, -5.4); g.add(corn);
+  for (let fy = 1; fy < 5; fy++) { const band = box(26.2, 0.25, 0.5, mat('#e9dfd0')); band.position.set(0, fy * 3.9 + 0.55, -5.3); g.add(band); }
+  for (let fy = 1; fy < 4; fy++) for (const fx of [-3, -1, 1, 3]) { const bx = box(1.9, 0.45, 0.5, mat('#ff8fc8', { roughness: 0.6 }), 0.08); bx.position.set(fx * 3.4, 1.75 + fy * 3.9, -4.95); g.add(bx);
+    for (let k = 0; k < 5; k++) { const fl = new THREE.Mesh(new THREE.SphereGeometry(0.16, 8, 6), mat(['#ff4fa3', '#ffffff', '#ffd1e8', '#5fb04f'][k % 4])); fl.position.set(fx * 3.4 - 0.7 + k * 0.35, 2.05 + fy * 3.9, -4.9); g.add(fl); } }
+  for (const x of [-12.8, 12.8]) { const pipe = box(0.22, 22, 0.22, mat('#9a9590', { metalness: 0.4 })); pipe.position.set(x, 11, -5.2); g.add(pipe); }
+  for (const [x, y] of [[-6.8, 9.6], [3.4, 13.5], [10.2, 5.7]]) { const ac = box(1.0, 0.7, 0.6, mat('#e8e8e8'), 0.06); ac.position.set(x + 1.3, y, -5.0); g.add(ac); }
+  const shop = (x, label, bgc, fg, awn) => { const sg = new THREE.Mesh(new THREE.PlaneGeometry(4.6, 1.1), new THREE.MeshBasicMaterial({ map: signTex(label, bgc, fg, 512, 120, 90) })); sg.position.set(x, 4.05, -5.15); g.add(sg);
+    for (let k = 0; k < 6; k++) { const st = box(0.78, 0.08, 1.4, mat(k % 2 ? '#ffffff' : awn), 0.02); st.position.set(x - 1.95 + k * 0.78, 3.3, -4.55); st.rotation.x = 0.35; g.add(st); } };
+  shop(-8.5, 'NAILS', '#1a0612', '#ff5fb7', '#ff5fae'); shop(8.5, 'GREC', '#ffffff', '#e8323c', '#e8323c');
+  // passants dans la cité
+  const peds = []; const pr = rng(77);
+  for (const [kind, x, z, sp, sc] of [['jessica', -9, 1.2, 1.1, 0.95], ['samir', 6, 0.6, -0.9, 1], ['meuf2', 11, 2.0, -1.2, 0.9], ['kenza', -14, 0.2, 0.8, 0.95], ['samir', 15, 2.6, -1.0, 1.05], ['meuf2', -4, -2.6, 0, 0.9], ['jessica', -5.2, -2.6, 0, 0.9]]) {
+    const c = makeChar(kind); c.scale.setScalar(sc * 0.8); c.position.set(x, 0, z); c.rotation.y = sp > 0 ? Math.PI / 2 : sp < 0 ? -Math.PI / 2 : (x < -4.5 ? 0.6 : -0.6); c.userData.sp = sp; c.userData.x0 = x; c.userData.seed = pr() * 5; g.add(c); peds.push(c); }
+  // encore plus de monde : groupes qui discutent, gens qui passent
+  for (const [kind, x, z, sp, sc] of [['kenza', -11.5, -1.8, 0, 0.9], ['samir', -10.6, -2.4, 0, 0.95], ['meuf2', 9.8, -2.2, 0, 0.9], ['samir', 10.9, -1.6, 0, 0.95], ['jessica', 4.5, 3.0, 0.7, 0.9], ['kenza', -2, 3.2, -0.8, 0.9], ['rolande', -7.0, -3.2, 0, 0.85], ['meuf2', 17, 1.0, -1.3, 0.95], ['samir', -18, 2.2, 1.2, 1.0]]) {
+    const c = makeChar(kind); c.scale.setScalar(sc * 0.8); c.position.set(x, 0, z); c.rotation.y = sp > 0 ? Math.PI / 2 : sp < 0 ? -Math.PI / 2 : (x < 0 ? 0.9 : -0.9); c.userData.sp = sp; c.userData.x0 = x; c.userData.seed = pr() * 5; g.add(c); peds.push(c); }
+  // voisins sur les balcons et à la fenêtre (immeuble vivant)
+  for (const [kind, fx, fy, phn] of [['rolande', -2, 1, 0], ['kenza', 2, 2, 1], ['samir', -2, 3, 1], ['meuf2', 2, 1, 0], ['jessica', -2, 2, 0]]) {
+    const c = makeChar(kind); c.scale.setScalar(0.62); c.position.set(fx * 3.4 + (phn ? 0.4 : -0.4), 1.55 + fy * 3.9, -5.05); c.userData.x0 = c.position.x; c.userData.sp = 0; c.userData.seed = pr() * 5; c.userData.win = phn; c.userData.y0 = c.position.y; g.add(c); peds.push(c); }
+  // linge qui sèche + rideaux colorés
+  for (const [x, y] of [[-8.5, 6.2], [5.1, 10.1], [-1.7, 14.0], [8.5, 14.0]]) { const cord = box(2.6, 0.03, 0.03, mat('#ddd')); cord.position.set(x, y, -4.7); g.add(cord);
+    ['#ff8fc8', '#ffffff', '#5aa0e6', '#ffd34d', '#ffffff'].forEach((c, k) => { const cl = new THREE.Mesh(new THREE.PlaneGeometry(0.4, 0.5 + (k % 2) * 0.15), mat(c, { side: THREE.DoubleSide, roughness: 1 })); cl.position.set(x - 1.0 + k * 0.5, y - 0.3, -4.68); cl.userData.cloth = k; g.add(cl); C.cloth = (C.cloth || []).concat(cl); }); }
+  for (let fy = 0; fy < 4; fy++) for (let fx = -3; fx <= 3; fx++) { if ((fx * 7 + fy * 3) % 3) continue; if (fy === 0 && fx === 0) continue;
+    const cu = new THREE.Mesh(new THREE.PlaneGeometry(0.55, 1.7), mat(['#ff8fc8', '#fff4dc', '#b28cff'][(fx + 5 + fy) % 3], { roughness: 1 })); cu.position.set(fx * 3.4 - 0.5, 2.6 + fy * 3.9, -5.28); g.add(cu); }
+  C.peds = peds; const i = mk('inesHall', 'ines'); g.add(i);
   // yeux qui épient à chaque fenêtre (ouverture ville, cf. cœurs de la référence)
   const eyeTex = canvasTex(256, 128, (c, w, h) => { for (const x of [70, 186]) { c.fillStyle = '#fff'; c.strokeStyle = '#000'; c.lineWidth = 10; c.beginPath(); c.ellipse(x, 64, 52, 46, 0, 0, Math.PI * 2); c.fill(); c.stroke(); c.fillStyle = '#111'; c.beginPath(); c.arc(x + 22, 70, 22, 0, Math.PI * 2); c.fill(); c.fillStyle = '#fff'; c.beginPath(); c.arc(x + 30, 60, 7, 0, Math.PI * 2); c.fill(); } });
   const eyes = new THREE.Group(); const er = rng(21);
@@ -523,15 +586,15 @@ function camFor(shot, t, lt) {
   if (!/window|samir|grec_photo/.test(set)) { pos.y += 0.75; tgt.y += 0.75; } // Inès grande (~1m70)
   if (set === 'rain' && shot.cam === 'medium') { pos.z += 2.6; pos.y -= 0.4; tgt.y -= 0.5; }
   if (shot.city) {   // la ville pendant 2 s, puis plongeon sur Inès
-    const k2 = ease(clamp((lt - 1.75) / 0.55)), drift = Math.min(lt, 2) * 0.6;
-    const cp = new THREE.Vector3(1.5 - drift * 0.5, 9.5 - drift * 0.4, 20 - drift * 1.5), ct = new THREE.Vector3(0, 7.5, -6);
+    const k2 = ease(clamp((lt - 0.85) / 0.45));
+    const kd = ease(clamp(lt / 0.9)); const cp = new THREE.Vector3(7 - 5.5 * kd, 30 - 20 * kd, 46 - 26 * kd), ct = new THREE.Vector3(0, 12 - 4.5 * kd, -14 + 8 * kd);
     pos = cp.lerp(pos, k2); tgt = ct.lerp(tgt, k2); fov = 50 + (fov - 50) * k2;
   }
   // punch-in sur les BADDIES
   for (const b of (shot.baddies || [])) { const d = t - b; if (d > -0.05 && d < 1.0) { const z = back(d / 0.18) * (1 - ease((d - 0.6) / 0.4)); fov -= 7 * z; } }
   let shake = 0;
   for (const b of (shot.baddies || [])) { const d = t - (b + 0.25); if (d > 0 && d < 0.35) shake = Math.max(shake, (1 - d / 0.35) * (shot.sad ? 0.02 : 0.09)); }
-  if (shot.city && lt > 2.25 && lt < 2.8) shake = Math.max(shake, (1 - (lt - 2.25) / 0.55) * 0.14);
+  if (shot.city && lt > 1.3 && lt < 1.8) shake = Math.max(shake, (1 - (lt - 1.3) / 0.5) * 0.14);
   if (shot.shake && lt < 0.5) shake = Math.max(shake, (1 - lt / 0.5) * 0.1);
   if (shot._shout) shake = Math.max(shake, 0.06 * shot._shout);
   // punch-in façon jump-cut : un plan sur deux de 2,5 s est serré de 14 %
@@ -710,7 +773,9 @@ window.setTime = (t) => {
     if (s.id === 'K11') { i.visible = false; k.visible = true; k.position.set(0, 0, 0); k.rotation.y = 0; pose(k, t, { talk: talk('kenza'), both: true }); s._shout = clamp(1 - (t - wt(s, "T'es")) / 0.6); }
     if (s.id === 'I9') { C.money.visible = t > wt(s, 'Jessica'); C.money.children.forEach((b) => { const u = b.userData, y = 9 - ((t * 2.2 * u.sp + u.d) % 10); b.position.set(u.x + Math.sin(t * 2 + u.ph) * 0.4, y, u.z); b.rotation.set(t * u.sp * 3 + u.ph, t * 1.3 + u.ph, Math.sin(t + u.ph)); }); }
   }
-  if (C.eyes) { C.eyes.visible = !!s.city && lt < 2.6; C.eyes.children.forEach((e) => { const k = Math.sin(t * 3 + e.userData.ph); e.scale.x = k > 0 ? 1 : -1; e.scale.y = (Math.sin(t * 1.3 + e.userData.ph * 3) > 0.96) ? 0.15 : 1 + 0.08 * Math.sin(t * 9 + e.userData.ph); }); }
+  if (C.eyes) { C.eyes.visible = !!s.city && lt < 2.0; C.eyes.children.forEach((e) => { const k = Math.sin(t * 3 + e.userData.ph); e.scale.x = k > 0 ? 1 : -1; e.scale.y = (Math.sin(t * 1.3 + e.userData.ph * 3) > 0.96) ? 0.15 : 1 + 0.08 * Math.sin(t * 9 + e.userData.ph); }); }
+  if (C.peds && vis === 'hall') C.peds.forEach((c) => { const u = c.userData; c.position.x = u.x0 + u.sp * t; c.position.y = (u.y0 || 0) + (u.sp ? Math.abs(Math.sin(t * 8 + u.seed)) * 0.08 : 0); pose(c, t, { seed: u.seed, talk: !u.sp && Math.sin(t * 2 + u.seed) > 0, phone: u.win ? 1 : 0, wave: u.win === 0 && Math.sin(t * 1.5 + u.seed) > 0.6 }); });
+  if (C.cloth && vis === 'hall') C.cloth.forEach((cl) => { cl.rotation.x = Math.sin(t * 3 + cl.userData.cloth) * 0.25; });
   if (vis === 'grec') { pose(C.samirG, t, { phone: 1 }); pose(C.inesG, t, { phone: t > wt(s, 'photo') - 1.2 ? 1 : 0.3, look: 0.2 }); C.refl.visible = s._set === 'grec_photo'; pose(C.refl, t, { phone: 1 }); }
   camFor(s, t, lt);
   bloom.strength = night ? (/window/.test(s._set) ? 0.4 : 0.85) : 0.45;
