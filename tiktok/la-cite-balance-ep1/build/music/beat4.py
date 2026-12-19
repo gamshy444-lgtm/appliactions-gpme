@@ -1,4 +1,4 @@
-# Beat n°4 original (drill sombre façon référence, 142 BPM, la mineur) : sons d'instruments earshot transposés
+# Beat n°4 original (drill sombre façon référence, 142 BPM, sol mineur — tonalité mesurée sur l'extrait) : sons d'instruments earshot transposés
 # (nappe de verre C5, accord stab C4, grosse caisse profonde) + 808 glissée + charleston en triolets.
 import numpy as np, subprocess, sys, os
 SR = int(sys.argv[1]) if len(sys.argv) > 1 else 44100
@@ -22,8 +22,8 @@ def slide808(f0, f1, d):
     t = np.arange(int(d * SR)) / SR; k = np.clip((t - d * 0.55) / (d * 0.25), 0, 1); fr = f0 * (f1 / f0) ** k
     x = np.sin(2 * np.pi * np.cumsum(fr) / SR); x = np.tanh(3.0 * x) * np.exp(-t * 0.9); x[:200] *= np.linspace(0, 1, 200); x[-400:] *= np.linspace(1, 0, 400); return x
 # grille : Am - F - Dm - E (pad en verre transposé depuis C5, stab depuis C4)
-chords = [-3, -7, -10, -8]      # demi-tons sous C pour A, F, D, E
-roots = [33, 29, 26, 28]
+chords = [-5, -9, -12, -10]     # sol mineur : Gm, Eb, Cm, D (un ton sous la version la mineur)
+roots = [31, 27, 24, 26]
 bar = 16 * st
 for b in range(int(DUR / bar) + 1):
     t0 = b * bar; c = chords[b % 4]
