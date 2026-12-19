@@ -227,15 +227,39 @@ try:
 except (_Skip, KeyError): pass
 
 if VERSION == "40":
-    # ouverture : la cité vit (gens qui parlent) -> whoosh du drone -> SLAM + boom à l'arrivée sur Inès, la musique démarre là
-    cues[:] = [c for c in cues if not (c["t"] < 1.6 and c["sfx"] in ("whoosh", "impact"))]
-    fx[:int(1.6 * SR)] = 0
+    # ===== bande-son « bruitages seuls » (pas de musique) : ambiance par décor + accents calés sur les mots =====
+    fx[:] = 0; cues.clear()
+    def W(sid, w, d=0.0):
+        try: return wt(sid, w) + d
+        except (_Skip, KeyError): return None
+    def C_(name, at, db=0.0, peak=0.0):
+        if at is not None: cue(name, at, db, peak)
+    # ambiances (fond continu, jamais de blanc)
     bed("city_people", 0, S["H0c"]["vend"], -3)
-    cue("whoosh_fast", 0.95, 2, 0.04); cue("reload", 0.6, -2, 0.0); cue("slam", 1.32, 0, 0.2); cue("boom", 1.32, 2, 0.15)
-    try: cue("reload", wt("K11", "T'es") - 0.75, -3, 0.0)
-    except (_Skip, KeyError): pass
-    cue("reload", S["K16"]["start"], -3, 0.0)
-    cue("pop", wt("H0b", "daronne"), 0); cue("cash", wt("R14", "80") + 0.2, -6, 2.2)
+    bed("room_tone", S["I5"]["start"], S["I9"]["vend"], -4); bed("room_tone", S["K11"]["start"], S["I12"]["vend"], -4)
+    bed("street", S["I10"]["start"], S["I10"]["vend"], -10); bed("pan_sizzle", S["I10"]["start"], S["I10"]["vend"], -14)
+    bed("night_city", S["R14"]["start"], S["R14"]["vend"], -5)
+    bed("rain", S["I15"]["start"] - 0.2, S["K16"]["start"] + 0.3, -5); bed("night_city", S["K16"]["start"], TOTAL, -6)
+    # ouverture : drone -> plongeon -> SLAM
+    C_("reload", 0.55, -5, 0.0); C_("whoosh_fast", 0.95, 2, 0.04); C_("slam", 1.32, 0, 0.2); C_("boom", 1.32, 2, 0.15)
+    C_("swish_fast", S["H0b"]["start"], -6, 0.36); C_("pop", W("H0b", "daronne"), 0); C_("impact2", W("H0b", "74"), -6, 0.29)
+    C_("whoosh", S["H0c"]["start"], -6, 0.04); C_("clack", W("H0c", "poucave"), -4)
+    # la chambre : son business
+    C_("swish_fast", S["I5"]["start"], -6, 0.36); C_("cash_register_open", W("I5", "vends"), -6, 2.2)
+    for b_ in S["I5"].get("baddies", []): C_("clack", b_ - 0.05, -2); C_("impact2", b_ + 0.25, -3, 0.29)
+    for w in ("dossier", "Gratuit", "50"): C_("pop", W("I8", w), 2)
+    C_("purchase_chime", W("I9", "pay"), -6, 0.26); C_("cash", W("I9", "Samir", 0.3), -8, 2.2)
+    # le grec : la photo
+    C_("whoosh", S["I10"]["start"], -4, 0.04); C_("shutter", W("I10", "photo"), 0); C_("notif", W("I10", "Poucav"), -2)
+    # la révélation
+    C_("record_scratch", S["K11"]["start"] + 0.05, -2, 0.82); C_("beeps", W("K11", "reflet"), -6)
+    C_("riser", W("K11", "T'es"), -8, 1.34); C_("impact", W("K11", "T'es"), 0, 0.13); C_("boom", W("K11", "T'es"), 0, 0.15)
+    C_("impact2", W("I12", "grillée"), -4, 0.29)
+    # Rolande rackette
+    C_("window", S["R14"]["start"] - 0.2, -8); C_("cash_register_open", W("R14", "80"), -5, 2.2); C_("coins", W("R14", "liquide"), -8)
+    # la chute
+    C_("cash", W("I15", "payé", 0.2), -12, 2.2)
+    C_("laugh_crowd", S["K16"]["start"] + 0.05, -10, 0.0); C_("slam", S["K16"]["start"] + 0.75, -2, 0.2); C_("impact", S["K16"]["start"] + 0.75, 0, 0.13)
 # ---------- musique de fond (beat original, cf. music/beat.py) ----------
 if VERSION == "40":   # musique n°5 « intrigue » calée sur l'histoire (temps absolus de la vidéo)
     _ev = {"drop": 1.32, "sneak": S["I8"]["start"], "build": S["K11"]["start"], "hit": wt("K11", "T'es"),
@@ -251,7 +275,7 @@ duck = 1.0 - 0.55 * np.clip(env / (np.percentile(env, 90) + 1e-9), 0, 1)        
 duck = np.convolve(duck, np.ones(int(0.12 * SR)) / int(0.12 * SR), mode="same")
 gate = np.ones_like(mus); i0, i1 = int(card["start"] * SR), int(card["end"] * SR); gate[i0:i1] = 0      # coupure sur le disque rayé
 mus = mus * duck * gate * (0.13 if VERSION == "40" else 0.30)
-if os.environ.get("NOMUSIC"): mus = mus * 0   # version pour poser le son tendance dans TikTok
+if os.environ.get("NOMUSIC") or (VERSION == "40" and not os.environ.get("MUSIC")): mus = mus * 0   # version pour poser le son tendance dans TikTok
 # un « swish » discret sur chaque coupe et micro-coupe (référence : chaque transition a son bruitage)
 _cut_t = []
 for s_ in shots:
@@ -263,7 +287,8 @@ for s_ in shots:
         _cut_t.append(s_["start"] + 1.6 * k_); k_ += 1
 _busy = [c["t"] for c in cues]
 _new = [x for x in _cut_t if x > 0.5 and all(abs(x - b_) > 0.35 for b_ in _busy)]
-for x in _new: cue("whoosh", x - 0.03, -15, 0.04)
+if VERSION != "40" or os.environ.get("MUSIC"):
+    for x in _new: cue("whoosh", x - 0.03, -15, 0.04)
 mix = voice * 1.0 + fx * 0.55 + mus
 peak = np.max(np.abs(mix)); mix = mix / max(peak, 1e-6) * 0.89
 mix = mix.astype(np.float32)   # f32le attendu par ffmpeg (sinon son muet et durée doublée)

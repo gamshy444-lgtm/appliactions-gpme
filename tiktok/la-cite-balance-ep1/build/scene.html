@@ -659,25 +659,31 @@ function drawSubs(t) {
   let gi = -1; for (const g of GROUPS) { if (t >= g.s - 0.05) gi = g.i; else break; }
   if (gi < 0) return; const g = GROUPS[gi], nx = GROUPS[gi + 1];
   if (t > g.e + 0.4 && !(nx && t >= nx.s - 0.05)) return;
-  const size = 150, gap = 64;
+  // sous-titres v2 : sous le visage, dans la zone sûre TikTok (ni boutons à droite, ni légende en bas),
+  // 1 ligne si ça tient, sinon 2 lignes empilées ; mot prononcé en rose qui « saute »
+  const size = 138, gap = 46, maxW = 800, lh = size * 0.98;
   ui.font = `${size}px A`;
   const items = g.ws.map(w => ({ w, txt: w.w.toUpperCase(), wd: ui.measureText(w.w.toUpperCase()).width }));
   let tot = items.reduce((a, b) => a + b.wd, 0) + gap * (items.length - 1);
-  const sc = Math.min(1, 900 / tot);
-  const kin = back((t - g.s + 0.05) / 0.16), tilt = (g.i % 2 ? -1 : 1) * 0.035 * (1 - 0.5 * kin);
-  ui.save(); ui.translate(W / 2, 1240 + (1 - kin) * 40); ui.rotate(tilt); ui.scale(sc * (0.55 + 0.45 * kin), sc * (0.55 + 0.45 * kin));
+  const stack = tot > maxW && items.length > 1;
+  const rows = stack ? items.map((it) => [it]) : [items];
+  const widest = Math.max(...rows.map((r) => r.reduce((a, b) => a + b.wd, 0) + gap * (r.length - 1)));
+  const sc = Math.min(1, maxW / widest);
+  const kin = back((t - g.s + 0.05) / 0.14), tilt = (g.i % 2 ? -1 : 1) * 0.02 * (1 - 0.5 * kin);
+  const baseY = 1400 - (rows.length - 1) * lh * sc / 2;
+  ui.save(); ui.translate(W / 2 - 20, baseY + (1 - kin) * 30); ui.rotate(tilt); ui.scale(sc * (0.6 + 0.4 * kin), sc * (0.6 + 0.4 * kin));
   let act = items[0]; for (const it of items) if (t >= it.w.s - 0.04) act = it;
-  let x = -tot / 2;
-  for (const it of items) {
-    const on = it === act;
-    const said = t >= it.w.s - 0.04;
-    const kp = on ? back((t - it.w.s + 0.04) / 0.1) : 0;
-    const z = on ? 1 + 0.12 * kp : 1;
-    ui.save(); ui.translate(x + it.wd / 2, on ? -8 * kp : 0); ui.scale(z, z);
-    ui.globalAlpha = said ? 1 : 0.8;
-    bold(it.txt, 0, 0, size, 2000, on ? 'pink' : 'white');
-    ui.restore(); x += it.wd + gap;
-  }
+  rows.forEach((row, ri) => {
+    const rw = row.reduce((a, b) => a + b.wd, 0) + gap * (row.length - 1); let x = -rw / 2;
+    for (const it of row) {
+      const on = it === act, said = t >= it.w.s - 0.04;
+      const kp = on ? back((t - it.w.s + 0.04) / 0.1) : 0, z = on ? 1 + 0.1 * kp : 1;
+      ui.save(); ui.translate(x + it.wd / 2, ri * lh + (on ? -6 * kp : 0)); ui.scale(z, z);
+      ui.globalAlpha = said ? 1 : 0.85;
+      bold(it.txt, 0, 0, size, 2000, on ? 'pink' : 'white');
+      ui.restore(); x += it.wd + gap;
+    }
+  });
   ui.restore();
 }
 function rr(x, y, w, h, r, fill, stroke) { ui.beginPath(); ui.roundRect(x, y, w, h, r); if (fill) { ui.fillStyle = fill; ui.fill(); } if (stroke) { ui.strokeStyle = stroke; ui.lineWidth = 6; ui.stroke(); } }
@@ -722,7 +728,7 @@ function drawUI(t, shot) {
     profile(t, s, 'La Poucave de la Cité', '@lapoucavedelacite', f, '#222', k);
     if (t > wt(s, 'scred')) { ui.save(); ui.translate(800, 260); ui.rotate(0.2); ui.scale(back((t - wt(s, 'scred')) / 0.2), back((t - wt(s, 'scred')) / 0.2)); rr(-150, -45, 300, 90, 12, '#ff2d55'); txt('ANONYME', 0, 2, 44, '#fff', 900, 'center'); ui.restore(); } }
   if (s.ui === 'prices') { const items = [['dossier', 'PUBLIER', 'GRATUIT', '#34d058'], ['50', 'SUPPRIMER', '50 €', '#ff9f1c'], ['Vite', 'EXPRESS', '100 €', '#ff2d55']];
-    items.forEach(([w, a, b, c], i) => { const d = wt(s, w); if (t < d) return; const k = back((t - d) / 0.22); ui.save(); ui.translate(W / 2, 470 + i * 190); ui.scale(k, k); ui.rotate(-0.03 + i * 0.03);
+    items.forEach(([w, a, b, c], i) => { if (!s.words.some((x) => x.w.toLowerCase().startsWith(w.toLowerCase()))) return; const d = wt(s, w); if (t < d) return; const k = back((t - d) / 0.22) * 0.72; ui.save(); ui.translate(W / 2 - 40, 250 + i * 128); ui.scale(k, k); ui.rotate(-0.03 + i * 0.03);
       rr(-400, -75, 800, 150, 28, '#ffffff'); rr(140, -60, 245, 120, 22, c); txt(a, -360, 2, 60, '#111', 900); txt(b, 262, 2, 54, '#fff', 900, 'center'); ui.restore(); }); }
   if (s.ui === 'payments') { const items = [['Jessica', 'Jessica'], ['Samir', 'Samir'], ['Sa', 'Inconnue']];
     items.forEach(([w, who], i) => { const d = wt(s, w) + 0.3; if (t < d) return; const k = back((t - d) / 0.3); ui.save(); ui.translate(0, (1 - k) * -300); const y = 390 + i * 175;

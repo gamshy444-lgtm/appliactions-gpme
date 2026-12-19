@@ -686,8 +686,48 @@
  },
  "cues": [
   {
+   "sfx": "reload",
+   "t": 0.55
+  },
+  {
+   "sfx": "whoosh_fast",
+   "t": 0.95
+  },
+  {
+   "sfx": "slam",
+   "t": 1.32
+  },
+  {
+   "sfx": "boom",
+   "t": 1.32
+  },
+  {
+   "sfx": "swish_fast",
+   "t": 3.21
+  },
+  {
+   "sfx": "pop",
+   "t": 4.75
+  },
+  {
    "sfx": "impact2",
    "t": 5.27
+  },
+  {
+   "sfx": "whoosh",
+   "t": 7.43
+  },
+  {
+   "sfx": "clack",
+   "t": 8.53
+  },
+  {
+   "sfx": "swish_fast",
+   "t": 10.09
+  },
+  {
+   "sfx": "cash_register_open",
+   "t": 12.69
   },
   {
    "sfx": "clack",
@@ -696,14 +736,6 @@
   {
    "sfx": "impact2",
    "t": 13.54
-  },
-  {
-   "sfx": "scratch",
-   "t": -10
-  },
-  {
-   "sfx": "whoosh",
-   "t": 10.04
   },
   {
    "sfx": "pop",
@@ -718,16 +750,16 @@
    "t": 18.27
   },
   {
-   "sfx": "cash",
-   "t": 19.26
+   "sfx": "purchase_chime",
+   "t": 19.48
   },
   {
    "sfx": "cash",
    "t": 20.56
   },
   {
-   "sfx": "cash",
-   "t": 20.56
+   "sfx": "whoosh",
+   "t": 20.86
   },
   {
    "sfx": "shutter",
@@ -738,15 +770,23 @@
    "t": 23.8
   },
   {
-   "sfx": "tick",
-   "t": 24.23
+   "sfx": "record_scratch",
+   "t": 24.38
   },
   {
    "sfx": "beeps",
    "t": 25.49
   },
   {
+   "sfx": "riser",
+   "t": 26.81
+  },
+  {
    "sfx": "impact",
+   "t": 26.81
+  },
+  {
+   "sfx": "boom",
    "t": 26.81
   },
   {
@@ -754,84 +794,32 @@
    "t": 29.17
   },
   {
+   "sfx": "window",
+   "t": 29.54
+  },
+  {
+   "sfx": "cash_register_open",
+   "t": 30.8
+  },
+  {
+   "sfx": "coins",
+   "t": 32.66
+  },
+  {
    "sfx": "cash",
    "t": 33.7
   },
   {
-   "sfx": "impact",
-   "t": 37.27
-  },
-  {
-   "sfx": "whoosh_fast",
-   "t": 0.95
-  },
-  {
-   "sfx": "reload",
-   "t": 0.6
+   "sfx": "laugh_crowd",
+   "t": 36.57
   },
   {
    "sfx": "slam",
-   "t": 1.32
+   "t": 37.27
   },
   {
-   "sfx": "boom",
-   "t": 1.32
-  },
-  {
-   "sfx": "reload",
-   "t": 26.06
-  },
-  {
-   "sfx": "reload",
-   "t": 36.52
-  },
-  {
-   "sfx": "pop",
-   "t": 4.75
-  },
-  {
-   "sfx": "cash",
-   "t": 31.0
-  },
-  {
-   "sfx": "whoosh",
-   "t": 3.18
-  },
-  {
-   "sfx": "whoosh",
-   "t": 6.38
-  },
-  {
-   "sfx": "whoosh",
-   "t": 7.4
-  },
-  {
-   "sfx": "whoosh",
-   "t": 9.0
-  },
-  {
-   "sfx": "whoosh",
-   "t": 11.66
-  },
-  {
-   "sfx": "whoosh",
-   "t": 22.43
-  },
-  {
-   "sfx": "whoosh",
-   "t": 27.5
-  },
-  {
-   "sfx": "whoosh",
-   "t": 28.32
-  },
-  {
-   "sfx": "whoosh",
-   "t": 29.71
-  },
-  {
-   "sfx": "whoosh",
-   "t": 32.91
+   "sfx": "impact",
+   "t": 37.27
   }
  ]
 }
