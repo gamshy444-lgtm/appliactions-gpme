@@ -38,3 +38,8 @@ Problèmes entendus par la transcription :
 - « Croc » final mal prononcé (compris « Mago »).
 - « Cookie » compris « coup qui », « Bande de » compris « Bomb de » (chuchoté).
 Nom du fichier : « pvc » = Professional Voice Clone → voix d'une vraie personne de la Voice Library.
+
+## Clip 03 : histoire A « mariage », s50 sim75
+- Texte complet : aucune phrase sautée (mieux que le clip 02).
+- « Vice » prononcé à l'anglaise → écrit « VIIIISSE » dans les textes suivants.
+- « soi-disant » compris « soit dix ans » : à vérifier à l'oreille.
