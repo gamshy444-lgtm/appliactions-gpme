@@ -1,0 +1,12 @@
+PAGEERR Unexpected identifier 'es'
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+page.waitForFunction: Timeout 120000ms exceeded.
+    at /home/user/appliactions-gpme/tiktok/serie-vice/engine/render.js:19:14 {
+  log: [],
+  name: 'TimeoutError'
+}
+
+Node.js v22.23.5
