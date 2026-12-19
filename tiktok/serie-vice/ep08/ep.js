@@ -26,9 +26,9 @@ export function build(A) {
     const e2 = mk('inayaA', makeGirl({ ...INAYA, angryTex: 1 })); e2.position.set(0, 1.03, -1.2); g.add(e2); A.attachPhone(e2); g.userData.hideable = ['inayaW', 'inayaA']; }, { night: true, bloom: 0.3, hemi: 0.75, sun: 0.8, sunCol: '#ffe0c8', exposure: 1.4 });
   buildSet('palier', (g) => { A.palier(g, { num: 'NOOR', wall: '#e8e2f0' }); }, { hemi: 0.55, sun: 0.45, sunCol: '#ffe2c0', exposure: 1.12, bloom: 0.55 });
   buildSet('salle', (g) => { const tb = A.salleManger(g, { plateZ: -0.75 });
-    const ph = new THREE.Group(); ph.position.set(-0.75, 0.1, -0.2); ph.rotation.y = 0.4; tb.add(ph);
+    const ph = new THREE.Group(); ph.position.set(-1.35, 0.1, 0.6); ph.rotation.y = 0.3; ph.scale.setScalar(1.7); tb.add(ph);
     ph.add(A.box(0.36, 0.03, 0.72, new THREE.MeshPhysicalMaterial({ color: '#111', roughness: 0.2, clearcoat: 1 }), 0.03));
-    const scr = new THREE.Mesh(new THREE.PlaneGeometry(0.32, 0.66), new THREE.MeshBasicMaterial({ color: '#ffffff', map: A.chatTex('mon cœur ❤️', [[0, 't\\'es où bb ?'], [0, 'ta sœur dort ?'], [1, 'chez Noor 😇'], [0, '😏']]) })); scr.rotation.x = -Math.PI / 2; scr.position.y = 0.02; ph.add(scr);
+    const scr = new THREE.Mesh(new THREE.PlaneGeometry(0.32, 0.66), new THREE.MeshBasicMaterial({ color: '#ffffff', map: A.chatTex('mon cœur ❤️', [[0, "t'es où bb ?"], [0, 'ta sœur dort ?'], [1, 'chez Noor 😇'], [0, '😏']]) })); scr.rotation.x = -Math.PI / 2; scr.position.y = 0.02; ph.add(scr);
     const P = [['daronne', makeGirl(DARONNE), -2.25, 0.15], ['inayaS', makeGirl(INAYA), -0.75, 0.05], ['daron', makeBoy(DARON), 0.75, -0.05], ['reineS', makeGirl(REINE), 2.25, -0.15]];
     for (const [n, c, x, ry] of P) { mk(n, c); c.position.set(x, 0, -2.7); c.rotation.y = ry; c.userData.ry = ry; g.add(c); }
     g.userData.hideable = ['daronne', 'inayaS', 'daron', 'reineS']; }, { hemi: 0.62, sun: 0.6, sunCol: '#ffe2c0', exposure: 1.15, bloom: 0.55, warm: 0.03 });
