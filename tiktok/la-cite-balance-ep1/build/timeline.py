@@ -234,7 +234,7 @@ if VERSION == "40":
     cue("whoosh_fast", 0.95, 2, 0.04); cue("slam", 1.32, 0, 0.2); cue("boom", 1.32, 2, 0.15)
     cue("pop", wt("H0b", "daronne"), 0); cue("cash", wt("R14", "80") + 0.2, -6, 2.2)
 # ---------- musique de fond (beat original, cf. music/beat.py) ----------
-subprocess.run([sys.executable, os.path.join(HERE, "music", "beat3.py" if VERSION == "40" else "beat.py"), str(SR), str(TOTAL + 1)], check=True)
+subprocess.run([sys.executable, os.path.join(HERE, "music", "beat4.py" if VERSION == "40" else "beat.py"), str(SR), str(TOTAL + 1)], check=True)
 mus = np.load(os.path.join(HERE, "music", "beat.npy"))[:len(voice)]
 mus = np.pad(mus, (0, len(voice) - len(mus)))
 if VERSION == "40":   # la musique tombe sur le slam (1,32 s)
