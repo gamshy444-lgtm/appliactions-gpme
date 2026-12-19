@@ -52,7 +52,7 @@ Gimmick d'Inès : elle claque ses ongles dorés → **« BADDIES BADDIES ! »** 
 | 4 | Inès | Et Mme Rolande, la daronne du 3e, elle chouffe tout le monde de sa fenêtre. Elle sait même pas envoyer un vocal, la miskina. | Mme Rolande derrière son rideau |
 | 5 | Inès | Moi, les embrouilles, j'en fais pas. J'les vends. BADDIES BADDIES ! | Gros plan ongles + impact |
 | 6 | Inès | La Poucave de la Cité, c'est moi. En scred. Quarante mille abonnés. Même ma sœur, elle sait pas. | Compte « La Poucave de la Cité », 40 k |
-| 7 | Kenza | WESH, T'AS VU CE QU'A POUCAVÉ LA POUCAVE DE LA CITÉ ?! C'EST OUF ! | Kenza déboule dans la chambre |
+| 7 | Kenza | WESH, T'AS VU CE QU'A SORTI LA POUCAVE DE LA CITÉ ?! C'EST OUF ! | Kenza déboule dans la chambre |
 | 8 | Inès | T'as un dossier ? J'le poucave. Gratuit. Tu veux que j'supprime ? Cinquante balles. Vite ? Cent. | Tarifs à l'écran |
 | 9 | Inès | Jessica m'a payée pour poucave Samir. Samir m'a payée pour supprimer. Sa deuxième meuf m'a payée pour remettre. Une publi, trois fois la maille. | Billets qui tombent, « cha-ching » ×3 |
 | 10 | Inès | Mais Samir, il s'est calmé. Plus de dossiers. Alors j'ai fabriqué le mien. Au grec, derrière lui, j'ai pris son tel en photo. Poucavé. | Inès au grec, téléphone levé |
@@ -99,7 +99,7 @@ Young French woman, 23 years old, high-pitched, loud and over-dramatic, gets shr
 ```
 **Texte :**
 ```
-[shouts] WESH, T'AS VU CE QU'A POUCAVÉ LA POUCAVE DE LA CITÉ ?! [excited] C'EST OUF !
+[shouts] WESH, T'AS VU CE QU'A SORTI LA POUCAVE DE LA CITÉ ?! [excited] C'EST OUF !
 [curious] Attends… c'est qui le reflet dans la vitre là ?! [shouts] T'ES CRAMÉE !
 [laughs harder] CHEH !
 ```
