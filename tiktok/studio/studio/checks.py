@@ -28,7 +28,7 @@ def run_checks(state, cfg):
     ref = ns["histoire"]
     owner = {"dialogues": "dialogue", "prompts": "creative_director", "production": "video_producer"}
     for k, v in ns.items():
-        if k != "histoire" and sorted(v) != sorted(ref):
+        if k != "histoire" and sorted(set(v)) != sorted(set(ref)):  # plusieurs plans par scène = OK
             out.append(_issue("major", owner[k], f"Scènes {k} {v} ≠ scènes de l'histoire {ref}.",
                               "Reprends exactement les numéros de scène de l'histoire."))
     # Source de vérité des répliques = livrable du Spécialiste dialogue ; le plan de production doit les recopier.
