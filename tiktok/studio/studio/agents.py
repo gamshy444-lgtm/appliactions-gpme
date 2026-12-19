@@ -26,11 +26,21 @@ def _pick(d, *keys):
 def _revision_block(state, agent):
     """Retours à traiter + version précédente : l'agent révise au lieu de repartir de zéro."""
     fb = (state.get("active_feedback") or {}).get(agent) or []
-    if not fb:
-        return {}
     prev = state.get(OUTPUT_KEY[agent])
-    return {"MODE": "RÉVISION — corrige chaque point ci-dessous, garde ce qui fonctionnait.",
-            "retours_a_traiter": fb, "ta_version_precedente": prev}
+    if not prev:
+        return {}  # première version
+    # Retours déjà reçus aux cycles précédents : à NE PAS défaire (évite les régressions).
+    past = [{"cycle": c.get("revision"), "probleme": i["problem"], "correction": i["fix"]}
+            for c in state.get("critiques", []) for i in c.get("issues", []) if i.get("target") == agent]
+    past += [{"cycle": "QC", "probleme": i["problem"], "correction": i["fix"]}
+             for r in state.get("qc_reports", []) for i in r.get("issues", []) if i.get("target") == agent]
+    base = {"ta_version_precedente": prev, "retours_des_cycles_precedents_a_conserver": past[-8:]}
+    if fb:
+        return {"MODE": "RÉVISION — corrige chaque point de `retours_a_traiter`, garde ce qui fonctionnait "
+                        "et ne défais aucune correction des cycles précédents.", "retours_a_traiter": fb, **base}
+    return {"MODE": "MISE À JOUR — l'amont a changé mais aucun nouveau retour ne t'est adressé : pars de ta version "
+                    "précédente, aligne-la sur les nouvelles entrées, garde toutes tes corrections passées. Ne repars pas de zéro.",
+            **base}
 
 
 def _messages_to(state, agent):

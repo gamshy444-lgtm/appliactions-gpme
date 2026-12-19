@@ -31,6 +31,19 @@ def run_checks(state, cfg):
         if k != "histoire" and sorted(v) != sorted(ref):
             out.append(_issue("major", owner[k], f"Scènes {k} {v} ≠ scènes de l'histoire {ref}.",
                               "Reprends exactement les numéros de scène de l'histoire."))
+    # Source de vérité des répliques = livrable du Spécialiste dialogue ; le plan de production doit les recopier.
+    import re as _re
+    nz = lambda t: " ".join(_re.sub(r"[^\w' ]", " ", (t or "").lower().replace("’", "'")).split())
+    canon = {sc.get("n"): [nz(l.get("line")) for l in sc.get("lines", [])] for sc in dia.get("scenes", [])}
+    for sc in scenes:
+        got = [nz(t.get("line")) for t in sc.get("dialogue_timing", [])]
+        want = canon.get(sc.get("n"), [])
+        missing = [w for w in want if w not in got]
+        extra = [g for g in got if g not in want]
+        if missing or extra:
+            out.append(_issue("major", "video_producer",
+                              f"Scène {sc.get('n')} : répliques du plan ≠ dialogues validés (manquantes {missing[:3]}, en trop {extra[:3]}).",
+                              "Recopie mot pour mot les répliques du Spécialiste dialogue dans dialogue_timing, sans en ajouter ni en reformuler."))
     # Chaque personnage a une fiche visuelle, et chaque fiche est réutilisée telle quelle dans les prompts.
     sheets = {c.get("name"): c.get("sheet", "") for c in vis.get("character_sheets", [])}
     for c in story.get("characters", []):

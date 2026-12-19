@@ -99,8 +99,14 @@ class Studio:
             issues = state["qc_reports"][-1]["issues"]
         else:  # orchestrator
             e = state["escalations"][-1]
-            issues = [{"severity": "critical", "target": e["target"], "problem": "Escalade de l'orchestrateur",
-                       "fix": e["instruction"]}]
+            # La consigne de synthèse va à l'agent ciblé ET à tout son aval (sinon l'aval ne la voit pas).
+            todo, seen = [e["target"]], []
+            while todo:
+                a = todo.pop(0)
+                if a in A.TIER and a not in seen:
+                    seen.append(a); todo += A.DOWNSTREAM.get(a, [])
+            issues = [{"severity": "critical", "target": a, "problem": "Consigne de synthèse de l'orchestrateur (escalade)",
+                       "fix": e["instruction"]} for a in seen]
         fb = {}
         for i in sorted(issues, key=lambda i: ["critical", "major", "minor"].index(i["severity"])):
             fb.setdefault(i["target"], []).append({k: i[k] for k in ("severity", "problem", "fix")})

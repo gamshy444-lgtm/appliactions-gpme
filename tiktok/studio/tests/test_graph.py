@@ -158,3 +158,42 @@ def test_agent_failure_is_reported(tmp_path):
         raise AgentError("panne simulée")
     final = run("test", CFG, broken, tmp_path, log=lambda m: None)
     assert final["status"] == "error" and (tmp_path / "state.json").exists()
+
+
+# ---- non-régression des bugs trouvés par l'essai réel essai_01 ----
+
+def test_rerun_without_feedback_keeps_previous_version(tmp_path):
+    """Bug 1 : un agent relancé par l'amont, sans retour propre, repartait de zéro."""
+    llm = FakeLLM([("fail", 5, "storywriter"), ("pass", 9, None)], [(True, None)])
+    seen = []
+    orig = llm.__call__
+
+    def spy(agent, system, user, *a, **k):
+        seen.append((agent, "MISE À JOUR" in user, "ta_version_precedente" in user))
+        return orig(agent, system, user, *a, **k)
+    llm.__call__ = spy
+    run("test", CFG, spy, tmp_path, log=lambda m: None)
+    reruns = [s for s in seen if s[0] == "dialogue"][1:]
+    assert reruns and all(upd and prev for _, upd, prev in reruns)
+
+
+def test_orchestrator_instruction_reaches_downstream(tmp_path):
+    """Bug 2 : la consigne de l'orchestrateur n'allait qu'à l'agent ciblé."""
+    llm = FakeLLM([("fail", 5, "dialogue")] * 4 + [("pass", 9, None)], [(True, None)], escalation="reroute")
+    final, _ = go(tmp_path, llm)
+    import json
+    routers = [json.loads(l)["update"] for l in open(tmp_path / "events.jsonl") if json.loads(l)["node"] == "feedback_router"]
+    bonus = routers[-1]["active_feedback"]
+    assert set(bonus) == {"storywriter", "dialogue", "creative_director", "video_producer"}
+
+
+def test_producer_must_copy_canonical_lines():
+    """Bug 3 : pas de source de vérité unique pour les répliques."""
+    from studio.checks import run_checks
+    st = {k: worker_output(a) for k, a in [("story", "storywriter"), ("dialogue", "dialogue"),
+                                           ("visuals", "creative_director"), ("production", "video_producer")]}
+    st["concept"] = worker_output("strategist")
+    assert not [i for i in run_checks(st, CFG) if "répliques du plan" in i["problem"]]
+    st["production"]["scenes"][1]["dialogue_timing"][0]["line"] = "Salut toi, reformulé."
+    bad = [i for i in run_checks(st, CFG) if "répliques du plan" in i["problem"]]
+    assert len(bad) == 1 and bad[0]["target"] == "video_producer"
