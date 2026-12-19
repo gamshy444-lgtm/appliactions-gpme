@@ -519,7 +519,10 @@ function camFor(shot, t, lt) {
   if (shot.shake && lt < 0.5) shake = Math.max(shake, (1 - lt / 0.5) * 0.1);
   if (shot._shout) shake = Math.max(shake, 0.06 * shot._shout);
   // punch-in façon jump-cut : un plan sur deux de 2,5 s est serré de 14 %
-  if (!shot.city && set !== 'grec_photo' && !shot.sad && Math.floor(lt / 2.5) % 2 === 1) fov *= 0.86;
+  // micro-coupes façon référence (1 plan / 1,6 s) : large -> serré -> décalé, en coupe franche
+  if (!shot.city && set !== 'grec_photo' && !shot.sad) { const sg = Math.floor(lt / 1.6) % 3;
+    if (sg === 1) fov *= 0.84;
+    else if (sg === 2) { const side = (shot.id.charCodeAt(1) % 2 ? 1 : -1) * 0.55; pos.x += side; pos.y += 0.12; fov *= 0.93; } }
   if (shake) { pos.x += Math.sin(t * 91) * shake; pos.y += Math.cos(t * 73) * shake; }
   camera.position.copy(pos); camera.fov = fov; camera.updateProjectionMatrix(); camera.lookAt(tgt);
 }
@@ -549,7 +552,7 @@ let GROUPS = null;
 function subGroups() {
   const g = []; let cur = [];
   for (const w of words) { const prev = cur[cur.length - 1];
-    if (cur.length && (cur.length >= 3 || w.sid !== prev.sid || w.s - prev.e > 0.28 || /[.,!?…]$/.test(prev.w))) { g.push(cur); cur = []; }
+    if (cur.length && (cur.length >= 2 || w.sid !== prev.sid || w.s - prev.e > 0.28 || /[.,!?…]$/.test(prev.w))) { g.push(cur); cur = []; }
     cur.push(w); }
   if (cur.length) g.push(cur);
   return g.map((ws, i) => ({ ws, i, s: ws[0].s, e: ws[ws.length - 1].e }));

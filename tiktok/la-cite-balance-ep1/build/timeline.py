@@ -165,6 +165,18 @@ duck = 1.0 - 0.55 * np.clip(env / (np.percentile(env, 90) + 1e-9), 0, 1)        
 duck = np.convolve(duck, np.ones(int(0.12 * SR)) / int(0.12 * SR), mode="same")
 gate = np.ones_like(mus); i0, i1 = int(card["start"] * SR), int(card["end"] * SR); gate[i0:i1] = 0      # coupure sur le disque rayé
 mus = mus * duck * gate * 0.30
+# un « swish » discret sur chaque coupe et micro-coupe (référence : chaque transition a son bruitage)
+_cut_t = []
+for s_ in shots:
+    if s_.get("sad"): continue
+    _cut_t.append(s_["start"])
+    if s_.get("city") or s_.get("set") == "grec_photo": continue
+    k_ = 1
+    while s_["start"] + 1.6 * k_ < s_["end"] - 0.3:
+        _cut_t.append(s_["start"] + 1.6 * k_); k_ += 1
+_busy = [c["t"] for c in cues]
+_new = [x for x in _cut_t if x > 0.5 and all(abs(x - b_) > 0.35 for b_ in _busy)]
+for x in _new: cue("whoosh", x - 0.03, -15, 0.04)
 mix = voice * 1.0 + fx * 0.55 + mus
 peak = np.max(np.abs(mix)); mix = mix / max(peak, 1e-6) * 0.89
 mix = mix.astype(np.float32)   # f32le attendu par ffmpeg (sinon son muet et durée doublée)
