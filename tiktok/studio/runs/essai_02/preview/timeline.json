@@ -1,0 +1,363 @@
+{
+  "total": 59.55,
+  "scenes": [
+    {
+      "n": 1,
+      "a": 0.0,
+      "title": "Hook : l'étiquette",
+      "action": "Texte à l'écran : « 14h11 ». Gros plan sur l'étiquette rouge attachée à la poignée d'un parapluie jaune : « TROUVÉ LE : DEMAIN – 14h12 – trouvé par : Nino ». À l'arrière-plan flou, Nino, debout, le parapluie en main, fixe l'horloge qui indique 14h11. Son visage passe de la confusion à la panique. Sous-titre incrusté. Ce plan est un flash-forward : c'est l'état exact de Nino à la fin de la scène 6, juste avant la scène 7.",
+      "b": 2.45
+    },
+    {
+      "n": 2,
+      "a": 2.45,
+      "title": "Plus tôt : premier jour",
+      "action": "Texte à l'écran : « 14h00 – Premier jour ». Nino entre et se cogne dans la porte. Au porte-manteau près de la porte, un parapluie jaune est accroché, poignée bien visible, à côté d'un manteau. Colette tamponne des fiches sans lever les yeux, son badge « Responsable » sur le cardigan. Elle explique la règle : certains objets arrivent avant d'être perdus et se rangent au rayon Futur. Elle touche sa vieille clé au cou, un geste bref et nerveux, que la caméra cadre un instant. Nino rit nerveusement.",
+      "b": 10.53
+    },
+    {
+      "n": 3,
+      "a": 10.53,
+      "title": "L'étiquette arrive avant l'objet",
+      "action": "Horloge : 14h06. L'étiqueteuse à manivelle claque toute seule et crache une étiquette rouge, seule source d'étiquette de la scène. Nino la lit : « Parapluie jaune – TROUVÉ LE : DEMAIN – 14h12 – trouvé par : Nino ». Il cherche l'objet, aucun parapluie sur le comptoir. Colette désigne le porte-manteau du menton sans un mot : le parapluie jaune. Nino le décroche et, sur l'ordre de Colette, attache l'étiquette à la poignée. Colette lâche que demain arrive souvent en avance. Nino regarde l'horloge, affolé : et si c'était pour tout à l'heure ?",
+      "b": 18.25
+    },
+    {
+      "n": 4,
+      "a": 18.25,
+      "title": "Gag 1 : ne pas le perdre",
+      "action": "Nino refuse de se séparer du parapluie : il le fourre sous son manteau, puis dans son écharpe, puis le berce comme un bébé. Colette sirote son thé, imperturbable. Horloge : 14h08.",
+      "b": 24.06
+    },
+    {
+      "n": 5,
+      "a": 24.06,
+      "title": "Gag 2 : le rayon Futur",
+      "action": "Colette envoie Nino ranger un carton au rayon Futur. Il y va, le parapluie coincé sous le bras. Il découvre des objets absurdes : un dentier étiqueté « demain 9h03 », une bouée canard, un trophée « Employé du mois » dont le nom est effacé. Colette l'observe de loin, la main sur sa clé, puis détourne les yeux. Horloge visible au loin : 14h10.",
+      "b": 30.58
+    },
+    {
+      "n": 6,
+      "a": 30.58,
+      "title": "Gag 3 : le bac renversé",
+      "action": "Nino revient, décidé à empêcher la scène : il pousse le bac « Perdus » loin du comptoir pour que le parapluie ne puisse pas y être trouvé. Il trébuche sur son écharpe, le bac se renverse et le parapluie lui échappe pour atterrir au milieu des objets perdus. Il plonge, le récupère et se redresse, parapluie en main, étiquette toujours attachée. Horloge : 14h11. Il se demande s'il vient de provoquer le fameux événement. Colette regarde l'horloge, sans répondre. Fin de scène sur l'état exact du hook (Nino debout, parapluie en main, regard sur l'horloge).",
+      "b": 38.53
+    },
+    {
+      "n": 7,
+      "a": 38.53,
+      "title": "14h12 : rien ne se passe",
+      "action": "Reprise du plan du hook : Nino debout, parapluie en main, fixe l'horloge. Elle passe à 14h12. Rien ne se passe. Nino respire : « demain », c'est demain. Il pose le parapluie sur le comptoir. Colette retire le cordon de son cou et pose la clé sur le comptoir, puis décroche son manteau du porte-manteau (le porte-manteau est désormais vide). Son badge « Responsable » reste sur son cardigan. L'étiqueteuse claque et crache une étiquette qui s'accroche à l'anneau de la clé, cadrée en gros plan pendant plus d'une seconde : « TROUVÉ DEMAIN – 14h13 – propriétaire : Colette ».",
+      "b": 47.1
+    },
+    {
+      "n": 8,
+      "a": 47.1,
+      "title": "Bon courage, petit",
+      "action": "Colette épingle son badge « Responsable » sur l'écharpe de Nino pendant « Demain, tu ouvres ». Elle sourit et ajuste ses lunettes : demain il ouvrira seul le bureau et y trouvera son parapluie et sa clé, comme dit l'étiquette. Elle lui laisse le parapluie et la clé sur le comptoir, ouvre la porte vitrée et s'avance dans le couloir : la lumière blanche l'avale doucement, sans violence. Nino reste seul avec le badge sur l'écharpe, le parapluie et la clé. L'étiqueteuse claque une dernière fois. Gros plan identique à celui du hook : « TROUVÉ DEMAIN – 14h14 – trouvé par : ? » avec le nom illisible. Texte final unique à l'écran : « À ton avis, que dira l'étiquette de demain ? ». « Épisode 2 » n'apparaît pas à l'écran : il va dans la légende de la publication.",
+      "b": 57.75
+    }
+  ],
+  "clips": [
+    {
+      "i": 0,
+      "speaker": "Nino",
+      "plan_t": 0.3,
+      "dur": 2.05,
+      "subtitle": "Ce parapluie a été trouvé… demain ?",
+      "scene": 1,
+      "heard": "ce parapluie a ete trouve demain",
+      "clip": "runs/essai_02/preview/tight/l00.wav",
+      "start": 0.3,
+      "end": 2.3499999999999996
+    },
+    {
+      "i": 1,
+      "speaker": "Colette",
+      "plan_t": 4,
+      "dur": 2.22,
+      "subtitle": "Certains objets arrivent avant d'être perdus.",
+      "scene": 2,
+      "heard": "certains objets arrivent avant d etre perdus",
+      "clip": "runs/essai_02/preview/tight/l01.wav",
+      "start": 2.75,
+      "end": 4.970000000000001
+    },
+    {
+      "i": 2,
+      "speaker": "Nino",
+      "plan_t": 6.7,
+      "dur": 2.87,
+      "subtitle": "Hein ? C'est pas grave… c'est grave ?",
+      "scene": 2,
+      "heard": " ha  hein  c est pas grave c est grave",
+      "clip": "runs/essai_02/preview/tight/l02.wav",
+      "start": 5.09,
+      "end": 7.96
+    },
+    {
+      "i": 3,
+      "speaker": "Colette",
+      "plan_t": 8.7,
+      "dur": 2.35,
+      "subtitle": "Rayon Futur. Ça se range pas tout seul.",
+      "scene": 2,
+      "heard": "reions futurs ca se range pas tout seul",
+      "clip": "runs/essai_02/preview/tight/l03.wav",
+      "start": 8.08,
+      "end": 10.43
+    },
+    {
+      "i": 4,
+      "speaker": "Nino",
+      "plan_t": 13.2,
+      "dur": 2.12,
+      "subtitle": "C'est moi qui le trouve ? Demain ?",
+      "scene": 3,
+      "heard": " oh  c est moi qui le trouve  demain",
+      "clip": "runs/essai_02/preview/tight/l04.wav",
+      "start": 10.83,
+      "end": 12.95
+    },
+    {
+      "i": 5,
+      "speaker": "Colette",
+      "plan_t": 14.8,
+      "dur": 3.22,
+      "subtitle": "Attache-la. Ici, demain arrive souvent en avance.",
+      "scene": 3,
+      "heard": "attache la ici demain arrivent souvent en avance",
+      "clip": "runs/essai_02/preview/tight/l05.wav",
+      "start": 13.07,
+      "end": 16.29
+    },
+    {
+      "i": 6,
+      "speaker": "Nino",
+      "plan_t": 17.5,
+      "dur": 1.74,
+      "subtitle": "En avance… genre tout à l'heure ?",
+      "scene": 3,
+      "heard": " en avance genre tout a l heure",
+      "clip": "runs/essai_02/preview/tight/l06.wav",
+      "start": 16.41,
+      "end": 18.15
+    },
+    {
+      "i": 7,
+      "speaker": "Nino",
+      "plan_t": 19.3,
+      "dur": 1.22,
+      "subtitle": "Il craint rien.",
+      "scene": 4,
+      "heard": " il craint rien",
+      "clip": "runs/essai_02/preview/tight/l07.wav",
+      "start": 18.55,
+      "end": 19.77
+    },
+    {
+      "i": 8,
+      "speaker": "Colette",
+      "plan_t": 20.7,
+      "dur": 1.4,
+      "subtitle": "L'étiquette se trompe jamais.",
+      "scene": 4,
+      "heard": "l etiquette se trompe jamais",
+      "clip": "runs/essai_02/preview/tight/l08.wav",
+      "start": 19.89,
+      "end": 21.29
+    },
+    {
+      "i": 9,
+      "speaker": "Nino",
+      "plan_t": 22.3,
+      "dur": 0.96,
+      "subtitle": "Vous dites ça pour me rassurer ?",
+      "scene": 4,
+      "heard": "vous dites ca pour me rassurer",
+      "clip": "runs/essai_02/preview/tight/l09.wav",
+      "start": 21.41,
+      "end": 22.37
+    },
+    {
+      "i": 10,
+      "speaker": "Colette",
+      "plan_t": 24,
+      "dur": 1.47,
+      "subtitle": "Non. Pour finir mon thé.",
+      "scene": 4,
+      "heard": "non pour finir monte",
+      "clip": "runs/essai_02/preview/tight/l10.wav",
+      "start": 22.49,
+      "end": 23.959999999999997
+    },
+    {
+      "i": 11,
+      "speaker": "Nino",
+      "plan_t": 26.3,
+      "dur": 2.61,
+      "subtitle": "Un dentier, un canard, un trophée sans nom ?",
+      "scene": 5,
+      "heard": " un dentier un canard un trophee sans nom",
+      "clip": "runs/essai_02/preview/tight/l11.wav",
+      "start": 24.36,
+      "end": 26.97
+    },
+    {
+      "i": 12,
+      "speaker": "Colette",
+      "plan_t": 29.2,
+      "dur": 0.56,
+      "subtitle": "Touche pas.",
+      "scene": 5,
+      "heard": "touche pas",
+      "clip": "runs/essai_02/preview/tight/l12.wav",
+      "start": 27.09,
+      "end": 27.65
+    },
+    {
+      "i": 13,
+      "speaker": "Nino",
+      "plan_t": 30.2,
+      "dur": 0.89,
+      "subtitle": "C'est à qui ?",
+      "scene": 5,
+      "heard": " c est a qui",
+      "clip": "runs/essai_02/preview/tight/l13.wav",
+      "start": 27.77,
+      "end": 28.66
+    },
+    {
+      "i": 14,
+      "speaker": "Colette",
+      "plan_t": 31.3,
+      "dur": 1.7,
+      "subtitle": "À personne. Pas encore.",
+      "scene": 5,
+      "heard": "a personne pas encore",
+      "clip": "runs/essai_02/preview/tight/l14.wav",
+      "start": 28.78,
+      "end": 30.48
+    },
+    {
+      "i": 15,
+      "speaker": "Nino",
+      "plan_t": 33.2,
+      "dur": 2.49,
+      "subtitle": "J'éloigne le bac… personne trouve rien. Hop !",
+      "scene": 6,
+      "heard": " j eloigne le bac personne trouve rien hop",
+      "clip": "runs/essai_02/preview/tight/l15.wav",
+      "start": 30.88,
+      "end": 33.37
+    },
+    {
+      "i": 16,
+      "speaker": "Colette",
+      "plan_t": 35.8,
+      "dur": 1.13,
+      "subtitle": "Attention, l'écharpe.",
+      "scene": 6,
+      "heard": "attention l echarpe",
+      "clip": "runs/essai_02/preview/tight/l16.wav",
+      "start": 33.49,
+      "end": 34.620000000000005
+    },
+    {
+      "i": 17,
+      "speaker": "Nino",
+      "plan_t": 37,
+      "dur": 3.69,
+      "subtitle": "Aaah ! C'est pas grave… c'est grave ? J'ai tout déclenché ?",
+      "scene": 6,
+      "heard": " ah  c est pas grave c est grave  j ai tout declenche",
+      "clip": "runs/essai_02/preview/tight/l17.wav",
+      "start": 34.74,
+      "end": 38.43
+    },
+    {
+      "i": 18,
+      "speaker": "Nino",
+      "plan_t": 41.5,
+      "dur": 3.28,
+      "subtitle": "14h12… rien. Ouf ! Demain, c'est demain !",
+      "scene": 7,
+      "heard": "14h12 rien ouf  demain c est demain",
+      "clip": "runs/essai_02/preview/tight/l18.wav",
+      "start": 38.83,
+      "end": 42.11
+    },
+    {
+      "i": 19,
+      "speaker": "Colette",
+      "plan_t": 43.9,
+      "dur": 1.61,
+      "subtitle": "C'est le mien, ce parapluie.",
+      "scene": 7,
+      "heard": "c est le mien se paraplie",
+      "clip": "runs/essai_02/preview/tight/l19.wav",
+      "start": 42.23,
+      "end": 43.839999999999996
+    },
+    {
+      "i": 20,
+      "speaker": "Nino",
+      "plan_t": 46.2,
+      "dur": 1.03,
+      "subtitle": "Pourquoi vous posez votre clé ?",
+      "scene": 7,
+      "heard": "pourquoi vous posez votre cle",
+      "clip": "runs/essai_02/preview/tight/l20.wav",
+      "start": 43.96,
+      "end": 44.99
+    },
+    {
+      "i": 21,
+      "speaker": "Nino",
+      "plan_t": 48.1,
+      "dur": 1.89,
+      "subtitle": "Demain… vous serez plus là ?",
+      "scene": 7,
+      "heard": " demain vous serez plus la",
+      "clip": "runs/essai_02/preview/tight/l21.wav",
+      "start": 45.11,
+      "end": 47.0
+    },
+    {
+      "i": 22,
+      "speaker": "Colette",
+      "plan_t": 50.0,
+      "dur": 4.84,
+      "subtitle": "Demain, c'est toi qui trouves mes affaires… et c'est toi qui ouvres. Bon courage, petit.",
+      "scene": 8,
+      "heard": "demain c est toi qui trouve mes affaires et c est toi qui ouvre bon courage petit",
+      "clip": "runs/essai_02/preview/tight/l22.wav",
+      "start": 47.4,
+      "end": 52.239999999999995
+    },
+    {
+      "i": 23,
+      "speaker": "Nino",
+      "plan_t": 54.6,
+      "dur": 2.2,
+      "subtitle": "Attendez ! Qui dépose tous ces objets ?",
+      "scene": 8,
+      "heard": " attendez  qui depose tous ces objets",
+      "clip": "runs/essai_02/preview/tight/l23.wav",
+      "start": 52.36,
+      "end": 54.56
+    },
+    {
+      "i": 24,
+      "speaker": "Nino",
+      "plan_t": 56.8,
+      "dur": 2.17,
+      "subtitle": "Encore une étiquette ? C'est pour qui ?",
+      "scene": 8,
+      "heard": " encore une etiquette  c est pour qui ",
+      "clip": "runs/essai_02/preview/tight/l24.wav",
+      "start": 54.68,
+      "end": 56.85
+    }
+  ]
+}
