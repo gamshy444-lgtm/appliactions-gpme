@@ -6,9 +6,9 @@ Ad-libs baddie glissés entre les phrases : Vice · Periodt · Gra gra · Slay �
 ## Texte (environ 40 s)
 
 **HOOK** [Cookie, lunettes de soleil qu'elle baisse]
-Dans ma ville, elles sont toutes fans de moi. Vice.
+Dans ma ville, elles sont toutes fans de moi. Vice. Queen.
 
-Shaïna, elle a acheté la même doudoune que moi. En plus petit. Elle a pas le budget. Gra gra.
+Shaïna, elle a acheté la même doudoune que moi. En plus petit. Elle a pas le budget. Mood. Gra gra.
 
 Maëva, elle a copié ma coiffure. Résultat : un brocoli sous la pluie. Flop.
 
@@ -18,7 +18,7 @@ Même Madame Josiane, la voisine du 2e, elle a mis ma photo en fond d'écran. À
 
 [Cookie marche au ralenti dans le hall]
 Moi je comprends. Je suis une bête. Quand je descends les poubelles, c'est un défilé.
-Je marche pas, je slay. Elles veulent toutes être moi. Gra gra gra.
+Je marche pas, je slay. Baddie de la tête aux pieds. Elles veulent toutes être moi. Boss. Gra gra gra.
 
 **TWIST** [Cookie ouvre son téléphone : compte « Cookie_fan_officiel », 1 abonné]
 … Le compte « Cookie_fan_officiel »… c'est moi qui l'ai créé.
