@@ -152,7 +152,7 @@ function makeInes(opts = {}) {
   const pant = new THREE.MeshPhysicalMaterial({ color: '#0d1120', roughness: 0.55, sheen: 0.45, sheenColor: new THREE.Color('#33406a'), sheenRoughness: 0.5, clearcoat: 0, bumpMap: twill, bumpScale: 0.15 });
   const pSeam = mat('#05070f', { roughness: 0.5 });
   // ---------- pantalon taille haute, satiné, ajusté ----------
-  const legs = new THREE.Group(); legs.scale.y = 1.5; root.add(legs);
+  const legs = new THREE.Group(); legs.scale.y = 1.62; root.add(legs);
   const hips = new THREE.Mesh(new THREE.LatheGeometry(lathePts([[0, 0.88], [0.45, 0.9], [0.55, 1.05], [0.53, 1.2], [0.47, 1.36], [0.45, 1.46], [0, 1.48]]), 48), pant); hips.scale.z = 0.76; legs.add(hips);
   const wb = new THREE.Mesh(new THREE.TorusGeometry(0.455, 0.022, 8, 48), pSeam); wb.rotation.x = Math.PI / 2; wb.scale.y = 0.76; wb.position.y = 1.43; legs.add(wb);
   const btn = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.025, 0.015, 14), zipM); btn.rotation.x = Math.PI / 2; btn.position.set(0, 1.41, 0.365); legs.add(btn);
@@ -165,7 +165,7 @@ function makeInes(opts = {}) {
     for (const [ky, rr] of [[0.62, 0.208], [0.57, 0.21], [0.52, 0.2]]) { const fold = new THREE.Mesh(new THREE.TorusGeometry(rr, 0.006, 4, 24, Math.PI * 0.8), pSeam); fold.position.set(0, ky, 0); fold.rotation.set(Math.PI / 2 + 0.3, 0, Math.PI * 0.1); lg.add(fold); }
     for (const ky of [0.3, 0.25]) { const f2 = new THREE.Mesh(new THREE.TorusGeometry(0.162, 0.005, 4, 20, Math.PI * 0.7), pSeam); f2.position.y = ky; f2.rotation.set(Math.PI / 2 - 0.2, 0, Math.PI * 0.15); lg.add(f2); }
     // sneakers premium
-    const sn = new THREE.Group(); sn.position.set(0, 0, 0.08); sn.scale.y = 1 / 1.5; lg.add(sn);
+    const sn = new THREE.Group(); sn.position.set(0, 0, 0.08); sn.scale.y = 1 / 1.62; lg.add(sn);
     const sole = box(0.34, 0.1, 0.72, mat('#fafafa', { roughness: 0.6 }), 0.05); sole.position.y = 0.05; sn.add(sole);
     const mid = box(0.35, 0.03, 0.73, mat('#f3a6b8', { roughness: 0.5 }), 0.015); mid.position.y = 0.105; sn.add(mid);
     const upper = box(0.31, 0.2, 0.64, mat('#f5f5f5', { roughness: 0.45 }), 0.1); upper.position.set(0, 0.2, -0.01); sn.add(upper);
@@ -176,7 +176,7 @@ function makeInes(opts = {}) {
     const heel = box(0.2, 0.12, 0.06, mat('#f3a6b8'), 0.03); heel.position.set(0, 0.26, -0.33); sn.add(heel);
   }
   // ---------- buste (volume intérieur) ----------
-  const body = new THREE.Group(); body.position.y = 1.725; root.add(body); P.body = body; P.baseY = 1.725;
+  const body = new THREE.Group(); body.position.y = 1.863; root.add(body); P.body = body; P.baseY = 1.863;
   const trunk = new THREE.Group(); trunk.scale.set(1, 1.12, 1); body.add(trunk);
   const torso = new THREE.Mesh(new THREE.LatheGeometry(lathePts([[0, 0.05], [0.44, 0.08], [0.36, 0.35], [0.42, 0.62], [0.48, 0.86], [0.44, 1.04], [0.28, 1.16], [0, 1.18]]), 40), top); torso.scale.z = 0.72; trunk.add(torso);
   const neck = new THREE.Mesh(new THREE.CylinderGeometry(0.19, 0.22, 0.34, 18), skin); neck.position.y = 1.25; trunk.add(neck);
@@ -267,24 +267,25 @@ function makeChar(kind, opts = {}) {
     meuf2: { top: '#e85d2a', pants: '#222', face: { lashes: 1, lips: '#8c2b2b', blush: 1 } },
   }[kind];
   const faceP = { ...cfg.face, ...(opts.face || {}) };
+  const TL_ = 1.6;   // corps 1m80 : jambes x1,6, buste et bras allongés, tête inchangée
   const legs = new THREE.Group(); root.add(legs);
-  for (const s of [-1, 1]) { const l = box(0.48, 1.15, 0.5, mat(cfg.pants), 0.1); l.position.set(s * 0.27, 0.575, 0); legs.add(l);
+  for (const s of [-1, 1]) { const l = box(0.48, 1.15 * TL_, 0.5, mat(cfg.pants), 0.1); l.position.set(s * 0.27, 0.575 * TL_, 0); legs.add(l);
     const shoe = box(0.52, 0.2, 0.62, mat(kind === 'ines' ? '#f2f2f2' : '#202020'), 0.08); shoe.position.set(s * 0.27, 0.1, 0.05); legs.add(shoe); }
-  const body = new THREE.Group(); body.position.y = 1.15; root.add(body); P.body = body;
-  const torso = box(cfg.puffer ? 1.3 : 1.12, 1.2, cfg.puffer ? 0.78 : 0.6, mat(cfg.top, { roughness: cfg.puffer ? 0.35 : 0.7 }), 0.18); torso.position.y = 0.6; body.add(torso);
+  const body = new THREE.Group(); body.position.y = 1.15 * TL_; root.add(body); P.body = body; P.baseY = 1.15 * TL_;
+  const torso = box(cfg.puffer ? 1.3 : 1.12, 1.2, cfg.puffer ? 0.78 : 0.6, mat(cfg.top, { roughness: cfg.puffer ? 0.35 : 0.7 }), 0.18); torso.position.y = 0.69; torso.scale.y = 1.15; body.add(torso);
   if (cfg.puffer) { for (let i = 0; i < 3; i++) { const r = box(1.36, 0.08, 0.84, mat('#a88fd6', { roughness: 0.35 }), 0.04); r.position.y = 0.3 + i * 0.32; body.add(r); }
     const fur = box(1.25, 0.3, 0.88, mat('#f7f3ff', { roughness: 1 }), 0.15); fur.position.y = 1.18; body.add(fur);
     const chain = new THREE.Mesh(new THREE.TorusGeometry(0.3, 0.035, 8, 32, Math.PI), mat('#f2c14e', { metalness: 0.9, roughness: 0.2 })); chain.rotation.z = Math.PI; chain.position.set(0, 1.28, 0.46); body.add(chain); }
-  if (cfg.robe) { const r = box(1.2, 1.0, 0.66, mat('#e6a2b6', { roughness: 0.9 }), 0.15); r.position.y = -0.4; body.add(r); legs.visible = false;
+  if (cfg.robe) { const r = box(1.2, 1.0 + 0.69, 0.66, mat('#e6a2b6', { roughness: 0.9 }), 0.15); r.position.y = -0.4 - 0.345; body.add(r); legs.visible = false;
     for (let i = 0; i < 8; i++) { const f = new THREE.Mesh(new THREE.CircleGeometry(0.08, 10), mat('#fff6a8')); f.position.set(-0.45 + (i % 4) * 0.3, 0.2 + Math.floor(i / 4) * 0.55, 0.335); body.add(f); } }
   if (kind === 'kenza') { const z = box(0.06, 1.1, 0.02, mat('#c9c9c9', { metalness: 0.8, roughness: 0.3 })); z.position.set(0, 0.6, 0.31); body.add(z); }
   if (kind === 'samir') { const bag = box(0.5, 0.36, 0.14, mat('#2a2a2a'), 0.05); bag.position.set(0.3, 0.45, 0.34); body.add(bag); const st = box(0.06, 1.3, 0.04, mat('#2a2a2a')); st.rotation.z = 0.7; st.position.set(-0.05, 0.85, 0.32); body.add(st); }
   // bras
   P.arms = [];
   for (const s of [-1, 1]) {
-    const sh = new THREE.Group(); sh.position.set(s * (cfg.puffer ? 0.82 : 0.74), 1.08, 0); body.add(sh);
-    const up = box(0.36, 1.05, 0.4, mat(cfg.puffer ? cfg.top : cfg.top, { roughness: cfg.puffer ? 0.35 : 0.7 }), 0.12); up.position.y = -0.5; sh.add(up);
-    const hand = new THREE.Group(); hand.position.y = -1.1; sh.add(hand);
+    const sh = new THREE.Group(); sh.position.set(s * (cfg.puffer ? 0.82 : 0.74), 1.26, 0); body.add(sh);
+    const up = box(0.36, 1.35, 0.4, mat(cfg.puffer ? cfg.top : cfg.top, { roughness: cfg.puffer ? 0.35 : 0.7 }), 0.12); up.position.y = -0.65; sh.add(up);
+    const hand = new THREE.Group(); hand.position.y = -1.4; sh.add(hand);
     const h = box(0.34, 0.3, 0.34, skin, 0.1); hand.add(h);
     if (kind === 'ines' || kind === 'jessica') {
       const nm = mat(kind === 'ines' ? '#f2c14e' : '#ff7ac2', { metalness: kind === 'ines' ? 0.85 : 0.2, roughness: 0.25 });
@@ -293,7 +294,7 @@ function makeChar(kind, opts = {}) {
     P.arms.push({ sh, hand, s });
   }
   // tête
-  const head = new THREE.Group(); head.position.y = 1.2 + 0.58; body.add(head); P.head = head;
+  const head = new THREE.Group(); head.position.y = 1.38 + 0.58; body.add(head); P.head = head;
   const hd = box(1.0, 1.0, 0.92, skin, 0.22); head.add(hd);
   const tex = [faceTex(faceP, false, opts.cry), faceTex(faceP, true, opts.cry)];
   const face = new THREE.Mesh(new THREE.PlaneGeometry(0.98, 0.98), new THREE.MeshStandardMaterial({ map: tex[0], transparent: true, roughness: 0.5 })); face.position.z = 0.465; head.add(face);
@@ -353,12 +354,15 @@ function facade(night, hlm = false) {
   const r = rng(11);
   for (let fy = 0; fy < (hlm ? 5 : 4); fy++) for (let fx = -3; fx <= 3; fx++) {
     if (fy === 0 && Math.abs(fx) <= 0) continue;
+    if (hlm) { const vr = rng(fx * 13 + fy * 7 + 50)(); for (const [w_, h_, dx, dy] of [[1.9, 0.14, 0, 0.98], [1.9, 0.14, 0, -0.98], [0.14, 2.0, -0.88, 0], [0.14, 2.0, 0.88, 0]]) { const fr_ = box(w_, h_, 0.38, mat('#ffffff'), 0.02); fr_.position.set(fx * 3.4 + dx, 2.6 + fy * 3.9 + dy, -5.4); g.add(fr_); }
+      if (vr < 0.35 && !(fy === 0)) { const vh = 0.5 + vr * 2; const vo = box(1.62, vh, 0.36, mat('#c9c4bb', { roughness: 0.6 }), 0.02); vo.position.set(fx * 3.4, 2.6 + fy * 3.9 + 0.95 - vh / 2, -5.36); g.add(vo); } }
     if (hlm && fy > 0) { const pc = ['#ff8fc8', '#5fd0c8', '#ffd34d', '#ff8fc8', '#b28cff', '#5fd0c8', '#ffd34d'][fx + 3]; const pnl = box(2.3, 1.0, 0.25, mat(pc, { roughness: 0.5 }), 0.05); pnl.position.set(fx * 3.4, 1.05 + fy * 3.9, -4.6); g.add(pnl); const slab = box(2.5, 0.18, 1.3, mat('#e9dfd0'), 0.03); slab.position.set(fx * 3.4, 0.5 + fy * 3.9, -4.9); g.add(slab); }
     const lit = night ? r() > 0.4 : false;
     const win = box(1.6, 1.9, 0.3, new THREE.MeshStandardMaterial({ color: lit ? '#ffcf7a' : (night ? '#1b2238' : '#8fb8d8'), emissive: lit ? '#ffb347' : '#000', emissiveIntensity: lit ? 1.1 : 0, roughness: 0.2 }), 0.05);
     win.position.set(fx * 3.4, 2.6 + fy * 3.9, -5.45); g.add(win);
     const fr = box(1.9, 0.18, 0.5, mat('#ffffff'), 0.04); fr.position.set(fx * 3.4, 1.55 + fy * 3.9, -5.35); g.add(fr);
   }
+  if (hlm) { const soc = box(26.2, 3.3, 0.12, mat('#8d8880', { roughness: 0.95 })); soc.position.set(0, 1.65, -5.47); g.add(soc); }
   const door = box(2.6, 3.4, 0.3, mat('#ff5fae', { roughness: 0.25, metalness: 0.3 }), 0.06); door.position.set(0, 1.7, -5.4); g.add(door);
   const dg = box(2.2, 2.4, 0.32, new THREE.MeshStandardMaterial({ color: night ? '#ffd38a' : '#a9c8e0', emissive: night ? '#ffb347' : '#000', emissiveIntensity: night ? 0.6 : 0, roughness: 0.15 }), 0.04); dg.position.set(0, 2.0, -5.3); g.add(dg);
   const num = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 0.5), new THREE.MeshBasicMaterial({ map: signTex('BAT. C', '#ff2f92', '#ffffff', 512, 160, 100) })); num.position.set(0, 3.75, -5.2); g.add(num);
@@ -525,10 +529,10 @@ buildSet('hall', (g) => { g.add(facade(false, true)); citeAround(g); C.inesHall_
   shop(-8.5, 'NAILS', '#1a0612', '#ff5fb7', '#ff5fae'); shop(8.5, 'GREC', '#ffffff', '#e8323c', '#e8323c');
   // passants dans la cité
   const peds = []; const pr = rng(77);
-  for (const [kind, x, z, sp, sc] of [['jessica', -9, 1.2, 1.1, 0.95], ['samir', 6, 0.6, -0.9, 1], ['meuf2', 11, 2.0, -1.2, 0.9], ['kenza', -14, 0.2, 0.8, 0.95], ['samir', 15, 2.6, -1.0, 1.05], ['meuf2', -4, -2.6, 0, 0.9], ['jessica', -5.2, -2.6, 0, 0.9]]) {
+  for (const [kind, x, z, sp, sc] of [['jessica', -9, -2.6, 1.1, 0.95], ['samir', 6, -1.8, -0.9, 1], ['meuf2', 11, -2.2, -1.2, 0.9], ['kenza', -14, -1.4, 0.8, 0.95], ['samir', 15, 2.6, -1.0, 1.05], ['meuf2', -4, -2.6, 0, 0.9], ['jessica', -5.2, -2.6, 0, 0.9]]) {
     const c = makeChar(kind); c.scale.setScalar(sc * 1.05); c.position.set(x, 0, z); c.rotation.y = sp > 0 ? Math.PI / 2 : sp < 0 ? -Math.PI / 2 : (x < -4.5 ? 0.6 : -0.6); c.userData.sp = sp; c.userData.x0 = x; c.userData.seed = pr() * 5; g.add(c); peds.push(c); }
   // encore plus de monde : groupes qui discutent, gens qui passent
-  for (const [kind, x, z, sp, sc] of [['kenza', -11.5, -1.8, 0, 0.9], ['samir', -10.6, -2.4, 0, 0.95], ['meuf2', 9.8, -2.2, 0, 0.9], ['samir', 10.9, -1.6, 0, 0.95], ['jessica', 4.5, 3.0, 0.7, 0.9], ['kenza', -2, 3.2, -0.8, 0.9], ['rolande', -7.0, -3.2, 0, 0.85], ['meuf2', 17, 1.0, -1.3, 0.95], ['samir', -18, 2.2, 1.2, 1.0]]) {
+  for (const [kind, x, z, sp, sc] of [['kenza', -11.5, -1.8, 0, 0.9], ['samir', -10.6, -2.4, 0, 0.95], ['meuf2', 9.8, -2.2, 0, 0.9], ['samir', 10.9, -1.6, 0, 0.95], ['jessica', 4.5, -3.4, 0.7, 0.9], ['kenza', -2, -3.8, -0.8, 0.9], ['rolande', -7.0, -3.2, 0, 0.85], ['meuf2', 17, 1.0, -1.3, 0.95], ['samir', -18, 2.2, 1.2, 1.0]]) {
     const c = makeChar(kind); c.scale.setScalar(sc * 1.05); c.position.set(x, 0, z); c.rotation.y = sp > 0 ? Math.PI / 2 : sp < 0 ? -Math.PI / 2 : (x < 0 ? 0.9 : -0.9); c.userData.sp = sp; c.userData.x0 = x; c.userData.seed = pr() * 5; g.add(c); peds.push(c); }
   // voisins sur les balcons et à la fenêtre (immeuble vivant)
   // linge qui sèche + rideaux colorés
@@ -536,7 +540,7 @@ buildSet('hall', (g) => { g.add(facade(false, true)); citeAround(g); C.inesHall_
     ['#ff8fc8', '#ffffff', '#5aa0e6', '#ffd34d', '#ffffff'].forEach((c, k) => { const cl = new THREE.Mesh(new THREE.PlaneGeometry(0.4, 0.5 + (k % 2) * 0.15), mat(c, { side: THREE.DoubleSide, roughness: 1 })); cl.position.set(x - 1.0 + k * 0.5, y - 0.3, -4.68); cl.userData.cloth = k; g.add(cl); C.cloth = (C.cloth || []).concat(cl); }); }
   for (let fy = 0; fy < 4; fy++) for (let fx = -3; fx <= 3; fx++) { if ((fx * 7 + fy * 3) % 3) continue; if (fy === 0 && fx === 0) continue;
     const cu = new THREE.Mesh(new THREE.PlaneGeometry(0.55, 1.7), mat(['#ff8fc8', '#fff4dc', '#b28cff'][(fx + 5 + fy) % 3], { roughness: 1 })); cu.position.set(fx * 3.4 - 0.5, 2.6 + fy * 3.9, -5.28); g.add(cu); }
-  C.peds = peds; const i = mk('inesHall', 'ines'); i.scale.setScalar(1.14); g.add(i);
+  C.peds = peds; const i = mk('inesHall', 'ines'); i.scale.setScalar(1.15); g.add(i);
   // yeux qui épient à chaque fenêtre (ouverture ville, cf. cœurs de la référence)
   const eyeTex = canvasTex(256, 128, (c, w, h) => { for (const x of [70, 186]) { c.fillStyle = '#fff'; c.strokeStyle = '#000'; c.lineWidth = 10; c.beginPath(); c.ellipse(x, 64, 52, 46, 0, 0, Math.PI * 2); c.fill(); c.stroke(); c.fillStyle = '#111'; c.beginPath(); c.arc(x + 22, 70, 22, 0, Math.PI * 2); c.fill(); c.fillStyle = '#fff'; c.beginPath(); c.arc(x + 30, 60, 7, 0, Math.PI * 2); c.fill(); } });
   const eyes = new THREE.Group(); const er = rng(21);
@@ -547,20 +551,23 @@ buildSet('hall', (g) => { g.add(facade(false, true)); citeAround(g); C.inesHall_
   const heads = []; const hr = rng(55), kinds = ['rolande', 'kenza', 'samir', 'jessica', 'meuf2'];
   for (let fy = 0; fy < 5; fy++) for (let fx = -3; fx <= 3; fx++) { if (fy === 0 && Math.abs(fx) <= 1) continue; if (hr() < 0.45) continue;
     const ch = makeChar(kinds[Math.floor(hr() * 5)]); const hd = ch.userData.head; hd.parent.remove(hd);
-    const hg = new THREE.Group(); hg.add(hd); hd.position.set(0, 0, 0); hg.scale.setScalar(1.35); hg.position.set(fx * 3.4 + (hr() - 0.5) * 0.4, 1.95 + fy * 3.9, -5.1); hg.userData.ph = hr() * 6; g.add(hg); heads.push(hg); }
+    const hg = new THREE.Group(); hg.add(hd); hd.position.set(0, 0, 0); hg.scale.setScalar(1.35); hg.position.set(fx * 3.4 + (hr() - 0.5) * 0.4, 1.95 + fy * 3.9, -5.1); hg.userData.ph = hr() * 6; g.add(hg); heads.push(hg);
+    const kk = ch.userData.kind || '', top = { rolande: '#e6a2b6', kenza: '#5b6b3a', samir: '#1c1c1e', jessica: '#ff4fa3', meuf2: '#e85d2a' }[kk] || ['#e6a2b6', '#5b6b3a', '#1c1c1e', '#ff4fa3', '#e85d2a'][Math.floor(hr() * 5)];
+    const sh = box(1.25, 0.6, 0.55, mat(top, { roughness: 0.7 }), 0.22); sh.position.set(hg.position.x, hg.position.y - 0.55, -5.05); g.add(sh);
+    for (const sx of [-1, 1]) { const arm = box(0.26, 0.22, 0.75, mat(top, { roughness: 0.7 }), 0.1); arm.position.set(hg.position.x + sx * 0.42, hg.position.y - 0.78, -4.75); g.add(arm); } }
   C.heads = heads;
   const sun = new THREE.DirectionalLight('#fff1dc', 1.2); sun.position.set(4, 10, 8); g.add(sun);
   const bench = box(3, 0.5, 0.8, mat('#4a8f4a'), 0.05); bench.position.set(-4.5, 0.5, -3.5); g.add(bench); });
 buildSet('live', (g) => { g.add(facade(false)); g.add(sky('#8ec9ff')); const j = mk('jessica', 'jessica'); j.position.set(0, 0, -2); g.add(j); attachPhone(j); });
 buildSet('samir', (g) => { g.add(facade(false)); g.add(sky('#8ec9ff')); const s = mk('samir', 'samir'); g.add(s); attachPhone(s);
   const p2 = box(0.3, 0.55, 0.06, mat('#151515'), 0.04); p2.rotation.x = -Math.PI / 2; p2.position.set(0, -0.2, 0.22); s.userData.arms[0].hand.add(p2);
-  const a = mk('meufA', 'meuf2'); a.position.set(-3.4, 4.75, -5.0); a.scale.setScalar(0.7); a.children[0].visible = false; g.add(a);
-  const b = mk('meufB', 'jessica', { face: { lips: '#c03060' } }); b.position.set(3.4, 4.75, -5.0); b.scale.setScalar(0.7); b.children[0].visible = false; g.add(b); });
-buildSet('window_day', (g) => { g.add(windowScene(false)); g.add(sky('#8ec9ff')); const r = mk('rolandeD', 'rolande'); r.position.set(0, 1.9, -1.2); g.add(r); attachPhone(r); });
-buildSet('window_night', (g) => { g.add(windowScene(true)); g.add(sky('#1a0f2e')); const r = mk('rolandeN', 'rolande', { face: { smile: 1 } }); r.position.set(0, 1.9, -1.2); g.add(r);
+  const a = mk('meufA', 'meuf2'); a.position.set(-3.4, 4.15, -5.0); a.scale.setScalar(0.7); a.children[0].visible = false; g.add(a);
+  const b = mk('meufB', 'jessica', { face: { lips: '#c03060' } }); b.position.set(3.4, 4.15, -5.0); b.scale.setScalar(0.7); b.children[0].visible = false; g.add(b); });
+buildSet('window_day', (g) => { g.add(windowScene(false)); g.add(sky('#8ec9ff')); const r = mk('rolandeD', 'rolande'); r.position.set(0, 1.03, -1.2); g.add(r); attachPhone(r); });
+buildSet('window_night', (g) => { g.add(windowScene(true)); g.add(sky('#1a0f2e')); const r = mk('rolandeN', 'rolande', { face: { smile: 1 } }); r.position.set(0, 1.03, -1.2); g.add(r);
   const bills = new THREE.Group(); for (let i = 0; i < 4; i++) { const b = new THREE.Mesh(new THREE.PlaneGeometry(0.7, 0.35), BILL); b.position.set(i * 0.06, -0.35 - i * 0.02, 0.25 + i * 0.01); b.rotation.z = -0.3 + i * 0.2; bills.add(b); }
   r.userData.arms[1].hand.add(bills); r.userData.bills = bills; });
-buildSet('window_night_kenza', (g) => { g.add(windowScene(true)); g.add(sky('#1a0f2e')); const k = mk('kenzaW', 'kenza'); k.position.set(0, 1.9, -1.2); g.add(k); });
+buildSet('window_night_kenza', (g) => { g.add(windowScene(true)); g.add(sky('#1a0f2e')); const k = mk('kenzaW', 'kenza'); k.position.set(0, 1.03, -1.2); g.add(k); });
 buildSet('room', (g) => { g.add(room()); const i = mk('inesRoom', 'ines'); g.add(i); C.inesPhone = attachPhone(i);
   const k = mk('kenzaRoom', 'kenza'); g.add(k);
   const money = new THREE.Group(); const r = rng(9); for (let n = 0; n < 60; n++) { const b = new THREE.Mesh(new THREE.PlaneGeometry(0.6, 0.3), BILL); b.userData = { x: r() * 10 - 5, z: r() * 5 - 3, sp: 0.6 + r() * 0.6, ph: r() * 10, d: r() * 9 }; money.add(b); } g.add(money); C.money = money; });
@@ -578,11 +585,11 @@ function camFor(shot, t, lt) {
   const push = (a, b) => a.clone().lerp(b, ease(k) * 0.9);
   switch (set) {
     case 'rain': pos = push(new THREE.Vector3(0.4, 3.35, 6.4), new THREE.Vector3(0.2, 3.35, 5.2)); tgt = new THREE.Vector3(0, 3.1, 0); break;
-    case 'hall': if (shot.cam === 'close' || shot.cam === 'medium') { const c = shot.cam === 'close'; pos = push(new THREE.Vector3(0.4, 3.85, c ? 8.2 : 10.2), new THREE.Vector3(0.2, 3.85, c ? 7.0 : 8.8)); tgt = new THREE.Vector3(0, c ? 3.55 : 3.2, 0); } else { pos = push(new THREE.Vector3(0, 2.6, 10), new THREE.Vector3(0, 2.7, 7.0)); tgt = new THREE.Vector3(0, 2.5, 0); fov = 44; } break;
+    case 'hall': if (shot.cam === 'close' || shot.cam === 'medium') { const c = shot.cam === 'close'; pos = push(new THREE.Vector3(0.4, 4.2, c ? 8.6 : 10.8), new THREE.Vector3(0.2, 4.2, c ? 7.3 : 9.2)); tgt = new THREE.Vector3(0, c ? 3.9 : 3.4, 0); } else { pos = push(new THREE.Vector3(0, 2.6, 10), new THREE.Vector3(0, 2.7, 7.0)); tgt = new THREE.Vector3(0, 2.5, 0); fov = 44; } break;
     case 'live': pos = push(new THREE.Vector3(0.8, 3.1, 2.6), new THREE.Vector3(0.4, 3.0, 1.4)); tgt = new THREE.Vector3(0, 2.75, -2); break;
     case 'samir': pos = push(new THREE.Vector3(0, 4.0, 12.5), new THREE.Vector3(0, 4.0, 10)); tgt = new THREE.Vector3(0, 4.3, -2); fov = 50; break;
     case 'window_day': case 'window_night': case 'window_night_kenza': pos = push(new THREE.Vector3(0.4, 5.0, 6.2), new THREE.Vector3(0.1, 4.95, 4.4)); tgt = new THREE.Vector3(0, 4.75, -1); break;
-    case 'room': pos = shot.cam === 'close' ? push(new THREE.Vector3(0.35, 3.35, 6.3), new THREE.Vector3(0.2, 3.35, 5.1)) : push(new THREE.Vector3(0.6, 2.7, 7.6), new THREE.Vector3(0.3, 2.75, 5.8)); tgt = new THREE.Vector3(0, shot.cam === 'close' ? 3.1 : 2.5, 0); break;
+    case 'room': pos = shot.cam === 'close' ? push(new THREE.Vector3(0.35, 3.6, 7.0), new THREE.Vector3(0.2, 3.6, 5.9)) : push(new THREE.Vector3(0.6, 3.0, 8.3), new THREE.Vector3(0.3, 3.05, 6.6)); tgt = new THREE.Vector3(0, shot.cam === 'close' ? 3.35 : 2.8, 0); break;
     case 'grec': pos = push(new THREE.Vector3(2.0, 3.4, 8.6), new THREE.Vector3(1.4, 3.2, 6.6)); tgt = new THREE.Vector3(-0.6, 2.4, 0); fov = 48; break;
     case 'grec_photo': pos = new THREE.Vector3(-0.6, 3.75, -1.4); tgt = new THREE.Vector3(-4.5, 3.55, -1.4); fov = 42 - ease(k * 1.4) * 16; break;
   }
