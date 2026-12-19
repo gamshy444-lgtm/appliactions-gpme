@@ -1,0 +1,342 @@
+{
+ "titre": "Je suis venue en blanc au mariage de ma cousine",
+ "hook": "cold open : la révélation d'abord (la reine entre en blanc, flashs) + titre en haut, puis la ville",
+ "fix": {
+  "de": "",
+  "moiselle": "demoiselle",
+  "robes": "robe",
+  "blanches": "blanche",
+  "Magoo": "Magoooo",
+  "ça@40.44": "",
+  "Daron": "son daron",
+  "suivi": "suivie",
+  "Moi": "",
+  "où": "ou",
+  "est@40.20": "",
+  "-ce": "ce"
+ },
+ "beds": {
+  "cite": [
+   "city_people",
+   -3
+  ],
+  "mariage": [
+   "city_people",
+   -13
+  ],
+  "chambre": [
+   "room_tone",
+   -4
+  ],
+  "toilettes": [
+   "room_tone",
+   -6
+  ]
+ },
+ "shots": [
+  {
+   "id": "H1",
+   "a": 0.0,
+   "b": 2.88,
+   "set": "mariage",
+   "ui": [
+    {
+     "type": "hook",
+     "at": 0,
+     "lines": [
+      "JE SUIS VENUE *EN BLANC*",
+      "AU MARIAGE DE MA COUSINE"
+     ],
+     "y": 300,
+     "until": 2.8
+    },
+    {
+     "type": "flash",
+     "at": "plus"
+    },
+    {
+     "type": "flash",
+     "at": "belle"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "a": 2.88,
+   "b": 6.84,
+   "set": "cite",
+   "city": true,
+   "ui": [
+    {
+     "type": "crown",
+     "at": "reine",
+     "who": "reineCite"
+    },
+    {
+     "type": "stamp",
+     "at": "Clock",
+     "text": "CLOCK IT",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": -0.1
+    },
+    {
+     "type": "hit",
+     "at": "Clock"
+    }
+   ]
+  },
+  {
+   "id": "C1",
+   "a": 6.84,
+   "b": 10.1,
+   "set": "mariage",
+   "ui": [
+    {
+     "type": "tag",
+     "at": "Cyrine",
+     "who": "cyrine",
+     "text": "CYRINE",
+     "sub": "(ma cousine, la mariée)"
+    }
+   ]
+  },
+  {
+   "id": "Q1",
+   "a": 10.1,
+   "b": 12.46,
+   "set": "chambre",
+   "shake": true,
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "vice",
+     "text": "QUE DU VICE",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.08
+    },
+    {
+     "type": "hit",
+     "at": "vice"
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "a": 12.46,
+   "b": 14.46,
+   "set": "mariage",
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "vedette",
+     "text": "LA VEDETTE ?",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": 0.06,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "id": "Q2",
+   "a": 14.46,
+   "b": 16.7,
+   "set": "chambre",
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "Period",
+     "text": "PERIOD.",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": 0.07
+    }
+   ]
+  },
+  {
+   "id": "M1",
+   "a": 16.7,
+   "b": 21.2,
+   "set": "mariage",
+   "nocut": true,
+   "ui": [
+    {
+     "type": "flash",
+     "at": "robe"
+    },
+    {
+     "type": "stamp",
+     "at": "voile",
+     "text": "EN BLANC.",
+     "color": "#ffffff",
+     "y": 250,
+     "rot": -0.06
+    }
+   ]
+  },
+  {
+   "id": "M2",
+   "a": 21.2,
+   "b": 24.54,
+   "set": "mariage",
+   "ui": [
+    {
+     "type": "tag",
+     "at": "photographe",
+     "who": "photo",
+     "text": "LE PHOTOGRAPHE"
+    },
+    {
+     "type": "flash",
+     "at": "suivi"
+    },
+    {
+     "type": "flash",
+     "at": "soirée"
+    }
+   ]
+  },
+  {
+   "id": "M3",
+   "a": 24.54,
+   "b": 29.84,
+   "set": "mariage",
+   "ui": [
+    {
+     "type": "tag",
+     "at": "DJ",
+     "who": "dj",
+     "text": "LE DJ",
+     "until": "tout"
+    },
+    {
+     "type": "stamp",
+     "at": "applaudissez",
+     "text": "« APPLAUDISSEZ LA MARIÉE »",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": 0.04,
+     "size": 70,
+     "until": "tout"
+    },
+    {
+     "type": "stamp",
+     "at": "tourné",
+     "text": "VERS MOI.",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": -0.07
+    },
+    {
+     "type": "hit",
+     "at": "tourné"
+    }
+   ]
+  },
+  {
+   "id": "T1",
+   "a": 29.84,
+   "b": 32.48,
+   "set": "toilettes",
+   "ui": [
+    {
+     "type": "tag",
+     "at": "Cyrine",
+     "who": "cyrineT",
+     "text": "CYRINE",
+     "sub": "(dans les toilettes)"
+    }
+   ]
+  },
+  {
+   "id": "Q3",
+   "a": 32.48,
+   "b": 35.08,
+   "set": "chambre",
+   "ui": [
+    {
+     "type": "crown",
+     "at": "reine",
+     "who": "reineCh"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "a": 35.08,
+   "b": 37.22,
+   "set": "cite",
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "Magoooo",
+     "text": "MAGOOOO",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.06,
+     "size": 140,
+     "until": "Que"
+    },
+    {
+     "type": "hit",
+     "at": "Magoooo"
+    },
+    {
+     "type": "stamp",
+     "at": "vice",
+     "text": "QUE DU VICE",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.06
+    }
+   ]
+  },
+  {
+   "id": "P1",
+   "a": 37.22,
+   "b": 39.3,
+   "set": "chambre",
+   "ui": [
+    {
+     "type": "poll",
+     "at": "connasse",
+     "q": "EN TORT OU PAS ?",
+     "a": "LA REINE A RAISON",
+     "b": "PAS DU TOUT",
+     "pa": 57,
+     "y": 1010
+    }
+   ]
+  },
+  {
+   "id": "W1",
+   "a": 39.3,
+   "b": 43.2,
+   "set": "mariage",
+   "ui": [
+    {
+     "type": "tag",
+     "at": "son",
+     "who": "daron",
+     "text": "SON DARON 😳",
+     "until": "Abonnez"
+    },
+    {
+     "type": "stamp",
+     "at": "sortie",
+     "text": "LA SUITE ?",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.07,
+     "until": "Abonnez"
+    },
+    {
+     "type": "sub",
+     "at": "Abonnez"
+    }
+   ]
+  }
+ ]
+}

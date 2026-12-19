@@ -168,6 +168,13 @@ function subscribe(k, t, t0) { const e = t - t0, a = ease(e / 0.3), pulse = 1 + 
   ui.letterSpacing = '3px'; ui.font = '78px A'; ui.textAlign = 'center'; ui.textBaseline = 'middle'; ui.fillStyle = '#fff'; ui.fillText('ABONNE-TOI', 40, 4); ui.letterSpacing = '0px';
   sheen(-330, -85, 660, 170, 85, (e % 1.4) / 1.0); ui.restore();
   const tap = (e * 1.2) % 1; ui.save(); ui.globalAlpha = (1 - tap) * a; ui.strokeStyle = '#fff'; ui.lineWidth = 6; ui.beginPath(); ui.arc(W / 2 + 230, 1060, 30 + 70 * ease(tap), 0, 7); ui.stroke(); ui.restore(); }
+function hookCard(it, t0, t) { const e = t - t0, a = ease(e / 0.25); const lines = it.lines || [it.text]; const sz = it.size || 92, lh = sz * 1.08;
+  ui.save(); ui.globalAlpha = a; ui.translate(W / 2, (it.y || 300) + (1 - a) * -60); const z = 1 + 0.25 * (1 - ease(clamp(e / 0.3))); ui.scale(z, z);
+  ui.font = `${sz}px A`; ui.letterSpacing = '2px'; const w = Math.min(1000, Math.max(...lines.map((l) => ui.measureText(l.replace(/\*/g, '')).width)) + 90), h = lines.length * lh + 70;
+  glass(-w / 2, -h / 2, w, h, 40, { fill: 'rgba(10,6,14,0.66)', border: [[0, '#ffd6ec'], [0.5, '#ff2f92'], [1, '#ffd23f']], lw: 4 });
+  lines.forEach((l, i) => { const y = -h / 2 + 35 + lh * (i + 0.5); const parts = l.split('*'); let tw = 0; for (const p_ of parts) tw += ui.measureText(p_).width; let x = -tw / 2;
+    parts.forEach((p_, j) => { const pw = ui.measureText(p_).width; if (j % 2) goldText(p_, x + pw / 2, y + 4, sz, it.hi || '#ff2f92'); else { ui.textAlign = 'center'; ui.textBaseline = 'middle'; ui.fillStyle = '#fff'; ui.fillText(p_, x + pw / 2, y + 4); } x += pw; }); });
+  ui.letterSpacing = '0px'; sheen(-w / 2, -h / 2, w, h, 40, (e - 0.3) / 0.6); ui.restore(); }
 function nameTag(name, text, t0, t, sub) { const p = headScreen(name, 1.25); if (!p) return; const e = t - t0, a = ease(e / 0.3), bob = Math.sin(t * 3) * 6;
   ui.font = '800 44px M'; ui.letterSpacing = '4px'; const hw = (Math.max(ui.measureText(text).width + 110, sub ? 300 : 0) * 1.25) / 2 + 30; ui.letterSpacing = '0px';
   ui.save(); ui.globalAlpha = a; ui.translate(Math.min(W - hw, Math.max(hw, p[0])), Math.max(190, p[1] - 60) + bob + (1 - a) * 30); ui.scale(1.25, 1.25);
@@ -186,6 +193,7 @@ function drawUI(t, s) {
     else if (it.type === 'crown') { const p = it.who ? headScreen(it.who, 1.55) : [W / 2, it.y || 330]; if (p) crownIcon(p[0], Math.max(150, p[1] - 40) + Math.sin(t * 4) * 6, k, it.sc || 1); }
     else if (it.type === 'clock') clockCard(it, t0, t);
     else if (it.type === 'poll') poll(it, k, t, s);
+    else if (it.type === 'hook') hookCard(it, t0, t);
     else if (it.type === 'sub') subscribe(k, t, t0);
     else if (it.type === 'emoji') { ui.save(); ui.translate(it.x || W / 2, it.y || 500); ui.scale(k, k); ui.font = `${it.size || 160}px sans-serif`; ui.textAlign = 'center'; ui.fillText(it.text, 0, 0); ui.restore(); }
     else if (it.type === 'flash') { const e = t - t0; if (e < 0.15) { ui.fillStyle = `rgba(255,255,255,${0.6 * (1 - e / 0.15)})`; ui.fillRect(0, 0, W, H); } }
@@ -216,7 +224,7 @@ function applyCam(s, t, lt, base) {
 function shotAt(t) { for (const s of TL.shots) if (t < s.vend) return s; return TL.shots[TL.shots.length - 1]; }
 function speaking(s, t) { return s.words.some(w => t >= w.s - 0.02 && t <= w.e + 0.02) && Math.sin(t * 26) > -0.35; }
 const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
-const API = { THREE, scene, camera, C, SETS, SETCFG, buildSet, mk, makeGirl, makeBoy, makeChar, pose, attachPhone, citeSet, animCite, salleFete, chambreReine, windowScene, facade, citeAround, sky, room, box, mat, satin, GOLD, DIAM, balloon, neonTex, canvasTex, rng, clamp, ease, back, wt, speaking, V3, ui, rr, txt, bold, crownIcon, headScreen, W, H, TL, sun, hemi, rim, fill, bloom, GRADE };
+const API = { THREE, scene, camera, C, SETS, SETCFG, buildSet, mk, makeGirl, makeBoy, makeChar, pose, attachPhone, citeSet, animCite, salleFete, chambreReine, windowScene, bouquet, cameraProp, djBooth, toilettes, facade, citeAround, sky, room, box, mat, satin, GOLD, DIAM, balloon, neonTex, canvasTex, rng, clamp, ease, back, wt, speaking, V3, ui, rr, txt, bold, crownIcon, headScreen, W, H, TL, sun, hemi, rim, fill, bloom, GRADE };
 await EP.build(API);
 scene.traverse((o) => { if (o.isMesh && !o.material.transparent) { o.castShadow = true; o.receiveShadow = true; } });
 

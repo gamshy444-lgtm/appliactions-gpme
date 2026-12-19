@@ -122,3 +122,20 @@ function halterStrass(trunk) { const g = new THREE.Group(), n = 30, D = DIAM();
   for (const s of [-1, 1]) { const cv = new THREE.CatmullRomCurve3([new THREE.Vector3(s * 0.17, 0.9, 0.27), new THREE.Vector3(s * 0.15, 1.08, 0.2), new THREE.Vector3(s * 0.12, 1.24, 0.05), new THREE.Vector3(s * 0.06, 1.33, -0.12)]);
     for (let k = 0; k < n; k++) { const d = new THREE.Mesh(new THREE.OctahedronGeometry(0.017), D); d.position.copy(cv.getPoint(k / (n - 1))); d.rotation.set(k, k * 0.7, 0); g.add(d); } }
   trunk.add(g); return g; }
+// ---------------- FIANCÉE : voile court perlé, surjupe organza à traîne, bague de fiançailles ----------------
+function bridalVeil(head, col) { const g = new THREE.Group();
+  const vm = new THREE.MeshPhysicalMaterial({ color: col || '#ffffff', transparent: true, opacity: 0.38, roughness: 0.6, side: THREE.DoubleSide, depthWrite: false, sheen: 1, sheenColor: new THREE.Color('#ffffff') });
+  const geo = new THREE.LatheGeometry(lathePts([[0.42, 0.62], [0.56, 0.3], [0.66, -0.2], [0.74, -0.75], [0.8, -1.25]]), 48, Math.PI * 0.62, Math.PI * 0.76); drape(geo, 9, 0.06, -0.2, -1.25);
+  const v = new THREE.Mesh(geo, vm); v.position.set(0, 0, -0.08); g.add(v);
+  const pm = new THREE.MeshPhysicalMaterial({ color: '#fffaf0', roughness: 0.15, clearcoat: 1 }), n = 120, I = new THREE.InstancedMesh(new THREE.SphereGeometry(0.014, 8, 6), pm, n), m4 = new THREE.Matrix4(), r = rng(17);
+  for (let k = 0; k < n; k++) { const y = 0.55 - r() * 1.7, a = Math.PI * (1.62 - 0.76 * r() - 1), rad = interp([[0.42, 0.62], [0.56, 0.3], [0.66, -0.2], [0.74, -0.75], [0.8, -1.25]].map(([a_, b]) => [a_, b]).reverse().map(([a_, b]) => [a_, b]), y) + 0.012;
+    m4.makeTranslation(Math.sin(a + Math.PI) * rad, y, -Math.abs(Math.cos(a + Math.PI) * rad) - 0.08); I.setMatrixAt(k, m4); } g.add(I);
+  
+  head.add(g); return g; }
+function overskirt(legs, col) { const om = new THREE.MeshPhysicalMaterial({ color: col || '#ffffff', transparent: true, opacity: 0.32, roughness: 0.5, side: THREE.DoubleSide, depthWrite: false, sheen: 1, sheenColor: new THREE.Color('#fff4e6') });
+  const prof = [[0.62, 0.02], [0.6, 0.35], [0.56, 0.8], [0.55, 1.1], [0.5, 1.3], [0.47, 1.42]];
+  const geo = drape(new THREE.LatheGeometry(lathePts(prof), 96), 13, 0.12, 1.3, 0.02);
+  const p = geo.attributes.position; for (let i = 0; i < p.count; i++) { const z = p.getZ(i), y = p.getY(i); if (z < 0 && y < 0.5) { p.setZ(i, z - (0.5 - y) * 0.9 * (-z / 0.6)); p.setY(i, Math.max(0.005, y - (0.5 - y) * 0.12 * (-z / 0.6))); } } geo.computeVertexNormals();
+  const m = new THREE.Mesh(geo, om); m.scale.z = 0.82; legs.add(m); return m; }
+function engagementRing(hand) { const g = new THREE.Group(); const band = new THREE.Mesh(new THREE.TorusGeometry(0.028, 0.006, 8, 20), GOLD()); band.rotation.x = Math.PI / 2; g.add(band);
+  const st = new THREE.Mesh(new THREE.OctahedronGeometry(0.03), DIAM()); st.position.set(0, 0, 0.032); st.scale.set(1, 1.3, 1); g.add(st); g.position.set(0, -0.12, 0.05); hand.add(g); return g; }

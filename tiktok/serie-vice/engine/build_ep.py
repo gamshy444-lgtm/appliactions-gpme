@@ -14,9 +14,11 @@ for w, s, e in raw:
 out = []
 for w, s, e in toks:
     core = re.sub(r"[,.!?…]+$", "", w); p = w[len(core):]
-    if core in FIX:
-        if FIX[core] == "": continue
-        core = FIX[core]
+    key = f"{core}@{s:.2f}"
+    if key in FIX or core in FIX:
+        v = FIX[key] if key in FIX else FIX[core]
+        if v == "": continue
+        core = v
     out.append([core + p, s, e])
 OFF = 0.12
 shots = []
@@ -60,6 +62,7 @@ for s in shots:
         elif ty == "poll": cue("lux_poll", t + 0.35, -6, LP["lux_poll"])
         elif ty == "sub": cue("lux_shimmer", t, -9, LP["lux_shimmer"])
         elif ty == "flash": cue("lux_flash", t, -5, LP["lux_flash"])
+        elif ty == "hook": cue("lux_hit", t + 0.3, -1, LP["lux_hit"]); cue("lux_whoosh", t + 0.05, -6, 0.0)
         elif ty == "hit": cue("clack", t - 0.05, -4); cue("lux_hit", t + 0.25, -2, LP["lux_hit"])
     for nm, at, db, pk in s.get("sfx", []): cue(nm, wt(s, at), db, pk)
 mix = voice * 1.0 + fx * 0.40

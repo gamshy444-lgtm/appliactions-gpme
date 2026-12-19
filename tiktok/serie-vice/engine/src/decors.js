@@ -102,3 +102,32 @@ function chambreReine(g, o = {}) {
   const red = new THREE.PointLight(o.led || '#ff2f6d', 12, 12); red.position.set(0, 8, -2); g.add(red);
   return g;
 }
+// ---------------- accessoires mariage + set toilettes (ép. 2) ----------------
+function bouquet(hand) { const g = new THREE.Group(), r = rng(23), cols = ['#ffffff', '#fbe3e8', '#f6ecd9', '#ffffff'];
+  for (let k = 0; k < 26; k++) { const a = r() * Math.PI * 2, rr_ = Math.sqrt(r()) * 0.17; const f = new THREE.Mesh(new THREE.SphereGeometry(0.06, 12, 10), new THREE.MeshPhysicalMaterial({ color: cols[k % 4], roughness: 0.55, sheen: 1, sheenColor: new THREE.Color('#ffffff') }));
+    f.position.set(Math.cos(a) * rr_, 0.08 - rr_ * 0.5 + r() * 0.03, Math.sin(a) * rr_); g.add(f); }
+  for (let k = 0; k < 10; k++) { const a = k * 0.63; const l = new THREE.Mesh(new THREE.SphereGeometry(0.05, 8, 6), mat('#6f8a5a', { roughness: 0.7 })); l.scale.set(1, 0.4, 1.8); l.position.set(Math.cos(a) * 0.19, 0.0, Math.sin(a) * 0.19); l.rotation.y = -a; g.add(l); }
+  const st = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.035, 0.3, 12), satin('#fbf6ee')); st.position.y = -0.17; g.add(st);
+  g.position.set(0, -0.12, 0.12); g.rotation.x = 0.5; hand.add(g); return g; }
+function cameraProp(hand) { const g = new THREE.Group(); const bm = mat('#141416', { roughness: 0.4 });
+  const b = box(0.36, 0.24, 0.16, bm, 0.03); g.add(b); const lens = new THREE.Mesh(new THREE.CylinderGeometry(0.085, 0.09, 0.2, 20), bm); lens.rotation.x = Math.PI / 2; lens.position.z = 0.17; g.add(lens);
+  const gl = new THREE.Mesh(new THREE.CircleGeometry(0.07, 20), new THREE.MeshPhysicalMaterial({ color: '#1a2a40', metalness: 0.6, roughness: 0.05, clearcoat: 1 })); gl.position.z = 0.271; g.add(gl);
+  const fl = box(0.12, 0.08, 0.08, mat('#202022'), 0.01); fl.position.set(0.08, 0.17, 0); g.add(fl); const fw = box(0.1, 0.05, 0.01, new THREE.MeshStandardMaterial({ color: '#fff', emissive: '#fff', emissiveIntensity: 0.6 }), 0.005); fw.position.set(0.08, 0.17, 0.045); g.add(fw);
+  g.position.set(0, -0.15, 0.2); hand.add(g); return g; }
+function djBooth(g, x, z) { const grp = new THREE.Group(); grp.position.set(x, 0, z);
+  const front = box(2.6, 1.6, 0.9, new THREE.MeshPhysicalMaterial({ color: '#111114', roughness: 0.25, clearcoat: 1 }), 0.06); front.position.y = 0.8; grp.add(front);
+  const strip = box(2.5, 0.06, 0.02, new THREE.MeshStandardMaterial({ color: '#ffd98a', emissive: '#ffd98a', emissiveIntensity: 2 }), 0.01); strip.position.set(0, 1.35, 0.46); grp.add(strip);
+  const logo = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 0.5), new THREE.MeshBasicMaterial({ map: neonTex('DJ', '#ffd98a', 512, 160, 120), transparent: true })); logo.position.set(0, 0.85, 0.461); grp.add(logo);
+  for (const s of [-1, 1]) { const d = new THREE.Mesh(new THREE.CylinderGeometry(0.28, 0.28, 0.04, 28), mat('#1c1c1f', { roughness: 0.3 })); d.position.set(s * 0.7, 1.63, 0); grp.add(d); }
+  g.add(grp); return grp; }
+function toilettes(g) { const wt_ = marbleTex('#f3eee9', '#9a8f88', 5); wt_.repeat.set(3, 2);
+  const wall = new THREE.Mesh(new THREE.PlaneGeometry(14, 10), new THREE.MeshPhysicalMaterial({ map: wt_, roughness: 0.2, clearcoat: 1 })); wall.position.set(0, 5, -3); g.add(wall);
+  for (const s of [-1, 1]) { const sd = new THREE.Mesh(new THREE.PlaneGeometry(10, 10), new THREE.MeshPhysicalMaterial({ map: wt_, roughness: 0.2, clearcoat: 1 })); sd.position.set(s * 6, 5, 2); sd.rotation.y = -s * Math.PI / 2; g.add(sd); }
+  const ft = marbleTex('#2a2626', '#8a7f78', 6); ft.repeat.set(4, 4); const fl = new THREE.Mesh(new THREE.PlaneGeometry(14, 12), new THREE.MeshPhysicalMaterial({ map: ft, roughness: 0.15, clearcoat: 1 })); fl.rotation.x = -Math.PI / 2; g.add(fl);
+  const mir = new THREE.Mesh(new THREE.PlaneGeometry(4.2, 2.6), new THREE.MeshPhysicalMaterial({ color: '#c9d4dc', metalness: 0.9, roughness: 0.08 })); mir.position.set(0, 5.3, -2.95); g.add(mir);
+  const fr = new THREE.Mesh(new THREE.TorusGeometry(1, 0.05, 8, 4), GOLD()); fr.rotation.z = Math.PI / 4; fr.scale.set(2.95, 1.83, 1); fr.position.set(0, 5.3, -2.93); g.add(fr);
+  for (let k = 0; k < 9; k++) { const bl = new THREE.Mesh(new THREE.SphereGeometry(0.11, 12, 10), new THREE.MeshStandardMaterial({ color: '#fff', emissive: '#ffe7c2', emissiveIntensity: 2.2 })); bl.position.set(-2.0 + k * 0.5, 6.85, -2.85); g.add(bl); }
+  const sink = box(5, 0.25, 1.2, new THREE.MeshPhysicalMaterial({ map: wt_, roughness: 0.15, clearcoat: 1 }), 0.05); sink.position.set(0, 3.2, -2.4); g.add(sink);
+  const cab = box(5, 3.1, 1.1, mat('#1c1716', { roughness: 0.4 }), 0.05); cab.position.set(0, 1.55, -2.45); g.add(cab);
+  for (const s of [-1, 1]) { const tap = new THREE.Mesh(new THREE.TorusGeometry(0.15, 0.03, 8, 16, Math.PI), GOLD()); tap.position.set(s * 1.2, 3.5, -2.6); g.add(tap); }
+  const pl = new THREE.PointLight('#ffe2c0', 18, 10); pl.position.set(0, 6.5, -1); g.add(pl); }

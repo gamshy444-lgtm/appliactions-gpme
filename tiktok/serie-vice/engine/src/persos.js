@@ -116,11 +116,11 @@ function makeGirl(o = {}) {
   } else {   // robe : jupe satinée (ou sequins) + jambes nues + talons
     const dm = out.sequin ? (P.seq = sequinMat(out.color, out.glow)) : satin(out.color, out.sheen);
     const hem = out.long ? 0.2 : 0.62;
-    const prof = out.sequin ? [[0, 1.2], [0.455, 1.19], [0.49, 1.08], [0.47, 0.9], [0.44, 0.78], [0.42, 0.7]] : [[0, 1.48], [0.45, 1.46], [0.53, 1.22], [0.52, 1.05], [0.47, 0.85], [0.43, 0.7]]; if (out.long) prof.push([0.44, 0.45], [0.5, 0.22]);
+    const prof = [[0, 1.2], [0.455, 1.19], [0.49, 1.08], [0.47, 0.9], [0.44, 0.78], [0.42, 0.7]]; if (out.long) prof.push([0.44, 0.45], [0.5, 0.22]);
     prof.push([interp(prof, hem) + 0.012, hem]);
     const skirt = new THREE.Mesh(new THREE.LatheGeometry(lathePts(prof.filter(([r, y]) => y >= hem).reverse()), 56), dm); skirt.scale.z = 0.76; legs.add(skirt);
     if (out.folds) for (let k = 0; k < 9; k++) { const a = -0.9 + k * 0.22; const fold = tube([new THREE.Vector3(Math.sin(a) * 0.5, 1.3, Math.cos(a) * 0.39), new THREE.Vector3(Math.sin(a) * 0.49, 1.0, Math.cos(a) * 0.38), new THREE.Vector3(Math.sin(a) * 0.43, hem + 0.06, Math.cos(a) * 0.335)], 0.012, dm, 12); legs.add(fold); }
-    if (out.sequin) { const D = DIAM(), n = 70; for (let k = 0; k < n; k++) { const a = (k / n) * Math.PI * 2; const d = new THREE.Mesh(new THREE.OctahedronGeometry(0.02), D); d.position.set(Math.sin(a) * 0.468, 1.19 + (k % 2) * 0.012, Math.cos(a) * 0.468 * 0.76); d.scale.y = 0.6; legs.add(d); }
+    if (out.sequin || out.strassBelt) { const D = DIAM(), n = 70; for (let k = 0; k < n; k++) { const a = (k / n) * Math.PI * 2; const d = new THREE.Mesh(new THREE.OctahedronGeometry(0.02), D); d.position.set(Math.sin(a) * 0.468, 1.19 + (k % 2) * 0.012, Math.cos(a) * 0.468 * 0.76); d.scale.y = 0.6; legs.add(d); }
       const bt = new THREE.Mesh(new THREE.TorusGeometry(0.462, 0.018, 8, 72), mat('#d9dce4', { metalness: 0.9, roughness: 0.15 })); bt.rotation.x = Math.PI / 2; bt.scale.y = 0.76; bt.position.y = 1.19; legs.add(bt); }
     if (out.feathers) { const fp = [[interp(prof, hem) + 0.012, hem], [interp(prof, hem + 0.12) + 0.012, hem + 0.12]]; legs.add(furShell(fp, hem + 0.01, hem + 0.11, 0, Math.PI * 2, 11000, out.feathers, 31, 0.76, 0.13)); }
     if (out.slit) { const sl = new THREE.Mesh(new THREE.PlaneGeometry(0.09, (1.0 - hem)), skin); sl.position.set(0.2, (1.0 + hem) / 2, 0.36); sl.rotation.y = 0.4; legs.add(sl); }
@@ -181,8 +181,9 @@ function makeGirl(o = {}) {
     if (out.coat) girlFurCoat(trunk, P.arms, out);
     if (out.gloves) operaGloves(P.arms, out.gloves, skin, nm);
     if (out.halter) halterStrass(trunk);
+    if (out.bardot) { const bm = satin(out.bardot, out.sheen); const b = new THREE.Mesh(new THREE.TorusGeometry(0.47, 0.09, 20, 64), bm); b.rotation.x = Math.PI / 2; b.scale.set(1, 0.74, 0.75); b.position.y = 0.95; trunk.add(b); }
     if (out.boa) { const b = furRing(0.47, 0.15, 0.86, Math.PI * 2, 14000, out.boa, 41); b.rotation.x = Math.PI / 2; b.scale.y = 0.78; b.position.y = 0.97; trunk.add(b); P.boa = b; }
-    if (out.bag) { const bg = luxBag(out.bag); P.arms[0].hand.add(bg); P.bag = bg; }
+    if (out.bag) { const bg = luxBag(out.bag, out.bagChain); P.arms[0].hand.add(bg); P.bag = bg; }
     if (out.stole) { const st = furRing(0.62, 0.12, 1, Math.PI, 4500, out.stole, 91); st.rotation.x = -Math.PI / 2; st.position.y = 0.62; st.scale.set(1, 0.75, 1); trunk.add(st); P.stole = st; }
     if (out.necklace) { const nk = new THREE.Group(); const nn = 26; for (let k = 0; k < nn; k++) { const a = -1.25 + k * (2.5 / (nn - 1)); const d = new THREE.Mesh(new THREE.OctahedronGeometry(0.022), DIAM()); d.position.set(Math.sin(a) * 0.24, 1.14 - Math.cos(a) * 0.1 + 0.08, Math.cos(a) * 0.2); nk.add(d); }
       const pend = new THREE.Mesh(new THREE.OctahedronGeometry(0.045), DIAM()); pend.position.set(0, 1.08, 0.255); pend.scale.y = 1.4; nk.add(pend); trunk.add(nk); }
@@ -233,6 +234,9 @@ function makeGirl(o = {}) {
     for (const s of [-1, 1]) for (let k = 0; k < 3; k++) head.add(curlTube(new THREE.Vector3(s * (0.54 + k * 0.05), 0.35 - k * 0.05, 0.32 - k * 0.12), new THREE.Vector3(s * 0.08, -1, 0.06), 0.95 - k * 0.12, 0.055, 4.5, s * 2 + k, hc[(k + 2) % hc.length]));
   }
   if (o.crownHair) { const cr = new THREE.Group(); for (let k = 0; k < 7; k++) { const a = -0.9 + k * 0.3; const sp = new THREE.Mesh(new THREE.ConeGeometry(0.05, 0.22 + (k % 2) * 0.1, 4), GOLD()); sp.position.set(Math.sin(a) * 0.46, 0.8, Math.cos(a) * 0.38); cr.add(sp); const d = new THREE.Mesh(new THREE.OctahedronGeometry(0.03), DIAM()); d.position.set(Math.sin(a) * 0.48, 0.72, Math.cos(a) * 0.4); cr.add(d); } head.add(cr); }
+  if (out.veil) P.veil = bridalVeil(head, out.veil);
+  if (out.overskirt) overskirt(legs, out.overskirt);
+  if (out.ring) engagementRing(P.arms[1].hand);
   root.userData = P; root.userData.kind = 'girl';
   return root;
 }
@@ -362,11 +366,10 @@ function makeBoy(o = {}) {
   const sleeveM = vars ? vars.sleeve : (jk || shirtM);
   for (const s of [-1, 1]) {
     const sh = new THREE.Group(); sh.position.set(s * 0.6, 0.96, 0); trunk.add(sh);
-    const ball = new THREE.Mesh(new THREE.SphereGeometry(0.205, 18, 14), sleeveM); ball.scale.set(0.95, 0.82, 0.92); ball.position.x = -s * 0.02; sh.add(ball);
-    const up = new THREE.Mesh(new THREE.LatheGeometry(lathePts([[0.2, 0], [0.19, -0.25], [0.17, -0.5]]), 20), sleeveM); sh.add(up);
+    const up = new THREE.Mesh(new THREE.LatheGeometry(lathePts([[0.01, 0.17], [0.12, 0.15], [0.185, 0.08], [0.2, -0.02], [0.195, -0.25], [0.18, -0.52]].reverse()), 28), sleeveM); up.scale.z = 0.92; sh.add(up);
     const elbow = new THREE.Group(); elbow.position.y = -0.5; elbow.rotation.x = -0.15; sh.add(elbow);
-    elbow.add(new THREE.Mesh(new THREE.SphereGeometry(0.17, 14, 10), sleeveM));
-    elbow.add(new THREE.Mesh(new THREE.LatheGeometry(lathePts([[0.17, 0], [0.16, -0.2], [0.15, -0.42]]), 20), sleeveM));
+    const eb = new THREE.Mesh(new THREE.SphereGeometry(0.168, 20, 14), sleeveM); eb.scale.z = 0.92; elbow.add(eb);
+    const fa = new THREE.Mesh(new THREE.LatheGeometry(lathePts([[0.174, 0.02], [0.165, -0.2], [0.152, -0.42]].reverse()), 28), sleeveM); fa.scale.z = 0.92; elbow.add(fa);
     if (vars) { const cf = new THREE.Mesh(new THREE.CylinderGeometry(0.155, 0.15, 0.12, 20), vars.rib); cf.position.y = -0.45; elbow.add(cf); }
     const wrist = new THREE.Mesh(new THREE.CylinderGeometry(0.085, 0.09, 0.12, 12), tatM); wrist.position.y = -0.5; elbow.add(wrist);
     if (s === 1 && out.watch !== false) { const w = new THREE.Mesh(new THREE.TorusGeometry(0.1, 0.03, 8, 20), GOLD()); w.rotation.x = Math.PI / 2; w.position.y = -0.45; elbow.add(w); const face_ = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.07, 0.03, 16), DIAM()); face_.position.set(0, -0.45, 0.1); face_.rotation.x = Math.PI / 2; elbow.add(face_); }

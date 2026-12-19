@@ -3,7 +3,7 @@
 // Rayan en costume crème oversize, chemise satin noire ouverte, perles + chaîne cubaine.
 // Tenues de CET épisode (v2, niveau « vidéo postée » : couches, coutures, matières)
 // Reine (Cookie) v3 : mini-robe en sequins argent glacé (scintille), licou en strass, gants opéra satin noir, ras-de-cou diamants, mini-sac matelassé noir, talons argent.
-// Shaïna : corset ivoire bordé de perles + longue jupe satin champagne drapée, créoles or.
+// Shaïna (v4, « la fiancée ») : robe longue satin champagne ajustée (sirène), col Bardot drapé, ceinture strass, bague de fiançailles, pochette matelassée ivoire.
 // Rayan : varsity cuir noir manches crème + patch « R », tee blanc, cargo noir, baskets chunky, tresses collées.
 export const REINE = { skin: '#c68a5a', nails: '#111111', nailsMetal: 0.1, earrings: 'diamond',
   face: { lips: ['#b8243a', '#7a1424', '#4a0a14'], shadow: 'rgba(120,120,150,0.55)', shine: 'rgba(255,235,220,0.7)', glitter: 1 },
@@ -11,7 +11,7 @@ export const REINE = { skin: '#c68a5a', nails: '#111111', nailsMetal: 0.1, earri
 export const SHAINA = { skin: '#d9a47c', nailLen: 0.55, nails: '#f4d8d0', nailsMetal: 0.05, earrings: 'hoop',
   face: { iris: ['#a2a650', '#4a4a18'], lips: ['#e7a39c', '#c47c76', '#8a4a44'], freckles: 1, piercing: false, shadow: 'rgba(190,140,90,0.6)', shine: 'rgba(255,225,195,0.6)', blush: 'rgba(255,120,120,0.35)', mole: 1 },
   hair: { style: 'curls', color: '#2e1a10', tones: ['#3a2214', '#5a3520', '#7a4a26', '#2a170c', '#9a6232'], seed: 44 },
-  outfit: { type: 'corset', color: '#f4ede2', sheen: '#ffffff', bone: '#e0d2bc', pearlTrim: 1, necklace: 1, skirt: 'long', skirtColor: '#e9d6b4', straps: false, shoe: '#e9d6b4' } };
+  outfit: { type: 'dress', long: 1, color: '#f7f1e8', sheen: '#ffffff', bardot: '#f7f1e8', strassBelt: 1, necklace: 1, ring: 1, bag: '#f3ece0', straps: false, shoe: '#f2e6d4' } };
 export const RAYAN = { skin: '#6e4430', face: { browSlit: 1, grill: 1 }, hair: 'cornrows', seed: 21,
   outfit: { varsity: 1, vBody: '#121214', vSleeve: '#e9dcc0', vStripe: '#b3122a', vPatch: '#b3122a', letter: 'R', shirt: '#f4f4f2', pants: '#18181a', pantsSheen: '#3a3a3a', wide: 1, cargo: 1, shoes: 'chunky', shoeAccent: '#b3122a', pearls: false } };
 
