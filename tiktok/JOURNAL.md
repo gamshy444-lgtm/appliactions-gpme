@@ -338,3 +338,13 @@ Tout ce qui a été dit et décidé, dans l'ordre. On s'en sert pour réviser en
 - Vidéo : 3D codée (three.js, rendu local gratuit — vidIQ n'avait que 11 crédits). Bruitages earshot, sous-titres mot à mot calés par Whisper, ~97 s.
 - Inès refaite en « baddie » d'après 2 références de Wilfried (style avatar Tati + photo) : yeux en amande avec eye-liner et cils, gloss nude, gros chignon bouclé, baby hairs, piercing nez, boucles carrées violettes, débardeur blanc + doudoune lilas ouverte, ongles dorés (indice de l'histoire).
 - À surveiller : 97 s c'est long pour TikTok ; « CHEH » final mal prononcé par la voix.
+
+### 19/12 (suite) — Inès : corps et tenue calés sur la vidéo de référence
+- Tête cubique arrondie style avatar + chignon curly conservés (visage = photo de référence).
+- Veste doudoune courte **rose pastel**, fermée, matelassée (5 boudins + coutures), zip argent, bord côtelé.
+- **Col fourrure blanche** : anneau + 7000 fibres 3D individuelles (InstancedMesh), légèrement retombantes.
+- Manches volumineuses, épaules rondes, poignets côtelés roses.
+- Pantalon **marine presque noir**, satiné, taille haute, bouton + braguette, couture latérale, plis genoux/chevilles.
+- ✅ Mieux : on a enfin une silhouette reconnaissable, proche de la référence.
+- ⚠️ Moins bien : on a changé 4 fois de tenue → du temps de rendu perdu. Règle pour la suite : valider sur 1 image fixe AVANT de lancer la vidéo complète.
+- ⚠️ Incohérence d'histoire : la voix dit « doudoune lilas », la veste est rose.
