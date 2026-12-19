@@ -1263,10 +1263,11 @@ function lockCard(it, t0, t) { const e = t - t0, a = ease(e / 0.3); const y0 = i
       ui.beginPath(); ui.arc(ww / 2 - 70, yy + 22, 26, 0, 7); ui.fillStyle = '#ff3b4f'; ui.fill(); txt(String(shown), ww / 2 - 70, yy + 24, 28, '#fff', 900, 'center'); }
     ui.restore(); }
   ui.restore(); }
+function subW(sub) { ui.save(); ui.font = '600 26px M'; ui.letterSpacing = '0px'; const w = ui.measureText(sub).width + 90; ui.restore(); return Math.max(300, w); }
 function nameTag(name, text, t0, t, sub) { const p = headScreen(name, 1.25); if (!p) return; const e = t - t0, a = ease(e / 0.3), bob = Math.sin(t * 3) * 6;
-  ui.font = '800 44px M'; ui.letterSpacing = '4px'; const hw = (Math.max(ui.measureText(text).width + 110, sub ? 300 : 0) * 1.25) / 2 + 30; ui.letterSpacing = '0px';
+  ui.font = '800 44px M'; ui.letterSpacing = '4px'; const hw = (Math.max(ui.measureText(text).width + 110, sub ? subW(sub) : 0) * 1.25) / 2 + 30; ui.letterSpacing = '0px';
   ui.save(); ui.globalAlpha = a; ui.translate(Math.min(W - hw, Math.max(hw, p[0])), Math.max(190, p[1] - 60) + bob + (1 - a) * 30); ui.scale(1.25, 1.25);
-  ui.font = '800 44px M'; ui.letterSpacing = '4px'; const w = Math.max(ui.measureText(text).width + 110, sub ? 300 : 0), h = sub ? 118 : 96; ui.letterSpacing = '0px';
+  ui.font = '800 44px M'; ui.letterSpacing = '4px'; const w = Math.max(ui.measureText(text).width + 110, sub ? subW(sub) : 0), h = sub ? 118 : 96; ui.letterSpacing = '0px';
   glass(-w / 2, -h / 2, w, h, h / 2); ui.beginPath(); ui.arc(-w / 2 + 44, sub ? -12 : 0, 10, 0, 7); ui.fillStyle = '#ff5fb7'; ui.shadowColor = '#ff5fb7'; ui.shadowBlur = 16; ui.fill(); ui.shadowBlur = 0;
   spaced(text, 18, sub ? -12 : 2, 44, '#fff', 4, 800); if (sub) txt(sub, 18, 30, 26, '#ffb8e0', 600, 'center');
   ui.beginPath(); ui.moveTo(-15, h / 2 - 1); ui.lineTo(0, h / 2 + 18); ui.lineTo(15, h / 2 - 1); ui.fillStyle = 'rgba(16,14,22,0.72)'; ui.fill(); ui.restore(); }
