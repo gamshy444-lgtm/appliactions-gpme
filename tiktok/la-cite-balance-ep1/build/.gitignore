@@ -6,3 +6,5 @@ render.log
 stills/
 music/beat.npy
 music/beat.wav
+part*.log
+parts.txt
