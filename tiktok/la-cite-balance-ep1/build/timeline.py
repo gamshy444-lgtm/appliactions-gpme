@@ -1,0 +1,163 @@
+"""Construit timeline.json (plans, sous-titres, bruitages) et mix.wav à partir des 3 voix."""
+import json, subprocess, numpy as np, os, re
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+VOIX = os.path.join(HERE, "..", "voix")
+SR = 48000
+
+def load(path):
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"],
+                         capture_output=True, check=True).stdout
+    return np.frombuffer(raw, np.float32).copy()
+
+words = json.load(open(os.path.join(VOIX, "words.json")))
+audio = {k: load(os.path.join(VOIX, k)) for k in words}
+
+# Corrections d'affichage (ce que Whisper a mal entendu -> ce qui est dit)
+FIX = {"poupcave": "poucave", "Poupcave": "Poucave", "raquettée": "rackettée", "foulait": "fout", "à": "à",
+       "boloce": "bolosse", "chauffe": "chouffe", "misquina": "miskina", "jeudi": "jeudis", "oubliée": "oublié",
+       "publie": "publi", "Hagra": "hagra", "Doudounlila": "Doudoune lilas", "dorée": "dorés",
+       "Ongle": "Ongles", "cm": "centimètres", "niche": "mich", "tôt": "to", "Chérie": "CHEH",
+       "téléphone": "tel", "wifi": "Wi-Fi", "clash": "clashe"}
+
+def fix_tokens(ws):
+    out = []
+    for w, s, e in ws:
+        if w in ("!", "?") and out:
+            out[-1][0] += w; out[-1][2] = e; continue
+        if w.startswith("'") and out:          # m 'a -> m'a
+            out[-1][0] += w; out[-1][2] = e; continue
+        core = re.sub(r"[,.!?]+$", "", w); punct = w[len(core):]
+        core = FIX.get(core, core)
+        out.append([core + punct, s, e])
+    # "fout à merde" -> "fout la merde" ; "mich to" -> "michto" ; "100 balles" stays (that is "Cent")
+    res = []
+    for i, t in enumerate(out):
+        if t[0] == "100" and i + 1 < len(out) and out[i + 1][0].startswith("centi"):
+            t[0] = "5"
+        if t[0].startswith("payé") and res and res[-1][0] == "m'a":
+            t[0] = "payée" + t[0][4:]
+        if t[0].startswith("Poucave") and res and (res[-1][0].endswith("photo.") or res[-1][0].endswith("poucave.")):
+            t[0] = "Poucavé" + t[0][7:] if res[-1][0].endswith("photo.") else "Poucavée"
+        if t[0] == "à" and i > 0 and res and res[-1][0] == "fout":
+            t[0] = "la"
+        if t[0].startswith("to") and res and res[-1][0] == "mich":
+            res[-1][0] = "michto" + t[0][2:]; res[-1][2] = t[2]; continue
+        res.append(t)
+    return res
+
+# (id, fichier, début, fin, perso, plan)
+CLIPS = [
+    ("I0",  "ines.mp3",    0.00,  4.98, "ines",    dict(set="rain", cam="close", mood="cry")),
+    ("R0",  "rolande.mp3", 0.00,  1.55, "rolande", dict(set="window_night", cam="medium", prop="bills")),
+    ("I0c", "ines.mp3",    5.30,  8.34, "ines",    dict(set="rain", cam="close", mood="cry", baddies=[6.82])),
+    ("I1",  "ines.mp3",    8.30, 11.45, "ines",    dict(set="hall", cam="wide")),
+    ("I2",  "ines.mp3",   11.80, 15.80, "ines",    dict(set="live", cam="medium")),
+    ("I3",  "ines.mp3",   16.30, 20.95, "ines",    dict(set="samir", cam="wide")),
+    ("I4",  "ines.mp3",   21.18, 27.35, "ines",    dict(set="window_day", cam="medium", prop="phone")),
+    ("I5",  "ines.mp3",   27.62, 32.30, "ines",    dict(set="room", cam="medium", baddies=[30.82])),
+    ("I6",  "ines.mp3",   32.32, 37.80, "ines",    dict(set="room", cam="medium", ui="profile")),
+    ("K7",  "kenza.mp3",   0.00,  4.26, "kenza",   dict(set="room", cam="medium", shake=True)),
+    ("I8",  "ines.mp3",   38.10, 43.20, "ines",    dict(set="room", cam="close", ui="prices")),
+    ("I9",  "ines.mp3",   43.55, 51.50, "ines",    dict(set="room", cam="medium", ui="payments", prop="moneyrain")),
+    ("I10", "ines.mp3",   51.70, 58.75, "ines",    dict(set="grec", cam="wide")),
+    ("K11", "kenza.mp3",   4.26,  8.20, "kenza",   dict(set="room", cam="close", ui="zoom", shake=True)),
+    ("I12", "ines.mp3",   59.25, 66.20, "ines",    dict(set="room", cam="close", ui="scan")),
+    ("I13", "ines.mp3",   66.50, 71.65, "ines",    dict(set="room", cam="medium", ui="newpage")),
+    ("R14", "rolande.mp3", 1.90,  5.40, "rolande", dict(set="window_night", cam="medium", prop="hand")),
+    ("I15", "ines.mp3",   71.98, 81.20, "ines",    dict(set="rain", cam="close", mood="cry", baddies=[79.58], sad=True)),
+    ("K16", "kenza.mp3",   8.20,  9.74, "kenza",   dict(set="window_night_kenza", cam="close", ui="cheh")),
+]
+GAP = 0.14
+EXTRA_GAP = {"I0c": 1.10}   # carte « 2 SEMAINES PLUS TÔT » après le cold open
+
+shots, subs, t = [], [], 0.35
+for cid, f, a, b, who, plan in CLIPS:
+    dur = b - a
+    ws = [w for w in fix_tokens(words[f]) if w[1] >= a - 0.05 and w[1] < b - 0.05]
+    wl = [{"w": w, "s": round(t + s - a, 3), "e": round(t + min(e, b) - a, 3)} for w, s, e in ws]
+    shot = {"id": cid, "start": round(t, 3), "end": round(t + dur, 3), "who": who, **plan, "words": wl}
+    if "baddies" in plan:
+        shot["baddies"] = [round(t + x - a, 3) for x in plan["baddies"]]
+    shots.append(shot)
+    t += dur + GAP + EXTRA_GAP.get(cid, 0)
+TOTAL = round(t + 0.6, 2)
+
+# Les plans couvrent aussi les silences entre eux
+for i, s in enumerate(shots):
+    s["vend"] = shots[i + 1]["start"] if i + 1 < len(shots) else TOTAL
+shots[0]["start_vis"] = 0.0
+# Carte titre pendant le trou après I0c
+card = {"start": shots[2]["end"] + 0.05, "end": shots[3]["start"], "text": "2 SEMAINES\nPLUS TÔT"}
+
+# ---------- mix audio ----------
+N = int(TOTAL * SR)
+voice = np.zeros(N, np.float32)
+for (cid, f, a, b, who, _), s in zip(CLIPS, shots):
+    seg = audio[f][int(a * SR):int(b * SR)].copy()
+    fade = int(0.015 * SR); seg[:fade] *= np.linspace(0, 1, fade); seg[-fade:] *= np.linspace(1, 0, fade)
+    i0 = int(s["start"] * SR); voice[i0:i0 + len(seg)] += seg
+
+sfxdir = os.path.join(HERE, "sfx")
+SFX = {n[:-4]: load(os.path.join(sfxdir, n)) for n in os.listdir(sfxdir) if n.endswith(".wav")}
+fx = np.zeros(N, np.float32)
+cues = []
+def cue(name, at, db=0.0, peak=0.0):
+    snd = SFX[name] * (10 ** (db / 20)); i0 = int(max(0, at - peak) * SR)
+    n = min(len(snd), N - i0); fx[i0:i0 + n] += snd[:n]; cues.append({"sfx": name, "t": round(at, 3)})
+
+def bed(name, a, b, db):
+    snd = SFX[name]; i0, i1 = int(a * SR), int(b * SR); L = i1 - i0
+    rep = np.tile(snd, L // len(snd) + 1)[:L] * (10 ** (db / 20))
+    f = int(0.4 * SR); rep[:f] *= np.linspace(0, 1, f); rep[-f:] *= np.linspace(1, 0, f)
+    fx[i0:i1] += rep
+
+S = {s["id"]: s for s in shots}
+def wt(sid, word):  # temps du premier mot qui commence par word
+    for w in S[sid]["words"]:
+        if w["w"].lower().startswith(word.lower()): return w["s"]
+    raise KeyError((sid, word))
+
+bed("rain", 0, S["I0c"]["vend"], -4)
+bed("rain", S["I15"]["start"] - 0.3, TOTAL, -4)
+bed("street", S["I1"]["start"], S["I4"]["vend"], -8)
+bed("street", S["I10"]["start"], S["I10"]["vend"], -8)
+cue("impact", 0.30, 2, 0.13)
+for s in shots:
+    for b_ in s.get("baddies", []):
+        cue("clack", b_ - 0.05, -2); cue("impact2", b_ + 0.25, -3 if not s.get("sad") else -14, 0.29)
+cue("notif", wt("R0", "En"), -4)                         # billets agités
+cue("scratch", card["start"], -4); cue("whoosh", card["end"] - 0.25, 0, 0.04)
+cue("notif", wt("I2", "Jessica"), -6); cue("notif", wt("I2", "live"), -8)
+cue("pop", wt("I3", "deux"), 4); cue("pop", wt("I3", "Même"), 4)
+cue("shutter", wt("I4", "chouffe"), -2); cue("shutter", wt("I4", "monde") + 0.3, -4)
+cue("whoosh", S["I5"]["start"] - 0.05, -2, 0.04)
+cue("pop", wt("I6", "40"), 4); cue("notif", wt("I6", "abonnés"), -6)
+cue("whoosh", S["K7"]["start"] - 0.1, 0, 0.04); cue("impact", S["K7"]["start"] + 0.02, -4, 0.13)
+for w in ("dossier", "Gratuit", "50", "100"):
+    cue("pop", wt("I8", w), 4)
+for w in ("Jessica", "Samir", "Sa"):
+    cue("cash", wt("I9", w) + 0.3, -6, 2.2)
+cue("coins", wt("I9", "trois"), -6)
+cue("shutter", wt("I10", "photo"), 0); cue("notif", wt("I10", "Poucav"), -2)
+cue("tick", S["K11"]["start"] - 0.1, -6)
+cue("beeps", wt("K11", "reflet"), -4); cue("impact", wt("K11", "T'es"), -2, 0.13)
+for w in ("Doudoune", "Ongles", "5", "Moi"):
+    cue("beeps", wt("I12", w), -8)
+cue("impact2", wt("I12", "grillée"), -4, 0.29)
+cue("whoosh", S["I13"]["start"], -2, 0.04); cue("notif", wt("I13", "Inès"), -4)
+cue("riser", wt("I13", "troisième") - 1.3, -6, 1.34); cue("window", S["R14"]["start"] - 0.2, -10)
+cue("cash", wt("I15", "payé") + 0.2, -8, 2.2)
+cue("impact", S["K16"]["start"] + 0.75, 0, 0.13)
+
+mix = voice * 1.0 + fx * 0.55
+peak = np.max(np.abs(mix)); mix = mix / max(peak, 1e-6) * 0.89
+wav = os.path.join(HERE, "mix.wav")
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
+                "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", str(SR), wav], input=mix.tobytes(), check=True)
+
+json.dump({"total": TOTAL, "fps": 30, "shots": shots, "card": card, "cues": cues},
+          open(os.path.join(HERE, "timeline.json"), "w"), ensure_ascii=False, indent=1)
+print("durée", TOTAL, "s ;", len(shots), "plans ;", len(cues), "bruitages")
+for s in shots:
+    print(s["id"], s["start"], s["end"], " ".join(w["w"] for w in s["words"]))

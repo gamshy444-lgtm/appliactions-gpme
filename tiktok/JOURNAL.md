@@ -329,3 +329,12 @@ Tout ce qui a été dit et décidé, dans l'ordre. On s'en sert pour réviser en
 - Moteur de la série : typo/lisibilité de m6 portée ; bug sous-titres corrigé (« à » et ponctuation disparaissaient).
 - Real SFX (Clipwing) : récupéré mais inutilisable sans bibliothèque de sons ; real-sound + Freesound/Mixkit = piste suivante.
 - VoiceStudio : appli de bureau ; son moteur OmniVoice (voice design par description) installé, à tester.
+
+## 19/12 — Studio multi-agents abandonné → « La Poucave de la Cité » ép. 1
+- Studio multi-agents (LangGraph, 9 agents) construit puis **supprimé à la demande** (« c'était pas du tout ça »). Leçon : Wilfried veut des textes simples qu'il voixe lui-même dans ElevenLabs, pas une usine.
+- Référence : TikTok @tati.blockyanna (3D façon Roblox, narratrice qui vend les potins de son quartier). Version FR originale : Inès, Kenza, Mme Rolande ; « balance » → **poucave**, « tess » → **cité**, gimmick **BADDIES BADDIES**. « Poucavé » retiré (ne se dit pas).
+- Tags ElevenLabs v3 : uniquement les tags officiels, un par phrase.
+- Voix ElevenLabs de Wilfried : Victoria = Inès, Emilie = Kenza, Yara = Rolande (générées avec l'ancien texte, gardées telles quelles).
+- Vidéo : 3D codée (three.js, rendu local gratuit — vidIQ n'avait que 11 crédits). Bruitages earshot, sous-titres mot à mot calés par Whisper, ~97 s.
+- Inès refaite en « baddie » d'après 2 références de Wilfried (style avatar Tati + photo) : yeux en amande avec eye-liner et cils, gloss nude, gros chignon bouclé, baby hairs, piercing nez, boucles carrées violettes, débardeur blanc + doudoune lilas ouverte, ongles dorés (indice de l'histoire).
+- À surveiller : 97 s c'est long pour TikTok ; « CHEH » final mal prononcé par la voix.
