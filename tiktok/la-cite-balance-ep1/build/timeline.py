@@ -240,7 +240,7 @@ if VERSION == "40":
 if VERSION == "40":   # musique n°5 « intrigue » calée sur l'histoire (temps absolus de la vidéo)
     _ev = {"drop": 1.32, "sneak": S["I8"]["start"], "build": S["K11"]["start"], "hit": wt("K11", "T'es"),
            "dark": S["R14"]["start"], "sad": S["I15"]["start"], "cheh": S["K16"]["start"] + 0.75}
-    subprocess.run([sys.executable, os.path.join(HERE, "music", "beat6.py"), str(SR), str(TOTAL + 1), json.dumps(_ev)], check=True)
+    subprocess.run([sys.executable, os.path.join(HERE, "music", "beat7.py"), str(SR), str(TOTAL + 1), json.dumps(_ev)], check=True)
 else:
     subprocess.run([sys.executable, os.path.join(HERE, "music", "beat4.py" if VERSION == "40" else "beat.py"), str(SR), str(TOTAL + 1)], check=True)
 mus = np.load(os.path.join(HERE, "music", "beat.npy"))[:len(voice)]
@@ -250,7 +250,7 @@ env = np.convolve(np.abs(voice), np.ones(int(0.05 * SR)) / int(0.05 * SR), mode=
 duck = 1.0 - 0.55 * np.clip(env / (np.percentile(env, 90) + 1e-9), 0, 1)                      # la musique baisse sous la voix
 duck = np.convolve(duck, np.ones(int(0.12 * SR)) / int(0.12 * SR), mode="same")
 gate = np.ones_like(mus); i0, i1 = int(card["start"] * SR), int(card["end"] * SR); gate[i0:i1] = 0      # coupure sur le disque rayé
-mus = mus * duck * gate * (0.18 if VERSION == "40" else 0.30)
+mus = mus * duck * gate * (0.13 if VERSION == "40" else 0.30)
 if os.environ.get("NOMUSIC"): mus = mus * 0   # version pour poser le son tendance dans TikTok
 # un « swish » discret sur chaque coupe et micro-coupe (référence : chaque transition a son bruitage)
 _cut_t = []
