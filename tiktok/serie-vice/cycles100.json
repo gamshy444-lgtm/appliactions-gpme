@@ -119,6 +119,21 @@
    "tech": 8.5,
    "audio": 4.5,
    "total": 85.5
+  },
+  {
+   "cycle": 9,
+   "type": "contrôle technique",
+   "trouve": "1080x1920 30fps 38.5s, -15.9 LUFS, sous-titres OK; tag EVA: sous-ligne coupée hors pastille",
+   "corrige": "largeur pastille calculée sur la sous-ligne (moteur) -> re-rendu ep03 prévu",
+   "model": 12.5,
+   "vet": 12.5,
+   "anim": 12.0,
+   "dyncam": 12.5,
+   "graph": 8.5,
+   "story": 12.5,
+   "tech": 9.0,
+   "audio": 4.5,
+   "total": 84.0
   }
  ],
  "ep04": [
