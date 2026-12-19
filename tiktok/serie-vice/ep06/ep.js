@@ -16,7 +16,7 @@ export function build(A) {
   const { buildSet, mk, makeGirl } = A;
   buildSet('cite', (g) => { const r = mk('reineCite', makeGirl(REINE)); r.scale.setScalar(1.15); A.citeSet(g, r); });
   buildSet('chambre', (g) => { A.chambreReine(g, {}); g.add(mk('reineCh', makeGirl(REINE))); A.attachPhone(A.C.reineCh); }, K.STD_SETS.chambre);
-  buildSet('fenetre', (g) => { g.add(A.windowScene(true)); g.add(A.sky('#1a0f2e')); const e = mk('sabW', makeGirl(SABRINA)); e.position.set(0, 1.03, -1.2); g.add(e); A.attachPhone(e); }, { night: true, bloom: 0.4 });
+  buildSet('fenetre', (g) => { g.add(A.windowScene(true)); g.add(A.sky('#1a0f2e')); const e = mk('sabW', makeGirl(SABRINA)); e.position.set(0, 1.03, -1.2); g.add(e); A.attachPhone(e); }, { night: true, bloom: 0.3, hemi: 0.75, sun: 0.8, sunCol: '#ffe0c8', exposure: 1.4 });
   buildSet('fete', (g) => { A.salleFete(g, { neon: 'Sabrina 20', neonCol: '#c9a7e8', initials: '♛ 20 ♛', curtain: '#f3eaf7', curtain2: '#dccbe8', balloons: ['#c9a7e8', '#ffffff', '#e8c27a', '#9fd2c8'] });
     const q = mk('reineF', makeGirl(REINE)); q.position.set(-1.1, 0, 0.6); q.rotation.y = 0.35; q.userData.ry = 0.35; g.add(q);
     const sb = mk('sabF', makeGirl(SABRINA)); sb.position.set(1.1, 0, 0.4); sb.rotation.y = -0.35; sb.userData.ry = -0.35; g.add(sb); K.guests(A, g); }, K.STD_SETS.fete);

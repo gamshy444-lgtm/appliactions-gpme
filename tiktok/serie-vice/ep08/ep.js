@@ -23,7 +23,7 @@ export function build(A) {
   buildSet('cite', (g) => { const r = mk('reineCite', makeGirl(REINE)); r.scale.setScalar(1.15); A.citeSet(g, r); });
   buildSet('chambre', (g) => { A.chambreReine(g, {}); g.add(mk('reineCh', makeGirl(REINE))); A.attachPhone(A.C.reineCh); }, K.STD_SETS.chambre);
   buildSet('fenetre', (g) => { g.add(A.windowScene(true)); g.add(A.sky('#1a0f2e')); const e = mk('inayaW', makeGirl(INAYA)); e.position.set(0, 1.03, -1.2); g.add(e); A.attachPhone(e);
-    const e2 = mk('inayaA', makeGirl({ ...INAYA, angryTex: 1 })); e2.position.set(0, 1.03, -1.2); g.add(e2); A.attachPhone(e2); g.userData.hideable = ['inayaW', 'inayaA']; }, { night: true, bloom: 0.4 });
+    const e2 = mk('inayaA', makeGirl({ ...INAYA, angryTex: 1 })); e2.position.set(0, 1.03, -1.2); g.add(e2); A.attachPhone(e2); g.userData.hideable = ['inayaW', 'inayaA']; }, { night: true, bloom: 0.3, hemi: 0.75, sun: 0.8, sunCol: '#ffe0c8', exposure: 1.4 });
   buildSet('palier', (g) => { A.palier(g, { num: 'NOOR', wall: '#e8e2f0' }); }, { hemi: 0.55, sun: 0.45, sunCol: '#ffe2c0', exposure: 1.12, bloom: 0.55 });
   buildSet('salle', (g) => { const tb = A.salleManger(g, { plateZ: -0.75 });
     const ph = new THREE.Group(); ph.position.set(-0.75, 0.1, -0.2); ph.rotation.y = 0.4; tb.add(ph);

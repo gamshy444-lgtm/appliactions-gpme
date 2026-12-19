@@ -50,7 +50,7 @@ function salleFete(g, o = {}) {
   const cols = o.balloons || ['#ffffff', '#f3e2c7', '#f7b6c8', '#e8c27a'];
   const r = rng(12);
   for (let i = 0; i < 95; i++) { const a = Math.PI * (i / 94); const R = 4.4 + (r() - 0.5) * 0.6;
-    const b = balloon(cols[i % cols.length], 0.32 + r() * 0.22, cols[i % cols.length] === '#e8c27a'); b.position.set(Math.cos(a) * R * 1.05, Math.sin(a) * R * 1.12 + 0.2, -4.8 + (r() - 0.5) * 0.9); g.add(b); }
+    const b = balloon(cols[i % cols.length], 0.32 + r() * 0.22, cols[i % cols.length] === '#e8c27a'); b.position.set(Math.cos(a) * R * 1.05 * (o.archW || 1), Math.sin(a) * R * 1.12 + 0.2 + (o.archY || 0), -4.8 + (r() - 0.5) * 0.9); g.add(b); }
   for (let i = 0; i < 18; i++) { const b = balloon(cols[i % cols.length], 0.2, false); b.position.set((r() - 0.5) * 22, 10.8 + r() * 0.8, (r() - 0.5) * 10); g.add(b); }
   // tables et déco
   const tl = roundTable('#ffffff', ['#ffffff', '#f7b6c8', '#e7c9a0']); tl.position.set(-6.5, 0, -1.5); g.add(tl);

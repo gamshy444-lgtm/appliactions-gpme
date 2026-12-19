@@ -73,7 +73,7 @@ function drawSubs(t, s) {
   if (gi < 0) return; const g = GROUPS[gi], nx = GROUPS[gi + 1];
   if (t > g.e + 0.4 && !(nx && t >= nx.s - 0.05)) return;
   { const N = (x) => x.toUpperCase().normalize('NFD').replace(/[^A-Z0-9]/g, ''); const gw = N(g.ws.map((w) => w.w).join(''));   // pas de doublon sous-titre / stamp
-    if (gw.length > 2) for (const it of (s.ui || [])) if (it.type === 'stamp' && it._y && t >= wt(s, it.at) - 0.05 && !(it.until && t > wt(s, it.until)) && N(it.text).includes(gw)) return; }
+    if (gw.length > 2) for (const it of (s.ui || [])) if (it.type === 'stamp' && t >= wt(s, it.at) - 0.05 && !(it.until && t > wt(s, it.until)) && N(it.text).includes(gw)) return; }
   const size = 138, gap = 46, maxW = 800, lh = size * 0.98;
   ui.font = `${size}px A`;
   const items = g.ws.map(w => ({ w, txt: w.w.toUpperCase(), wd: ui.measureText(w.w.toUpperCase()).width }));

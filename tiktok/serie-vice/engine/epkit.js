@@ -10,6 +10,7 @@ export function frame(A, s, t, lt, X) {
   if (g && g.userData.hideable) for (const n of g.userData.hideable) C[n].visible = !s.show || s.show.includes(n);
   const D = s.do || {};
   if (!Object.keys(D).length && X.Q[s.set]) D[X.Q[s.set]] = { talk: true, hips: true, tilt: 0.08 };
+  for (const n in C) { const c = C[n]; if (!c || !c.userData || c.userData.ry === undefined) continue; if (!c.userData.home) c.userData.home = [c.position.x, c.position.z]; c.position.x = c.userData.home[0]; c.position.z = c.userData.home[1]; c.rotation.y = c.userData.ry; }   // reset (rendu non séquentiel)
   for (const n in D) { const c = C[n], o = D[n]; if (!c) continue;
     if (o.at) { c.position.x = o.at[0]; c.position.z = o.at[1]; }
     if (o.ry !== undefined) c.rotation.y = o.ry;

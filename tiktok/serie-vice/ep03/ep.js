@@ -17,7 +17,7 @@ export function build(A) {
   buildSet('cite', (g) => { const r = mk('reineCite', makeGirl(REINE)); r.scale.setScalar(1.15); A.citeSet(g, r); });
   buildSet('palier', (g) => { A.palier(g, { box: 1, num: '20' }); const e = mk('evaP', makeGirl(EVA)); e.position.set(-1.2, 0, -0.6); g.add(e); g.userData.hideable = ['evaP']; }, { hemi: 0.55, sun: 0.45, sunCol: '#ffe2c0', exposure: 1.12, bloom: 0.55 });
   buildSet('chambre', (g) => { A.chambreReine(g, {}); g.add(mk('reineCh', makeGirl(REINE))); A.attachPhone(A.C.reineCh); }, K.STD_SETS.chambre);
-  buildSet('fenetre', (g) => { g.add(A.windowScene(true)); g.add(A.sky('#1a0f2e')); const e = mk('evaW', makeGirl({ ...EVA, angryTex: 1 })); e.position.set(0, 1.03, -1.2); g.add(e); A.attachPhone(e); }, { night: true, bloom: 0.4 });
+  buildSet('fenetre', (g) => { g.add(A.windowScene(true)); g.add(A.sky('#1a0f2e')); const e = mk('evaW', makeGirl({ ...EVA, angryTex: 1 })); e.position.set(0, 1.03, -1.2); g.add(e); A.attachPhone(e); }, { night: true, bloom: 0.3, hemi: 0.75, sun: 0.8, sunCol: '#ffe0c8', exposure: 1.4 });
   buildSet('fete', (g) => { A.salleFete(g, { neon: '20 ans', neonCol: '#ff5fb7', initials: '♛ 20 ♛', curtain: '#f7e4ee', curtain2: '#e8c8d8', balloons: ['#ff7ab8', '#ffffff', '#e8c27a', '#ffc2dd'] });
     g.add(mk('reineF', makeGirl(REINE))); A.C.reineF.position.set(0, 0, 0.6); K.guests(A, g); }, K.STD_SETS.fete);
 }

@@ -20,10 +20,10 @@ export function build(A) {
   buildSet('cite', (g) => { const r = mk('reineCite', makeGirl(REINE)); r.scale.setScalar(1.15); A.citeSet(g, r); });
   buildSet('chambre', (g) => { A.chambreReine(g, {}); g.add(mk('reineCh', makeGirl(REINE))); A.attachPhone(A.C.reineCh); }, K.STD_SETS.chambre);
   buildSet('salon', (g) => { A.toilettes(g); const l = mk('linaS', makeGirl(LINA)); l.position.set(0, 0, 0.4); g.add(l); }, { hemi: 0.7, sun: 0.65, sunCol: '#ffe6d0', exposure: 1.25, bloom: 0.3 });
-  buildSet('club', (g) => { A.salleFete(g, { neon: 'VIP', neonCol: '#ff2d55', initials: '♛ VIP ♛', curtain: '#3a0a14', curtain2: '#22060c', balloons: ['#ff2d55', '#1a1a1a', '#e8c27a', '#ffffff'] });
+  buildSet('club', (g) => { A.salleFete(g, { neon: 'VIP', neonCol: '#ff2d55', initials: '♛ VIP ♛', curtain: '#3a0a14', curtain2: '#22060c', balloons: ['#ff2d55', '#1a1a1a', '#e8c27a', '#ffffff'], archW: 1.7 });
     const l = mk('linaC', makeGirl(LINA)); l.position.set(-0.9, 0, 0.4); l.rotation.y = 0.35; l.userData.ry = 0.35; g.add(l);
     const a = mk('autre', makeBoy(AUTRE)); a.position.set(0.9, 0, 0.3); a.rotation.y = -0.35; a.userData.ry = -0.35; g.add(a); }, { night: true, hemi: 0.45, sun: 0.4, sunCol: '#ffb0b8', exposure: 1.15, bloom: 0.85 });
-  buildSet('fenetre', (g) => { g.add(A.windowScene(true)); g.add(A.sky('#0f1a2e')); const m = mk('momoW', makeBoy(MOMO)); m.position.set(0, 1.03, -1.2); g.add(m); A.attachPhone(m); }, { night: true, bloom: 0.4 });
+  buildSet('fenetre', (g) => { g.add(A.windowScene(true)); g.add(A.sky('#0f1a2e')); const m = mk('momoW', makeBoy(MOMO)); m.position.set(0, 1.03, -1.2); g.add(m); A.attachPhone(m); }, { night: true, bloom: 0.3, hemi: 0.75, sun: 0.8, sunCol: '#ffe0c8', exposure: 1.4 });
 }
 export function frame(A, s, t, lt) { K.frame(A, s, t, lt, X); }
 export const cam = K.cam;
