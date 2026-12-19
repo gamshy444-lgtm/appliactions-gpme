@@ -29,48 +29,36 @@
    "id": "H1",
    "a": 0.0,
    "b": 2.9,
-   "set": "mariage",
+   "set": "chambre",
    "do": {
-    "shaina": {
-     "look": 0.3,
-     "hips": true
-    },
-    "ryan": {
-     "look": -0.3
-    },
-    "reineM": {
-     "look": -0.4
+    "reineCh": {
+     "talk": true,
+     "phone": 0.9,
+     "look": -0.12,
+     "tilt": 0.08
     }
    },
-   "crowd": {
-    "look": "shaina",
-    "at": 0
-   },
    "cam": {
-    "pos": [
-     0.0,
-     5.0,
-     8.4
+    "on": "reineCh",
+    "a": [
+     0.6,
+     -0.5,
+     7.6
     ],
-    "pos2": [
-     0.0,
-     5.0,
-     5.6
+    "b": [
+     0.4,
+     -0.5,
+     6.6
     ],
-    "tgt": [
-     0,
-     4.9,
-     -5.7
-    ],
-    "fov": 42
+    "dy": 0.55
    },
    "ui": [
     {
      "type": "hook",
      "at": 0,
      "lines": [
-      "J'AI MIS *ÇA*",
-      "SUR LE GRAND ÉCRAN…"
+      "J'AI TOUT MIS",
+      "*SUR LE GRAND ÉCRAN…*"
      ],
      "y": 300,
      "until": 2.8

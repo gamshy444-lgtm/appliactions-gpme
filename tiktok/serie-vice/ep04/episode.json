@@ -29,38 +29,41 @@
    "id": "H1",
    "a": 0.0,
    "b": 2.7,
-   "set": "salle",
-   "show": [],
+   "set": "chambre",
    "cam": {
-    "pos": [
-     1.05,
-     4.5,
-     -0.2
+    "on": "reineCh",
+    "a": [
+     0.6,
+     -0.5,
+     7.6
     ],
-    "pos2": [
-     0.9,
-     3.8,
-     -0.7
+    "b": [
+     0.4,
+     -0.5,
+     6.6
     ],
-    "tgt": [
-     0.75,
-     1.9,
-     -1.35
-    ],
-    "fov": 42
+    "dy": 0.55
    },
    "ui": [
     {
      "type": "hook",
      "at": 0,
      "lines": [
-      "J'AI POSÉ *ÇA*",
-      "DANS SON ASSIETTE…"
+      "J'AI POSÉ UN PAPIER",
+      "*DANS SON ASSIETTE…*"
      ],
      "y": 300,
      "until": 2.6
     }
-   ]
+   ],
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "phone": 0.9,
+     "look": -0.12,
+     "tilt": 0.08
+    }
+   }
   },
   {
    "id": "H2",
