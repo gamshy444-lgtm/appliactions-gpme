@@ -1,7 +1,7 @@
 # « Dans ma ville, elles sont toutes fans de moi », version baddie
 
 Hook fixe de la série : « Dans ma ville… » (plus « dans ma cité »).
-Ad-libs baddie glissés entre les phrases : Vice · Periodt · Gra gra · It's giving · She ate · No cap.
+Ad-libs baddie glissés entre les phrases : Vice · Periodt · Gra gra · Slay · Flex · Mood · Masterclass · Queen · Flop.
 
 ## Texte (environ 40 s)
 
@@ -10,9 +10,9 @@ Dans ma ville, elles sont toutes fans de moi. Vice.
 
 Kenza, elle a acheté la même doudoune que moi. En plus petit. Elle a pas le budget. Gra gra.
 
-Jessica, elle a copié ma coiffure. It's giving… brocoli sous la pluie.
+Jessica, elle a copié ma coiffure. Résultat : un brocoli sous la pluie. Flop.
 
-Inès, elle me suit sur trois comptes. Dont un qui s'appelle « Cookie_fan_officiel ». No cap.
+Inès, elle me suit sur trois comptes. Dont un qui s'appelle « Cookie_fan_officiel ». Flex.
 
 Même Rolande, elle a mis ma photo en fond d'écran. À 74 ans. Respect. Periodt.
 
@@ -22,7 +22,7 @@ Je marche pas, je slay. Elles veulent toutes être moi. Gra gra gra.
 
 **TWIST** [Cookie ouvre son téléphone : compte « Cookie_fan_officiel », 1 abonné]
 … Le compte « Cookie_fan_officiel »… c'est moi qui l'ai créé.
-Faut bien que quelqu'un commence. She ate.
+Faut bien que quelqu'un commence. Masterclass. Periodt.
 
 **SIGNATURE** [elle croque son cookie]
 Croc.
