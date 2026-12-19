@@ -131,3 +131,17 @@ J'ai retiré [deadpan], [outraged], [deflated], [gulps], [pause] et [sweetly]. I
 - Scan « AGRANDIR x8 » avec bips au moment du reflet.
 - Pluie + silence brutal sur le dernier « baddies », puis « CHEH ! » de Kenza en punchline.
 - Légende : « Dans ma cité tout le monde poucave… sauf moi 💅 » + #histoire #cité #poucave #baddie
+
+---
+
+## Nouvelle accroche (à regénérer dans ElevenLabs — voix Victoria / Inès)
+
+Remplace la toute première réplique (« Dans ma cité, une daronne de 74 ans m'a rackettée. Moi, la poucave. »). La suite (« Attends, je te raconte. BADDIES BADDIES ! ») ne change pas.
+
+```
+[sassy] Dans ma cité, toutes ces meufs sont jalouses de moi…
+[dismissive] Mais aujourd'hui on parle pas de ça, flemme wallah.
+[serious] Aujourd'hui je te raconte comment une daronne de 74 ans… m'a rackettée.
+[indignant] Moi. La poucave de la cité.
+[mischievously] Et reste jusqu'au bout, parce que la fin… t'es pas prêt.
+```
