@@ -8,11 +8,9 @@
 
 [giggles] Maëva, la pauvre, son mec il l'a enregistrée « Garage Auto »… alors qu'il a même pas le permis ! Flop !
 
-[excited] Lina, son mec, il like des photos de 2017 à trois heures du mat ! Periodt !
+[excited] Moi ? On me trompe pas. On me copie ! Clock it !
 
-[excited] Moi ? On me trompe pas. On me remplace pas. On me copie ! Clock it !
-
-[excited] Mon Rayan, il est fidèle ! Il m'écrit tous les soirs « tu me manques bébé » ! Une queen, ça se fait pas tromper ! Periodt !
+[excited] Mon Rayan, il est fidèle ! Tous les soirs : « tu me manques bébé » ! Une queen, ça se fait pas tromper ! Periodt !
 
 [whispers] … Sauf que ce soir… je suis assise à côté de lui. [mischievously] Et mon téléphone, il est éteint.
 
