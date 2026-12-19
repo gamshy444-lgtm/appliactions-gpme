@@ -30,5 +30,21 @@
   "pauses_moy_s": 0.21,
   "pauses_longues": 1,
   "texte": "Wesh ! Dans ma ville, toutes ces connasses, elles sont fanes de moi ! Elles ont que du vis ! Parce que moi, je suis la queen ! China, cette connasse, elle a acheté ma doudoune ! Alors qu 'elle a même pas de tal ! En 4 fois la pauvre ! Gra -gra ! Ma Eva, la mytho, elle a copié ma coiffure ! Alors qu 'elle a même pas les cheveux ! Un brocoli ! Flop ! Lina, la crevarde, elle me suit sur 3 comptes ! Normal ! Moi, je suis une bête ! Les poubelles, c 'est mon défilé ! Gra -gra -gra ! Le compte -coup qui fan officiel, c 'est moi qui les crée ! Bomb de connasse ! Mago !"
+ },
+ "clips/03_mariage_A.mp3": {
+  "duree_s": 46.11,
+  "mots": 138,
+  "mots_par_s": 3.86,
+  "f0_mediane_hz": 242.4,
+  "f0_p10_p90": [
+   163.3,
+   381.0
+  ],
+  "expressivite_f0_demi_tons": 14.7,
+  "centroide_hz": 2126,
+  "dynamique_db": 20.5,
+  "pauses_moy_s": 0.34,
+  "pauses_longues": 2,
+  "texte": "Dans ma ville, ma meilleure anime a volé mon mec. Alors moi, j 'ai volé son mariage. Clock it ! Shaina, ma sœur depuis la maternelle. Ryan, mon mec. Oh ! Il se voyait dans mon dos. Sur mon canapé. Vice ! Un an après, cette connasse, elle se marie avec lui. Et elle me demande d 'être son témoin. Period ! Moi, j 'ai dit oui, avec le sourire. Une queen, ça pardonne. Soit dix ans. Clock it ! Le jour du mariage, on me donne le micro. Et sur le grand écran, à la place des photos, j 'ai mis leurs messages, ceux de quand ils me trompaient, devant toute la famille. La daronne de Shaina, elle s 'est évanouie. Magoo ! Vice ! Alors, je suis en tort ou pas ? Dites -moi en commentaire."
  }
 }
