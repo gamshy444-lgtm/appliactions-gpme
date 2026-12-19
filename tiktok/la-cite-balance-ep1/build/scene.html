@@ -466,7 +466,7 @@ buildSet('rain', (g) => { g.add(facade(true)); g.add(sky('#0b1026')); g.add(rain
   const neon = new THREE.Mesh(new THREE.PlaneGeometry(3.4, 1.0), new THREE.MeshBasicMaterial({ map: signTex('TABAC', '#1a0612', '#ff3d8b', 512, 150, 110) })); neon.position.set(-3.6, 4.6, -5.3); g.add(neon);
   const npl = new THREE.PointLight('#ff3d8b', 22, 10); npl.position.set(-3.6, 4.2, -3.5); g.add(npl);
   for (const [x, z, r] of [[-1.5, 1.2, 1.1], [1.8, 0.4, 0.8], [0.3, 2.6, 1.4]]) { const pd = new THREE.Mesh(new THREE.CircleGeometry(r, 24), new THREE.MeshStandardMaterial({ color: '#2a3050', metalness: 0.9, roughness: 0.05 })); pd.rotation.x = -Math.PI / 2; pd.position.set(x, 0.02, z); pd.scale.y = 0.6; g.add(pd); }
-  const inesWet = mk('inesWet', 'ines', { cry: true }); g.add(inesWet); });
+  const inesWet = mk('inesWet', 'ines'); g.add(inesWet); const inesCry = mk('inesCry', 'ines', { cry: true }); g.add(inesCry); });
 buildSet('hall', (g) => { g.add(facade(false)); g.add(sky('#8ec9ff')); const i = mk('inesHall', 'ines'); g.add(i);
   const bench = box(3, 0.5, 0.8, mat('#4a8f4a'), 0.05); bench.position.set(-4.5, 0.5, -3.5); g.add(bench); });
 buildSet('live', (g) => { g.add(facade(false)); g.add(sky('#8ec9ff')); const j = mk('jessica', 'jessica'); j.position.set(0, 0, -2); g.add(j); attachPhone(j); });
@@ -505,10 +505,12 @@ function camFor(shot, t, lt) {
     case 'grec_photo': pos = new THREE.Vector3(-0.8, 2.9, -1.4); tgt = new THREE.Vector3(-4.5, 2.75, -1.4); fov = 42 - ease(k * 1.4) * 16; break;
   }
   if (!/window|samir/.test(set)) { pos.y += 0.75; tgt.y += 0.75; } // Inès grande (~1m70)
+  if (shot.id === 'I0' && lt < 0.7) { const z = 1 - ease(lt / 0.7); pos.z -= 2.6 * z; pos.y -= 0.15 * z; fov -= 6 * z; }
   // punch-in sur les BADDIES
   for (const b of (shot.baddies || [])) { const d = t - b; if (d > -0.05 && d < 1.0) { const z = back(d / 0.18) * (1 - ease((d - 0.6) / 0.4)); fov -= 7 * z; } }
   let shake = 0;
   for (const b of (shot.baddies || [])) { const d = t - (b + 0.25); if (d > 0 && d < 0.35) shake = Math.max(shake, (1 - d / 0.35) * (shot.sad ? 0.02 : 0.09)); }
+  if (shot.id === 'I0' && lt < 0.6) shake = Math.max(shake, (1 - lt / 0.6) * 0.14);
   if (shot.shake && lt < 0.5) shake = Math.max(shake, (1 - lt / 0.5) * 0.1);
   if (shot._shout) shake = Math.max(shake, 0.06 * shot._shout);
   if (shake) { pos.x += Math.sin(t * 91) * shake; pos.y += Math.cos(t * 73) * shake; }
@@ -526,20 +528,55 @@ const chunks = []; { let cur = [];
 const COL = { ines: '#ffe14d', kenza: '#7dff8a', rolande: '#ff9ad5' };
 function strokeText(txt, x, y, size, fill, sw = 0.16) { ui.font = `900 ${size}px M`; ui.lineJoin = 'round'; ui.lineWidth = size * sw; ui.strokeStyle = '#000'; ui.strokeText(txt, x, y); ui.fillStyle = fill; ui.fillText(txt, x, y); }
 const TITLE = ['Dans ma cité tout le monde', 'poucave mais PAS moi'];
-function bold(txt_, x, y, size, maxW = 980) {
+function bold(txt_, x, y, size, maxW = 980, fill = '#fff') {
   ui.font = `${size}px A`; const w = ui.measureText(txt_).width; if (w > maxW) { size *= maxW / w; ui.font = `${size}px A`; }
   ui.textAlign = 'center'; ui.textBaseline = 'middle'; ui.lineJoin = 'round'; ui.miterLimit = 2;
   ui.save(); ui.shadowColor = 'rgba(0,0,0,0.85)'; ui.shadowBlur = size * 0.12; ui.shadowOffsetY = size * 0.06;
   ui.lineWidth = size * 0.2; ui.strokeStyle = '#000'; ui.strokeText(txt_, x, y); ui.restore();
-  ui.lineWidth = size * 0.2; ui.strokeStyle = '#000'; ui.strokeText(txt_, x, y); ui.fillStyle = '#fff'; ui.fillText(txt_, x, y);
+  ui.lineWidth = size * 0.2; ui.strokeStyle = '#000'; ui.strokeText(txt_, x, y); ui.fillStyle = fill; ui.fillText(txt_, x, y);
+}
+let GROUPS = null;
+function subGroups() {
+  const g = []; let cur = [];
+  for (const w of words) { const prev = cur[cur.length - 1];
+    if (cur.length && (cur.length >= 3 || w.s - prev.e > 0.28 || /[.,!?…]$/.test(prev.w))) { g.push(cur); cur = []; }
+    cur.push(w); }
+  if (cur.length) g.push(cur);
+  return g.map((ws, i) => ({ ws, i, s: ws[0].s, e: ws[ws.length - 1].e }));
+}
+function hiColor(w) {
+  const u = w.toUpperCase();
+  if (/BADDIES/.test(u)) return '#ff3d9a';
+  if (/\d|€|MAILLE|LIQUIDE|PAY/.test(u)) return '#3dff7a';
+  if (/POUCAV|GRILL|CRAM|HONTE|CHEH|RAQUET|RACKET/.test(u)) return '#ff3b30';
+  return '#ffe14d';
 }
 function drawSubs(t) {
   bold(TITLE[0], W / 2, 170, 92); bold(TITLE[1], W / 2, 282, 92);
-  let cur = null; for (const w of words) { if (t >= w.s - 0.04 && t <= w.e + 0.12) cur = w; }
-  if (!cur) cur = words.filter(w => w.e <= t && t - w.e < 0.35).pop();
-  if (!cur) return;
-  const k = back((t - cur.s + 0.04) / 0.12);
-  ui.save(); ui.translate(W / 2, 1230); ui.scale(0.7 + 0.3 * k, 0.7 + 0.3 * k); bold(cur.w, 0, 0, 176, 940); ui.restore();
+  if (!GROUPS) GROUPS = subGroups();
+  let gi = -1; for (const g of GROUPS) { if (t >= g.s - 0.05) gi = g.i; else break; }
+  if (gi < 0) return; const g = GROUPS[gi], nx = GROUPS[gi + 1];
+  if (t > g.e + 0.4 && !(nx && t >= nx.s - 0.05)) return;
+  const size = 150, gap = 64;
+  ui.font = `${size}px A`;
+  const items = g.ws.map(w => ({ w, txt: w.w.toUpperCase(), wd: ui.measureText(w.w.toUpperCase()).width }));
+  let tot = items.reduce((a, b) => a + b.wd, 0) + gap * (items.length - 1);
+  const sc = Math.min(1, 900 / tot);
+  const kin = back((t - g.s + 0.05) / 0.16), tilt = (g.i % 2 ? -1 : 1) * 0.035 * (1 - 0.5 * kin);
+  ui.save(); ui.translate(W / 2, 1240 + (1 - kin) * 40); ui.rotate(tilt); ui.scale(sc * (0.55 + 0.45 * kin), sc * (0.55 + 0.45 * kin));
+  let act = items[0]; for (const it of items) if (t >= it.w.s - 0.04) act = it;
+  let x = -tot / 2;
+  for (const it of items) {
+    const on = it === act;
+    const said = t >= it.w.s - 0.04;
+    const kp = on ? back((t - it.w.s + 0.04) / 0.1) : 0;
+    const z = on ? 1 + 0.12 * kp : 1;
+    ui.save(); ui.translate(x + it.wd / 2, on ? -8 * kp : 0); ui.scale(z, z);
+    ui.globalAlpha = said ? 1 : 0.55;
+    bold(it.txt, 0, 0, size, 2000, on ? hiColor(it.txt) : '#fff');
+    ui.restore(); x += it.wd + gap;
+  }
+  ui.restore();
 }
 function rr(x, y, w, h, r, fill, stroke) { ui.beginPath(); ui.roundRect(x, y, w, h, r); if (fill) { ui.fillStyle = fill; ui.fill(); } if (stroke) { ui.strokeStyle = stroke; ui.lineWidth = 6; ui.stroke(); } }
 function txt(s, x, y, size, color, weight = 800, align = 'left') { ui.font = `${weight} ${size}px M`; ui.fillStyle = color; ui.textAlign = align; ui.textBaseline = 'middle'; ui.fillText(s, x, y); }
@@ -562,6 +599,7 @@ function profile(t, shot, name, handle, followers, avatar, k) {
 }
 function drawUI(t, shot) {
   ui.clearRect(0, 0, W, H);
+  if (t < 0.25) { ui.fillStyle = `rgba(255,255,255,${(1 - t / 0.25) * 0.9})`; ui.fillRect(0, 0, W, H); }
   const lt = t - shot.start;
   // carte « 2 SEMAINES PLUS TÔT »
   const cd = TL.card; if (t >= cd.start && t < cd.end) { const k = (t - cd.start) / (cd.end - cd.start); ui.fillStyle = '#000'; ui.fillRect(0, 0, W, H);
@@ -626,7 +664,7 @@ window.setTime = (t) => {
   const talk = (who) => s.who === who && speaking(s, t);
   const bad = (s.baddies || []).map(b => t - b).find(d => d > -0.15 && d < 1.1);
   const raise = bad != null ? clamp((bad + 0.15) / 0.2) * (1 - ease((bad - 0.8) / 0.3)) : 0;
-  if (vis === 'rain') { updateRain(t); const c = C.inesWet; c.position.set(0, 0, 0); pose(c, t, { talk: talk('ines'), raise: raise * (s.sad ? 0.6 : 1), sad: s.sad && !bad, angry: !s.sad }); }
+  if (vis === 'rain') { updateRain(t); C.inesWet.visible = !s.sad; C.inesCry.visible = !!s.sad; const c = s.sad ? C.inesCry : C.inesWet; c.position.set(0, 0, 0); pose(c, t, { talk: talk('ines'), raise: raise * (s.sad ? 0.6 : 1), sad: s.sad && !bad, angry: !s.sad }); }
   if (vis === 'hall') { const c = C.inesHall; c.position.set(0, 0, 0); pose(c, t, { talk: talk('ines'), hips: true }); }
   if (vis === 'live') pose(C.jessica, t, { talk: true, phone: 1, bounce: false, tilt: Math.sin(t * 3) * 0.1 });
   if (vis === 'samir') { pose(C.samir, t, { phone: 1, look: Math.sin(t * 1.5) * 0.5 }); C.samir.userData.arms[0].sh.rotation.set(-1.3, 0, -0.3); pose(C.meufA, t, { seed: 1 }); pose(C.meufB, t, { seed: 2 }); }

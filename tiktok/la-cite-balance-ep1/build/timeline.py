@@ -1,5 +1,5 @@
 """Construit timeline.json (plans, sous-titres, bruitages) et mix.wav à partir des 3 voix."""
-import json, subprocess, numpy as np, os, re
+import sys, json, subprocess, numpy as np, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 VOIX = os.path.join(HERE, "..", "voix")
@@ -150,7 +150,16 @@ cue("riser", wt("I13", "troisième") - 1.3, -6, 1.34); cue("window", S["R14"]["s
 cue("cash", wt("I15", "payé") + 0.2, -8, 2.2)
 cue("impact", S["K16"]["start"] + 0.75, 0, 0.13)
 
-mix = voice * 1.0 + fx * 0.55
+# ---------- musique de fond (beat original, cf. music/beat.py) ----------
+subprocess.run([sys.executable, os.path.join(HERE, "music", "beat.py"), str(SR), str(TOTAL + 1)], check=True)
+mus = np.load(os.path.join(HERE, "music", "beat.npy"))[:len(voice)]
+mus = np.pad(mus, (0, len(voice) - len(mus)))
+env = np.convolve(np.abs(voice), np.ones(int(0.05 * SR)) / int(0.05 * SR), mode="same")      # enveloppe de la voix
+duck = 1.0 - 0.55 * np.clip(env / (np.percentile(env, 90) + 1e-9), 0, 1)                      # la musique baisse sous la voix
+duck = np.convolve(duck, np.ones(int(0.12 * SR)) / int(0.12 * SR), mode="same")
+gate = np.ones_like(mus); i0, i1 = int(card["start"] * SR), int(card["end"] * SR); gate[i0:i1] = 0      # coupure sur le disque rayé
+mus = mus * duck * gate * 0.30
+mix = voice * 1.0 + fx * 0.55 + mus
 peak = np.max(np.abs(mix)); mix = mix / max(peak, 1e-6) * 0.89
 wav = os.path.join(HERE, "mix.wav")
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
