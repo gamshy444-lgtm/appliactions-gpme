@@ -1,4 +1,4 @@
-# « La Tess Balance » — épisode 1 (≈ 70 s, 9:16, 3D façon blocs/Roblox)
+# « La Poucave de la Cité » — épisode 1 (≈ 70 s, 9:16, 3D façon blocs/Roblox)
 
 Version cité. Le format s'inspire de la vidéo de référence : une narratrice glam vend les potins de sa cité, se fait griller, et la vieille voisine lui renvoie le karma. Les noms, le gimmick, les ragots, l'indice et la chute ont été changés.
 
@@ -16,12 +16,11 @@ ElevenLabs : modèle **Eleven v3**. Les [balises] en anglais sont des consignes 
 | **Jessica** (la voisine, 26 ans) | Rose fuchsia, perruque blonde, toujours en live | (ne parle pas) |
 | **Mme Rolande** (3e gauche, 74 ans) | Bigoudis, robe de chambre fleurie, lunettes en demi-lune, toujours à sa fenêtre | Vieille dame lente, faussement gentille |
 
-Gimmick d'Inès : elle claque ses ongles dorés → **« FLOKO FLOKO ! »** (bruitage d'impact).
+Gimmick d'Inès : elle claque ses ongles dorés → **« BADDIES BADDIES ! »** (bruitage d'impact).
 
 ### Lexique de cité utilisé (pour toi, pas à l'écran)
-- **tess** = cité
 - **daronne** = mère / vieille dame
-- **balance / poucave** = celle qui dénonce
+- **poucave** = celle qui dénonce
 - **chouffer** = surveiller, faire le guet
 - **zarma** = « soi-disant » (moqueur)
 - **wallah** = je te jure
@@ -44,24 +43,24 @@ Gimmick d'Inès : elle claque ses ongles dorés → **« FLOKO FLOKO ! »** (bru
 
 | # | Qui | Réplique (texte à l'écran) | Image |
 |---|---|---|---|
-| 0a | Inès | Une daronne de 74 ans m'a rackettée. Moi. LA balance de la tess. | **COLD OPEN** : Inès trempée sous la pluie, mascara qui coule |
+| 0a | Inès | Une daronne de 74 ans m'a rackettée. Moi. LA poucave de la cité. | **COLD OPEN** : Inès trempée sous la pluie, mascara qui coule |
 | 0b | Mme Rolande | En liquide, ma chérie. | Mme Rolande à sa fenêtre, agite 80 € |
-| 0c | Inès | Attends, j'te raconte. FLOKO FLOKO ! | Smash cut + « 2 SEMAINES PLUS TÔT » |
-| 1 | Inès | Dans ma tess, tout le monde fout la merde, wallah. Sauf moi. | Inès devant le hall, ongles face caméra |
+| 0c | Inès | Attends, j'te raconte. BADDIES BADDIES ! | Smash cut + « 2 SEMAINES PLUS TÔT » |
+| 1 | Inès | Dans ma cité, tout le monde fout la merde, wallah. Sauf moi. | Inès devant le hall, ongles face caméra |
 | 2 | Inès | Jessica, elle clashe son ex en live tous les jeudis. Zarma elle l'a oublié. | Live de Jessica, commentaires « 🍿 » |
 | 3 | Inès | Samir, deux meufs. Même bâtiment. Même Wi-Fi. Le bolosse. | Deux fenêtres, même nom de box |
 | 4 | Inès | Et Mme Rolande, la daronne du 3e, elle chouffe tout le monde de sa fenêtre. Elle sait même pas envoyer un vocal, la miskina. | Mme Rolande derrière son rideau |
-| 5 | Inès | Moi, les embrouilles, j'en fais pas. J'les vends. FLOKO FLOKO ! | Gros plan ongles + impact |
-| 6 | Inès | La Tess Balance, c'est moi. En scred. Quarante mille abonnés. Même ma sœur, elle sait pas. | Compte « La Tess Balance », 40 k |
-| 7 | Kenza | WESH, T'AS VU CE QU'A BALANCÉ LA TESS BALANCE ?! C'EST OUF ! | Kenza déboule dans la chambre |
-| 8 | Inès | T'as un dossier ? J'le balance. Gratuit. Tu veux que j'supprime ? Cinquante balles. Vite ? Cent. | Tarifs à l'écran |
+| 5 | Inès | Moi, les embrouilles, j'en fais pas. J'les vends. BADDIES BADDIES ! | Gros plan ongles + impact |
+| 6 | Inès | La Poucave de la Cité, c'est moi. En scred. Quarante mille abonnés. Même ma sœur, elle sait pas. | Compte « La Poucave de la Cité », 40 k |
+| 7 | Kenza | WESH, T'AS VU CE QU'A POUCAVÉ LA POUCAVE DE LA CITÉ ?! C'EST OUF ! | Kenza déboule dans la chambre |
+| 8 | Inès | T'as un dossier ? J'le poucave. Gratuit. Tu veux que j'supprime ? Cinquante balles. Vite ? Cent. | Tarifs à l'écran |
 | 9 | Inès | Jessica m'a payée pour poucave Samir. Samir m'a payée pour supprimer. Sa deuxième meuf m'a payée pour remettre. Une publi, trois fois la maille. | Billets qui tombent, « cha-ching » ×3 |
-| 10 | Inès | Mais Samir, il s'est calmé. Plus de dossiers. Alors j'ai fabriqué le mien. Au grec, derrière lui, j'ai pris son tel en photo. Balancé. | Inès au grec, téléphone levé |
+| 10 | Inès | Mais Samir, il s'est calmé. Plus de dossiers. Alors j'ai fabriqué le mien. Au grec, derrière lui, j'ai pris son tel en photo. Poucavé. | Inès au grec, téléphone levé |
 | 11 | Kenza | Attends… c'est qui le reflet dans la vitre là ?! T'ES CRAMÉE ! | Zoom « AGRANDIR x8 » sur le reflet |
-| 12 | Inès | Doudoune lilas. Ongles dorés. Cinq centimètres. Y'en a qu'une dans toute la tess. Moi. J'suis grillée. | Reflet net : c'est Inès |
-| 13 | Inès | Le lendemain, nouvelle page : « Inès la Poucave ». Balancée par… le 3e gauche. | Compte « Inès la Poucave », photo de Mme Rolande |
+| 12 | Inès | Doudoune lilas. Ongles dorés. Cinq centimètres. Y'en a qu'une dans toute la cité. Moi. J'suis grillée. | Reflet net : c'est Inès |
+| 13 | Inès | Le lendemain, nouvelle page : « Inès la Poucave ». Poucavée par… le 3e gauche. | Compte « Inès la Poucave », photo de Mme Rolande |
 | 14 | Mme Rolande | Pour supprimer, c'est quatre-vingts euros, ma chérie. En liquide. | Mme Rolande tend la main par la fenêtre |
-| 15 | Inès | J'ai payé. Elle l'a remise en ligne « à la demande générale ». La hagra. Elle m'a prise pour une michto, la vieille ? J'ai le seum. FLOKO… floko. | Inès sous la pluie, ongles qui claquent mollement |
+| 15 | Inès | J'ai payé. Elle l'a remise en ligne « à la demande générale ». La hagra. Elle m'a prise pour une michto, la vieille ? J'ai le seum. BADDIES… baddies. | Inès sous la pluie, ongles qui claquent mollement |
 | 16 | Kenza | CHEH ! | Kenza à la fenêtre, mort de rire |
 
 ---
@@ -76,20 +75,20 @@ Young French woman, 24 years old, from a Paris suburb housing estate. Confident,
 ```
 **Texte :**
 ```
-[angry] Une daronne de soixante-quatorze ans m'a rackettée… Moi. LA balance de la tess.
-[sarcastic] Attends, j'te raconte. [excited] FLOKO FLOKO !
-[confident] Dans ma tess, tout le monde fout la merde, wallah… Sauf moi.
+[angry] Une daronne de soixante-quatorze ans m'a rackettée… Moi. LA poucave de la cité.
+[sarcastic] Attends, j'te raconte. [excited] BADDIES BADDIES !
+[confident] Dans ma cité, tout le monde fout la merde, wallah… Sauf moi.
 [sarcastic] Jessica, elle clashe son ex en live tous les jeudis. Zarma elle l'a oublié. [laughs]
 Samir, deux meufs. Même bâtiment. Même Wi-Fi. [snorts] Le bolosse.
 Et Mme Rolande, la daronne du 3e, elle chouffe tout le monde de sa fenêtre. [sarcastic] Elle sait même pas envoyer un vocal, la miskina.
-[mischievously] Moi, les embrouilles, j'en fais pas… J'les vends. [excited] FLOKO FLOKO !
-La Tess Balance, c'est moi. [whispers] En scred. Quarante mille abonnés. Même ma sœur, elle sait pas.
-[confident] T'as un dossier ? J'le balance. Gratuit. Tu veux que j'supprime ? Cinquante balles. [mischievously] Vite ? Cent.
+[mischievously] Moi, les embrouilles, j'en fais pas… J'les vends. [excited] BADDIES BADDIES !
+La Poucave de la Cité, c'est moi. [whispers] En scred. Quarante mille abonnés. Même ma sœur, elle sait pas.
+[confident] T'as un dossier ? J'le poucave. Gratuit. Tu veux que j'supprime ? Cinquante balles. [mischievously] Vite ? Cent.
 Jessica m'a payée pour poucave Samir. Samir m'a payée pour supprimer. Sa deuxième meuf m'a payée pour remettre. [laughs] Une publi, trois fois la maille.
-[annoyed] Mais Samir, il s'est calmé. Plus de dossiers. [mischievously] Alors j'ai fabriqué le mien. Au grec, derrière lui, j'ai pris son tel en photo. Balancé.
-[nervous] Doudoune lilas. Ongles dorés. Cinq centimètres… Y'en a qu'une dans toute la tess. Moi. [sighs] J'suis grillée.
-[annoyed] Le lendemain, nouvelle page : « Inès la Poucave ». Balancée par… [surprised] le 3e gauche.
-[angry] J'ai payé. Elle l'a remise en ligne « à la demande générale ». La hagra ! Elle m'a prise pour une michto, la vieille ? [sighs] J'ai le seum. [sad] FLOKO… floko.
+[annoyed] Mais Samir, il s'est calmé. Plus de dossiers. [mischievously] Alors j'ai fabriqué le mien. Au grec, derrière lui, j'ai pris son tel en photo. Poucavé.
+[nervous] Doudoune lilas. Ongles dorés. Cinq centimètres… Y'en a qu'une dans toute la cité. Moi. [sighs] J'suis grillée.
+[annoyed] Le lendemain, nouvelle page : « Inès la Poucave ». Poucavée par… [surprised] le 3e gauche.
+[angry] J'ai payé. Elle l'a remise en ligne « à la demande générale ». La hagra ! Elle m'a prise pour une michto, la vieille ? [sighs] J'ai le seum. [sad] BADDIES… baddies.
 ```
 
 ## KENZA — tout son texte
@@ -100,7 +99,7 @@ Young French woman, 23 years old, high-pitched, loud and over-dramatic, gets shr
 ```
 **Texte :**
 ```
-[shouts] WESH, T'AS VU CE QU'A BALANCÉ LA TESS BALANCE ?! [excited] C'EST OUF !
+[shouts] WESH, T'AS VU CE QU'A POUCAVÉ LA POUCAVE DE LA CITÉ ?! [excited] C'EST OUF !
 [curious] Attends… c'est qui le reflet dans la vitre là ?! [shouts] T'ES CRAMÉE !
 [laughs harder] CHEH !
 ```
@@ -127,8 +126,8 @@ Elderly French woman, 74 years old. Slow, soft and slightly shaky voice, falsely
 J'ai retiré [deadpan], [outraged], [deflated], [gulps], [pause] et [sweetly]. Ils ne sont pas dans la liste officielle et le rendu était aléatoire.
 
 ## Notes de montage
-- Bruitage d'impact + claquement d'ongles sur chaque « FLOKO FLOKO ! ».
+- Bruitage d'impact + claquement d'ongles sur chaque « BADDIES BADDIES ! ».
 - « Cha-ching » sur les paiements, notifs de live, flash de capture pour Mme Rolande.
 - Scan « AGRANDIR x8 » avec bips au moment du reflet.
-- Pluie + silence brutal sur le dernier « floko », puis « CHEH ! » de Kenza en punchline.
-- Légende : « Dans ma tess tout le monde balance… sauf moi 💅 » + #histoire #tess #embrouille
+- Pluie + silence brutal sur le dernier « baddies », puis « CHEH ! » de Kenza en punchline.
+- Légende : « Dans ma cité tout le monde poucave… sauf moi 💅 » + #histoire #cité #poucave #baddie
