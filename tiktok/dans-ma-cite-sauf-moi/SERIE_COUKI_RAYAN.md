@@ -6,7 +6,7 @@ La fin MAGOOOO VIIIICE reste, puis « Partie suivante » pour faire revenir les 
 
 ## Partie 1 : Tout le monde pleure son ex… sauf moi
 ```
-[excited] Wesh, c'est Couki ! Dans ma ville, tout le monde pleure son ex ! Sauf moi ! [laughs] Clock it !!
+[excited] Dans ma ville, tout le monde pleure son ex ! Sauf moi ! [laughs] Clock it !!
 
 [excited] Maëva, cette connasse, elle écoute du Céline Dion dans le bus… [gasps] à fond, sans écouteurs ! VIIIICE !
 
@@ -18,12 +18,12 @@ La fin MAGOOOO VIIIICE reste, puis « Partie suivante » pour faire revenir les 
 
 [whispers] … Sauf que ce soir, au grec… j'ai vu Rayan. Avec une meuf. [gasps] Et la meuf… c'était Shaïna. Ma meilleure amie.
 
-[laughs] Couki ! MAGOOOO ! VIIIICE ! [whispers] Partie deux… si vous voulez savoir.
+[laughs] MAGOOOO ! VIIIICE ! [whispers] Partie deux… si vous voulez savoir.
 ```
 
 ## Partie 2 : Tout le monde se dit vrai… sauf moi
 ```
-[excited] Wesh, c'est Couki ! Partie deux ! Dans ma ville, tout le monde se dit vrai ! [laughs] Elles ont que du vice ! Clock it !!
+[excited] Dans ma ville, tout le monde se dit vrai ! [laughs] Elles ont que du vice ! Clock it !!
 
 [excited] Shaïna, cette vicieuse, elle m'appelle : « ma sœur, je t'aime ! » [gasps] Avec la doudoune que Rayan m'avait offerte ! VIIIICE !
 
@@ -33,12 +33,12 @@ La fin MAGOOOO VIIIICE reste, puis « Partie suivante » pour faire revenir les 
 
 [whispers] … Alors j'ai pris son téléphone. Deux secondes. [gasps] Et y avait un message de Rayan : « elle sait pas, hein ? »
 
-[laughs] Couki ! MAGOOOO ! VIIIICE ! [whispers] Partie trois. Elle sait pas… quoi ?
+[laughs] MAGOOOO ! VIIIICE ! [whispers] Partie trois. Elle sait pas… quoi ?
 ```
 
 ## Partie 3 : Tout le monde est jaloux… sauf moi
 ```
-[excited] Wesh, c'est Couki ! Partie trois ! Dans ma ville, tout le monde est jaloux ! Sauf moi ! [laughs] Clock it !!
+[excited] Dans ma ville, tout le monde est jaloux ! Sauf moi ! [laughs] Clock it !!
 
 [excited] Normal ! Moi je suis pas jalouse ! J'ai juste suivi Rayan… [gasps] pendant trois jours ! VIIIICE !
 
@@ -48,12 +48,12 @@ La fin MAGOOOO VIIIICE reste, puis « Partie suivante » pour faire revenir les 
 
 [whispers] … Et là, à la caisse… [gasps] Shaïna. Avec un bouquet. Et une bague.
 
-[laughs] Couki ! MAGOOOO ! VIIIICE ! [whispers] Partie quatre. La bague… elle est pour qui ?
+[laughs] MAGOOOO ! VIIIICE ! [whispers] Partie quatre. La bague… elle est pour qui ?
 ```
 
 ## Partie 4 (finale) : Tout le monde se fait avoir… sauf moi
 ```
-[excited] Wesh, c'est Couki ! Partie quatre, la finale ! Dans ma ville, tout le monde se fait avoir ! Sauf moi ! [laughs] Clock it !!
+[excited] Dans ma ville, tout le monde se fait avoir ! Sauf moi ! [laughs] Clock it !!
 
 [excited] Je sors du Lidl… prête à taper un scandale ! [gasps] Et là, tout le bâtiment est en bas ! VIIIICE !
 
@@ -63,7 +63,7 @@ La fin MAGOOOO VIIIICE reste, puis « Partie suivante » pour faire revenir les 
 
 [whispers] … Il m'a demandée en mariage. Devant le Lidl. [mischievously] Et moi, j'ai dit… « je réfléchis ». Une queen, ça se mérite. Clock it !!
 
-[laughs] Couki ! MAGOOOO ! VIIIICE !
+[laughs] MAGOOOO ! VIIIICE !
 ```
 
 ## Description type (à changer par partie)

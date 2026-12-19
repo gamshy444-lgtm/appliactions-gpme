@@ -9,14 +9,14 @@
 - Donc : on attaque par les thèmes ex / « se dit vrai » / jalousie, puis les 7 textes relations déjà écrits.
 
 ## Règles pour ElevenLabs (Victoria, Stability Creative)
-- « Couki » = Cookie écrit pour être bien prononcé. Fin fixe : [laughs] Couki ! MAGOOOO ! VIIIICE !
+- « Couki » = Cookie écrit pour être bien prononcé. Fin fixe : [laughs] MAGOOOO ! VIIIICE !
 - Vérifie après chaque génération qu'aucune phrase n'a sauté (ça arrive avec v3).
 
 ---
 
 ## P1. Tout le monde pleure son ex… sauf moi  ⭐ (tendance n°1)
 ```
-[excited] Wesh, c'est Couki ! Dans ma ville, tout le monde pleure son ex ! Sauf moi ! [laughs] Clock it !!
+[excited] Dans ma ville, tout le monde pleure son ex ! Sauf moi ! [laughs] Clock it !!
 
 [excited] Shaïna, cette connasse, elle écoute du Céline Dion dans le bus… [gasps] à fond, sans écouteurs ! VIIIICE !
 
@@ -28,12 +28,12 @@
 
 [whispers] … Bon. Ce soir, j'ai vu mon ex avec une autre. [mischievously] J'ai pas pleuré. J'ai juste mangé quatre cookies.
 
-[laughs] Couki ! MAGOOOO ! VIIIICE !
+[laughs] MAGOOOO ! VIIIICE !
 ```
 
 ## P2. Tout le monde se dit vrai… sauf moi (« claiming they real »)
 ```
-[excited] Wesh, c'est Couki ! Dans ma ville, tout le monde se dit vrai ! [laughs] Ils ont que du vice ! Clock it !!
+[excited] Dans ma ville, tout le monde se dit vrai ! [laughs] Ils ont que du vice ! Clock it !!
 
 [excited] Inaya, elle dit « moi je suis loyale »… [gasps] elle a balancé sa meilleure amie pour un Snap ! VIIIICE !
 
@@ -45,12 +45,12 @@
 
 [whispers] … Et non, j'ai pas vingt comptes. [mischievously] J'en ai vingt-trois.
 
-[laughs] Couki ! MAGOOOO ! VIIIICE !
+[laughs] MAGOOOO ! VIIIICE !
 ```
 
 ## P3. Tout le monde est jaloux en couple… sauf moi
 ```
-[excited] Wesh, c'est Couki ! Dans ma ville, tout le monde est jaloux en couple ! Sauf moi ! [laughs] Clock it !!
+[excited] Dans ma ville, tout le monde est jaloux en couple ! Sauf moi ! [laughs] Clock it !!
 
 [excited] Yasmine, cette connasse, elle fouille le téléphone de son mec… [gasps] pendant qu'il dort ! Avec son doigt ! VIIIICE !
 
@@ -62,12 +62,12 @@
 
 [whispers] … Rayan, t'étais où à quinze heures douze ? [mischievously] Ta localisation, elle dit Lidl. T'as rien acheté.
 
-[laughs] Couki ! MAGOOOO ! VIIIICE !
+[laughs] MAGOOOO ! VIIIICE !
 ```
 
 ## P4. Tout le monde stalke son ex… sauf moi
 ```
-[excited] Wesh, c'est Couki ! Dans ma ville, tout le monde stalke son ex ! Sauf moi ! [laughs] Clock it !!
+[excited] Dans ma ville, tout le monde stalke son ex ! Sauf moi ! [laughs] Clock it !!
 
 [excited] Maëva, elle regarde ses stories… [gasps] avec le compte de sa petite cousine de huit ans ! VIIIICE !
 
@@ -79,12 +79,12 @@
 
 [whispers] … Mohamed. Il s'appelle Mohamed. [mischievously] Vingt-quatre ans. Il a mangé un tacos hier. Je dis ça, je dis rien.
 
-[laughs] Couki ! MAGOOOO ! VIIIICE !
+[laughs] MAGOOOO ! VIIIICE !
 ```
 
 ## P5. Tout le monde fait le couple parfait sur Insta… sauf moi
 ```
-[excited] Wesh, c'est Couki ! Dans ma ville, tout le monde fait le couple parfait sur Insta ! [laughs] Que du vice ! Clock it !!
+[excited] Dans ma ville, tout le monde fait le couple parfait sur Insta ! [laughs] Que du vice ! Clock it !!
 
 [excited] Shaïna, elle poste « mon roi, mon tout »… [gasps] il l'a bloquée hier soir ! VIIIICE !
 
@@ -96,12 +96,12 @@
 
 [whispers] … En vrai, je poste pas… [mischievously] parce que Rayan, il sait même pas qu'on est ensemble.
 
-[laughs] Couki ! MAGOOOO ! VIIIICE !
+[laughs] MAGOOOO ! VIIIICE !
 ```
 
 ## P6. Tout le monde change pour un mec… sauf moi
 ```
-[excited] Wesh, c'est Couki ! Dans ma ville, toutes les meufs, elles changent pour un mec ! Sauf moi ! [laughs] Clock it !!
+[excited] Dans ma ville, toutes les meufs, elles changent pour un mec ! Sauf moi ! [laughs] Clock it !!
 
 [excited] Nour, elle s'est mise au foot… [gasps] elle sait même pas c'est quoi un corner ! VIIIICE !
 
@@ -113,12 +113,12 @@
 
 [whispers] … Bon. Depuis Rayan, je regarde la Ligue des champions. [mischievously] J'ai même un maillot. De l'OM. Il est au PSG.
 
-[laughs] Couki ! MAGOOOO ! VIIIICE !
+[laughs] MAGOOOO ! VIIIICE !
 ```
 
 ## P7. Tout le monde joue au riche… sauf moi
 ```
-[excited] Wesh, c'est Couki ! Dans ma ville, tout le monde joue au riche ! Sauf moi ! [laughs] Clock it !!
+[excited] Dans ma ville, tout le monde joue au riche ! Sauf moi ! [laughs] Clock it !!
 
 [excited] Momo, il loue une Mercedes pour une story… [gasps] il rentre en trottinette ! VIIIICE !
 
@@ -132,12 +132,12 @@
 
 [whispers] … Cette doudoune ? [mischievously] Ouais, elle est payée en quatre fois. Il me reste trois fois.
 
-[laughs] Couki ! MAGOOOO ! VIIIICE !
+[laughs] MAGOOOO ! VIIIICE !
 ```
 
 ## P8. Toutes les meufs sont sur le même mec… sauf moi
 ```
-[excited] Wesh, c'est Couki ! Dans ma ville, toutes les meufs sont sur le même mec ! Sauf moi ! [laughs] Clock it !!
+[excited] Dans ma ville, toutes les meufs sont sur le même mec ! Sauf moi ! [laughs] Clock it !!
 
 [excited] Lina, elle passe devant son bâtiment… [gasps] six fois par jour ! Avec un sac vide ! VIIIICE !
 
@@ -149,5 +149,5 @@
 
 [whispers] … D'ailleurs, il prend le bus de dix-sept heures quatre. [mischievously] Je dis ça, je sais pas pourquoi je sais ça.
 
-[laughs] Couki ! MAGOOOO ! VIIIICE !
+[laughs] MAGOOOO ! VIIIICE !
 ```

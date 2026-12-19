@@ -5,7 +5,7 @@
 
 ## Partie 1 : Toutes les meufs me copient
 ```
-[excited] Wesh, c'est Couki ! Dans ma ville, toutes ces connasses, elles me copient ! Sauf qu'elles y arrivent pas ! [laughs] Clock it !!
+[excited] Dans ma ville, toutes ces connasses, elles me copient ! Sauf qu'elles y arrivent pas ! [laughs] Clock it !!
 
 [excited] Maëva, elle a pris ma coiffure… [gasps] on dirait un brocoli sous la pluie ! VIIIICE !
 
@@ -17,12 +17,12 @@
 
 [whispers] … Sauf que ce matin, ma daronne m'a dit : [gasps] « Couki est passée hier soir ». J'étais pas sortie.
 
-[laughs] Couki ! MAGOOOO ! VIIIICE ! [whispers] Partie deux. C'était qui… chez ma daronne ?
+[laughs] MAGOOOO ! VIIIICE ! [whispers] Partie deux. C'était qui… chez ma daronne ?
 ```
 
 ## Partie 2 : Tout le monde veut être moi
 ```
-[excited] Wesh, c'est Couki ! Partie deux ! Dans ma ville, tout le monde veut être moi ! [laughs] Clock it !!
+[excited] Dans ma ville, tout le monde veut être moi ! [laughs] Clock it !!
 
 [excited] Kelly, cette vicieuse, elle est allée chez ma daronne… [gasps] en disant qu'elle était moi ! Et ma daronne, elle a rien vu ! VIIIICE !
 
@@ -32,12 +32,12 @@
 
 [whispers] … Et là, mon téléphone vibre. TikTok. [gasps] Une vidéo « Dans ma ville… sauf moi ». Un million de vues. Mais c'est pas moi. C'est elle.
 
-[laughs] Couki ! MAGOOOO ! VIIIICE ! [whispers] Partie trois. Elle m'a volé… ma vie ?
+[laughs] MAGOOOO ! VIIIICE ! [whispers] Partie trois. Elle m'a volé… ma vie ?
 ```
 
 ## Partie 3 (finale) : Personne m'arrive à la cheville
 ```
-[excited] Wesh, c'est Couki ! Partie trois, la finale ! Dans ma ville, personne m'arrive à la cheville ! [laughs] Clock it !!
+[excited] Dans ma ville, personne m'arrive à la cheville ! [laughs] Clock it !!
 
 [excited] Je débarque au bâtiment C… en doudoune, lunettes, gloss ! [gasps] Prête à taper un scandale ! VIIIICE !
 
@@ -49,14 +49,14 @@
 
 [excited] Bon. Je l'ai adoptée. Une queen, ça partage la couronne… un peu. Clock it !!
 
-[laughs] Couki ! MAGOOOO ! VIIIICE !
+[laughs] MAGOOOO ! VIIIICE !
 ```
 
 # SÉRIE 3 : MADAME JOSIANE SAIT TOUT
 
 ## Partie 1 : Tout le monde est poucave… sauf moi
 ```
-[excited] Wesh, c'est Couki ! Dans ma ville, tout le monde est poucave ! Sauf moi ! [laughs] Clock it !!
+[excited] Dans ma ville, tout le monde est poucave ! Sauf moi ! [laughs] Clock it !!
 
 [excited] Nour, la poucave, tu lui dis un truc à midi… [gasps] à midi cinq, c'est sur TikTok ! VIIIICE !
 
@@ -68,12 +68,12 @@
 
 [whispers] … Ce matin, dans l'ascenseur, elle m'a regardée… [gasps] et elle m'a dit : « Je sais ce que t'as fait le quatorze juillet. »
 
-[laughs] Couki ! MAGOOOO ! VIIIICE ! [whispers] Partie deux. J'ai fait quoi… le quatorze juillet ?
+[laughs] MAGOOOO ! VIIIICE ! [whispers] Partie deux. J'ai fait quoi… le quatorze juillet ?
 ```
 
 ## Partie 2 : Tout le monde ment… sauf moi
 ```
-[excited] Wesh, c'est Couki ! Partie deux ! Dans ma ville, tout le monde ment ! Sauf moi ! [laughs] Clock it !!
+[excited] Dans ma ville, tout le monde ment ! Sauf moi ! [laughs] Clock it !!
 
 [excited] Alors le quatorze juillet… j'étais chez moi ! Toute seule ! [gasps] Bon, avec Rayan. Et Momo. Et un barbecue sur le balcon ! VIIIICE !
 
@@ -83,12 +83,12 @@
 
 [whispers] … Ce soir, je tape « Josiane » sur TikTok… [gasps] Compte « La daronne du deuxième ». Deux cent mille abonnés. Et la dernière vidéo… c'est moi. Avec le barbecue.
 
-[laughs] Couki ! MAGOOOO ! VIIIICE ! [whispers] Partie trois. Josiane… elle est influenceuse ?
+[laughs] MAGOOOO ! VIIIICE ! [whispers] Partie trois. Josiane… elle est influenceuse ?
 ```
 
 ## Partie 3 (finale) : Tout le monde se croit la queen… sauf moi
 ```
-[excited] Wesh, c'est Couki ! Partie trois, la finale ! Dans ma ville, tout le monde se croit la queen ! Sauf moi, parce que moi je le suis ! [laughs] Clock it !!
+[excited] Dans ma ville, tout le monde se croit la queen ! Sauf moi, parce que moi je le suis ! [laughs] Clock it !!
 
 [excited] Je monte au deuxième ! Je toque chez Josiane ! [gasps] Elle m'ouvre… en lunettes de soleil, avec un ring light ! VIIIICE !
 
@@ -98,5 +98,5 @@
 
 [whispers] … « Non. Mais je te propose une collab. » [mischievously] On a posté ensemble. Trois millions de vues. Le linge, elle me l'a fait rembourser.
 
-[laughs] Couki ! MAGOOOO ! VIIIICE !
+[laughs] MAGOOOO ! VIIIICE !
 ```
