@@ -44,3 +44,8 @@ Personnages à taille réelle : environ 6,5 têtes de haut, cou fin, jambes long
 - Têtes « boîte » : c'est le style avatar de la DA, on le garde. Mais les mecs ont la mâchoire carrée exprès.
 - Les figurants du fond sont encore les anciens bonhommes simples (blocs). À remplacer petit à petit par makeGirl/makeBoy.
 - Néon : la cédille de « Fiançailles » ne sort pas dans la police italique.
+
+## Journal
+- ep01 v2 rendue : `ep01/ep01_final.mp4` (1080x1920, 30 i/s, 43,0 s, -16,2 LUFS, 102 Mo). 7 analyses, moyenne de 5,0 à 7,8 (voir `ep01/qa/graph_qualite.png`).
+  - Ce qui est mieux : la tenue de la reine (manteau fourrure + corset rouge), les tresses de Rayan, les proportions réelles, le cadrage buste.
+  - Ce qui va moins bien : les figurants en blocs, les bras encore un peu « mannequin » au coude, le néon sans cédille, la tenue de Shaïna encore simple.
