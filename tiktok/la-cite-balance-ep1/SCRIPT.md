@@ -1,4 +1,4 @@
-# « La Cité Balance » — épisode 1 (≈ 85 s, 9:16, 3D façon blocs/Roblox)
+# « La Cité Balance » — épisode 1 (≈ 90 s, 9:16, 3D façon blocs/Roblox)
 
 Format inspiré de la vidéo de référence (narratrice glam qui vend les potins de son quartier, se fait griller, karma par la vieille voisine). Noms, gimmick, ragots, indice et chute modifiés : ce n'est pas une copie.
 
@@ -24,7 +24,10 @@ Gimmick d'Inès : elle claque ses ongles dorés → **« CLAC CLAC ! »** (bruit
 
 | # | Temps | Qui | Réplique (texte à l'écran) | Image |
 |---|---|---|---|---|
-| 1 | 0 s | Inès | Dans ma cité, tout le monde est en mode embrouille, wesh. Sauf moi. CLAC CLAC ! | Inès devant le hall, claque des ongles face caméra |
+| 0a | 0 s | Inès | Une mamie de 74 ans m'a rackettée. Moi. LA balance de la cité. | **COLD OPEN** : Inès trempée sous la pluie, gros plan, mascara qui coule |
+| 0b | 2,8 s | Mme Rolande | Liquide, ma chérie. | Contrechamp : Mme Rolande à sa fenêtre, agite 80 € en billets |
+| 0c | 4 s | Inès | Attends, je t'explique. CLAC CLAC ! | Smash cut + texte « 2 SEMAINES PLUS TÔT » |
+| 1 | 6 s | Inès | Dans ma cité, tout le monde est en mode embrouille, wesh. Sauf moi. | Inès devant le hall, claque des ongles face caméra |
 | 2 | 5 s | Inès | Jessica, elle s'embrouille avec son ex en live. Tous les jeudis. C'est une série Netflix. | Live de Jessica, commentaires « 🍿🍿 » |
 | 3 | 11 s | Inès | Samir, il a deux meufs. Même bâtiment. Elles partagent le même Wi-Fi, ces connes. | Deux fenêtres, même nom de box Wi-Fi |
 | 4 | 17 s | Inès | Mme Rolande du 3e, elle capture tout le monde. Soixante-quatorze ans. Elle sait même pas envoyer un vocal. | Mme Rolande à la fenêtre, flash de capture |
@@ -50,7 +53,9 @@ Young French woman, 24 years old, from a Paris suburb housing estate, confident 
 ```
 **Texte :**
 ```
-[confident] Dans ma cité, tout le monde est en mode embrouille, wesh. [pause] Sauf moi. [excited] CLAC CLAC !
+[furious] Une mamie de soixante-quatorze ans m'a rackettée. [pause] Moi. LA balance de la cité.
+[smug] Attends, je t'explique. [excited] CLAC CLAC !
+[confident] Dans ma cité, tout le monde est en mode embrouille, wesh. [pause] Sauf moi.
 [amused] Jessica, elle s'embrouille avec son ex en live. Tous les jeudis. [deadpan] C'est une série Netflix.
 Samir, il a deux meufs. Même bâtiment. [laughs] Elles partagent le même Wi-Fi, ces connes.
 Mme Rolande du 3e, elle capture tout le monde. Soixante-quatorze ans. [scoffs] Elle sait même pas envoyer un vocal.
@@ -84,6 +89,7 @@ Elderly French woman, 74 years old, slow and soft voice, falsely sweet and polit
 ```
 **Texte :**
 ```
+[sweetly] [mischievously] Liquide, ma chérie.
 [sweetly] Pour supprimer, c'est quatre-vingts euros, ma chérie. [pause] [mischievously] Liquide.
 ```
 
