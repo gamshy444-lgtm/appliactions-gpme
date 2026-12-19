@@ -1,6 +1,6 @@
 # « Dans ma ville, elles sont toutes fans de moi », V2 (parlé cité, comme Wilfried l'a dicté)
 
-Dans ma ville, les meufs, elles sont toutes fans de moi. Parce que je suis la queen. Vice.
+Dans ma ville, les meufs, elles sont toutes fans de moi. Elles ont que du vice. Parce que moi, je suis la queen.
 
 Shaïna, elle a acheté la même doudoune que moi… alors qu'elle a même pas de tal. Elle l'a payée en 4 fois. Gra gra.
 
