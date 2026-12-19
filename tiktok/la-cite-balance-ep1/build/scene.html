@@ -145,27 +145,24 @@ function curlTube(base, dir, len, rad, turns, ph, m) { const ax = dir.clone().no
 function makeInes(opts = {}) {
   const root = new THREE.Group(), P = {};
   const skin = mat('#c68a5a', { roughness: 0.42 });
-  const puff = new THREE.MeshPhysicalMaterial({ color: '#ffb3c6', roughness: 0.38, metalness: 0.0, clearcoat: 0.25, clearcoatRoughness: 0.5, sheen: 0.8, sheenColor: new THREE.Color('#ffe3ea'), sheenRoughness: 0.5, side: THREE.DoubleSide });
-  const seam = mat('#d991a8', { roughness: 0.6 });
-  const zipM = mat('#e8e8ee', { metalness: 0.9, roughness: 0.25 });
+  const puff = new THREE.MeshPhysicalMaterial({ color: '#171c2e', roughness: 0.32, metalness: 0.05, clearcoat: 0.35, clearcoatRoughness: 0.4, sheen: 0.6, sheenColor: new THREE.Color('#5a6690'), side: THREE.DoubleSide });
+  const seam = mat('#0b0e18', { roughness: 0.6 });
+  const zipM = mat('#c9ccd4', { metalness: 0.9, roughness: 0.25 });
   const top = new THREE.MeshStandardMaterial({ color: '#f2c2cd', roughness: 0.8, map: rib });
-  const pant = new THREE.MeshPhysicalMaterial({ color: '#0d1120', roughness: 0.55, sheen: 0.45, sheenColor: new THREE.Color('#33406a'), sheenRoughness: 0.5, clearcoat: 0, bumpMap: twill, bumpScale: 0.15 });
-  const pSeam = mat('#05070f', { roughness: 0.5 });
-  // ---------- pantalon taille haute, satiné, ajusté ----------
-  const legs = new THREE.Group(); root.add(legs);
-  const hips = new THREE.Mesh(new THREE.LatheGeometry(lathePts([[0, 0.88], [0.45, 0.9], [0.53, 1.04], [0.52, 1.18], [0.47, 1.34], [0.45, 1.46], [0, 1.48]]), 48), pant); hips.scale.z = 0.76; legs.add(hips);
-  const wb = new THREE.Mesh(new THREE.TorusGeometry(0.455, 0.022, 8, 48), pSeam); wb.rotation.x = Math.PI / 2; wb.scale.y = 0.76; wb.position.y = 1.43; legs.add(wb);
-  const btn = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.025, 0.015, 14), zipM); btn.rotation.x = Math.PI / 2; btn.position.set(0, 1.41, 0.35); legs.add(btn);
-  const fly = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([new THREE.Vector3(0.03, 1.38, 0.365), new THREE.Vector3(0.04, 1.2, 0.4), new THREE.Vector3(0.0, 1.07, 0.38)]), 16, 0.006, 4), pSeam); legs.add(fly);
-  const legProf = [[0.27, 1.12], [0.255, 0.92], [0.205, 0.64], [0.21, 0.57], [0.185, 0.44], [0.16, 0.26], [0.165, 0.17]];
+  const pant = new THREE.MeshStandardMaterial({ color: '#1a1f33', roughness: 0.85, bumpMap: twill, bumpScale: 0.6 });
+  // ---------- pantalon (taille, bassin, genoux, ourlet) ----------
+  const legs = new THREE.Group(); legs.scale.y = 1.2; root.add(legs);
+  const hips = new THREE.Mesh(new THREE.LatheGeometry(lathePts([[0, 0.9], [0.46, 0.92], [0.6, 1.05], [0.55, 1.22], [0.42, 1.33], [0, 1.35]]), 40), pant); hips.scale.z = 0.74; legs.add(hips);
+  const wb = new THREE.Mesh(new THREE.TorusGeometry(0.45, 0.04, 8, 40), mat('#10142a', { roughness: 0.7 })); wb.rotation.x = Math.PI / 2; wb.scale.y = 0.74; wb.position.y = 1.31; legs.add(wb);
+  const legProf = [[0.255, 1.12], [0.245, 0.9], [0.2, 0.62], [0.205, 0.56], [0.19, 0.45], [0.205, 0.2], [0.215, 0.16]];
   for (const s of [-1, 1]) { const lg = new THREE.Group(); lg.position.x = s * 0.25; legs.add(lg);
-    lg.add(new THREE.Mesh(new THREE.LatheGeometry(lathePts([[0, 1.13], ...legProf, [0, 0.16]]), 36), pant));
-    const hem = new THREE.Mesh(new THREE.TorusGeometry(0.165, 0.01, 6, 30), pSeam); hem.rotation.x = Math.PI / 2; hem.position.y = 0.19; lg.add(hem);
-    lg.add(tube([new THREE.Vector3(s * 0.27, 1.1, 0), new THREE.Vector3(s * 0.235, 0.8, 0), new THREE.Vector3(s * 0.2, 0.55, 0), new THREE.Vector3(s * 0.166, 0.22, 0)], 0.006, pSeam, 24));
-    for (const [ky, rr] of [[0.62, 0.208], [0.57, 0.21], [0.52, 0.2]]) { const fold = new THREE.Mesh(new THREE.TorusGeometry(rr, 0.006, 4, 24, Math.PI * 0.8), pSeam); fold.position.set(0, ky, 0); fold.rotation.set(Math.PI / 2 + 0.3, 0, Math.PI * 0.1); lg.add(fold); }
-    for (const ky of [0.3, 0.25]) { const f2 = new THREE.Mesh(new THREE.TorusGeometry(0.162, 0.005, 4, 20, Math.PI * 0.7), pSeam); f2.position.y = ky; f2.rotation.set(Math.PI / 2 - 0.2, 0, Math.PI * 0.15); lg.add(f2); }
+    const tube_ = new THREE.Mesh(new THREE.LatheGeometry(lathePts([[0, 1.13], ...legProf, [0, 0.16]]), 32), pant); lg.add(tube_);
+    const hem = new THREE.Mesh(new THREE.TorusGeometry(0.212, 0.018, 6, 30), seam); hem.rotation.x = Math.PI / 2; hem.position.y = 0.2; lg.add(hem);
+    const sm = box(0.012, 0.92, 0.02, seam, 0.005); sm.position.set(s * 0.215, 0.66, 0); sm.rotation.z = -s * 0.05; lg.add(sm);
+    const pk = box(0.05, 0.28, 0.26, pant, 0.03); pk.position.set(s * 0.245, 0.78, 0.02); lg.add(pk); const flap = box(0.06, 0.05, 0.27, seam, 0.02); flap.position.set(s * 0.25, 0.92, 0.02); lg.add(flap);
+    for (const ky of [0.6, 0.53]) { const fold = new THREE.Mesh(new THREE.TorusGeometry(0.195, 0.008, 4, 24, Math.PI), seam); fold.position.set(0, ky, 0); fold.rotation.set(Math.PI / 2 + 0.25, 0, 0); lg.add(fold); }
     // sneakers premium
-    const sn = new THREE.Group(); sn.position.set(0, 0, 0.08); lg.add(sn);
+    const sn = new THREE.Group(); sn.position.set(0, 0, 0.08); sn.scale.y = 1 / 1.2; lg.add(sn);
     const sole = box(0.34, 0.1, 0.72, mat('#fafafa', { roughness: 0.6 }), 0.05); sole.position.y = 0.05; sn.add(sole);
     const mid = box(0.35, 0.03, 0.73, mat('#f3a6b8', { roughness: 0.5 }), 0.015); mid.position.y = 0.105; sn.add(mid);
     const upper = box(0.31, 0.2, 0.64, mat('#f5f5f5', { roughness: 0.45 }), 0.1); upper.position.set(0, 0.2, -0.01); sn.add(upper);
@@ -175,44 +172,34 @@ function makeInes(opts = {}) {
     for (let i = 0; i < 4; i++) { const lace = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.012, 0.2, 6), mat('#ffffff')); lace.rotation.z = Math.PI / 2; lace.position.set(0, 0.29 - i * 0.012, 0.12 - i * 0.06); sn.add(lace); }
     const heel = box(0.2, 0.12, 0.06, mat('#f3a6b8'), 0.03); heel.position.set(0, 0.26, -0.33); sn.add(heel);
   }
-  // ---------- buste (volume intérieur) ----------
-  const body = new THREE.Group(); body.position.y = 1.15; root.add(body); P.body = body;
-  const trunk = new THREE.Group(); trunk.scale.set(1.1, 0.86, 1.06); body.add(trunk);
-  const torso = new THREE.Mesh(new THREE.LatheGeometry(lathePts([[0, 0.05], [0.44, 0.08], [0.36, 0.35], [0.42, 0.62], [0.48, 0.86], [0.44, 1.04], [0.28, 1.16], [0, 1.18]]), 40), top); torso.scale.z = 0.72; trunk.add(torso);
-  const neck = new THREE.Mesh(new THREE.CylinderGeometry(0.19, 0.22, 0.34, 18), skin); neck.position.y = 1.25; trunk.add(neck);
-  // ---------- veste doudoune courte rose pastel, fermée, matelassée ----------
-  const jProf = [[0.5, 0.3], [0.5, 0.42], [0.55, 0.66], [0.6, 0.86], [0.58, 1.0], [0.46, 1.12], [0.32, 1.18]];
-  const jacket = quilt(jProf, 0.3, 1.18, 5, 0.06, 0, Math.PI * 2, puff, 64); jacket.scale.z = 0.8; trunk.add(jacket);
-  for (let k = 1; k < 5; k++) { const y = 0.3 + (0.88 * k) / 5, r = interp(jProf, y) + 0.004; const st = new THREE.Mesh(new THREE.TorusGeometry(r, 0.006, 4, 64), seam); st.rotation.x = Math.PI / 2; st.scale.y = 0.8; st.position.y = y; trunk.add(st); }
-  const hemJ = new THREE.Mesh(new THREE.TorusGeometry(0.505, 0.035, 10, 64), new THREE.MeshStandardMaterial({ color: '#efaec2', roughness: 0.75, map: rib })); hemJ.rotation.x = Math.PI / 2; hemJ.scale.y = 0.8; hemJ.position.y = 0.3; trunk.add(hemJ);
-  const tape = box(0.045, 0.86, 0.03, seam, 0.01); tape.position.set(0, 0.72, 0.46); tape.rotation.x = -0.12; trunk.add(tape);
-  const teeth = box(0.016, 0.84, 0.035, zipM, 0.005); teeth.position.set(0, 0.72, 0.475); teeth.rotation.x = -0.12; trunk.add(teeth);
-  const pull = box(0.045, 0.13, 0.02, zipM, 0.01); pull.position.set(0.02, 0.9, 0.5); trunk.add(pull);
-  // ---------- col en fourrure blanche : anneau + fibres individuelles ----------
-  const furM = new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: 1 });
-  const furC = { y: 1.12, R: 0.4, r: 0.14, sz: 0.86 };
-  const furRing = new THREE.Mesh(new THREE.TorusGeometry(furC.R, furC.r * 0.82, 14, 56), furM); furRing.rotation.x = Math.PI / 2; furRing.scale.y = furC.sz; furRing.position.y = furC.y; trunk.add(furRing);
-  const fiberG = new THREE.ConeGeometry(0.011, 0.1, 3); fiberG.translate(0, 0.05, 0);
-  const NF = 7000, furI = new THREE.InstancedMesh(fiberG, new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: 0.95 }), NF);
-  const rf = rng(77), m4 = new THREE.Matrix4(), q4 = new THREE.Quaternion(), up = new THREE.Vector3(0, 1, 0), col = new THREE.Color();
-  for (let i = 0; i < NF; i++) { const u = rf() * Math.PI * 2; let v = (rf() * 2 - 1) * Math.PI * 0.72;
-    const cx = Math.sin(u), cz = Math.cos(u) * furC.sz;
-    const pos = new THREE.Vector3((furC.R + furC.r * 0.75 * Math.cos(v)) * cx, furC.y + furC.r * 0.75 * Math.sin(v), (furC.R + furC.r * 0.75 * Math.cos(v)) * cz);
-    const nrm = new THREE.Vector3(Math.cos(v) * Math.sin(u), Math.sin(v), Math.cos(v) * Math.cos(u)).add(new THREE.Vector3(rf() - 0.5, rf() - 0.5 - 0.35, rf() - 0.5).multiplyScalar(0.7)).normalize();
-    q4.setFromUnitVectors(up, nrm); const sc = 0.6 + rf() * 0.8; m4.compose(pos, q4, new THREE.Vector3(1, sc, 1)); furI.setMatrixAt(i, m4);
-    col.setHSL(0.08, 0.15 + rf() * 0.1, 0.86 + rf() * 0.13); furI.setColorAt(i, col); }
-  trunk.add(furI);
-  // ---------- bras : épaule ronde, manches volumineuses matelassées ----------
+  // ---------- buste : haut rose poudré ajusté ----------
+  const body = new THREE.Group(); body.position.y = 1.38; root.add(body); P.body = body; P.baseY = 1.38;
+  const torsoProf = [[0, 0.05], [0.44, 0.08], [0.34, 0.35], [0.4, 0.62], [0.47, 0.86], [0.44, 1.04], [0.28, 1.16], [0, 1.18]];
+  const torso = new THREE.Mesh(new THREE.LatheGeometry(lathePts(torsoProf), 40), top); torso.scale.z = 0.72; body.add(torso);
+  for (const s of [-1, 1]) { const bust = new THREE.Mesh(new THREE.SphereGeometry(0.19, 18, 14), top); bust.position.set(s * 0.16, 0.83, 0.19); bust.scale.set(1.1, 0.85, 0.62); body.add(bust); }
+  const neckline = new THREE.Mesh(new THREE.SphereGeometry(0.26, 18, 10, 0, Math.PI * 2, 0, Math.PI / 2), skin); neckline.position.set(0, 1.07, 0.06); neckline.scale.set(1.2, 0.45, 0.95); body.add(neckline);
+  const neck = new THREE.Mesh(new THREE.CylinderGeometry(0.19, 0.22, 0.3, 18), skin); neck.position.y = 1.25; body.add(neck);
+  // ---------- doudoune courte premium (ouverte devant, matelassée) ----------
+  const jProf = [[0.42, 0.3], [0.43, 0.45], [0.49, 0.7], [0.54, 0.9], [0.52, 1.02], [0.4, 1.13], [0.28, 1.18]];
+  const jacket = quilt(jProf, 0.3, 1.18, 5, 0.045, 0.55, Math.PI * 2 - 1.1, puff); jacket.scale.z = 0.8; body.add(jacket);
+  const hemJ = quilt([[0.48, 0.24], [0.48, 0.32]], 0.24, 0.32, 1, 0.02, 0.55, Math.PI * 2 - 1.1, mat('#0f1322', { roughness: 0.7, side: THREE.DoubleSide })); hemJ.scale.z = 0.8; body.add(hemJ);
+  const collar = quilt([[0.3, 1.12], [0.27, 1.36]], 1.12, 1.36, 1, 0.05, 0.75, Math.PI * 2 - 1.5, puff, 40); collar.scale.z = 0.85; body.add(collar);
+  for (const s of [-1, 1]) { const ph = s * 0.55, r_ = 0.49; const zx = Math.sin(ph) * r_, zz = Math.cos(ph) * r_ * 0.8;
+    const tape = box(0.05, 0.86, 0.03, seam, 0.01); tape.position.set(zx, 0.7, zz); tape.rotation.y = ph; body.add(tape);
+    const teeth = box(0.014, 0.84, 0.035, zipM, 0.005); teeth.position.set(zx - s * 0.02, 0.7, zz + 0.01); teeth.rotation.y = ph; body.add(teeth); }
+  const pull = box(0.04, 0.12, 0.02, zipM, 0.01); pull.position.set(0.3, 1.0, 0.43); pull.rotation.y = 0.55; body.add(pull);
+  const logo = new THREE.Mesh(new THREE.PlaneGeometry(0.12, 0.05), new THREE.MeshBasicMaterial({ map: signTex('CITÉ', '#171c2e', '#e9e9f2', 256, 100, 70) })); logo.position.set(-0.36, 0.92, 0.45); logo.rotation.y = -0.5; body.add(logo);
+  // ---------- bras : épaule arrondie, manche matelassée, coude, poignet côtelé ----------
   P.arms = [];
   const nm = mat('#f2c14e', { metalness: 0.85, roughness: 0.22 });
   for (const s of [-1, 1]) {
-    const sh = new THREE.Group(); sh.position.set(s * 0.6, 0.97, 0); trunk.add(sh);
-    const sphere = new THREE.Mesh(new THREE.SphereGeometry(0.28, 22, 16), puff); sphere.scale.set(1, 0.95, 0.92); sh.add(sphere);
-    sh.add(quilt([[0.27, -0.02], [0.27, -0.25], [0.23, -0.5]], -0.5, -0.02, 3, 0.045, 0, Math.PI * 2, puff, 32));
+    const sh = new THREE.Group(); sh.position.set(s * 0.56, 1.0, 0); body.add(sh);
+    const sphere = new THREE.Mesh(new THREE.SphereGeometry(0.235, 20, 16), puff); sphere.scale.set(1, 0.95, 0.9); sh.add(sphere);
+    sh.add(quilt([[0.215, -0.02], [0.2, -0.25], [0.18, -0.5]], -0.5, -0.02, 3, 0.03, 0, Math.PI * 2, puff, 28));
     const elbow = new THREE.Group(); elbow.position.y = -0.5; elbow.rotation.x = -0.18; sh.add(elbow);
-    elbow.add(new THREE.Mesh(new THREE.SphereGeometry(0.235, 18, 12), puff));
-    elbow.add(quilt([[0.235, -0.02], [0.22, -0.2], [0.19, -0.38]], -0.38, -0.02, 3, 0.04, 0, Math.PI * 2, puff, 32));
-    const cuff = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.13, 0.1, 18), new THREE.MeshStandardMaterial({ color: '#efaec2', roughness: 0.8, map: rib })); cuff.position.y = -0.43; elbow.add(cuff);
+    elbow.add(new THREE.Mesh(new THREE.SphereGeometry(0.185, 16, 12), puff));
+    elbow.add(quilt([[0.18, -0.02], [0.165, -0.2], [0.15, -0.38]], -0.38, -0.02, 3, 0.025, 0, Math.PI * 2, puff, 28));
+    const cuff = new THREE.Mesh(new THREE.CylinderGeometry(0.115, 0.125, 0.1, 18), new THREE.MeshStandardMaterial({ color: '#0f1322', roughness: 0.8, map: rib })); cuff.position.y = -0.43; elbow.add(cuff);
     const wrist = new THREE.Mesh(new THREE.CylinderGeometry(0.075, 0.085, 0.08, 12), skin); wrist.position.y = -0.5; elbow.add(wrist);
     const hand = new THREE.Group(); hand.position.y = -0.6; elbow.add(hand);
     const palm = new THREE.Mesh(new THREE.SphereGeometry(0.115, 14, 10), skin); palm.scale.set(1, 1.15, 0.55); hand.add(palm);
@@ -225,7 +212,7 @@ function makeInes(opts = {}) {
     P.arms.push({ sh, hand, s });
   }
   // ---------- tête arrondie (style avatar Tati) ----------
-  const head = new THREE.Group(); head.position.y = 1.98; head.scale.setScalar(1.4); body.add(head); P.head = head;
+  const head = new THREE.Group(); head.position.y = 1.95; body.add(head); P.head = head;
   head.add(box(1.15, 1.2, 1.0, skin, 0.34));
   const tex = [inesFace(0, opts.cry), inesFace(1, opts.cry), inesFace(2, opts.cry)];
   const face = new THREE.Mesh(new THREE.PlaneGeometry(1.08, 1.12), new THREE.MeshStandardMaterial({ map: tex[0], transparent: true, roughness: 0.45 })); face.position.z = 0.505; head.add(face);
@@ -240,14 +227,14 @@ function makeInes(opts = {}) {
   const strandM = mat('#3a2415', { roughness: 0.3, metalness: 0.12 });
   for (let i = 0; i < 18; i++) { const x = -0.5 + i * (1.0 / 17); head.add(tube([new THREE.Vector3(x, 0.52, 0.5), new THREE.Vector3(x * 0.85, 0.66, 0.3), new THREE.Vector3(x * 0.55, 0.69, 0.0), new THREE.Vector3(x * 0.3, 0.75, -0.12)], 0.011, strandM, 16)); }
   const tie = new THREE.Mesh(new THREE.TorusGeometry(0.3, 0.06, 10, 28), hairM); tie.rotation.x = Math.PI / 2; tie.position.set(0, 0.7, -0.1); head.add(tie);
-  const bun = new THREE.Group(); bun.position.set(0, 1.0, -0.1); head.add(bun);
+  const bun = new THREE.Group(); bun.position.set(0, 1.08, -0.1); head.add(bun);
   bun.add(new THREE.Mesh(new THREE.SphereGeometry(0.42, 24, 18), mat('#1f120b', { roughness: 0.55 })));
   const hc = ['#24150d', '#2e1a0f', '#3a2213', '#1c110b', '#4a2c18', '#2a170c'].map(c => mat(c, { roughness: 0.38, metalness: 0.08 }));
   const rb = rng(321);
   for (let i = 0; i < 150; i++) { const az = rb() * Math.PI * 2, pol = Math.acos(1 - rb() * 1.75);
     const n = new THREE.Vector3(Math.sin(pol) * Math.sin(az), Math.cos(pol), Math.sin(pol) * Math.cos(az));
     bun.add(curlTube(n.clone().multiplyScalar(0.36), n.clone().add(new THREE.Vector3(0, -0.15, 0)).normalize(), 0.12 + rb() * 0.1, 0.045 + rb() * 0.02, 1.8 + rb(), rb() * 6, hc[i % hc.length])); }
-  bun.scale.set(1.0, 0.88, 0.95);
+  bun.scale.set(1.15, 1.0, 1.1);
   for (const s of [-1, 1]) head.add(curlTube(new THREE.Vector3(s * 0.56, 0.32, 0.3), new THREE.Vector3(s * 0.1, -1, 0.05), 0.42, 0.04, 3.2, s * 3, hc[1]));
   root.userData = P; root.userData.kind = 'ines';
   return root;
@@ -316,7 +303,7 @@ function makeChar(kind, opts = {}) {
 // pose : talk (0/1), raise (bras droit levé, ongles vers caméra), phone (bras droit tenant un tel), wave, shout
 function pose(ch, t, o = {}) {
   const P = ch.userData, ph = (o.seed || 0) * 1.7;
-  P.body.position.y = 1.15 + Math.sin(t * 2.2 + ph) * 0.02 + (o.bounce ? Math.abs(Math.sin(t * 9)) * 0.06 : 0);
+  P.body.position.y = (P.baseY || 1.15) + Math.sin(t * 2.2 + ph) * 0.02 + (o.bounce ? Math.abs(Math.sin(t * 9)) * 0.06 : 0);
   P.body.rotation.y = Math.sin(t * 0.9 + ph) * 0.06 + (o.turn || 0);
   P.body.rotation.z = (o.lean || 0);
   P.head.rotation.x = (o.talk ? Math.sin(t * 11 + ph) * 0.05 : 0) + (o.nod || 0) + (o.sad ? 0.25 : 0);
@@ -504,6 +491,7 @@ function camFor(shot, t, lt) {
     case 'grec': pos = push(new THREE.Vector3(2.0, 3.4, 8.6), new THREE.Vector3(1.4, 3.2, 6.6)); tgt = new THREE.Vector3(-0.6, 2.4, 0); fov = 48; break;
     case 'grec_photo': pos = new THREE.Vector3(-0.8, 2.9, -1.4); tgt = new THREE.Vector3(-4.5, 2.75, -1.4); fov = 42 - ease(k * 1.4) * 16; break;
   }
+  if (!/window|samir/.test(set)) { pos.y += 0.23; tgt.y += 0.23; } // Inès plus grande
   // punch-in sur les BADDIES
   for (const b of (shot.baddies || [])) { const d = t - b; if (d > -0.05 && d < 1.0) { const z = back(d / 0.18) * (1 - ease((d - 0.6) / 0.4)); fov -= 7 * z; } }
   let shake = 0;
