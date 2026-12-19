@@ -43,7 +43,7 @@ Gimmick d'Inès : elle claque ses ongles dorés → **« BADDIES BADDIES ! »** 
 
 | # | Qui | Réplique (texte à l'écran) | Image |
 |---|---|---|---|
-| 0a | Inès | Une daronne de 74 ans m'a rackettée. Moi. LA poucave de la cité. | **COLD OPEN** : Inès trempée sous la pluie, mascara qui coule |
+| 0a | Inès | Dans ma cité, une daronne de 74 ans m'a rackettée. Moi. LA poucave. | **COLD OPEN** : Inès trempée sous la pluie, mascara qui coule |
 | 0b | Mme Rolande | En liquide, ma chérie. | Mme Rolande à sa fenêtre, agite 80 € |
 | 0c | Inès | Attends, j'te raconte. BADDIES BADDIES ! | Smash cut + « 2 SEMAINES PLUS TÔT » |
 | 1 | Inès | Dans ma cité, tout le monde fout la merde, wallah. Sauf moi. | Inès devant le hall, ongles face caméra |
@@ -75,7 +75,7 @@ Young French woman, 24 years old, from a Paris suburb housing estate. Confident,
 ```
 **Texte :**
 ```
-[angry] Une daronne de soixante-quatorze ans m'a rackettée… Moi. LA poucave de la cité.
+[angry] Dans ma cité, une daronne de soixante-quatorze ans m'a rackettée… Moi. LA poucave.
 [sarcastic] Attends, j'te raconte. [excited] BADDIES BADDIES !
 [confident] Dans ma cité, tout le monde fout la merde, wallah… Sauf moi.
 [sarcastic] Jessica, elle clashe son ex en live tous les jeudis. Zarma elle l'a oublié. [laughs]
