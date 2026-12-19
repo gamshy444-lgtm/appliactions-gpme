@@ -28,9 +28,9 @@
 
 [giggles] Mercredi, Kelly lui demande son Snap… « pour un devoir de maths » ! Elle a arrêté l'école en quatrième ! Periodt !
 
-[excited] [excited] Moi, je suis pas jalouse ! Une queen, ça fait confiance ! Clock it !!
+[excited] Moi, je suis pas jalouse ! Une queen, ça fait confiance ! Clock it !!
 
-[whispers] … Vendredi, Yanis oublie son téléphone chez moi. [gasps] Un message : « Elle sait pas pour nous deux ? » [mischievously] Le contact s'appelle juste… « ❤️ ».
+[whispers] … Vendredi, Yanis oublie son téléphone chez moi. [gasps] Un message : « Elle sait pas pour nous deux ? » [mischievously] Le contact s'appelle juste… « cœur ».
 
 [laughs] Couki ! MAGOOOO ! VIIIICE ! [whispers] Elles sont vraiment vicieuses… ou c'est moi qui suis parano ? Dites-moi en commentaire.
 ```
