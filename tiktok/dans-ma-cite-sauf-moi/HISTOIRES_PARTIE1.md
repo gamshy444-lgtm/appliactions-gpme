@@ -9,13 +9,13 @@
 ```
 [excited] Dans ma ville, ma meilleure amie m'a volé mon mec… [mischievously] alors moi, j'ai volé son mariage. Clock it !!
 
-[excited] Shaïna, ma sœur depuis la maternelle. Et Rayan, mon mec depuis deux ans. [gasps] Ils se voyaient dans mon dos. Chez moi. Sur MON canapé ! VIIIICE !
+[excited] Shaïna, ma sœur depuis la maternelle. Rayan, mon mec. [gasps] Ils se voyaient dans mon dos. Sur MON canapé ! VIIIICE !
 
-[sarcastic] Un an après, cette connasse, elle m'envoie une invitation : « Shaïna et Rayan se marient. » Et elle me demande d'être son témoin ! Periodt !
+[sarcastic] Un an après, cette connasse, elle se marie avec lui. Et elle me demande d'être son témoin ! Periodt !
 
 [excited] Moi, j'ai dit oui. Avec le sourire. Une queen, ça pardonne… soi-disant. Clock it !!
 
-[whispers] … Le jour du mariage, on me donne le micro pour le discours. [gasps] Et sur le grand écran, à la place des photos de couple… j'ai mis leurs messages. Ceux de quand ils me trompaient. Devant toute la famille.
+[whispers] … Le jour du mariage, on me donne le micro. [gasps] Et sur le grand écran, à la place des photos… j'ai mis leurs messages. Ceux de quand ils me trompaient. Devant toute la famille.
 
 [mischievously] La daronne de Shaïna, elle s'est évanouie.
 
