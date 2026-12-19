@@ -22,3 +22,19 @@
 - Uniquement la voix, sans musique ni bruitages, en .mp3 ou .wav d'origine.
 - Varier les émotions : excitée, chuchotée, moqueuse, triste, en colère.
 - Toujours envoyer le texte exact avec l'audio (pour aligner mot à mot).
+
+## Clip 02 : texte trash « fans de moi » (ElevenLabs v3, s50 sim75), 41,7 s
+| Mesure | Clip 01 | Clip 02 |
+|---|---|---|
+| Hauteur médiane | 239 Hz | 239 Hz (même voix, confirmé) |
+| Plage F0 (10–90 %) | 170 → 327 Hz | 170 → 381 Hz (monte plus haut : plus excitée) |
+| Expressivité | 11,3 demi-tons | 13,9 demi-tons |
+| Débit | 4,1 mots/s | 3,3 mots/s |
+| Pauses longues | 15 | 1 (enchaîne sans respirer) |
+| Timbre | 1 770 Hz | 2 120 Hz (plus brillant, plus « cri ») |
+
+Problèmes entendus par la transcription :
+- La phrase « Dont Cookie fan officiel ! Avec le wifi du grec ! Periodt ! » a été SAUTÉE → le twist n'est plus préparé.
+- « Croc » final mal prononcé (compris « Mago »).
+- « Cookie » compris « coup qui », « Bande de » compris « Bomb de » (chuchoté).
+Nom du fichier : « pvc » = Professional Voice Clone → voix d'une vraie personne de la Voice Library.
