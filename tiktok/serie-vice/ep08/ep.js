@@ -1,7 +1,7 @@
 // Épisode 8 — « Ma petite sœur dort "chez une copine" » : casting, tenues, décors. Mise en scène et caméras : episode.json (kit commun).
 // Hook testé : l'ÉCRAN DE VERROUILLAGE (notifs « mon cœur ❤️ » qui montent à 30) + titre « J'AI PRIS SON TÉLÉPHONE… 30 MESSAGES. », puis la ville (DA).
 // Reine (Cookie) : mini-robe sequins bleu roi, ourlet plumes bleu glacier, gants opéra argent, collier diamants, mini-sac argent, talons bleu roi.
-// Inaya (16 ans) : doudoune courte rose poudré (col matelassé), top blanc, pantalon gris anthracite, baskets blanches. Daronne : robe longue satin prune, col Bardot. Daron : veste anthracite, chemise blanche.
+// Inaya (16 ans) : robe longue satin rose poudré, col Bardot, collier fin, mini-sac blanc (la doudoune faisait « pneus empilés »). Daronne : robe longue satin prune, col Bardot. Daron : veste anthracite, chemise blanche.
 // Décors : cité, chambre reine, fenêtre de nuit (Inaya), palier (porte de Noor), salle à manger (repas du dimanche, téléphone posé sur la table).
 import * as K from '../engine/epkit.js';
 export const REINE = { skin: '#c68a5a', nails: '#d9dce4', nailsMetal: 0.8, earrings: 'diamond',
@@ -10,7 +10,7 @@ export const REINE = { skin: '#c68a5a', nails: '#d9dce4', nailsMetal: 0.8, earri
 export const INAYA = { skin: '#cf9a74', nailLen: 0.5, nails: '#f3a6c8', nailsMetal: 0.1, earrings: 'hoop',
   face: { iris: ['#6a4a2a', '#2a1a0a'], lips: ['#e0a0a0', '#c07a7a', '#7a4040'], freckles: 1, shadow: 'rgba(255,160,200,0.45)', shine: 'rgba(255,235,230,0.6)', blush: 'rgba(255,140,150,0.4)' },
   hair: { style: 'curls', color: '#2a170c', tones: ['#3a2010', '#5a3418', '#7a4a22', '#24140a', '#8a5a2a'], seed: 91 },
-  outfit: { type: 'puffer', color: '#f3b6cf', sheen: '#ffffff', top: '#ffffff', pants: '#3a3a44', pantsSheen: '#6a6a7a', shoe: '#ffffff' } };
+  outfit: { type: 'dress', long: 1, color: '#f3b6cf', sheen: '#fff0f6', bardot: '#f3b6cf', necklace: 1, bag: '#ffffff', straps: false, shoe: '#f3b6cf' } };
 const DARONNE = { skin: '#b98058', nailLen: 0.4, nails: '#5a1f4a', nailsMetal: 0.2, earrings: 'hoop',
   face: { lips: ['#a8465a', '#7a2a3a', '#4a1420'], shadow: 'rgba(140,80,140,0.45)', shine: 'rgba(255,225,205,0.6)' },
   hair: { style: 'bun', color: '#1c110b', seed: 47 },
