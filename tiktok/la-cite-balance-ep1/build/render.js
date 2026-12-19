@@ -17,7 +17,11 @@ const server = http.createServer((req, res) => {
   await page.goto('http://localhost:8765/scene.html');
   await page.waitForFunction('window.READY === true', null, { timeout: 120000 });
   const mode = process.argv[2];
-  if (mode === 'stills') {
+  if (mode === 'portrait') { // Inès en pied, sans texte, pour valider la silhouette
+    await page.addStyleTag({ content: 'canvas:nth-of-type(2){display:none!important}' });
+    await page.evaluate(`setTime(${process.argv[3] || 12.5})`);
+    await page.screenshot({ path: path.join(ROOT, 'stills', 'portrait.jpg'), type: 'jpeg', quality: 90 }); console.log('portrait');
+  } else if (mode === 'stills') {
     fs.mkdirSync(path.join(ROOT, 'stills'), { recursive: true });
     for (const t of process.argv.slice(3)) { await page.evaluate(`setTime(${t})`); await page.screenshot({ path: path.join(ROOT, 'stills', `t${t}.jpg`), type: 'jpeg', quality: 80 }); console.log('still', t); }
   } else {
