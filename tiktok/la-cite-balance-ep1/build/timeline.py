@@ -227,12 +227,18 @@ try:
 except (_Skip, KeyError): pass
 
 if VERSION == "40":
-    bed("street", 0, S["H0c"]["vend"], -6)
+    # ouverture : la cité vit (gens qui parlent) -> whoosh du drone -> SLAM + boom à l'arrivée sur Inès, la musique démarre là
+    cues[:] = [c for c in cues if not (c["t"] < 1.6 and c["sfx"] in ("whoosh", "impact"))]
+    fx[:int(1.6 * SR)] = 0
+    bed("city_people", 0, S["H0c"]["vend"], -3)
+    cue("whoosh_fast", 0.95, 2, 0.04); cue("slam", 1.32, 0, 0.2); cue("boom", 1.32, 2, 0.15)
     cue("pop", wt("H0b", "daronne"), 0); cue("cash", wt("R14", "80") + 0.2, -6, 2.2)
 # ---------- musique de fond (beat original, cf. music/beat.py) ----------
 subprocess.run([sys.executable, os.path.join(HERE, "music", "beat3.py" if VERSION == "40" else "beat.py"), str(SR), str(TOTAL + 1)], check=True)
 mus = np.load(os.path.join(HERE, "music", "beat.npy"))[:len(voice)]
 mus = np.pad(mus, (0, len(voice) - len(mus)))
+if VERSION == "40":   # la musique tombe sur le slam (1,32 s)
+    d0 = int(1.32 * SR); mus = np.concatenate([np.zeros(d0, np.float32), mus[:len(mus) - d0]])
 env = np.convolve(np.abs(voice), np.ones(int(0.05 * SR)) / int(0.05 * SR), mode="same")      # enveloppe de la voix
 duck = 1.0 - 0.55 * np.clip(env / (np.percentile(env, 90) + 1e-9), 0, 1)                      # la musique baisse sous la voix
 duck = np.convolve(duck, np.ones(int(0.12 * SR)) / int(0.12 * SR), mode="same")
