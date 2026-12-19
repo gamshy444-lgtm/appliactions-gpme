@@ -36,15 +36,15 @@ tess = cité · balance / poucave = celle qui dénonce · la daronne = la mère 
 | 4 | Inès | Et Mme Rolande, la daronne du 3e, elle prend tout le monde en capture. 74 ans. Elle sait même pas envoyer un vocal, la miskina. | Mme Rolande à la fenêtre, flash de capture |
 | 5 | Inès | Moi, les embrouilles, j'en fais pas. J'les vends. FLOKO FLOKO ! | Inès sur son lit rose, ring light |
 | 6 | Inès | C'est moi « La Tess Balance ». En scred. Quarante mille abonnés. Personne sait que c'est moi. Même pas Kenza. | Compte Insta, compteur qui monte |
-| 7 | Kenza | WESH, T'AS VU CE QU'A POSTÉ LA TESS BALANCE ?! | Kenza déboule dans la chambre |
+| 7 | Kenza | WESH, T'AS VU CE QU'A BALANCÉ LA TESS BALANCE ?! | Kenza déboule dans la chambre |
 | 8 | Inès | Tu m'envoies un dossier, j'le balance. Gratuit. Tu veux que j'supprime ? Cinquante balles. Vite ? Cent. | Notifs « +50 € » |
 | 9 | Inès | Jessica m'a payée pour poucave Samir. Samir m'a payée pour supprimer. Sa deuxième meuf m'a payée pour remettre. Une seule publi, trois fois la moula. | 3 notifs « +100 € » |
 | 10 | Inès | Mais Samir, il s'est calmé. Plus de dossiers. Alors j'ai fabriqué le mien. Au grec, derrière lui, j'ai pris son tel en photo. Balancé. | Queue du grec, photo du tel de Samir |
 | 11 | Kenza | Attends… c'est qui le reflet dans la vitre là ?! C'est chaud ! | Zoom « AGRANDIR x8 » sur la vitre |
 | 12 | Inès | Une doudoune lilas. Des ongles dorés. Cinq centimètres. Y'en a qu'une dans toute la tess. Moi. J'suis grillée. | Scan façon série policière |
-| 13 | Inès | Le lendemain : nouvelle page. « Inès la Balance ». Postée par… le 3e gauche. | Compte « Inès la Balance », photo de Mme Rolande |
+| 13 | Inès | Le lendemain : nouvelle page. « Inès la Balance ». Balancée par… le 3e gauche. | Compte « Inès la Balance », photo de Mme Rolande |
 | 14 | Mme Rolande | Pour supprimer, c'est quatre-vingts euros, ma chérie. En liquide. | Mme Rolande à la fenêtre, lunettes qui brillent |
-| 15 | Inès | J'ai payé. Elle a reposté « à la demande générale ». Elle m'a prise pour une michto, la vieille ? J'ai le seum. FLOKO… floko. | Inès sous la pluie, ongles qui claquent mollement |
+| 15 | Inès | J'ai payé. Elle l'a remise en ligne « à la demande générale ». Elle m'a prise pour une michto, la vieille ? J'ai le seum. FLOKO… floko. | Inès sous la pluie, ongles qui claquent mollement |
 
 ---
 
@@ -68,8 +68,8 @@ C'est moi « La Tess Balance ». [whispers] En scred. Quarante mille abonnés. P
 Jessica m'a payée pour poucave Samir. Samir m'a payée pour supprimer. Sa deuxième meuf m'a payée pour remettre. [laughs] Une seule publi, trois fois la moula.
 [bored] Mais Samir, il s'est calmé. Plus de dossiers. Alors j'ai fabriqué le mien. [mischievously] Au grec, derrière lui, j'ai pris son tel en photo. Balancé.
 [slowly] Une doudoune lilas. Des ongles dorés. Cinq centimètres. [pause] Y'en a qu'une dans toute la tess. [gulps] Moi. [sighs] J'suis grillée.
-[annoyed] Le lendemain : nouvelle page. « Inès la Balance ». [pause] Postée par… [shocked] le 3e gauche.
-[outraged] J'ai payé. Elle a reposté « à la demande générale ». Elle m'a prise pour une michto, la vieille ? [sighs] J'ai le seum. [deflated] FLOKO… floko.
+[annoyed] Le lendemain : nouvelle page. « Inès la Balance ». [pause] Balancée par… [shocked] le 3e gauche.
+[outraged] J'ai payé. Elle l'a remise en ligne « à la demande générale ». Elle m'a prise pour une michto, la vieille ? [sighs] J'ai le seum. [deflated] FLOKO… floko.
 ```
 
 ## KENZA — tout son texte
@@ -80,7 +80,7 @@ Young French woman, 23 years old, high-pitched, loud and over-dramatic, gets shr
 ```
 **Texte :**
 ```
-[shouting] WESH, T'AS VU CE QU'A POSTÉ LA TESS BALANCE ?!
+[shouting] WESH, T'AS VU CE QU'A BALANCÉ LA TESS BALANCE ?!
 [gasps] Attends… c'est qui le reflet dans la vitre là ?! [shouting] C'est chaud !
 ```
 
