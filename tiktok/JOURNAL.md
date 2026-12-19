@@ -348,3 +348,10 @@ Tout ce qui a été dit et décidé, dans l'ordre. On s'en sert pour réviser en
 - ✅ Mieux : on a enfin une silhouette reconnaissable, proche de la référence.
 - ⚠️ Moins bien : on a changé 4 fois de tenue → du temps de rendu perdu. Règle pour la suite : valider sur 1 image fixe AVANT de lancer la vidéo complète.
 - ⚠️ Incohérence d'histoire : la voix dit « doudoune lilas », la veste est rose.
+
+## 19/12 — Boucle QA de la vidéo « La Poucave de la Cité » ép. 1
+- Itération 1 : 90,5/100. Itération 2 : 93,5/100 (qa/iter2.md + planche qa/iter2.jpg).
+- Corrigé : plan « photo » K11 (on voit enfin le reflet d'Inès), sous-titres qui débordaient sur le plan suivant, fenêtres de Mme Rolande trop claires, zoom punch-in toutes les 2,5 s, son à -14,8 LUFS.
+- Bug trouvé : les aperçus envoyés avec musique étaient MUETS (mauvais format audio) → corrigé.
+- Reste : 107 s (idéal ≤ 90 s) → décision de Wilfried : couper du texte ou garder.
+- vidIQ : 11 crédits. Analyse vidéo de référence = 10 OU recherche niche = 5 → attendre son choix.
