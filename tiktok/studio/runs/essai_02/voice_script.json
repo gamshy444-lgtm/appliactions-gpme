@@ -169,15 +169,15 @@
     {
       "scene": 7,
       "speaker": "Colette",
-      "t": 44,
-      "subtitle": "Oui. Demain.",
-      "spoken": "[softly] Oui. … Demain.",
-      "emotion": "douce, un peu triste"
+      "t": 43.9,
+      "subtitle": "C'est le mien, ce parapluie.",
+      "spoken": "[softly] C'est le mien… [pause] ce parapluie.",
+      "emotion": "révélation calme, presque tendre, premier vrai sourire"
     },
     {
       "scene": 7,
       "speaker": "Nino",
-      "t": 45,
+      "t": 46.2,
       "subtitle": "Pourquoi vous posez votre clé ?",
       "spoken": "[curious] Pourquoi vous posez votre clé ?",
       "emotion": "intrigué, le ton se fige"
@@ -193,15 +193,15 @@
     {
       "scene": 8,
       "speaker": "Colette",
-      "t": 50,
-      "subtitle": "Demain, tu ouvres. Bon courage, petit.",
-      "spoken": "[warmly] Demain, tu OUVRES. … Bon courage, petit.",
-      "emotion": "sourire audible, chaleureux, la voix s'éloigne"
+      "t": 50.0,
+      "subtitle": "Demain, c'est toi qui trouves mes affaires… et c'est toi qui ouvres. Bon courage, petit.",
+      "spoken": "[warmly] Demain, c'est toi qui trouves mes affaires… et c'est toi qui OUVRES. [pause] Bon courage, petit.",
+      "emotion": "chaleureuse, la seule fois où sa voix s'adoucit vraiment"
     },
     {
       "scene": 8,
       "speaker": "Nino",
-      "t": 52.9,
+      "t": 54.6,
       "subtitle": "Attendez ! Qui dépose tous ces objets ?",
       "spoken": "[shouting] Attendez ! Qui dépose tous ces objets ?",
       "emotion": "cri désemparé dans le couloir"
@@ -209,7 +209,7 @@
     {
       "scene": 8,
       "speaker": "Nino",
-      "t": 55.3,
+      "t": 56.8,
       "subtitle": "Encore une étiquette ? C'est pour qui ?",
       "spoken": "[whispers] Encore une étiquette ? … C'est pour qui ?",
       "emotion": "murmure au souffle court, sans se presser"
@@ -220,6 +220,7 @@
     "Tags en anglais, 2 par réplique au maximum, et seulement là où l'émotion le justifie. Colette en reste presque dépourvue pour garder son ton sec.",
     "Sc. 7 : « 14h12 » est écrit « Quatorze heures douze » dans `spoken` pour que la voix le lise correctement. Le sous-titre reste « 14h12 ».",
     "Les directions du producteur sont traduites en tags, en MAJUSCULES et en pauses : pause avant « DEMAIN », « Attache-la. » net, « tu OUVRES » chaleureux, pause avant « plus là ».",
-    "Le tag [incredulous] (sc. 1), [proudly] (sc. 4), [low voice] (sc. 5), [out of breath] (sc. 6), [dazed] (sc. 6) et [warmly] (sc. 8) ne font pas partie des exemples de la liste. Ce sont des tags descriptifs courants ; je n'ai pas pu les tester. Si l'un d'eux est mal interprété, remplace-le par [panicked], [excited], [softly] ou [whispers], ou supprime-le."
+    "Le tag [incredulous] (sc. 1), [proudly] (sc. 4), [low voice] (sc. 5), [out of breath] (sc. 6), [dazed] (sc. 6) et [warmly] (sc. 8) ne font pas partie des exemples de la liste. Ce sont des tags descriptifs courants ; je n'ai pas pu les tester. Si l'un d'eux est mal interprété, remplace-le par [panicked], [excited], [softly] ou [whispers], ou supprime-le.",
+    "Twist rendu explicite : Colette dit « C'est le mien, ce parapluie » (sc. 7) et « c'est toi qui trouves mes affaires » (sc. 8). Répliques 24-25 décalées de +1,7 s ; fin à ~58,8 s."
   ]
 }

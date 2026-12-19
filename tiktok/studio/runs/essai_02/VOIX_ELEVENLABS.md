@@ -135,13 +135,13 @@ Quatorze heures douze… rien. [relieved] Ouf ! Demain, c'est demain !
 ```
 Sous-titre : 14h12… rien. Ouf ! Demain, c'est demain !
 
-**20 · Colette** · scène 7 · 44 s · _douce, un peu triste_
+**20 · Colette** · scène 7 · 43.9 s · _révélation calme, presque tendre, premier vrai sourire_
 ```
-[softly] Oui. … Demain.
+[softly] C'est le mien… [pause] ce parapluie.
 ```
-Sous-titre : Oui. Demain.
+Sous-titre : C'est le mien, ce parapluie.
 
-**21 · Nino** · scène 7 · 45 s · _intrigué, le ton se fige_
+**21 · Nino** · scène 7 · 46.2 s · _intrigué, le ton se fige_
 ```
 [curious] Pourquoi vous posez votre clé ?
 ```
@@ -153,19 +153,19 @@ Demain… [pause] vous serez plus là ?
 ```
 Sous-titre : Demain… vous serez plus là ?
 
-**23 · Colette** · scène 8 · 50 s · _sourire audible, chaleureux, la voix s'éloigne_
+**23 · Colette** · scène 8 · 50.0 s · _chaleureuse, la seule fois où sa voix s'adoucit vraiment_
 ```
-[warmly] Demain, tu OUVRES. … Bon courage, petit.
+[warmly] Demain, c'est toi qui trouves mes affaires… et c'est toi qui OUVRES. [pause] Bon courage, petit.
 ```
-Sous-titre : Demain, tu ouvres. Bon courage, petit.
+Sous-titre : Demain, c'est toi qui trouves mes affaires… et c'est toi qui ouvres. Bon courage, petit.
 
-**24 · Nino** · scène 8 · 52.9 s · _cri désemparé dans le couloir_
+**24 · Nino** · scène 8 · 54.6 s · _cri désemparé dans le couloir_
 ```
 [shouting] Attendez ! Qui dépose tous ces objets ?
 ```
 Sous-titre : Attendez ! Qui dépose tous ces objets ?
 
-**25 · Nino** · scène 8 · 55.3 s · _murmure au souffle court, sans se presser_
+**25 · Nino** · scène 8 · 56.8 s · _murmure au souffle court, sans se presser_
 ```
 [whispers] Encore une étiquette ? … C'est pour qui ?
 ```
@@ -202,6 +202,6 @@ L'étiquette se trompe jamais.
 [low voice] Touche pas.
 À personne. … Pas encore.
 Attention, l'écharpe.
-[softly] Oui. … Demain.
-[warmly] Demain, tu OUVRES. … Bon courage, petit.
+[softly] C'est le mien… [pause] ce parapluie.
+[warmly] Demain, c'est toi qui trouves mes affaires… et c'est toi qui OUVRES. [pause] Bon courage, petit.
 ```
