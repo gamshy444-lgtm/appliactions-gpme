@@ -1,12 +1,12 @@
 # « Dans ma ville, elles sont toutes fans de moi », version baddie
 
 Hook fixe de la série : « Dans ma ville… » (plus « dans ma cité »).
-Ad-libs baddie, dits en anglais, glissés entre les phrases : Clock it · Periodt · Gra gra · It's giving · She ate · No cap.
+Ad-libs baddie glissés entre les phrases : Vice · Periodt · Gra gra · It's giving · She ate · No cap.
 
 ## Texte (environ 40 s)
 
 **HOOK** [Cookie, lunettes de soleil qu'elle baisse]
-Dans ma ville, elles sont toutes fans de moi. Clock it.
+Dans ma ville, elles sont toutes fans de moi. Vice.
 
 Kenza, elle a acheté la même doudoune que moi. En plus petit. Elle a pas le budget. Gra gra.
 
@@ -28,5 +28,5 @@ Faut bien que quelqu'un commence. She ate.
 Croc.
 
 ## Description
-Dans ma ville, elles sont toutes fans de moi 💅🍪 Clock it. Tag la copieuse de ta ville 👇
-#dansmaville #baddie #clockit #humour #saufmoi
+Dans ma ville, elles sont toutes fans de moi 💅🍪 Vice. Tag la copieuse de ta ville 👇
+#dansmaville #baddie #vice #humour #saufmoi
