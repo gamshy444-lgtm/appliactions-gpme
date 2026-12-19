@@ -11,3 +11,4 @@
 - Badge SAMIR_BOX unique, en bulle au-dessus de sa tête (suit la caméra), ondes wifi animées.
 - Image : anti-crénelage 4x, étalonnage (contraste doux, couleurs, vignette), ombres 4096, encodage crf 16.
 - Son baissé : bruitages -3 dB, cible -16 LUFS (au lieu de -14/-15).
+- Vidéo complète rendue : video_ep1_47s_premium.mp4 (47,3 s, 49 Mo).
