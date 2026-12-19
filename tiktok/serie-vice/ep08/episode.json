@@ -1,0 +1,723 @@
+{
+ "titre": "Ma petite sœur dort « chez une copine »",
+ "hook": "écran de verrouillage : notifs « mon cœur ❤️ » qui montent à 30 + titre « J'AI PRIS SON TÉLÉPHONE… 30 MESSAGES. », puis la ville",
+ "fix": {
+  "t'est": "t'a",
+  "dors@9.66": "dort",
+  "Madaron": "ma daronne",
+  "Magoo": "Magoooo",
+  "VICE": "Vice",
+  "petite-sœur": "petite sœur"
+ },
+ "beds": {
+  "cite": [
+   "city_people",
+   -3
+  ],
+  "chambre": [
+   "room_tone",
+   -4
+  ],
+  "fenetre": [
+   "night_city",
+   -5
+  ],
+  "palier": [
+   "room_tone",
+   -6
+  ],
+  "salle": [
+   "room_tone",
+   -5
+  ]
+ },
+ "shots": [
+  {
+   "id": "H1",
+   "a": 0.0,
+   "b": 3.5,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "phone": 0.9,
+     "look": -0.12,
+     "tilt": 0.08
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.6,
+     -0.7,
+     7.4
+    ],
+    "b": [
+     0.4,
+     -0.7,
+     6.4
+    ],
+    "dy": 1.3
+   },
+   "ui": [
+    {
+     "type": "hook",
+     "at": 0,
+     "lines": [
+      "J'AI PRIS SON TÉLÉPHONE…",
+      "*30 MESSAGES.*"
+     ],
+     "y": 300,
+     "until": 3.4
+    },
+    {
+     "type": "lock",
+     "at": 0.3,
+     "name": "mon cœur ❤️",
+     "count": 30,
+     "y": 1060,
+     "until": 3.4
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "a": 3.5,
+   "b": 7.1,
+   "set": "cite",
+   "city": true,
+   "do": {
+    "reineCite": {
+     "talk": true,
+     "hips": true,
+     "raiseAt": "Clock"
+    }
+   },
+   "cam": {
+    "on": "reineCite",
+    "a": [
+     0.35,
+     -0.3,
+     4.4
+    ],
+    "b": [
+     0.2,
+     -0.3,
+     3.6
+    ],
+    "dy": 0.42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "jamais",
+     "text": "C'EST JAMAIS UNE COPINE.",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "size": 80,
+     "until": "Clock"
+    },
+    {
+     "type": "stamp",
+     "at": "Clock",
+     "text": "CLOCK IT",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": -0.1
+    },
+    {
+     "type": "hit",
+     "at": "Clock"
+    }
+   ]
+  },
+  {
+   "id": "I1",
+   "a": 7.1,
+   "b": 12.0,
+   "set": "fenetre",
+   "show": [
+    "inayaW"
+   ],
+   "do": {
+    "inayaW": {
+     "phone": 1,
+     "look": 0.15,
+     "nod": 0.06
+    }
+   },
+   "cam": {
+    "on": "inayaW",
+    "a": [
+     0.3,
+     -0.15,
+     6.0
+    ],
+    "b": [
+     0.15,
+     -0.15,
+     5.2
+    ],
+    "dy": 0.5
+   },
+   "ui": [
+    {
+     "type": "tag",
+     "at": "Inaya",
+     "who": "inayaW",
+     "text": "INAYA",
+     "sub": "(ma petite sœur, 16 ans)",
+     "until": "3"
+    },
+    {
+     "type": "stamp",
+     "at": "3",
+     "text": "« CHEZ NOOR » · 3×/SEMAINE",
+     "color": "#7ad7ff",
+     "y": 250,
+     "rot": -0.04,
+     "size": 78
+    }
+   ]
+  },
+  {
+   "id": "Q1",
+   "a": 12.0,
+   "b": 12.95,
+   "set": "chambre",
+   "shake": true,
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "bothAt": "VICE",
+     "tilt": -0.1
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.3,
+     -0.2,
+     4.2
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.4
+    ],
+    "dy": 0.6
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "VICE",
+     "text": "VICE.",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.08,
+     "size": 150
+    },
+    {
+     "type": "hit",
+     "at": "VICE"
+    }
+   ]
+  },
+  {
+   "id": "N1",
+   "a": 12.95,
+   "b": 16.4,
+   "set": "palier",
+   "cam": {
+    "pos": [
+     0.6,
+     3.4,
+     6.4
+    ],
+    "pos2": [
+     0.4,
+     3.2,
+     4.6
+    ],
+    "tgt": [
+     0,
+     3.4,
+     -2.9
+    ],
+    "fov": 42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "habite",
+     "text": "NOOR HABITE AU-DESSUS ⬆️",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.04,
+     "size": 80,
+     "until": "jamais"
+    },
+    {
+     "type": "stamp",
+     "at": "jamais",
+     "text": "ELLE ÉTAIT JAMAIS LÀ.",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.05,
+     "size": 90
+    },
+    {
+     "type": "hit",
+     "at": "jamais"
+    }
+   ]
+  },
+  {
+   "id": "Q2",
+   "a": 16.4,
+   "b": 17.4,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "hips": true,
+     "raiseAt": "Period",
+     "tilt": 0.12
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     -0.35,
+     -0.25,
+     4.4
+    ],
+    "b": [
+     -0.2,
+     -0.25,
+     3.6
+    ],
+    "dy": 0.6
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "Period",
+     "text": "PERIOD.",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": 0.07
+    },
+    {
+     "type": "hit",
+     "at": "Period"
+    }
+   ]
+  },
+  {
+   "id": "T1",
+   "a": 17.4,
+   "b": 20.1,
+   "set": "salle",
+   "do": {
+    "inayaS": {
+     "look": -0.3
+    },
+    "daronne": {
+     "look": 0.3
+    },
+    "daron": {
+     "look": -0.3
+    },
+    "reineS": {
+     "look": -0.4
+    }
+   },
+   "cam": {
+    "pos": [
+     -0.4,
+     4.4,
+     1.8
+    ],
+    "pos2": [
+     -0.6,
+     3.4,
+     0.9
+    ],
+    "tgt": [
+     -0.75,
+     2.3,
+     -0.8
+    ],
+    "fov": 42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "téléphone",
+     "text": "SON TÉL. SUR LA TABLE 📱",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.04,
+     "size": 80
+    }
+   ]
+  },
+  {
+   "id": "Q3",
+   "a": 20.1,
+   "b": 22.45,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "phone": 0.9,
+     "look": -0.1,
+     "tilt": 0.1
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.6,
+     -0.4,
+     5.6
+    ],
+    "b": [
+     0.4,
+     -0.4,
+     4.7
+    ],
+    "dy": 0.95
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "pris",
+     "text": "JE L'AI PRIS. 🤫",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": -0.05,
+     "until": "sais"
+    },
+    {
+     "type": "stamp",
+     "at": "sais",
+     "text": "C'EST PAS BIEN… 😇",
+     "color": "#7ad7ff",
+     "y": 250,
+     "rot": 0.05,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "id": "Q4",
+   "a": 22.45,
+   "b": 24.6,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "phone": 0.9,
+     "look": -0.15
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.6,
+     -0.7,
+     7.4
+    ],
+    "b": [
+     0.4,
+     -0.7,
+     6.4
+    ],
+    "dy": 1.3
+   },
+   "ui": [
+    {
+     "type": "lock",
+     "at": "30",
+     "name": "mon cœur ❤️",
+     "count": 30,
+     "y": 1060
+    },
+    {
+     "type": "stamp",
+     "at": "30",
+     "text": "30 MESSAGES 💬",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.05,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "id": "Q5",
+   "a": 24.6,
+   "b": 27.95,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "phone": 0.9,
+     "look": -0.1,
+     "tilt": -0.08
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.6,
+     -0.4,
+     5.6
+    ],
+    "b": [
+     0.4,
+     -0.4,
+     4.7
+    ],
+    "dy": 0.95
+   },
+   "ui": [
+    {
+     "type": "sms",
+     "at": "photo",
+     "fromName": "mon cœur ❤️",
+     "avatar": "#3a3a44",
+     "status": "en ligne",
+     "text": "t'es où bb ? ta sœur dort ?"
+    },
+    {
+     "type": "stamp",
+     "at": "ex",
+     "text": "C'ÉTAIT MON EX. 💀",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.06,
+     "size": 110
+    },
+    {
+     "type": "hit",
+     "at": "ex"
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "a": 27.95,
+   "b": 32.6,
+   "set": "salle",
+   "do": {
+    "reineS": {
+     "talk": true,
+     "hips": true,
+     "look": -0.3
+    },
+    "inayaS": {
+     "sad": 0.7,
+     "look": 0.3
+    },
+    "daronne": {
+     "look": 0.45,
+     "sad": 0.3
+    },
+    "daron": {
+     "look": 0.4
+    }
+   },
+   "cam": {
+    "pos": [
+     0.0,
+     4.6,
+     8.6
+    ],
+    "pos2": [
+     0.3,
+     4.4,
+     7.0
+    ],
+    "tgt": [
+     0,
+     3.6,
+     -2.4
+    ],
+    "fov": 42
+   },
+   "ui": [
+    {
+     "type": "tag",
+     "at": 0.8,
+     "who": "daronne",
+     "text": "MA DARONNE",
+     "sub": "",
+     "until": "devant"
+    },
+    {
+     "type": "stamp",
+     "at": "devant",
+     "text": "DEVANT TOUTE LA FAMILLE.",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.04,
+     "size": 84,
+     "until": "repas"
+    },
+    {
+     "type": "stamp",
+     "at": "repas",
+     "text": "REPAS DU DIMANCHE 🍗",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.04,
+     "size": 96
+    },
+    {
+     "type": "hit",
+     "at": "devant"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "a": 32.6,
+   "b": 34.95,
+   "set": "cite",
+   "do": {
+    "reineCite": {
+     "talk": true,
+     "hips": true,
+     "raiseAt": "Magoo"
+    }
+   },
+   "cam": {
+    "on": "reineCite",
+    "a": [
+     0.35,
+     -0.3,
+     4.4
+    ],
+    "b": [
+     0.2,
+     -0.3,
+     3.6
+    ],
+    "dy": 0.42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "Magoo",
+     "text": "MAGOOOO",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.06,
+     "size": 140,
+     "until": "VICE"
+    },
+    {
+     "type": "hit",
+     "at": "Magoo"
+    },
+    {
+     "type": "stamp",
+     "at": "VICE",
+     "text": "VICE.",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.06,
+     "size": 150
+    }
+   ]
+  },
+  {
+   "id": "P1",
+   "a": 34.95,
+   "b": 37.1,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "hips": true,
+     "tilt": 0.1
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.6,
+     -0.7,
+     7.4
+    ],
+    "b": [
+     0.4,
+     -0.7,
+     6.4
+    ],
+    "dy": 1.3
+   },
+   "ui": [
+    {
+     "type": "poll",
+     "at": "bien",
+     "q": "BIEN FAIT OU POUCAVE ?",
+     "a": "BIEN FAIT 👑",
+     "b": "POUCAVE 🐀",
+     "pa": 52,
+     "y": 1010
+    }
+   ]
+  },
+  {
+   "id": "W1",
+   "a": 37.1,
+   "b": 42.2,
+   "set": "fenetre",
+   "show": [
+    "inayaA"
+   ],
+   "do": {
+    "inayaA": {
+     "phone": 1,
+     "look": -0.15,
+     "nod": 0.1
+    }
+   },
+   "cam": {
+    "on": "inayaA",
+    "a": [
+     -0.35,
+     -0.2,
+     6.0
+    ],
+    "b": [
+     -0.2,
+     -0.2,
+     5.2
+    ],
+    "dy": 0.5
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "lendemain",
+     "text": "LE LENDEMAIN… 😳",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.06,
+     "size": 110,
+     "until": "Abonnez"
+    },
+    {
+     "type": "sub",
+     "at": "Abonnez"
+    }
+   ]
+  }
+ ]
+}

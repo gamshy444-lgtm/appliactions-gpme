@@ -6,7 +6,7 @@
 import * as K from '../engine/epkit.js';
 export const REINE = { skin: '#c68a5a', nails: '#0c0c0e', nailsMetal: 0.4, earrings: 'diamond',
   face: { lips: ['#b8455a', '#7a1f30', '#3a0a14'], shadow: 'rgba(200,160,90,0.6)', shine: 'rgba(255,236,200,0.8)', glitter: 1 },
-  outfit: { type: 'dress', sequin: 1, color: '#d9b26a', glow: '#fff0c8', feathers: '#141414', gloves: '#0c0c0e', necklace: 1, bag: '#0c0c0e', straps: false, shoe: '#d9b26a' } };
+  outfit: { type: 'dress', sequin: 1, color: '#d9b26a', glow: '#fff0c8', feathers: '#141414', gloves: '#0c0c0e', necklace: 1, bag: '#0c0c0e', straps: false, shoe: '#d9b26a' , boa: '#141414'} };
 export const KELLY = { skin: '#e0b08a', nailLen: 0.6, nails: '#f6d6e0', nailsMetal: 0.1, earrings: 'drop', stone: '#9ad0ff',
   face: { iris: ['#6a8ab0', '#2a3a58'], lips: ['#e0909a', '#b8606a', '#6a3038'], shadow: 'rgba(140,180,230,0.5)', shine: 'rgba(255,240,230,0.7)', blush: 'rgba(255,140,150,0.35)' },
   hair: { style: 'curls', color: '#8a5a2a', tones: ['#a8743c', '#c8955a', '#e0b070', '#6a4020', '#d9a860'], seed: 23 },

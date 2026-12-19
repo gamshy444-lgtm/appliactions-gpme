@@ -6,5 +6,6 @@
  "lux_shimmer": 0.16,
  "lux_tick": 0.002,
  "lux_poll": 0.35,
- "lux_flash": 0.01
+ "lux_flash": 0.01,
+ "lux_ring": 0.02
 }

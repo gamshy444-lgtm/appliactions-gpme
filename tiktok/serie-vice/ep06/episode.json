@@ -1,0 +1,705 @@
+{
+ "titre": "La cagnotte des 20 ans de Sabrina",
+ "hook": "compteur cagnotte 0→800 € + titre « 800 € DE CAGNOTTE… ELLE AURA UN TICKET DE BUS », puis la ville",
+ "fix": {
+  "Magoo": "Magoooo",
+  "Dites": "Dites-moi",
+  "-moi": "",
+  "Abonnez": "Abonnez-vous",
+  "-vous": ""
+ },
+ "beds": {
+  "cite": [
+   "city_people",
+   -3
+  ],
+  "chambre": [
+   "room_tone",
+   -4
+  ],
+  "fenetre": [
+   "night_city",
+   -5
+  ],
+  "fete": [
+   "city_people",
+   -13
+  ]
+ },
+ "shots": [
+  {
+   "id": "H1",
+   "a": 0.0,
+   "b": 2.7,
+   "set": "fete",
+   "do": {
+    "reineF": {
+     "talk": true,
+     "hips": true,
+     "look": 0.3
+    },
+    "sabF": {
+     "look": -0.3,
+     "hips": true
+    }
+   },
+   "crowd": {
+    "look": "sabF",
+    "at": 0
+   },
+   "cam": {
+    "pos": [
+     0.4,
+     4.6,
+     12.0
+    ],
+    "pos2": [
+     0.2,
+     4.2,
+     9.4
+    ],
+    "tgt": [
+     0,
+     3.0,
+     0.5
+    ],
+    "fov": 40
+   },
+   "ui": [
+    {
+     "type": "hook",
+     "at": 0,
+     "lines": [
+      "800 € DE CAGNOTTE…",
+      "*ELLE AURA UN TICKET DE BUS.*"
+     ],
+     "y": 300,
+     "size": 80,
+     "until": 2.6
+    },
+    {
+     "type": "pot",
+     "at": 0.25,
+     "title": "Cagnotte · 20 ans de Sabrina 🎂",
+     "sub": "organisée par la queen 👑",
+     "amount": 800,
+     "y": 1080,
+     "until": 2.6
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "a": 2.7,
+   "b": 5.1,
+   "set": "cite",
+   "city": true,
+   "do": {
+    "reineCite": {
+     "talk": true,
+     "hips": true,
+     "raiseAt": "Clock"
+    }
+   },
+   "cam": {
+    "on": "reineCite",
+    "a": [
+     0.35,
+     -0.3,
+     4.4
+    ],
+    "b": [
+     0.2,
+     -0.3,
+     3.6
+    ],
+    "dy": 0.42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "compter",
+     "text": "FAUT SAVOIR COMPTER.",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "size": 90,
+     "until": "Clock"
+    },
+    {
+     "type": "stamp",
+     "at": "Clock",
+     "text": "CLOCK IT",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": -0.1
+    },
+    {
+     "type": "hit",
+     "at": "Clock"
+    }
+   ]
+  },
+  {
+   "id": "Q1",
+   "a": 5.1,
+   "b": 9.35,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "phone": 0.9,
+     "look": -0.1,
+     "tilt": 0.1
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.6,
+     -0.7,
+     7.4
+    ],
+    "b": [
+     0.4,
+     -0.7,
+     6.4
+    ],
+    "dy": 1.3
+   },
+   "ui": [
+    {
+     "type": "pot",
+     "at": "cagnotte",
+     "title": "Cagnotte · 20 ans de Sabrina 🎂",
+     "sub": "organisée par la queen 👑",
+     "amount": 800,
+     "y": 1030
+    },
+    {
+     "type": "stamp",
+     "at": "800",
+     "text": "800 € !",
+     "color": "#2fd06a",
+     "y": 250,
+     "rot": -0.06,
+     "size": 140
+    },
+    {
+     "type": "hit",
+     "at": "800"
+    }
+   ]
+  },
+  {
+   "id": "S1",
+   "a": 9.35,
+   "b": 12.25,
+   "set": "fenetre",
+   "do": {
+    "sabW": {
+     "phone": 1,
+     "look": 0.15,
+     "talk": true
+    }
+   },
+   "cam": {
+    "on": "sabW",
+    "a": [
+     0.3,
+     -0.15,
+     6.0
+    ],
+    "b": [
+     0.15,
+     -0.15,
+     5.2
+    ],
+    "dy": 0.5
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "2",
+     "text": "2 JOURS AVANT…",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "size": 100,
+     "until": "connasse"
+    },
+    {
+     "type": "tag",
+     "at": "connasse",
+     "who": "sabW",
+     "text": "SABRINA",
+     "sub": "(au téléphone 📞)"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "a": 12.25,
+   "b": 14.45,
+   "set": "fenetre",
+   "shake": true,
+   "do": {
+    "sabW": {
+     "phone": 1,
+     "talk": true,
+     "look": -0.1,
+     "nod": 0.1
+    }
+   },
+   "cam": {
+    "on": "sabW",
+    "a": [
+     -0.35,
+     -0.2,
+     6.0
+    ],
+    "b": [
+     -0.2,
+     -0.2,
+     5.2
+    ],
+    "dy": 0.5
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "crevarde",
+     "text": "« C'EST UNE CREVARDE »",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.04,
+     "size": 80,
+     "until": "garder"
+    },
+    {
+     "type": "stamp",
+     "at": "garder",
+     "text": "« ELLE VA TOUT GARDER »",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.04,
+     "size": 80
+    },
+    {
+     "type": "hit",
+     "at": "garder"
+    }
+   ]
+  },
+  {
+   "id": "Q2",
+   "a": 14.45,
+   "b": 16.55,
+   "set": "chambre",
+   "shake": true,
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "bothAt": "vice",
+     "tilt": -0.1
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.3,
+     -0.2,
+     4.2
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.4
+    ],
+    "dy": 0.6
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "vice",
+     "text": "QUE DU VICE",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.08,
+     "until": "Period"
+    },
+    {
+     "type": "stamp",
+     "at": "Period",
+     "text": "PERIOD.",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": 0.07
+    },
+    {
+     "type": "hit",
+     "at": "Period"
+    }
+   ]
+  },
+  {
+   "id": "Q3",
+   "a": 16.55,
+   "b": 19.25,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "hips": true,
+     "tilt": 0.12,
+     "raiseAt": "Ah"
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     -0.4,
+     -0.3,
+     4.6
+    ],
+    "b": [
+     -0.2,
+     -0.3,
+     3.9
+    ],
+    "dy": 0.42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "crevarde",
+     "text": "MOI ? UNE CREVARDE ?",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "size": 90,
+     "until": "Ah"
+    },
+    {
+     "type": "stamp",
+     "at": "Ah",
+     "text": "AH NON, MA BELLE.",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": 0.05,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "id": "F1",
+   "a": 19.25,
+   "b": 23.5,
+   "set": "fete",
+   "do": {
+    "reineF": {
+     "talk": true,
+     "hips": true,
+     "look": 0.3,
+     "raiseAt": "enveloppe"
+    },
+    "sabF": {
+     "look": -0.3,
+     "tilt": 0.06
+    }
+   },
+   "crowd": {
+    "look": "sabF",
+    "at": 0
+   },
+   "cam": {
+    "pos": [
+     -0.2,
+     4.0,
+     7.6
+    ],
+    "pos2": [
+     -0.1,
+     3.9,
+     6.4
+    ],
+    "tgt": [
+     0,
+     3.3,
+     0.5
+    ],
+    "fov": 42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "jour",
+     "text": "LE JOUR J 🎂",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "until": "enveloppe"
+    },
+    {
+     "type": "stamp",
+     "at": "enveloppe",
+     "text": "UNE ENVELOPPE ✉️",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": 0.05,
+     "until": "ticket"
+    },
+    {
+     "type": "stamp",
+     "at": "ticket",
+     "text": "1 TICKET DE BUS 🚌",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.06,
+     "size": 110
+    },
+    {
+     "type": "hit",
+     "at": "ticket"
+    }
+   ]
+  },
+  {
+   "id": "F2",
+   "a": 23.5,
+   "b": 25.6,
+   "set": "fete",
+   "do": {
+    "sabF": {
+     "sad": 0.6,
+     "look": -0.2
+    }
+   },
+   "cam": {
+    "on": "sabF",
+    "a": [
+     0.4,
+     -0.35,
+     4.8
+    ],
+    "b": [
+     0.25,
+     -0.35,
+     4.0
+    ],
+    "dy": 0.6
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "bouffonne",
+     "text": "« BOUFFONNE. »",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.07,
+     "size": 130
+    },
+    {
+     "type": "hit",
+     "at": "bouffonne"
+    }
+   ]
+  },
+  {
+   "id": "F3",
+   "a": 25.6,
+   "b": 29.4,
+   "set": "fete",
+   "do": {
+    "reineF": {
+     "talk": true,
+     "hips": true,
+     "look": 0.25,
+     "tilt": 0.1
+    },
+    "sabF": {
+     "sad": 0.6,
+     "look": -0.3
+    }
+   },
+   "crowd": {
+    "look": "reineF",
+    "at": 0
+   },
+   "cam": {
+    "pos": [
+     0.4,
+     4.6,
+     12.0
+    ],
+    "pos2": [
+     0.2,
+     4.2,
+     9.4
+    ],
+    "tgt": [
+     0,
+     3.0,
+     0.5
+    ],
+    "fov": 40
+   },
+   "ui": [
+    {
+     "type": "pot",
+     "at": "donnés",
+     "title": "Don · Secours populaire ❤️",
+     "sub": "de la part de la queen 👑",
+     "amount": 800,
+     "done": 1,
+     "status": "✓ Don effectué",
+     "y": 1080
+    },
+    {
+     "type": "stamp",
+     "at": "Devant",
+     "text": "DEVANT ELLE.",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.06,
+     "size": 120
+    },
+    {
+     "type": "hit",
+     "at": "Devant"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "a": 29.4,
+   "b": 31.95,
+   "set": "cite",
+   "do": {
+    "reineCite": {
+     "talk": true,
+     "hips": true,
+     "raiseAt": "Magoo"
+    }
+   },
+   "cam": {
+    "on": "reineCite",
+    "a": [
+     0.35,
+     -0.3,
+     4.4
+    ],
+    "b": [
+     0.2,
+     -0.3,
+     3.6
+    ],
+    "dy": 0.42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "Magoo",
+     "text": "MAGOOOO",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.06,
+     "size": 140,
+     "until": "Que"
+    },
+    {
+     "type": "hit",
+     "at": "Magoo"
+    },
+    {
+     "type": "stamp",
+     "at": "vice",
+     "text": "QUE DU VICE",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.06
+    }
+   ]
+  },
+  {
+   "id": "P1",
+   "a": 31.95,
+   "b": 33.55,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "hips": true,
+     "tilt": 0.1
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.6,
+     -0.7,
+     7.4
+    ],
+    "b": [
+     0.4,
+     -0.7,
+     6.4
+    ],
+    "dy": 1.3
+   },
+   "ui": [
+    {
+     "type": "poll",
+     "at": "En",
+     "q": "EN TORT OU PAS ?",
+     "a": "LA QUEEN A RAISON",
+     "b": "ELLE ABUSE",
+     "pa": 58,
+     "y": 1010
+    }
+   ]
+  },
+  {
+   "id": "W1",
+   "a": 33.55,
+   "b": 36.4,
+   "set": "fenetre",
+   "do": {
+    "sabW": {
+     "phone": 1,
+     "look": 0.1
+    }
+   },
+   "cam": {
+    "on": "sabW",
+    "a": [
+     0.3,
+     -0.15,
+     6.0
+    ],
+    "b": [
+     0.15,
+     -0.15,
+     5.2
+    ],
+    "dy": 0.5
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "plainte",
+     "text": "ELLE A PORTÉ PLAINTE 🚨",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.05,
+     "size": 84,
+     "until": "Abonnez"
+    },
+    {
+     "type": "sub",
+     "at": "Abonnez"
+    }
+   ]
+  }
+ ]
+}

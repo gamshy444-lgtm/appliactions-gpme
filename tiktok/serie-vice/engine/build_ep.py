@@ -51,12 +51,23 @@ for s in shots:
     if s.get("city"):
         st = s["start"]; cue("reload", st + 0.55, -5); cue("whoosh_fast", st + 0.95, 2, 0.04); cue("slam", st + 1.32, 0, 0.2); cue("boom", st + 1.32, 2, 0.15)
     elif s is not shots[0]: cue("lux_whoosh", s["start"] + 0.02, -5, LP["lux_whoosh"])
+    if not s.get("city") and not s.get("nocut"):
+        L = s.get("cutLen", 1.25); k = 1
+        while s["start"] + k * L < s["vend"] - 0.3: cue("lux_whoosh", s["start"] + k * L, -19, LP["lux_whoosh"]); k += 1
     for it in s.get("ui", []):
         t = wt(s, it["at"]); ty = it["type"]
         if t is None: continue
         if ty == "stamp": cue("lux_hit", t + 0.03, -3, LP["lux_hit"])
         elif ty == "tag": cue("lux_pop", t, -1, LP["lux_pop"])
         elif ty == "sms": cue("lux_notif", t, -11, LP["lux_notif"])
+        elif ty == "call": cue("lux_ring", t, -9, LP["lux_ring"])
+        elif ty == "lock":
+            for j in range(6): cue("lux_notif", t + 0.15 + j * 0.17, -12 - j * 1.5, LP["lux_notif"])
+        elif ty == "pot":
+            cue("lux_pop", t, -2, LP["lux_pop"])
+            if not it.get("done"):
+                for j in range(9): cue("lux_tick", t + 0.2 + 1.3 * (j / 8) ** 0.6, -2 - j * 0.3, LP["lux_tick"])
+                cue("lux_shimmer", t + 1.55, -8, LP["lux_shimmer"])
         elif ty == "clock": cue("lux_tick", t, 2, LP["lux_tick"])
         elif ty == "crown": cue("lux_shimmer", t, -12, LP["lux_shimmer"])
         elif ty == "poll": cue("lux_poll", t + 0.35, -6, LP["lux_poll"])

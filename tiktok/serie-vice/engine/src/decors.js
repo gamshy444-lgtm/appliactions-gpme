@@ -162,10 +162,13 @@ function palier(g, o = {}) {
   const pl = new THREE.PointLight('#ffe2b0', 22, 14); pl.position.set(0, 8, 0.5); g.add(pl);
   const mat_ = box(2.4, 0.04, 1.2, mat('#3a2a22', { roughness: 1 }), 0.01); mat_.position.set(0, 0.02, -1.9); g.add(mat_);
   const bb = box(16, 0.3, 0.06, mat('#f4efe8'), 0.01); bb.position.set(0, 0.15, -2.95); g.add(bb);
-  for (const s of [-1, 1]) { const sc = new THREE.Group(); sc.position.set(s * 2.3, 4.2, -2.85); g.add(sc);
+  for (const s of [-1, 1]) { const sc = new THREE.Group(); sc.position.set(s * 3.6, 4.4, -2.85); g.add(sc);
     const pl2 = box(0.22, 0.6, 0.05, GOLD(), 0.02); sc.add(pl2);
-    const gl = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.12, 0.5, 20, 1, true), new THREE.MeshStandardMaterial({ color: '#fff6e8', emissive: '#ffd9a0', emissiveIntensity: 1.6, side: THREE.DoubleSide })); gl.position.set(0, 0.25, 0.18); sc.add(gl);
+    const gl = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.12, 0.5, 20, 1, true), new THREE.MeshStandardMaterial({ color: '#fff6e8', emissive: '#ffd9a0', emissiveIntensity: 0.55, side: THREE.DoubleSide })); gl.position.set(0, 0.25, 0.18); sc.add(gl);
     const sl = new THREE.PointLight('#ffd9a0', 4, 5); sl.position.set(0, 0.3, 0.5); sc.add(sl); }
+  for (const s of [-1, 1]) { const pot = new THREE.Mesh(new THREE.CylinderGeometry(0.42, 0.32, 0.9, 28), new THREE.MeshPhysicalMaterial({ color: '#f4efe8', roughness: 0.3, clearcoat: 0.8 })); pot.position.set(s * 2.4, 0.45, -2.3); g.add(pot);
+    const pr = new THREE.Mesh(new THREE.TorusGeometry(0.42, 0.025, 8, 40), GOLD()); pr.rotation.x = Math.PI / 2; pr.position.set(s * 2.4, 0.9, -2.3); g.add(pr);
+    const lm = mat('#3f6a3a', { roughness: 0.7 }); const r_ = rng(s > 0 ? 3 : 4); for (let k = 0; k < 14; k++) { const lf = new THREE.Mesh(new THREE.SphereGeometry(0.32, 12, 8), lm); lf.scale.set(0.55, 1.3, 0.25); const a = r_() * 6.28; lf.position.set(s * 2.4 + Math.cos(a) * 0.25, 1.4 + r_() * 0.9, -2.3 + Math.sin(a) * 0.2); lf.rotation.set(r_() - 0.5, a, (r_() - 0.5) * 0.9); g.add(lf); } }
   if (o.box) memoryBox(g, 0.3, -1.9); }
 function couscous(grp, x, z) { const p = new THREE.Mesh(new THREE.CylinderGeometry(0.9, 0.7, 0.14, 40), new THREE.MeshPhysicalMaterial({ color: '#f4efe6', roughness: 0.2, clearcoat: 1 })); p.position.set(x, 0, z); grp.add(p);
   const rim = new THREE.Mesh(new THREE.TorusGeometry(0.88, 0.03, 8, 48), GOLD()); rim.rotation.x = Math.PI / 2; rim.position.set(x, 0.07, z); grp.add(rim);
@@ -176,7 +179,7 @@ function salleManger(g, o = {}) {
   const wall = new THREE.Mesh(new THREE.PlaneGeometry(18, 10), new THREE.MeshStandardMaterial({ map: (() => { const t_ = curtainTex(o.wall || '#efe4d6', o.wall2 || '#e2d2bf'); t_.repeat.set(5, 1); return t_; })(), roughness: 0.95 })); wall.position.set(0, 5, -4.5); g.add(wall);
   for (const s of [-1, 1]) { const w2 = new THREE.Mesh(new THREE.PlaneGeometry(14, 10), mat('#e6d8c6', { roughness: 0.95 })); w2.rotation.y = -s * Math.PI / 2; w2.position.set(s * 8, 5, 1); g.add(w2); }
   const ft = marbleTex('#efe9e2', '#9a8a7a', 6); ft.repeat.set(5, 4); const fl = new THREE.Mesh(new THREE.PlaneGeometry(18, 14), new THREE.MeshPhysicalMaterial({ map: ft, roughness: 0.2, clearcoat: 0.8 })); fl.rotation.x = -Math.PI / 2; fl.position.z = 1; g.add(fl);
-  const tb = new THREE.Group(); tb.position.set(0, 2.2, -0.6); g.add(tb);
+  const tb = new THREE.Group(); tb.position.set(0, o.tableY ?? 1.8, -0.6); g.add(tb);
   const top = box(6.4, 0.14, 2.4, new THREE.MeshPhysicalMaterial({ color: '#ffffff', roughness: 0.7, sheen: 1, sheenColor: new THREE.Color('#f5efe6') }), 0.04); tb.add(top);
   const cloth = box(6.5, 1.0, 2.5, new THREE.MeshPhysicalMaterial({ color: '#fbf8f2', roughness: 0.8 }), 0.04); cloth.position.y = -0.55; tb.add(cloth);
   for (const [lx, lz] of [[-2.9, -1], [2.9, -1], [-2.9, 1], [2.9, 1]]) { const lg = box(0.16, 2.2, 0.16, mat('#5a3a26'), 0.02); lg.position.set(lx, -1.1, lz); tb.add(lg); }
@@ -184,8 +187,10 @@ function salleManger(g, o = {}) {
   const pm = new THREE.MeshPhysicalMaterial({ color: '#ffffff', roughness: 0.2, clearcoat: 1 });
   const seats = o.seats || [-2.2, -0.75, 0.75, 2.2], pz = o.plateZ ?? 0.8;
   seats.forEach((x, i) => { const pl_ = new THREE.Mesh(new THREE.CylinderGeometry(0.34, 0.26, 0.05, 28), pm); pl_.position.set(x, 0.1, pz); tb.add(pl_);
-    const gl = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.07, 0.32, 16), new THREE.MeshPhysicalMaterial({ color: '#ffffff', transmission: 0, transparent: true, opacity: 0.45, roughness: 0.05 })); gl.position.set(x + 0.45, 0.24, pz * 0.75); tb.add(gl); });
-  if (o.paper !== undefined) { const pp = new THREE.Mesh(new THREE.PlaneGeometry(0.5, 0.66), new THREE.MeshStandardMaterial({ map: chatTex('Kelly 💋', [[0, 'tu me manques bb'], [1, 'ce soir ?'], [0, 'mon mec est chez sa mère'], [1, '😏']], { bg: '#ffffff' }), roughness: 0.8 })); pp.rotation.x = -Math.PI / 2; pp.rotation.z = 0.2; pp.position.set(seats[o.paper], 0.14, pz); tb.add(pp); g.userData.paper = pp; }
+    const chg = new THREE.Mesh(new THREE.CylinderGeometry(0.46, 0.44, 0.03, 40), new THREE.MeshPhysicalMaterial({ color: '#121214', roughness: 0.25, clearcoat: 1 })); chg.position.set(x, 0.075, pz); tb.add(chg);
+    const rim_ = new THREE.Mesh(new THREE.TorusGeometry(0.455, 0.015, 8, 56), GOLD()); rim_.rotation.x = Math.PI / 2; rim_.position.set(x, 0.09, pz); tb.add(rim_);
+    const gl = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.07, 0.32, 16), new THREE.MeshPhysicalMaterial({ color: '#ffffff', transmission: 0, transparent: true, opacity: 0.45, roughness: 0.05 })); gl.position.set(x + 0.55, 0.24, pz * 1.45); tb.add(gl); });
+  if (o.paper !== undefined) { const pp = new THREE.Mesh(new THREE.PlaneGeometry(0.34, 0.46), new THREE.MeshStandardMaterial({ map: chatTex('Kelly 💋', [[0, 'tu me manques bb'], [1, 'ce soir ?'], [0, 'mon mec est chez sa mère'], [1, '😏']], { bg: '#ffffff' }), roughness: 0.8 })); pp.rotation.x = -Math.PI / 2; pp.rotation.z = 0.2; pp.position.set(seats[o.paper], 0.135, pz); pp.material.emissive = new THREE.Color('#ffffff'); pp.material.emissiveMap = pp.material.map; pp.material.emissiveIntensity = 0.06; tb.add(pp); g.userData.paper = pp; }
   const ch = new THREE.Group(); ch.position.set(0, 8.4, -0.6); g.add(ch); for (let k = 0; k < 14; k++) { const a = k / 14 * Math.PI * 2; const cr = new THREE.Mesh(new THREE.OctahedronGeometry(0.12), DIAM()); cr.position.set(Math.cos(a) * 1.1, -0.2 - (k % 2) * 0.25, Math.sin(a) * 0.6); ch.add(cr); }
   const ring = new THREE.Mesh(new THREE.TorusGeometry(1.1, 0.04, 8, 48), GOLD()); ring.rotation.x = Math.PI / 2; ring.scale.y = 0.55; ch.add(ring);
   const pl = new THREE.PointLight('#ffe2b8', 26, 16); pl.position.set(0, 7.6, 0.5); g.add(pl); return tb; }

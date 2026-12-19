@@ -1,6 +1,16 @@
 #!/bin/bash
-# ./qa.sh ep01 it3 -> planche : plein pied face + dos + gros plans visages de tout le casting
-EP=$1; N=$2; cd "$(dirname "$0")"; python3 assemble.py >/dev/null
-for v in full back; do EP=$EP PORT=8791 node render.js lineup $v ${N}_$v.jpg 0 >/dev/null; done
-for i in 0 1 2; do EP=$EP PORT=8791 node render.js lineup face ${N}_f$i.jpg $i >/dev/null; done
-cd ../$EP/qa && ffmpeg -v error -y -i ${N}_full.jpg -i ${N}_back.jpg -i ${N}_f0.jpg -i ${N}_f1.jpg -i ${N}_f2.jpg -filter_complex "[0][1]hstack=2,scale=1080:960[a];[2][3][4]hstack=3,scale=1080:640[b];[a][b]vstack=2" ${N}_planche.jpg && echo ok
+# ./qa.sh ep03 it2 1.2 5.0 ...  -> ../ep03/qa_it2.jpg (planche de stills, 1 seul navigateur)
+set -e; EP=$1; IT=$2; shift 2; cd "$(dirname "$0")"; D=../$EP
+python3 assemble.py >/dev/null; python3 build_ep.py $D > $D/build.log
+rm -rf $D/stills; EP=$EP PORT=${PORT:-8790} node render.js stills "$@" > $D/qa.log 2>&1
+python3 - "$D" "$IT" "$@" <<'PY'
+import sys, subprocess
+D, IT, ts = sys.argv[1], sys.argv[2], sys.argv[3:]
+ins = sum([["-i", f"{D}/stills/t{t}.jpg"] for t in ts], [])
+n = len(ts); cols = 4 if n > 4 else n; rows = (n + cols - 1) // cols
+f = "".join(f"[{i}:v]scale=400:-1[v{i}];" for i in range(n))
+pad = "".join(f"[v{i}]" for i in range(n))
+lay = "|".join(f"{(i%cols)*400}_{(i//cols)*711}" for i in range(n))
+subprocess.run(["ffmpeg","-v","error","-y",*ins,"-filter_complex",f+pad+f"xstack=inputs={n}:layout={lay}:fill=black",f"{D}/qa_{IT}.jpg"],check=True)
+print("ok", f"{D}/qa_{IT}.jpg")
+PY

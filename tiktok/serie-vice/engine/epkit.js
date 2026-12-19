@@ -38,13 +38,13 @@ export function cam(A, s, t, lt) {
 }
 // invités : vrais persos (plus de bonhommes en blocs), tenues simples et propres
 export const GUESTS = [
-  ['g', { skin: '#a8714c', earrings: 'hoop', hair: { style: 'curls', color: '#1c110b', seed: 9 }, face: { lips: ['#c46a7a', '#9a4a5a', '#5a2a30'] }, outfit: { type: 'dress', color: '#c9a7e8', sheen: '#efe0ff', shoe: '#c9a7e8', strassBelt: 1 } }],
+  ['g', { skin: '#a8714c', earrings: 'hoop', hair: { style: 'curls', color: '#1c110b', seed: 9 }, face: { lips: ['#c46a7a', '#9a4a5a', '#5a2a30'] }, outfit: { type: 'dress', color: '#c9a7e8', bardot: '#c9a7e8', necklace: 1, straps: false, sheen: '#efe0ff', shoe: '#c9a7e8', strassBelt: 1 } }],
   ['b', { skin: '#6e4430', seed: 7, tipColor: '#1a1a1a', outfit: { jacket: '#e9e2d6', shirt: '#111', pants: '#e9e2d6', pearls: true, watch: true } }],
-  ['g', { skin: '#d9a47c', earrings: 'drop', stone: '#7ad7ff', hair: { style: 'bun', color: '#2a170c', seed: 12 }, face: { lips: ['#d47a8a', '#a4505e', '#5a2a30'] }, outfit: { type: 'dress', color: '#9fd2c8', sheen: '#e6fff8', shoe: '#9fd2c8' } }],
+  ['g', { skin: '#d9a47c', earrings: 'drop', stone: '#7ad7ff', hair: { style: 'bun', color: '#2a170c', seed: 12 }, face: { lips: ['#d47a8a', '#a4505e', '#5a2a30'] }, outfit: { type: 'dress', color: '#9fd2c8', bardot: '#9fd2c8', necklace: 1, straps: false, sheen: '#e6fff8', shoe: '#9fd2c8' } }],
   ['b', { skin: '#9a6440', seed: 19, hair: 'cornrows', outfit: { jacket: '#1b2a4a', jacketSheen: '#4a6aa0', shirt: '#f4f4f2', pants: '#141416', pearls: false, watch: true } }],
-  ['g', { skin: '#b9825c', earrings: 'hoop', hair: { style: 'curls', color: '#24140a', seed: 33 }, outfit: { type: 'dress', color: '#f2b8c6', sheen: '#ffe6ee', shoe: '#f2b8c6' } }],
+  ['g', { skin: '#b9825c', earrings: 'hoop', hair: { style: 'curls', color: '#24140a', seed: 33 }, outfit: { type: 'dress', color: '#f2b8c6', bardot: '#f2b8c6', necklace: 1, straps: false, sheen: '#ffe6ee', shoe: '#f2b8c6' } }],
   ['b', { skin: '#7a4a30', seed: 5, tipColor: '#d8b36a', outfit: { jacket: '#151515', jacketLeather: 1, shirt: '#ffffff', pants: '#222', pearls: false, watch: false } }]];
-export const SPOTS = [[-5.4, 0.6, 0.55], [-6.6, 1.6, 0.7], [5.4, 0.8, -0.55], [6.6, 1.7, -0.7], [-3.8, -3.4, 0.3], [3.0, -3.8, -0.3]];
+export const SPOTS = [[-2.9, -1.0, 0.45], [-4.3, 0.5, 0.6], [2.9, -0.9, -0.45], [4.3, 0.6, -0.6], [-1.7, -3.2, 0.3], [1.7, -3.3, -0.3]];
 export function guests(A, g, n = 6, spots = SPOTS, list = GUESTS) { const out = [];
   for (let i = 0; i < n; i++) { const [k, o] = list[i % list.length], [x, z, ry] = spots[i]; const c = k === 'g' ? A.makeGirl(o) : A.makeBoy(o);
     c.position.set(x, 0, z); c.rotation.y = ry; c.userData.ry = ry; c.userData.seed = x; c.scale.setScalar(0.96); g.add(c); out.push(c); }

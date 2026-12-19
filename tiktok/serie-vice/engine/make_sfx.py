@@ -69,4 +69,8 @@ save("lux_poll", verb(mix(int(1.4 * SR), (0, rise, 0.4), *pops), 0.6, 0.18)); PE
 # 8) lux_flash (flash photo) : obturateur + petit scintillement
 y = mix(int(1.2 * SR), (0, load("shutter"), 1.0), (0.03, spark[:int(0.5 * SR)], 0.5))
 save("lux_flash", verb(y, 0.8, 0.2, 9000)); PEAKS["lux_flash"] = 0.01
+# 9) lux_ring (appel entrant) : motif marimba G5-D6-B5-D6 en trille, joué 2 fois
+notes = [783.99, 1174.66, 987.77, 1174.66, 783.99, 1174.66, 987.77, 1174.66]
+L = [(i * 0.11, tone(f, 0.45, mar, 0.18), 0.75) for i, f in enumerate(notes)] + [(1.25 + i * 0.11, tone(f, 0.45, mar, 0.18), 0.75) for i, f in enumerate(notes)]
+save("lux_ring", verb(mix(int(2.7 * SR), *L), 0.8, 0.2, 7500)); PEAKS["lux_ring"] = 0.02
 json.dump(PEAKS, open(os.path.join(OUT, "lux_peaks.json"), "w"), indent=1); print(PEAKS)

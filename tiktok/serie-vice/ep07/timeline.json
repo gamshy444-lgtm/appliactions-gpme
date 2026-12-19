@@ -1,0 +1,1801 @@
+{
+ "total": 48.02,
+ "fps": 30,
+ "shots": [
+  {
+   "id": "H1",
+   "set": "mariage",
+   "do": {
+    "shaina": {
+     "look": 0.3,
+     "hips": true
+    },
+    "ryan": {
+     "look": -0.3
+    },
+    "reineM": {
+     "look": -0.4
+    }
+   },
+   "crowd": {
+    "look": "shaina",
+    "at": 0
+   },
+   "cam": {
+    "pos": [
+     0.0,
+     5.0,
+     8.4
+    ],
+    "pos2": [
+     0.0,
+     5.0,
+     5.6
+    ],
+    "tgt": [
+     0,
+     4.9,
+     -5.7
+    ],
+    "fov": 42
+   },
+   "ui": [
+    {
+     "type": "hook",
+     "at": 0,
+     "lines": [
+      "J'AI MIS *ÇA*",
+      "SUR LE GRAND ÉCRAN…"
+     ],
+     "y": 300,
+     "until": 2.8
+    }
+   ],
+   "start": 0.0,
+   "end": 3.02,
+   "words": [
+    {
+     "w": "Dans",
+     "s": 0.12,
+     "e": 0.34
+    },
+    {
+     "w": "ma",
+     "s": 0.34,
+     "e": 0.5
+    },
+    {
+     "w": "ville,",
+     "s": 0.5,
+     "e": 0.8
+    },
+    {
+     "w": "ma",
+     "s": 1.08,
+     "e": 1.22
+    },
+    {
+     "w": "meilleure",
+     "s": 1.22,
+     "e": 1.64
+    },
+    {
+     "w": "amie",
+     "s": 1.64,
+     "e": 1.94
+    },
+    {
+     "w": "a",
+     "s": 1.94,
+     "e": 2.02
+    },
+    {
+     "w": "volé",
+     "s": 2.02,
+     "e": 2.4
+    },
+    {
+     "w": "mon",
+     "s": 2.4,
+     "e": 2.54
+    },
+    {
+     "w": "mec.",
+     "s": 2.54,
+     "e": 2.82
+    }
+   ],
+   "who": "reine",
+   "vend": 3.02
+  },
+  {
+   "id": "H2",
+   "set": "cite",
+   "city": true,
+   "do": {
+    "reineCite": {
+     "talk": true,
+     "hips": true,
+     "raiseAt": "Clock"
+    }
+   },
+   "cam": {
+    "on": "reineCite",
+    "a": [
+     0.35,
+     -0.3,
+     4.4
+    ],
+    "b": [
+     0.2,
+     -0.3,
+     3.6
+    ],
+    "dy": 0.42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "volé",
+     "text": "J'AI VOLÉ SON MARIAGE.",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "size": 84,
+     "until": "Clock"
+    },
+    {
+     "type": "stamp",
+     "at": "Clock",
+     "text": "CLOCK IT",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": -0.1
+    },
+    {
+     "type": "hit",
+     "at": "Clock"
+    }
+   ],
+   "start": 3.02,
+   "end": 6.52,
+   "words": [
+    {
+     "w": "Alors",
+     "s": 3.16,
+     "e": 3.4
+    },
+    {
+     "w": "moi,",
+     "s": 3.4,
+     "e": 3.76
+    },
+    {
+     "w": "j'ai",
+     "s": 4.14,
+     "e": 4.3
+    },
+    {
+     "w": "volé",
+     "s": 4.3,
+     "e": 4.64
+    },
+    {
+     "w": "son",
+     "s": 4.64,
+     "e": 4.78
+    },
+    {
+     "w": "mariage.",
+     "s": 4.78,
+     "e": 5.34
+    },
+    {
+     "w": "Clock",
+     "s": 5.68,
+     "e": 5.8
+    },
+    {
+     "w": "it!",
+     "s": 5.8,
+     "e": 6.52
+    }
+   ],
+   "who": "reine",
+   "vend": 6.52
+  },
+  {
+   "id": "M1",
+   "set": "mariage",
+   "do": {
+    "shaina": {
+     "hips": true,
+     "tilt": 0.08,
+     "look": 0.1
+    }
+   },
+   "cam": {
+    "on": "shaina",
+    "a": [
+     0.4,
+     -0.35,
+     4.8
+    ],
+    "b": [
+     0.25,
+     -0.35,
+     4.0
+    ],
+    "dy": 0.6
+   },
+   "ui": [
+    {
+     "type": "tag",
+     "at": "Sha",
+     "who": "shaina",
+     "text": "SHAÏNA",
+     "sub": "(ma sœur depuis la maternelle)"
+    }
+   ],
+   "start": 6.52,
+   "end": 9.12,
+   "words": [
+    {
+     "w": "Shaïna,",
+     "s": 6.7,
+     "e": 7.14
+    },
+    {
+     "w": "ma",
+     "s": 7.5,
+     "e": 7.62
+    },
+    {
+     "w": "sœur",
+     "s": 7.62,
+     "e": 7.94
+    },
+    {
+     "w": "depuis",
+     "s": 7.94,
+     "e": 8.1
+    },
+    {
+     "w": "la",
+     "s": 8.1,
+     "e": 8.3
+    },
+    {
+     "w": "maternelle.",
+     "s": 8.3,
+     "e": 8.9
+    }
+   ],
+   "who": "reine",
+   "vend": 9.12
+  },
+  {
+   "id": "M2",
+   "set": "mariage",
+   "do": {
+    "ryan": {
+     "look": -0.1,
+     "nod": 0.05
+    }
+   },
+   "cam": {
+    "on": "ryan",
+    "a": [
+     -0.4,
+     -0.35,
+     4.8
+    ],
+    "b": [
+     -0.25,
+     -0.35,
+     4.0
+    ],
+    "dy": 0.6
+   },
+   "ui": [
+    {
+     "type": "tag",
+     "at": "Ryan",
+     "who": "ryan",
+     "text": "RYAN",
+     "sub": "(mon mec… 💔)"
+    }
+   ],
+   "start": 9.12,
+   "end": 10.57,
+   "words": [
+    {
+     "w": "Ryan,",
+     "s": 9.26,
+     "e": 9.62
+    },
+    {
+     "w": "mon",
+     "s": 10.0,
+     "e": 10.16
+    },
+    {
+     "w": "mec.",
+     "s": 10.16,
+     "e": 10.42
+    }
+   ],
+   "who": "reine",
+   "vend": 10.57
+  },
+  {
+   "id": "Q1",
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "hips": true,
+     "tilt": -0.08,
+     "bothAt": "Vice"
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     -0.4,
+     -0.3,
+     4.6
+    ],
+    "b": [
+     -0.2,
+     -0.3,
+     3.9
+    ],
+    "dy": 0.42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "dos",
+     "text": "DANS MON DOS.",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "until": "canapé"
+    },
+    {
+     "type": "stamp",
+     "at": "canapé",
+     "text": "SUR MON CANAPÉ. 🛋️",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": 0.05,
+     "size": 100,
+     "until": "Vice"
+    },
+    {
+     "type": "stamp",
+     "at": "Vice",
+     "text": "VICE.",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.08,
+     "size": 150
+    },
+    {
+     "type": "hit",
+     "at": "Vice"
+    }
+   ],
+   "start": 10.57,
+   "end": 15.07,
+   "words": [
+    {
+     "w": "Ils",
+     "s": 10.7,
+     "e": 11.08
+    },
+    {
+     "w": "se",
+     "s": 11.08,
+     "e": 11.6
+    },
+    {
+     "w": "voyaient",
+     "s": 11.6,
+     "e": 11.88
+    },
+    {
+     "w": "dans",
+     "s": 11.88,
+     "e": 12.06
+    },
+    {
+     "w": "mon",
+     "s": 12.06,
+     "e": 12.22
+    },
+    {
+     "w": "dos,",
+     "s": 12.22,
+     "e": 12.48
+    },
+    {
+     "w": "sur",
+     "s": 12.72,
+     "e": 13.04
+    },
+    {
+     "w": "mon",
+     "s": 13.04,
+     "e": 13.36
+    },
+    {
+     "w": "canapé.",
+     "s": 13.36,
+     "e": 14.02
+    },
+    {
+     "w": "Vice!",
+     "s": 14.34,
+     "e": 15.07
+    }
+   ],
+   "who": "reine",
+   "vend": 15.07
+  },
+  {
+   "id": "M3",
+   "set": "mariage",
+   "do": {
+    "shaina": {
+     "look": 0.35,
+     "hips": true
+    },
+    "ryan": {
+     "look": -0.35
+    }
+   },
+   "cam": {
+    "pos": [
+     0.0,
+     4.4,
+     6.6
+    ],
+    "pos2": [
+     0.0,
+     4.3,
+     5.4
+    ],
+    "tgt": [
+     0,
+     3.6,
+     -2.0
+    ],
+    "fov": 42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "Un",
+     "text": "1 AN APRÈS…",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "until": "marie"
+    },
+    {
+     "type": "stamp",
+     "at": "marie",
+     "text": "ELLE SE MARIE AVEC LUI 💍",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.04,
+     "size": 84
+    }
+   ],
+   "start": 15.07,
+   "end": 18.37,
+   "words": [
+    {
+     "w": "Un",
+     "s": 15.36,
+     "e": 15.54
+    },
+    {
+     "w": "an",
+     "s": 15.54,
+     "e": 15.66
+    },
+    {
+     "w": "après,",
+     "s": 15.66,
+     "e": 15.94
+    },
+    {
+     "w": "cette",
+     "s": 16.26,
+     "e": 16.44
+    },
+    {
+     "w": "connasse,",
+     "s": 16.44,
+     "e": 17.0
+    },
+    {
+     "w": "elle",
+     "s": 17.08,
+     "e": 17.2
+    },
+    {
+     "w": "se",
+     "s": 17.2,
+     "e": 17.38
+    },
+    {
+     "w": "marie",
+     "s": 17.38,
+     "e": 17.74
+    },
+    {
+     "w": "avec",
+     "s": 17.74,
+     "e": 17.9
+    },
+    {
+     "w": "lui.",
+     "s": 17.9,
+     "e": 18.16
+    }
+   ],
+   "who": "reine",
+   "vend": 18.37
+  },
+  {
+   "id": "Q2",
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "phone": 0.9,
+     "look": -0.1,
+     "tilt": 0.1
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.6,
+     -0.4,
+     5.6
+    ],
+    "b": [
+     0.4,
+     -0.4,
+     4.7
+    ],
+    "dy": 0.95
+   },
+   "ui": [
+    {
+     "type": "sms",
+     "at": "demande",
+     "fromName": "Shaïna 💍",
+     "avatar": "#f2b8c6",
+     "status": "en ligne",
+     "text": "tu veux être mon témoin ? 🥹"
+    },
+    {
+     "type": "stamp",
+     "at": "Period",
+     "text": "PERIOD.",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": 0.07
+    },
+    {
+     "type": "hit",
+     "at": "Period"
+    }
+   ],
+   "start": 18.37,
+   "end": 21.37,
+   "words": [
+    {
+     "w": "Et",
+     "s": 18.52,
+     "e": 18.58
+    },
+    {
+     "w": "elle",
+     "s": 18.58,
+     "e": 18.68
+    },
+    {
+     "w": "me",
+     "s": 18.68,
+     "e": 18.82
+    },
+    {
+     "w": "demande",
+     "s": 18.82,
+     "e": 19.28
+    },
+    {
+     "w": "d'être",
+     "s": 19.28,
+     "e": 19.48
+    },
+    {
+     "w": "son",
+     "s": 19.48,
+     "e": 19.76
+    },
+    {
+     "w": "témoin.",
+     "s": 19.76,
+     "e": 20.3
+    },
+    {
+     "w": "Period!",
+     "s": 20.5,
+     "e": 21.37
+    }
+   ],
+   "who": "reine",
+   "vend": 21.37
+  },
+  {
+   "id": "Q3",
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "hips": true,
+     "tilt": 0.12
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.3,
+     -0.2,
+     4.2
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.4
+    ],
+    "dy": 0.6
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "oui",
+     "text": "OUI… 😊",
+     "color": "#7ad7ff",
+     "y": 250,
+     "rot": -0.05,
+     "size": 130
+    }
+   ],
+   "start": 21.37,
+   "end": 23.77,
+   "words": [
+    {
+     "w": "Moi,",
+     "s": 21.54,
+     "e": 21.82
+    },
+    {
+     "w": "j'ai",
+     "s": 22.06,
+     "e": 22.22
+    },
+    {
+     "w": "dit",
+     "s": 22.22,
+     "e": 22.32
+    },
+    {
+     "w": "oui,",
+     "s": 22.32,
+     "e": 22.54
+    },
+    {
+     "w": "avec",
+     "s": 22.8,
+     "e": 22.98
+    },
+    {
+     "w": "le",
+     "s": 22.98,
+     "e": 23.18
+    },
+    {
+     "w": "sourire.",
+     "s": 23.18,
+     "e": 23.52
+    }
+   ],
+   "who": "reine",
+   "vend": 23.77
+  },
+  {
+   "id": "H4",
+   "set": "cite",
+   "do": {
+    "reineCite": {
+     "talk": true,
+     "hips": true,
+     "raiseAt": "Clock"
+    }
+   },
+   "cam": {
+    "on": "reineCite",
+    "a": [
+     -0.35,
+     -0.3,
+     4.6
+    ],
+    "b": [
+     -0.2,
+     -0.3,
+     3.8
+    ],
+    "dy": 0.42
+   },
+   "ui": [
+    {
+     "type": "crown",
+     "at": "queen",
+     "who": "reineCite",
+     "until": "soi"
+    },
+    {
+     "type": "stamp",
+     "at": "soi",
+     "text": "SOI-DISANT.",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.06,
+     "until": "Clock"
+    },
+    {
+     "type": "stamp",
+     "at": "Clock",
+     "text": "CLOCK IT",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": 0.08
+    },
+    {
+     "type": "hit",
+     "at": "Clock"
+    }
+   ],
+   "start": 23.77,
+   "end": 27.47,
+   "words": [
+    {
+     "w": "Une",
+     "s": 23.9,
+     "e": 24.06
+    },
+    {
+     "w": "queen,",
+     "s": 24.06,
+     "e": 24.38
+    },
+    {
+     "w": "ça",
+     "s": 24.5,
+     "e": 24.74
+    },
+    {
+     "w": "pardonne,",
+     "s": 24.74,
+     "e": 25.28
+    },
+    {
+     "w": "soi-disant.",
+     "s": 25.54,
+     "e": 26.16
+    },
+    {
+     "w": "Clock",
+     "s": 26.4,
+     "e": 26.68
+    },
+    {
+     "w": "it!",
+     "s": 26.68,
+     "e": 27.47
+    }
+   ],
+   "who": "reine",
+   "vend": 27.47
+  },
+  {
+   "id": "M4",
+   "set": "mariage",
+   "do": {
+    "reineM": {
+     "talk": true,
+     "hips": true,
+     "at": [
+      0,
+      1.2
+     ],
+     "ry": 0,
+     "raiseAt": "micro"
+    },
+    "shaina": {
+     "look": 0.3
+    },
+    "ryan": {
+     "look": -0.2
+    }
+   },
+   "crowd": {
+    "look": "reineM",
+    "at": 0
+   },
+   "cam": {
+    "on": "reineM",
+    "a": [
+     0.5,
+     -0.5,
+     6.0
+    ],
+    "b": [
+     0.3,
+     -0.5,
+     5.0
+    ],
+    "dy": 0.9
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "micro",
+     "text": "ON ME DONNE LE MICRO 🎤",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.04,
+     "size": 84
+    }
+   ],
+   "start": 27.47,
+   "end": 30.17,
+   "words": [
+    {
+     "w": "Le",
+     "s": 27.62,
+     "e": 27.74
+    },
+    {
+     "w": "jour",
+     "s": 27.74,
+     "e": 27.94
+    },
+    {
+     "w": "du",
+     "s": 27.94,
+     "e": 28.1
+    },
+    {
+     "w": "mariage,",
+     "s": 28.1,
+     "e": 28.68
+    },
+    {
+     "w": "on",
+     "s": 28.86,
+     "e": 29.0
+    },
+    {
+     "w": "me",
+     "s": 29.0,
+     "e": 29.14
+    },
+    {
+     "w": "donne",
+     "s": 29.14,
+     "e": 29.32
+    },
+    {
+     "w": "le",
+     "s": 29.32,
+     "e": 29.48
+    },
+    {
+     "w": "micro.",
+     "s": 29.48,
+     "e": 29.78
+    }
+   ],
+   "who": "reine",
+   "vend": 30.17
+  },
+  {
+   "id": "M5",
+   "set": "mariage",
+   "do": {
+    "reineM": {
+     "at": [
+      2.4,
+      0.6
+     ],
+     "ry": -0.5,
+     "look": -0.3
+    },
+    "shaina": {
+     "look": 0.0,
+     "ry": 2.6
+    },
+    "ryan": {
+     "look": 0.0,
+     "ry": -2.6
+    }
+   },
+   "cam": {
+    "pos": [
+     0.0,
+     4.6,
+     9.0
+    ],
+    "pos2": [
+     0.0,
+     5.0,
+     4.6
+    ],
+    "tgt": [
+     0,
+     5.0,
+     -5.7
+    ],
+    "fov": 42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "écran",
+     "text": "LE GRAND ÉCRAN 📺",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "until": "mis"
+    },
+    {
+     "type": "flash",
+     "at": "mis"
+    },
+    {
+     "type": "stamp",
+     "at": "mis",
+     "text": "LEURS MESSAGES.",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.05,
+     "size": 110
+    },
+    {
+     "type": "hit",
+     "at": "mis"
+    }
+   ],
+   "start": 30.17,
+   "end": 34.32,
+   "words": [
+    {
+     "w": "Et",
+     "s": 30.34,
+     "e": 30.74
+    },
+    {
+     "w": "sur",
+     "s": 30.74,
+     "e": 30.92
+    },
+    {
+     "w": "le",
+     "s": 30.92,
+     "e": 31.04
+    },
+    {
+     "w": "grand",
+     "s": 31.04,
+     "e": 31.24
+    },
+    {
+     "w": "écran,",
+     "s": 31.24,
+     "e": 31.68
+    },
+    {
+     "w": "à",
+     "s": 31.96,
+     "e": 32.0
+    },
+    {
+     "w": "la",
+     "s": 32.0,
+     "e": 32.08
+    },
+    {
+     "w": "place",
+     "s": 32.08,
+     "e": 32.32
+    },
+    {
+     "w": "des",
+     "s": 32.32,
+     "e": 32.46
+    },
+    {
+     "w": "photos,",
+     "s": 32.46,
+     "e": 32.78
+    },
+    {
+     "w": "j'ai",
+     "s": 33.18,
+     "e": 33.4
+    },
+    {
+     "w": "mis",
+     "s": 33.4,
+     "e": 33.5
+    },
+    {
+     "w": "leurs",
+     "s": 33.5,
+     "e": 33.66
+    },
+    {
+     "w": "messages.",
+     "s": 33.66,
+     "e": 34.12
+    }
+   ],
+   "who": "reine",
+   "vend": 34.32
+  },
+  {
+   "id": "M6",
+   "set": "mariage",
+   "do": {
+    "shaina": {
+     "sad": 0.7,
+     "look": 0.3
+    },
+    "ryan": {
+     "sad": 0.5,
+     "look": -0.3
+    },
+    "reineM": {
+     "at": [
+      2.4,
+      0.6
+     ],
+     "ry": -0.5,
+     "hips": true,
+     "tilt": 0.1
+    }
+   },
+   "crowd": {
+    "look": "shaina",
+    "at": 0
+   },
+   "cam": {
+    "pos": [
+     0.6,
+     4.8,
+     11.5
+    ],
+    "pos2": [
+     0.3,
+     4.4,
+     9.2
+    ],
+    "tgt": [
+     0,
+     3.2,
+     -1.5
+    ],
+    "fov": 42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "trompaient",
+     "text": "QUAND ILS ME TROMPAIENT…",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.04,
+     "size": 80,
+     "until": "devant"
+    },
+    {
+     "type": "stamp",
+     "at": "devant",
+     "text": "DEVANT TOUTE LA FAMILLE.",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.04,
+     "size": 84
+    },
+    {
+     "type": "hit",
+     "at": "devant"
+    }
+   ],
+   "start": 34.32,
+   "end": 37.57,
+   "words": [
+    {
+     "w": "Ceux",
+     "s": 34.46,
+     "e": 34.82
+    },
+    {
+     "w": "de",
+     "s": 34.82,
+     "e": 34.9
+    },
+    {
+     "w": "quand",
+     "s": 34.9,
+     "e": 35.04
+    },
+    {
+     "w": "ils",
+     "s": 35.04,
+     "e": 35.2
+    },
+    {
+     "w": "me",
+     "s": 35.2,
+     "e": 35.34
+    },
+    {
+     "w": "trompaient",
+     "s": 35.34,
+     "e": 35.78
+    },
+    {
+     "w": "devant",
+     "s": 35.78,
+     "e": 36.28
+    },
+    {
+     "w": "toute",
+     "s": 36.28,
+     "e": 36.68
+    },
+    {
+     "w": "la",
+     "s": 36.68,
+     "e": 36.9
+    },
+    {
+     "w": "famille.",
+     "s": 36.9,
+     "e": 37.28
+    }
+   ],
+   "who": "reine",
+   "vend": 37.57
+  },
+  {
+   "id": "M7",
+   "set": "mariage",
+   "faint": 39.27,
+   "do": {
+    "daronne": {
+     "look": 0.2
+    }
+   },
+   "crowd": {
+    "look": "daronne",
+    "at": "évanouie"
+   },
+   "cam": {
+    "pos": [
+     -1.6,
+     3.8,
+     5.6
+    ],
+    "pos2": [
+     -1.9,
+     3.4,
+     4.6
+    ],
+    "tgt": [
+     -3.3,
+     2.3,
+     -0.8
+    ],
+    "fov": 44
+   },
+   "ui": [
+    {
+     "type": "tag",
+     "at": "daronne",
+     "who": "daronne",
+     "text": "SA DARONNE",
+     "sub": "",
+     "until": "évanouie"
+    },
+    {
+     "type": "stamp",
+     "at": "évanouie",
+     "text": "ÉVANOUIE. 😵",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.07,
+     "size": 130
+    },
+    {
+     "type": "hit",
+     "at": "évanouie"
+    }
+   ],
+   "start": 37.57,
+   "end": 41.02,
+   "words": [
+    {
+     "w": "La",
+     "s": 37.66,
+     "e": 37.8
+    },
+    {
+     "w": "daronne",
+     "s": 37.8,
+     "e": 38.12
+    },
+    {
+     "w": "de",
+     "s": 38.12,
+     "e": 38.26
+    },
+    {
+     "w": "Shaïna,",
+     "s": 38.26,
+     "e": 38.66
+    },
+    {
+     "w": "elle",
+     "s": 38.86,
+     "e": 38.98
+    },
+    {
+     "w": "s'est",
+     "s": 38.98,
+     "e": 39.22
+    },
+    {
+     "w": "évanouie.",
+     "s": 39.22,
+     "e": 39.88
+    }
+   ],
+   "who": "reine",
+   "vend": 41.02
+  },
+  {
+   "id": "H3",
+   "set": "cite",
+   "do": {
+    "reineCite": {
+     "talk": true,
+     "hips": true,
+     "raiseAt": "Magoo"
+    }
+   },
+   "cam": {
+    "on": "reineCite",
+    "a": [
+     0.35,
+     -0.3,
+     4.4
+    ],
+    "b": [
+     0.2,
+     -0.3,
+     3.6
+    ],
+    "dy": 0.42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "Magoo",
+     "text": "MAGOOOO",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.06,
+     "size": 140,
+     "until": "Vice"
+    },
+    {
+     "type": "hit",
+     "at": "Magoo"
+    },
+    {
+     "type": "stamp",
+     "at": "Vice",
+     "text": "VICE.",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.06,
+     "size": 150
+    }
+   ],
+   "start": 41.02,
+   "end": 42.82,
+   "words": [
+    {
+     "w": "Magoooo!",
+     "s": 41.24,
+     "e": 41.82
+    },
+    {
+     "w": "Vice!",
+     "s": 41.82,
+     "e": 42.82
+    }
+   ],
+   "who": "reine",
+   "vend": 42.82
+  },
+  {
+   "id": "P1",
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "hips": true,
+     "tilt": 0.1
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.6,
+     -0.7,
+     7.4
+    ],
+    "b": [
+     0.4,
+     -0.7,
+     6.4
+    ],
+    "dy": 1.3
+   },
+   "ui": [
+    {
+     "type": "poll",
+     "at": "tort",
+     "q": "EN TORT OU PAS ?",
+     "a": "LA QUEEN A RAISON",
+     "b": "ELLE ABUSE",
+     "pa": 66,
+     "y": 1010
+    },
+    {
+     "type": "sub",
+     "at": "commentaire"
+    }
+   ],
+   "start": 42.82,
+   "end": 47.52,
+   "words": [
+    {
+     "w": "Alors,",
+     "s": 42.96,
+     "e": 43.2
+    },
+    {
+     "w": "je",
+     "s": 43.54,
+     "e": 43.8
+    },
+    {
+     "w": "suis",
+     "s": 43.8,
+     "e": 43.98
+    },
+    {
+     "w": "en",
+     "s": 43.98,
+     "e": 44.12
+    },
+    {
+     "w": "tort",
+     "s": 44.12,
+     "e": 44.32
+    },
+    {
+     "w": "ou",
+     "s": 44.32,
+     "e": 44.48
+    },
+    {
+     "w": "pas?",
+     "s": 44.48,
+     "e": 45.04
+    },
+    {
+     "w": "Dites-moi",
+     "s": 45.04,
+     "e": 45.34
+    },
+    {
+     "w": "en",
+     "s": 45.34,
+     "e": 45.5
+    },
+    {
+     "w": "commentaire.",
+     "s": 45.5,
+     "e": 46.0
+    }
+   ],
+   "who": "reine",
+   "vend": 48.02
+  }
+ ],
+ "cues": [
+  {
+   "sfx": "lux_whoosh",
+   "t": 1.25
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 2.5
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 0.3
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 0.05
+  },
+  {
+   "sfx": "reload",
+   "t": 3.57
+  },
+  {
+   "sfx": "whoosh_fast",
+   "t": 3.97
+  },
+  {
+   "sfx": "slam",
+   "t": 4.34
+  },
+  {
+   "sfx": "boom",
+   "t": 4.34
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 4.33
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 5.71
+  },
+  {
+   "sfx": "clack",
+   "t": 5.63
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 5.93
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 6.54
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 7.77
+  },
+  {
+   "sfx": "lux_pop",
+   "t": 6.7
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 9.14
+  },
+  {
+   "sfx": "lux_pop",
+   "t": 9.26
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 10.59
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 11.82
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 13.07
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 14.32
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 12.25
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 13.39
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 14.37
+  },
+  {
+   "sfx": "clack",
+   "t": 14.29
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 14.59
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 15.09
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 16.32
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 17.57
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 15.39
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 17.41
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 18.39
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 19.62
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 20.87
+  },
+  {
+   "sfx": "lux_notif",
+   "t": 18.82
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 20.53
+  },
+  {
+   "sfx": "clack",
+   "t": 20.45
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 20.75
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 21.39
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 22.62
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 22.35
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 23.79
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 25.02
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 26.27
+  },
+  {
+   "sfx": "lux_shimmer",
+   "t": 24.06
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 25.57
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 26.43
+  },
+  {
+   "sfx": "clack",
+   "t": 26.35
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 26.65
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 27.49
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 28.72
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 29.51
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 30.19
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 31.42
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 32.67
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 33.92
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 31.27
+  },
+  {
+   "sfx": "lux_flash",
+   "t": 33.4
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 33.43
+  },
+  {
+   "sfx": "clack",
+   "t": 33.35
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 33.65
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 34.34
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 35.57
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 36.82
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 35.37
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 35.81
+  },
+  {
+   "sfx": "clack",
+   "t": 35.73
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 36.03
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 37.59
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 38.82
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 40.07
+  },
+  {
+   "sfx": "lux_pop",
+   "t": 37.8
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 39.25
+  },
+  {
+   "sfx": "clack",
+   "t": 39.17
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 39.47
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 41.04
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 42.27
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 41.27
+  },
+  {
+   "sfx": "clack",
+   "t": 41.19
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 41.49
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 41.85
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 42.84
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 44.07
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 45.32
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 46.57
+  },
+  {
+   "sfx": "lux_poll",
+   "t": 44.47
+  },
+  {
+   "sfx": "lux_shimmer",
+   "t": 45.5
+  }
+ ]
+}
