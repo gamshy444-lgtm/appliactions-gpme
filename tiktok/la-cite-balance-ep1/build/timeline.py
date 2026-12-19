@@ -18,7 +18,7 @@ FIX = {"poupcave": "poucave", "Poupcave": "Poucave", "raquettée": "rackettée",
        "boloce": "bolosse", "chauffe": "chouffe", "misquina": "miskina", "jeudi": "jeudis", "oubliée": "oublié",
        "publie": "publi", "Hagra": "hagra", "Doudounlila": "Doudoune lilas", "dorée": "dorés",
        "Ongle": "Ongles", "cm": "centimètres", "niche": "mich", "tôt": "to", "Chérie": "CHEH",
-       "téléphone": "tel", "wifi": "Wi-Fi", "clash": "clashe"}
+       "téléphone": "tel", "wifi": "Wi-Fi", "clash": "clashe", "flème": "flemme", "raquetté": "rackettée"}
 
 def fix_tokens(ws):
     out = []
@@ -39,6 +39,8 @@ def fix_tokens(ws):
             t[0] = "payée" + t[0][4:]
         if t[0].startswith("Poucave") and res and (res[-1][0].endswith("photo.") or res[-1][0].endswith("poucave.")):
             t[0] = "Poucavé" + t[0][7:] if res[-1][0].endswith("photo.") else "Poucavée"
+        if t[0] == "ne" and res and res[-1][0] == "on" and i + 1 < len(out) and out[i + 1][0].startswith("parle"):
+            continue
         if t[0] == "à" and i > 0 and res and res[-1][0] == "fout":
             t[0] = "la"
         if t[0].startswith("to") and res and res[-1][0] == "mich":
@@ -48,9 +50,11 @@ def fix_tokens(ws):
 
 # (id, fichier, début, fin, perso, plan)
 CLIPS = [
-    ("I0",  "ines.mp3",    0.00,  4.98, "ines",    dict(set="rain", cam="close", mood="cry")),
+    ("H0a", "hook.mp3",    0.00,  6.10, "ines",    dict(set="rain", cam="close", city=True)),
+    ("H0b", "hook.mp3",    6.30, 10.47, "ines",    dict(set="rain", cam="close")),
+    ("H0c", "hook.mp3",   10.47, 15.95, "ines",    dict(set="rain", cam="medium")),
     ("R0",  "rolande.mp3", 0.00,  1.55, "rolande", dict(set="window_night", cam="medium", prop="bills")),
-    ("I0c", "ines.mp3",    5.30,  8.34, "ines",    dict(set="rain", cam="close", mood="cry", baddies=[6.82])),
+    ("I0c", "ines.mp3",    6.60,  8.34, "ines",    dict(set="rain", cam="close", mood="cry", baddies=[6.82])),
     ("I1",  "ines.mp3",    8.30, 11.45, "ines",    dict(set="hall", cam="wide")),
     ("I2",  "ines.mp3",   11.80, 15.80, "ines",    dict(set="live", cam="medium")),
     ("I3",  "ines.mp3",   16.30, 20.95, "ines",    dict(set="samir", cam="wide")),
@@ -71,7 +75,7 @@ CLIPS = [
 GAP = 0.14
 EXTRA_GAP = {"I0c": 1.10}   # carte « 2 SEMAINES PLUS TÔT » après le cold open
 
-shots, subs, t = [], [], 0.35
+shots, subs, t = [], [], 0.15
 for cid, f, a, b, who, plan in CLIPS:
     dur = b - a
     ws = [w for w in fix_tokens(words[f]) if w[1] >= a - 0.05 and w[1] < b - 0.05]
@@ -88,7 +92,8 @@ for i, s in enumerate(shots):
     s["vend"] = shots[i + 1]["start"] if i + 1 < len(shots) else TOTAL
 shots[0]["start_vis"] = 0.0
 # Carte titre pendant le trou après I0c
-card = {"start": shots[2]["end"] + 0.05, "end": shots[3]["start"], "text": "2 SEMAINES\nPLUS TÔT"}
+_ci = [s["id"] for s in shots].index("I0c")
+card = {"start": shots[_ci]["end"] + 0.05, "end": shots[_ci + 1]["start"], "text": "2 SEMAINES\nPLUS TÔT"}
 
 # ---------- mix audio ----------
 N = int(TOTAL * SR)
@@ -122,7 +127,8 @@ bed("rain", 0, S["I0c"]["vend"], -4)
 bed("rain", S["I15"]["start"] - 0.3, TOTAL, -4)
 bed("street", S["I1"]["start"], S["I4"]["vend"], -8)
 bed("street", S["I10"]["start"], S["I10"]["vend"], -8)
-cue("impact", 0.30, 2, 0.13)
+cue("whoosh", S["H0a"]["start"] + 1.75, 0, 0.04); cue("impact", S["H0a"]["start"] + 2.25, 2, 0.13)   # plongeon ville -> Inès
+cue("impact2", wt("H0b", "74"), -6, 0.29)
 for s in shots:
     for b_ in s.get("baddies", []):
         cue("clack", b_ - 0.05, -2); cue("impact2", b_ + 0.25, -3 if not s.get("sad") else -14, 0.29)

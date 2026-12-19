@@ -505,12 +505,17 @@ function camFor(shot, t, lt) {
     case 'grec_photo': pos = new THREE.Vector3(-0.8, 2.9, -1.4); tgt = new THREE.Vector3(-4.5, 2.75, -1.4); fov = 42 - ease(k * 1.4) * 16; break;
   }
   if (!/window|samir/.test(set)) { pos.y += 0.75; tgt.y += 0.75; } // Inès grande (~1m70)
-  if (shot.id === 'I0' && lt < 0.7) { const z = 1 - ease(lt / 0.7); pos.z -= 2.6 * z; pos.y -= 0.15 * z; fov -= 6 * z; }
+  if (set === 'rain' && shot.cam === 'medium') { pos.z += 2.6; pos.y -= 0.4; tgt.y -= 0.5; }
+  if (shot.city) {   // la ville pendant 2 s, puis plongeon sur Inès
+    const k2 = ease(clamp((lt - 1.75) / 0.55)), drift = Math.min(lt, 2) * 0.6;
+    const cp = new THREE.Vector3(1.5 - drift * 0.5, 9.5 - drift * 0.4, 20 - drift * 1.5), ct = new THREE.Vector3(0, 7.5, -6);
+    pos = cp.lerp(pos, k2); tgt = ct.lerp(tgt, k2); fov = 50 + (fov - 50) * k2;
+  }
   // punch-in sur les BADDIES
   for (const b of (shot.baddies || [])) { const d = t - b; if (d > -0.05 && d < 1.0) { const z = back(d / 0.18) * (1 - ease((d - 0.6) / 0.4)); fov -= 7 * z; } }
   let shake = 0;
   for (const b of (shot.baddies || [])) { const d = t - (b + 0.25); if (d > 0 && d < 0.35) shake = Math.max(shake, (1 - d / 0.35) * (shot.sad ? 0.02 : 0.09)); }
-  if (shot.id === 'I0' && lt < 0.6) shake = Math.max(shake, (1 - lt / 0.6) * 0.14);
+  if (shot.city && lt > 2.25 && lt < 2.8) shake = Math.max(shake, (1 - (lt - 2.25) / 0.55) * 0.14);
   if (shot.shake && lt < 0.5) shake = Math.max(shake, (1 - lt / 0.5) * 0.1);
   if (shot._shout) shake = Math.max(shake, 0.06 * shot._shout);
   if (shake) { pos.x += Math.sin(t * 91) * shake; pos.y += Math.cos(t * 73) * shake; }
@@ -602,7 +607,7 @@ function profile(t, shot, name, handle, followers, avatar, k) {
 }
 function drawUI(t, shot) {
   ui.clearRect(0, 0, W, H);
-  if (t < 0.25) { ui.fillStyle = `rgba(255,255,255,${(1 - t / 0.25) * 0.9})`; ui.fillRect(0, 0, W, H); }
+  if (t < 0.2) { ui.fillStyle = `rgba(0,0,0,${1 - t / 0.2})`; ui.fillRect(0, 0, W, H); }
   const lt = t - shot.start;
   // carte « 2 SEMAINES PLUS TÔT »
   const cd = TL.card; if (t >= cd.start && t < cd.end) { const k = (t - cd.start) / (cd.end - cd.start); ui.fillStyle = '#000'; ui.fillRect(0, 0, W, H);
