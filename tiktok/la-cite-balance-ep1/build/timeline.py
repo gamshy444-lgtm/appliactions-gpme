@@ -167,9 +167,18 @@ gate = np.ones_like(mus); i0, i1 = int(card["start"] * SR), int(card["end"] * SR
 mus = mus * duck * gate * 0.30
 mix = voice * 1.0 + fx * 0.55 + mus
 peak = np.max(np.abs(mix)); mix = mix / max(peak, 1e-6) * 0.89
+mix = mix.astype(np.float32)   # f32le attendu par ffmpeg (sinon son muet et durée doublée)
 wav = os.path.join(HERE, "mix.wav")
+# loudnorm en 2 passes (1 passe tombait à -15,5 LUFS) ; un limiteur doux avant, pour laisser monter le niveau
+PRE = "alimiter=limit=0.7:attack=3:release=60:level=false,"
+m = subprocess.run(["ffmpeg", "-v", "info", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
+                    "-af", PRE + "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"],
+                   input=mix.tobytes(), capture_output=True, check=True).stderr.decode()
+st = json.loads(m[m.rindex("{"):m.rindex("}") + 1])
+ln = ("loudnorm=I=-14:TP=-1.5:LRA=11:linear=true:measured_I={input_i}:measured_TP={input_tp}:"
+      "measured_LRA={input_lra}:measured_thresh={input_thresh}:offset={target_offset}").format(**st)
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
-                "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", str(SR), wav], input=mix.tobytes(), check=True)
+                "-af", PRE + ln, "-ar", str(SR), wav], input=mix.tobytes(), check=True)
 
 json.dump({"total": TOTAL, "fps": 30, "shots": shots, "card": card, "cues": cues},
           open(os.path.join(HERE, "timeline.json"), "w"), ensure_ascii=False, indent=1)
