@@ -63,13 +63,13 @@ function girlFace(p, mode, cry) {   // mode : 0 fermée, 1 ouverte, 2 clignement
 function furRing(R, r, sz, arc, n, color, seed) {
   const grp = new THREE.Group();
   const furM = new THREE.MeshStandardMaterial({ color, roughness: 1 });
-  const ring = new THREE.Mesh(new THREE.TorusGeometry(R, r * 0.82, 14, 56, arc), furM); grp.add(ring);
-  const fiberG = new THREE.ConeGeometry(0.0075, 0.11, 3); fiberG.translate(0, 0.055, 0);
+  const ring = new THREE.Mesh(new THREE.TorusGeometry(R, r * 0.95, 14, 56, arc), furM); grp.add(ring);
+  const fiberG = new THREE.SphereGeometry(0.026, 7, 5); fiberG.scale(1, 1.7, 1); fiberG.translate(0, 0.03, 0);
   const I = new THREE.InstancedMesh(fiberG, new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: 0.95 }), n);
   const rf = rng(seed || 77), m4 = new THREE.Matrix4(), q4 = new THREE.Quaternion(), up = new THREE.Vector3(0, 1, 0), col = new THREE.Color(color), hsl = {}; col.getHSL(hsl);
   for (let i = 0; i < n; i++) { const u = rf() * arc, v = rf() * Math.PI * 2;
     const pos = new THREE.Vector3((R + r * 0.75 * Math.cos(v)) * Math.cos(u), (R + r * 0.75 * Math.cos(v)) * Math.sin(u), r * 0.75 * Math.sin(v));
-    const nrm = new THREE.Vector3(Math.cos(v) * Math.cos(u), Math.cos(v) * Math.sin(u), Math.sin(v)).add(new THREE.Vector3(rf() - 0.5, rf() - 0.5, rf() - 0.5).multiplyScalar(0.7)).normalize();
+    const nrm = new THREE.Vector3(Math.cos(v) * Math.cos(u), Math.cos(v) * Math.sin(u), Math.sin(v)).add(new THREE.Vector3(rf() - 0.5, rf() - 0.5, rf() - 0.5).multiplyScalar(0.35)).normalize();
     q4.setFromUnitVectors(up, nrm); m4.compose(pos, q4, new THREE.Vector3(1, 0.6 + rf() * 0.8, 1)); I.setMatrixAt(i, m4);
     const c2 = new THREE.Color().setHSL(hsl.h, hsl.s * (0.8 + rf() * 0.3), Math.min(1, hsl.l * (0.9 + rf() * 0.15))); I.setColorAt(i, c2); }
   grp.add(I); return grp;
@@ -266,9 +266,6 @@ function makeGirl(o = {}) {
       head.add(tube([b, m1, m2, e], 0.034 + rb() * 0.01, sM(i), 20)); }
     for (const s of [-1, 1]) for (let k = 0; k < 9; k++) { const x0 = s * (0.5 + k * 0.02), dz = k * 0.035, len = (s === side ? 2.5 : 2.2) - k * 0.05;
       head.add(tube([new THREE.Vector3(x0 * 0.9, 0.55, 0.36 - dz), new THREE.Vector3(x0 * 1.14, 0.05, 0.4 - dz), new THREE.Vector3(x0 * 1.2, -0.7, 0.46 - dz * 0.5), new THREE.Vector3(x0 * 1.16, -1.45, 0.55), new THREE.Vector3(x0 * 1.02, 0.55 - len, 0.6)], 0.036, sM(k + (s > 0 ? 2 : 0)), 28)); }
-    const px = side * 0.2; const part = box(0.02, 0.03, 0.55, mat('#6a4a38'), 0.01); part.position.set(px, 0.675, 0.1); head.add(part);
-    for (let k = 0; k < 16; k++) { const t = k / 15, x = px + (t - 0.5) * 0.04; const toSide = k < 10 ? -side : side;
-      head.add(tube([new THREE.Vector3(x, 0.68, 0.5 - t * 0.6), new THREE.Vector3(x + toSide * 0.35, 0.66, 0.46 - t * 0.55), new THREE.Vector3(toSide * 0.6, 0.45, 0.4 - t * 0.5)], 0.03, sM(k), 14)); }
     const bh = mat(hcol, { roughness: 0.5 }); for (const s of [-1, 1]) for (let k = 0; k < 5; k++) head.add(tube([new THREE.Vector3(s * (0.3 + k * 0.05), 0.55, 0.505), new THREE.Vector3(s * (0.34 + k * 0.05), 0.49, 0.51), new THREE.Vector3(s * (0.3 + k * 0.05), 0.45, 0.512)], 0.006, bh, 8));
   } else if (hr.style === 'curls') {   // longues boucles volumineuses (métisse), raie au milieu
     const mass = new THREE.Mesh(new THREE.SphereGeometry(0.72, 28, 20), mat(hcol, { roughness: 0.6 })); mass.scale.set(1.12, 1.35, 0.78); mass.position.set(0, -0.2, -0.42); head.add(mass);
