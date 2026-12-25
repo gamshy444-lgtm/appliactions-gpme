@@ -1,6 +1,6 @@
 # Ép. 9 — « Mes règles » (Partie 1) — ~65 s
 
-## HOOK A (Wilfried)
+## HOOK A (Wilfried) ✅ CHOISI — même schéma que les gagnants « Dans ma ville… »
 « Dans ma ville, c'est moi la queen. C'est moi qui décide. C'est MES règles.
 Donc si t'es pas contente… va pleurer chez ta daronne. »
 1re image : la reine sur un trône/canapé, claque des doigts → tout le monde se tait (action, pas chambre calme).
