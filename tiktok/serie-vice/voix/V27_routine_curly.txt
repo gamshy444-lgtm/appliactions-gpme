@@ -1,9 +1,10 @@
-COOKIE: [excited] Dans ma ville, les jumelles Kiara et Nélia ont les plus belles boucles de France ! Brah !
+COOKIE: [excited] Dans ma ville, les jumelles Kiara et Nélia ont les plus belles boucles de France !
 KIARA: [excited] Notre secret ? Une noisette de gel, c'est tout !
-COOKIE: [sarcastic] Une noisette ? Moi j'ai mis trois pots, brah !
-COOKIE: [excited] Je sors… mes cheveux bougent plus ! Ils sont en béton, brah !
+COOKIE: [sarcastic] Une noisette ? Moi j'ai mis trois pots !
+COOKIE: [excited] Je sors… mes cheveux bougent plus ! Ils sont en béton !
 KENZA: [laughs] Elle a un casque sur la tête ! T'es éclatée, Cookie !
 COOKIE: [whispers] Et là… le vent souffle.
-COOKIE: [surprised] Un sac plastique se colle dessus ! Il reste coincé toute la journée, brah !
+COOKIE: [surprised] Un sac plastique se colle dessus ! Il reste coincé toute la journée ! C'est ZINZIN !
 NELIA: [laughs] Une NOISETTE, Cookie !
-COOKIE: [laughs] Brah… j'ai fait la routine curly version Leroy Merlin !
+COOKIE: [laughs] J'ai fait la routine curly version Leroy Merlin !
+COOKIE: [sarcastic] La queen a parlé.

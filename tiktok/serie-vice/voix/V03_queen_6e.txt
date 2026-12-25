@@ -1,14 +1,15 @@
-COOKIE: [excited] Dans ma ville, c'était moi la queen ! C'ÉTAIT, brah !
-COOKIE: [excited] Lundi, une meuf emménage au bâtiment B ! Nour ! Onze ans ! En SIXIÈME, brah !
+COOKIE: [excited] Dans ma ville, c'était moi la queen ! C'ÉTAIT !
+COOKIE: [excited] Lundi, une meuf emménage au bâtiment B ! Nour ! Onze ans ! En SIXIÈME !
 NOUR: [sarcastic] Bonjour. C'est toi, l'ancienne queen ?
-COOKIE: [shouting] L'ANCIENNE ?! T'es en sixième, toi, tu sais même pas faire une story ! Va jouer aux billes, gamine, brah !
-COOKIE: [sarcastic] Mardi, elle prend la meilleure place du parking ! Elle a même pas de voiture, brah !
-COOKIE: [excited] Mercredi, Kenza s'habille en jaune ! La couleur de Nour, brah !
+COOKIE: [shouting] L'ANCIENNE ?! T'es en sixième, toi, tu sais même pas faire une story ! Va jouer aux billes, gamine !
+COOKIE: [sarcastic] Mardi, elle prend la meilleure place du parking ! Elle a même pas de voiture !
+COOKIE: [excited] Mercredi, Kenza s'habille en jaune ! La couleur de Nour !
 KENZA: [excited] Bah quoi, le jaune ça me va trop bien en vrai !
 COOKIE: [shouting] Jeudi, Mme Rolande lui fait un gâteau ! À moi, JAMAIS !
 ROLANDE: [sarcastic] Elle est polie, elle, au moins.
 COOKIE: [whispers] Et vendredi… je rentre chez moi.
 DARONNE: [excited] Cookie ! Dis bonjour à Nour ! Elle reste dormir ! Dans ta chambre !
-COOKIE: [shouting] Ma CHAMBRE ?!
+COOKIE: [shouting] Ma CHAMBRE ?! C'est ZINZIN !
 NOUR: [whispers] Règle numéro un, Cookie… c'est moi qui décide.
 COOKIE: [laughs] Elle a onze ans ! Et elle a déjà pris ma mère ! Partie deux ?!
+COOKIE: [sarcastic] La queen a parlé.

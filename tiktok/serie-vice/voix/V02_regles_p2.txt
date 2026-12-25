@@ -1,11 +1,12 @@
-COOKIE: [excited] Dans ma ville, c'est moi la queen ! C'est mes règles ! Et la règle numéro trois : personne touche à mon ex ! Brah !
-COOKIE: [excited] Et hier, Sabrina elle poste une story ! Avec RYAN, brah !
+COOKIE: [excited] Dans ma ville, c'est moi la queen ! C'est mes règles ! Et la règle numéro trois : personne touche à mon ex !
+COOKIE: [excited] Et hier, Sabrina elle poste une story ! Avec RYAN !
 SABRINA: [excited] Mon cœur m'a emmenée au grec !
-COOKIE: [sarcastic] Au GREC ?! Elle se prend pour qui, cette bouffonne ?! Brah !
-COOKIE: [excited] Donc j'ai débarqué au grec ! Avec TOUTE la cité, brah !
+COOKIE: [sarcastic] Au GREC ?! Elle se prend pour qui, cette bouffonne ?!
+COOKIE: [excited] Donc j'ai débarqué au grec ! Avec TOUTE la cité !
 ROLANDE: [excited] J'ai pris mon gilet, ma fille, je rate pas ça !
 COOKIE: [shouting] Sabrina, t'as cassé la règle numéro trois ! Ryan, c'est mon ex ! Va pleurer chez ta daronne !
 RYAN: [calm] Cookie… on est jamais sortis ensemble. Tu m'as mis un vent en quatrième.
 KENZA: [laughs] Mais… la HONTE !
 COOKIE: [excited] Règle numéro cinq : la queen a TOUJOURS raison !
-COOKIE: [laughs] Ryan… t'es libre samedi, brah ?!
+COOKIE: [laughs] Ryan… t'es libre samedi ?!
+COOKIE: [sarcastic] La queen a parlé.

@@ -1,8 +1,9 @@
-COOKIE: [excited] Dans ma ville, Kenza dit qu'elle sort avec un rappeur ! Brah, « deux cent mille auditeurs par mois » !
+COOKIE: [excited] Dans ma ville, Kenza dit qu'elle sort avec un rappeur ! « Deux cent mille auditeurs par mois » !
 KENZA: [excited] Il est trop discret, il veut pas qu'on se voie en public !
-COOKIE: [sarcastic] Bizarre… La mytho, brah ! Donc on l'a cherché ! Toutes les plateformes ! Rien, brah !
+COOKIE: [sarcastic] Bizarre… La mytho ! Donc on l'a cherché ! Toutes les plateformes ! Rien !
 COOKIE: [whispers] Et samedi… on va au snack. Et en cuisine… quelqu'un rappe.
-COOKIE: [laughs] C'était lui ! Le mec des frites ! Il rappait dans la friteuse, brah !
+COOKIE: [laughs] C'était lui ! Le mec des frites ! Il rappait dans la friteuse ! C'est ZINZIN !
 KENZA: [shouting] Il fait de la musique ET des frites, c'est un artiste complet !
 COOKIE: [surprised] Mais le mois d'après… son son explose. Pour de vrai.
-COOKIE: [laughs] Brah… maintenant c'est Kenza qui frime, et c'est moi qui fais la queue au snack !
+COOKIE: [laughs] Maintenant c'est Kenza qui frime, et c'est moi qui fais la queue au snack !
+COOKIE: [sarcastic] La queen a parlé.

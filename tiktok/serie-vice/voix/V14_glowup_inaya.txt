@@ -1,10 +1,11 @@
-COOKIE: [excited] Dans ma ville, chaque été, y en a une qui revient du bled méconnaissable ! Brah !
-COOKIE: [excited] Cette année, c'est Inaya ! Ma petite sœur, brah !
+COOKIE: [excited] Dans ma ville, chaque été, y en a une qui revient du bled méconnaissable !
+COOKIE: [excited] Cette année, c'est Inaya ! Ma petite sœur !
 KENZA: [surprised] Wesh, c'est qui elle ?!
-COOKIE: [shouting] Elle a pris quinze centimètres ! Des cils jusqu'au front, brah !
+COOKIE: [shouting] Elle a pris quinze centimètres ! Des cils jusqu'au front !
 COOKIE: [excited] Tous les gars du parking se retournent !
 RYAN: [calm] Elle est nouvelle ?
-COOKIE: [shouting] C'est ma petite sœur, Ryan, elle a quatorze ans, espèce de cramé ! Brah !
+COOKIE: [shouting] C'est ma petite sœur, Ryan, elle a quatorze ans, espèce de cramé !
 COOKIE: [whispers] Et là… il pleut.
-COOKIE: [laughs] Les cils tombent ! Les talons compensés cassent ! Elle fait un mètre cinquante, brah !
+COOKIE: [laughs] Les cils tombent ! Les talons compensés cassent ! Elle fait un mètre cinquante ! C'est ZINZIN !
 INAYA: [shouting] C'était la mode au bled !
+COOKIE: [sarcastic] La queen a parlé.

@@ -1,10 +1,11 @@
-COOKIE: [excited] Dans ma ville, Kenza copie TOUT ce que je fais ! Brah, tout !
-COOKIE: [excited] Je mets des créoles, elle met des créoles ! Je mets du rose, elle met du rose, brah !
+COOKIE: [excited] Dans ma ville, Kenza copie TOUT ce que je fais ! Tout !
+COOKIE: [excited] Je mets des créoles, elle met des créoles ! Je mets du rose, elle met du rose !
 KENZA: [excited] Moi aussi en vrai, j'aime trop le rose !
 COOKIE: [sarcastic] Donc j'ai fait un test. J'ai posté : « Nouvelle tendance : les chaussettes sur la tête ! »
 COOKIE: [whispers] Le lendemain…
 KENZA: [excited] Les filles, regardez mon nouveau style !
-COOKIE: [laughs] Chaussettes sur la tête ! Au lycée ! Toute la journée, brah !
-COOKIE: [surprised] Et le pire… jeudi, la moitié du lycée l'a copiée, brah !
+COOKIE: [laughs] Chaussettes sur la tête ! Au lycée ! Toute la journée ! C'est ZINZIN !
+COOKIE: [surprised] Et le pire… jeudi, la moitié du lycée l'a copiée !
 KENZA: [laughs] Je suis une influenceuse maintenant !
-COOKIE: [shouting] C'était MON idée, espèce de copieuse ! Brah !
+COOKIE: [shouting] C'était MON idée, espèce de copieuse !
+COOKIE: [sarcastic] La queen a parlé.

@@ -1,9 +1,10 @@
-COOKIE: [excited] Dans ma ville, c'est moi qui balance les dingueries des autres ! Mais hier… quelqu'un m'a balancée, MOI, brah !
-COOKIE: [shouting] Un compte TikTok : « La vraie vie de Cookie » ! Dix mille abonnés, brah !
-COOKIE: [excited] Vidéo un : moi qui chante sous la douche ! Vidéo deux : moi qui tombe au parking, brah !
+COOKIE: [excited] Dans ma ville, c'est moi qui balance les dingueries des autres ! Mais hier… quelqu'un m'a balancée, MOI !
+COOKIE: [shouting] Un compte TikTok : « La vraie vie de Cookie » ! Dix mille abonnés !
+COOKIE: [excited] Vidéo un : moi qui chante sous la douche ! Vidéo deux : moi qui tombe au parking !
 KENZA: [surprised] Mais c'est qui qui poste ça ?!
 COOKIE: [excited] Donc j'enquête ! Sabrina ? Non ! Lina ? Non ! Nour ? Non !
 COOKIE: [whispers] Et là… je vois le téléphone d'Inaya.
 INAYA: [laughs] Vingt mille abonnés, grande sœur !
-COOKIE: [shouting] INAYA ! Sale traîtresse ! Brah !
-COOKIE: [laughs] Brah… ma petite sœur a plus d'abonnés que moi… grâce à moi !
+COOKIE: [shouting] INAYA ! Sale traîtresse ! C'est ZINZIN !
+COOKIE: [laughs] Ma petite sœur a plus d'abonnés que moi… grâce à moi !
+COOKIE: [sarcastic] La queen a parlé.

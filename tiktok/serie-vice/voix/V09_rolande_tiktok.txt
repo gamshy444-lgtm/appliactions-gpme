@@ -1,11 +1,12 @@
-COOKIE: [excited] Dans ma ville, la commère du bâtiment a ouvert un TikTok ! Mme Rolande, soixante-douze ans, brah !
+COOKIE: [excited] Dans ma ville, la commère du bâtiment a ouvert un TikTok ! Mme Rolande, soixante-douze ans !
 ROLANDE: [excited] Bonjour mes abonnés ! Aujourd'hui, je vous montre qui rentre tard !
-COOKIE: [shouting] Elle filme les fenêtres, la vieille fouineuse ! Brah !
-COOKIE: [excited] Première vidéo : Ryan qui rentre à trois heures du mat' ! Dix mille vues, brah !
+COOKIE: [shouting] Elle filme les fenêtres, la vieille fouineuse !
+COOKIE: [excited] Première vidéo : Ryan qui rentre à trois heures du mat' ! Dix mille vues !
 RYAN: [surprised] Hein ? C'est moi ?
-COOKIE: [excited] Deuxième vidéo : Lina qui ramène le pain ! Cinquante mille vues, brah !
+COOKIE: [excited] Deuxième vidéo : Lina qui ramène le pain ! Cinquante mille vues !
 SHAINA: [shouting] Mais c'est MOI l'influenceuse de la cité !
 COOKIE: [whispers] Et hier… elle a fait un million.
-COOKIE: [laughs] La vidéo ? Moi ! Qui tombe dans le parking en talons !
+COOKIE: [laughs] La vidéo ? Moi ! Qui tombe dans le parking en talons ! C'est ZINZIN !
 ROLANDE: [excited] Abonnez-vous, ma fille !
-COOKIE: [laughs] Brah… la mamie est plus connue que moi !
+COOKIE: [laughs] La mamie est plus connue que moi !
+COOKIE: [sarcastic] La queen a parlé.

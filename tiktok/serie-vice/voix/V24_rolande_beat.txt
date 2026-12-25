@@ -1,8 +1,9 @@
-COOKIE: [excited] Dans ma ville, Zeko cherchait un son pour son nouveau morceau ! Brah, il a trouvé… Mme Rolande !
-COOKIE: [excited] Il a enregistré sa voix par la fenêtre, brah !
+COOKIE: [excited] Dans ma ville, Zeko cherchait un son pour son nouveau morceau ! Il a trouvé… Mme Rolande !
+COOKIE: [excited] Il a enregistré sa voix par la fenêtre !
 ROLANDE: [shouting] Lina ! T'as oublié le pain !
-COOKIE: [laughs] Il a mis ça sur un beat ! « T'as oublié le pain » en boucle, brah !
-COOKIE: [excited] Le son tourne dans toutes les soirées ! Même à Bordeaux, brah !
+COOKIE: [laughs] Il a mis ça sur un beat ! « T'as oublié le pain » en boucle !
+COOKIE: [excited] Le son tourne dans toutes les soirées ! Même à Bordeaux !
 COOKIE: [whispers] Et hier… Rolande l'entend à la radio.
 ROLANDE: [shouting] C'est MA voix, ça ! Je veux mes droits d'auteur, bande de voleurs !
-COOKIE: [laughs] Maintenant elle a un manager ! Et c'est Inaya, brah !
+COOKIE: [laughs] Maintenant elle a un manager ! Et c'est Inaya ! C'est ZINZIN !
+COOKIE: [sarcastic] La queen a parlé.

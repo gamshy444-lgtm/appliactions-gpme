@@ -1,9 +1,10 @@
-COOKIE: [excited] Dans ma ville, j'ai la meilleure excuse pour pas faire mes devoirs ! Brah, ça marche depuis trois ans !
+COOKIE: [excited] Dans ma ville, j'ai la meilleure excuse pour pas faire mes devoirs ! Ça marche depuis trois ans !
 COOKIE: [sarcastic] « Madame, l'ascenseur est en panne, j'ai pas pu monter mon cartable ! »
-COOKIE: [excited] Et la prof, elle me croit à chaque fois, brah !
+COOKIE: [excited] Et la prof, elle me croit à chaque fois !
 COOKIE: [whispers] Lundi… un camion de déménagement devant mon bâtiment.
 PROF: [excited] Bonjour Cookie ! Je suis ta nouvelle voisine ! Troisième étage !
-COOKIE: [shouting] QUOI ?!
-COOKIE: [excited] Et le lendemain, l'ascenseur tombe VRAIMENT en panne, brah !
+COOKIE: [shouting] QUOI ?! C'est ZINZIN !
+COOKIE: [excited] Et le lendemain, l'ascenseur tombe VRAIMENT en panne !
 PROF: [sarcastic] Comme par hasard, Cookie ! Petite menteuse !
-COOKIE: [laughs] Pour une fois que c'est vrai, personne me croit, brah !
+COOKIE: [laughs] Pour une fois que c'est vrai, personne me croit !
+COOKIE: [sarcastic] La queen a parlé.

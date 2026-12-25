@@ -1,10 +1,11 @@
-COOKIE: [excited] Dans ma ville, Sabrina c'est un ange ! Enfin… devant les darons, brah !
+COOKIE: [excited] Dans ma ville, Sabrina c'est un ange ! Enfin… devant les darons !
 SABRINA: [excited] Bonjour madame Rolande, je peux porter vos courses ?
 ROLANDE: [excited] Quelle gentille fille !
-COOKIE: [sarcastic] Gentille ?! Cette sale hypocrite ?! Elle a crevé le ballon de Ryan ! Elle a mis du sel dans le jus de Kenza, brah !
+COOKIE: [sarcastic] Gentille ?! Cette sale hypocrite ?! Elle a crevé le ballon de Ryan ! Elle a mis du sel dans le jus de Kenza !
 SABRINA: [excited] Moi j'ai rien fait !
-COOKIE: [excited] Donc j'ai tout filmé ! Toute la semaine, brah !
+COOKIE: [excited] Donc j'ai tout filmé ! Toute la semaine !
 COOKIE: [whispers] Et j'ai lancé la vidéo à la fête des voisins… sur le grand écran.
-COOKIE: [surprised] Mais la clé USB… c'était pas la bonne, brah !
-COOKIE: [laughs] Toute la cité a vu MA vidéo ! Moi qui chante sous la douche, brah !
+COOKIE: [surprised] Mais la clé USB… c'était pas la bonne ! C'est ZINZIN !
+COOKIE: [laughs] Toute la cité a vu MA vidéo ! Moi qui chante sous la douche !
 SABRINA: [laughs] Elle chante faux, en plus !
+COOKIE: [sarcastic] La queen a parlé.

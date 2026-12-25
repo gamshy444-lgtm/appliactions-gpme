@@ -1,8 +1,9 @@
-COOKIE: [excited] Dans ma ville, y a une meuf, elle a quarante mille abonnés ! Et personne la connaît, brah !
+COOKIE: [excited] Dans ma ville, y a une meuf, elle a quarante mille abonnés ! Et personne la connaît !
 SHAINA: [excited] Je peux pas vous parler, je suis une personnalité publique !
-COOKIE: [laughs] Elle a fait une collab avec le kebab ! Payée en frites ! Quelle clocharde de luxe, brah !
-COOKIE: [excited] Donc j'ai regardé ses abonnés ! User huit-quatre-sept ! User huit-quatre-huit ! Et un qui s'appelle « followers pas cher », brah !
-COOKIE: [sarcastic] Et elle lance un live pour fêter ses quarante mille, brah !
+COOKIE: [laughs] Elle a fait une collab avec le kebab ! Payée en frites ! Quelle clocharde de luxe !
+COOKIE: [excited] Donc j'ai regardé ses abonnés ! User huit-quatre-sept ! User huit-quatre-huit ! Et un qui s'appelle « followers pas cher » !
+COOKIE: [sarcastic] Et elle lance un live pour fêter ses quarante mille !
 COOKIE: [whispers] Spectateurs… deux.
 ROLANDE: [shouting] Shaïna ma fille, rentre le linge, il pleut !
-COOKIE: [laughs] Quarante mille abonnés ! Deux spectateurs ! Et l'autre, c'est sa MÈRE, brah !
+COOKIE: [laughs] Quarante mille abonnés ! Deux spectateurs ! Et l'autre, c'est sa MÈRE ! C'est ZINZIN !
+COOKIE: [sarcastic] La queen a parlé.
