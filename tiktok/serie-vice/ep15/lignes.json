@@ -1,0 +1,58 @@
+[
+ {
+  "qui": "COOKIE",
+  "dit": "Dans ma ville, c'est mes règles ! Tu me voles mon mec ? Je te vole ton mariage ! Clock it !"
+ },
+ {
+  "qui": "COOKIE",
+  "dit": "Partie deux ! La daronne de Shaïna, elle est par terre ! Et Shaïna, elle fonce sur moi !"
+ },
+ {
+  "qui": "SHAINA",
+  "dit": "T'as gâché mon mariage, espèce de connasse !"
+ },
+ {
+  "qui": "COOKIE",
+  "dit": "Connasse, moi ? C'est toi qui étais avec mon mec ! Sur MON canapé !"
+ },
+ {
+  "qui": "SHAINA",
+  "dit": "Va te faire enculer !",
+  "bip": "enculer",
+  "bip_texte": "BIIIP !",
+  "pause": 0.3
+ },
+ {
+  "qui": "COOKIE",
+  "dit": "Et là, Ryan prend le micro ! Je me dis, il va s'excuser, ce bâtard !",
+  "pause": 0.35
+ },
+ {
+  "qui": "RYAN",
+  "dit": "Cookie… c'est toi que j'aime. Depuis le début.",
+  "pause": 0.35
+ },
+ {
+  "qui": "COOKIE",
+  "dit": "Devant sa femme ! Devant le gâteau ! Period !"
+ },
+ {
+  "qui": "COOKIE",
+  "dit": "Ryan, t'es qu'une merde ! Moi, je reprends pas les restes ! Suivant !",
+  "pause": 0.4
+ },
+ {
+  "qui": "SHAINA",
+  "dit": "Mais… je suis enceinte !",
+  "pause": 0.55
+ },
+ {
+  "qui": "COOKIE",
+  "dit": "Toute la salle regarde Ryan. Mais moi, je regarde son témoin. Il est devenu tout blanc !",
+  "pause": 0.3
+ },
+ {
+  "qui": "COOKIE",
+  "dit": "Alors, je suis en tort ou pas ? Et le bébé, il est de qui ? Dites-moi en commentaire !"
+ }
+]

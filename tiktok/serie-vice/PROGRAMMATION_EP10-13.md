@@ -12,7 +12,8 @@
 ## Suivi Metricool (25/12) — rythme : UNE vidéo par jour, 18:00 (demande de Wilfried)
 | Ép. | Réseaux | Date (Paris) | État |
 |---|---|---|---|
-| 01 | TikTok | mer 30/12 18:00 | programmé (id 485772284) |
+| 14 | TikTok + YT | mer 30/12 18:00 | programmé (id 485797870) |
+| 01 | TikTok | sam 02/01 18:00 | programmé (id 485798420) |
 | 02 | TikTok | jeu 31/12 18:00 | programmé (id 485772341) |
 | 04 | TikTok | ven 01/01 18:00 | programmé (id 485772453) |
 | 09 | TikTok + YT | ven 25/12 18:00 | PUBLIÉ sur les deux |
