@@ -1,5 +1,5 @@
 // Épisode 10 — « Dubaï… Leclerc » : Lina poste « Dubaï », Cookie zoome sur ses lunettes → reflet du logo Leclerc.
-import { K, REINE, KENZA, LINA, ROLANDE, put, LIGHT } from '../engine/cast.js';
+import { K, REINE_VERTE as REINE, KENZA, LINA, ROLANDE, put, LIGHT } from '../engine/cast.js';
 export { REINE };
 export const hiColor = K.stdHi(['LINA', 'KENZA', 'DUBAÏ', 'LECLERC', 'ROLANDE']);
 const X = { Q: { cite: 'reineCite', chambre: 'reineCh' } };

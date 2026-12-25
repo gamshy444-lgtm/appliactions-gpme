@@ -1,32 +1,32 @@
 // Casting commun « Dans ma ville » (ép. 10+) : persos baddies + petits décors réutilisables.
 import * as K from './epkit.js';
 export { K };
-export const REINE = { skin: '#b98258', nailLen: 1.0, nails: '#ff5fb7', nailsMetal: 0.85, earrings: 'hoop',
-  face: { iris: ['#6a4220', '#2a1608'], lips: ['#c0707a', '#8a3a4a', '#3a1018'], freckles: 1, shadow: 'rgba(230,90,170,0.5)', shine: 'rgba(255,225,240,0.9)', blush: 'rgba(255,120,150,0.35)', glitter: 1 },
-  hair: { style: 'curls', color: '#1c0f08', tones: ['#2a170c', '#4a2a14', '#6a3e1c', '#1c0f08', '#8a5426'], seed: 77 },
-  outfit: { type: 'corset', color: '#e0408a', sheen: '#ffc0e0', bone: '#7a1040', boneGold: 1, ruchedLines: 1, coat: '#f6efe6', coatDense: 22000, necklace: 1, bag: '#ffffff', shoe: '#e0408a' } };
-export const KENZA = { skin: '#b9825c', nailLen: 0.7, nails: '#ff9ec8', nailsMetal: 0.2, earrings: 'hoop',
-  face: { iris: ['#6a4a2a', '#2a1a0a'], lips: ['#e08aa8', '#b85a7a', '#6a2a40'], shadow: 'rgba(255,140,200,0.5)', shine: 'rgba(255,235,245,0.7)', blush: 'rgba(255,140,170,0.35)' },
-  hair: { style: 'curls', color: '#24140a', seed: 33 },
-  outfit: { type: 'corset', color: '#ff9ec8', sheen: '#ffe6f2', bone: '#c0507a', boneGold: 1, pearlTrim: 1, ruchedLines: 1, necklace: 1, bag: '#ffffff', shoe: '#ff9ec8' } };
-export const SABRINA = { skin: '#cf9a74', nailLen: 0.8, nails: '#c9a7e8', nailsMetal: 0.2, earrings: 'drop', stone: '#c9a7e8',
+// Design des ép. 6-7-8 (demande de Wilfried, 25/12) : reine sequins + boa plumes + gants + chignon ; copines en satin col Bardot ; garçons en veste.
+const queen = (nails, metal, face, outfit) => ({ skin: '#c68a5a', nails, nailsMetal: metal, earrings: 'diamond', face: { glitter: 1, ...face }, outfit: { type: 'dress', sequin: 1, necklace: 1, straps: false, ...outfit } });
+export const REINE_VERTE = queen('#ffffff', 0.2, { lips: ['#c8406a', '#8a1a40', '#4a0a20'], shadow: 'rgba(40,170,120,0.5)', shine: 'rgba(220,255,240,0.8)' }, // ép. 6
+  { color: '#0f8a5f', glow: '#c8ffe6', feathers: '#ffffff', gloves: '#f6f4f0', bag: '#ffffff', shoe: '#0f8a5f', boa: '#ffffff' });
+export const REINE_NOIRE = queen('#f4efe8', 0.2, { lips: ['#b0203a', '#701020', '#300408'], shadow: 'rgba(120,120,150,0.55)', shine: 'rgba(240,240,255,0.8)' }, // ép. 7
+  { long: 1, color: '#1a1a22', glow: '#c8d0ff', feathers: '#ffffff', gloves: '#f6f4f0', bag: '#d9dce4', shoe: '#d9dce4', boa: '#ffffff' });
+export const REINE_BLEUE = queen('#d9dce4', 0.8, { lips: ['#c8406a', '#8a1a40', '#4a0a20'], shadow: 'rgba(60,100,230,0.55)', shine: 'rgba(220,235,255,0.85)' }, // ép. 8
+  { color: '#1f4fd8', glow: '#cfe0ff', feathers: '#a8c8ff', gloves: '#d9dce4', bag: '#d9dce4', shoe: '#1f4fd8', boa: '#a8c8ff' });
+const satin = (color, sheen, o = {}) => ({ type: 'dress', long: 1, color, sheen, bardot: color, necklace: 1, straps: false, shoe: color, ...o });
+export const KENZA = { skin: '#cf9a74', nailLen: 0.5, nails: '#f3a6c8', nailsMetal: 0.1, earrings: 'hoop', // robe d'Inaya (ép. 8)
+  face: { iris: ['#6a4a2a', '#2a1a0a'], lips: ['#e0a0a0', '#c07a7a', '#7a4040'], freckles: 1, shadow: 'rgba(255,160,200,0.45)', shine: 'rgba(255,235,230,0.6)', blush: 'rgba(255,140,150,0.4)' },
+  hair: { style: 'curls', color: '#2a170c', tones: ['#3a2010', '#5a3418', '#7a4a22', '#24140a', '#8a5a2a'], seed: 91 }, outfit: satin('#f3b6cf', '#fff0f6', { bag: '#ffffff' }) };
+export const SABRINA = { skin: '#cf9a74', nailLen: 0.8, nails: '#c9a7e8', nailsMetal: 0.2, earrings: 'drop', stone: '#c9a7e8', // ép. 6
   face: { iris: ['#7a5a3a', '#2a1a0a'], lips: ['#d98a9a', '#b0607a', '#6a3044'], shadow: 'rgba(180,140,230,0.55)', shine: 'rgba(255,235,250,0.7)', blush: 'rgba(255,140,160,0.35)' },
-  hair: { style: 'bun', color: '#24140a', seed: 38 },
-  outfit: { type: 'corset', color: '#b89ae8', sheen: '#efe4ff', bone: '#5a3a8a', boneGold: 1, pearlTrim: 1, skirt: 'long', skirtColor: '#b89ae8', necklace: 1, shoe: '#b89ae8' } };
-export const LINA = { skin: '#c98e64', nailLen: 0.9, nails: '#ffd23f', nailsMetal: 0.9, earrings: 'hoop', shades: 1,
-  face: { lips: ['#d98a7a', '#a85a4a', '#5a2a20'], shadow: 'rgba(255,200,120,0.5)', shine: 'rgba(255,240,220,0.8)', blush: 'rgba(255,150,120,0.3)', glitter: 1 },
-  hair: { style: 'curls', color: '#2a170c', tones: ['#3a200c', '#6a3e1c', '#a8743a', '#2a170c'], seed: 51 },
-  outfit: { type: 'corset', color: '#f4e9d8', sheen: '#fffaf0', bone: '#c8a040', boneGold: 1, pearlTrim: 1, ruchedLines: 1, necklace: 1, bag: '#c8a040', shoe: '#c8a040' } };
-export const DARONNE = { skin: '#8a5a3a', nailLen: 0.3, nails: '#c0504a', nailsMetal: 0.1, earrings: 'hoop', stone: '#e8c27a',
-  face: { lips: ['#a8504a', '#7a3a34', '#3a1a18'], shadow: 'rgba(200,150,90,0.35)', shine: 'rgba(255,240,220,0.5)' },
-  hair: { style: 'bun', color: '#140a06', seed: 61 },
-  outfit: { type: 'dress', color: '#1f7a6a', bardot: '#1f7a6a', straps: false, sheen: '#7ad7c0', necklace: 1, shoe: '#e8c27a' } };
-export const ROLANDE = { skin: '#e3b894', nailLen: 0.3, nails: '#b04a8a', nailsMetal: 0.1, earrings: 'hoop', stone: '#b04a8a',
-  face: { lips: ['#b0506a', '#8a3a4a', '#4a2028'], shadow: 'rgba(170,110,190,0.4)', shine: 'rgba(255,240,240,0.5)' },
-  hair: { style: 'bun', color: '#d8d4d0', seed: 72 },
-  outfit: { type: 'puffer', color: '#7a3a8a', sheen: '#c08ad0', top: '#f2e6d8', fur: '#f5efe6', pants: '#3a3a44', pantsSheen: '#6a6a7a', shoe: '#f5efe6' } };
-export const RYAN = { skin: '#9a6440', seed: 19, hair: 'cornrows', outfit: { varsity: 1, vBody: '#121214', vSleeve: '#e9dcc0', vStripe: '#1f4fd8', vPatch: '#1f4fd8', letter: 'R', shirt: '#f4f4f2', pants: '#18181a', pantsSheen: '#3a3a3a', wide: 1, cargo: 1, shoes: 'chunky', shoeAccent: '#1f4fd8', pearls: false, watch: true } };
-export const ZEKO = { skin: '#7a4a30', seed: 23, hair: 'cornrows', outfit: { varsity: 1, vBody: '#7a0f1a', vSleeve: '#111114', vStripe: '#e8c27a', vPatch: '#e8c27a', letter: 'Z', shirt: '#111114', pants: '#111114', pantsSheen: '#3a3a3a', wide: 1, cargo: 1, shoes: 'chunky', shoeAccent: '#e8c27a', pearls: true, watch: true } };
+  hair: { style: 'bun', color: '#24140a', seed: 38 }, outfit: satin('#c9a7e8', '#f3e8ff', { strassBelt: 1 }) };
+export const LINA = { skin: '#d9a47c', nailLen: 0.55, nails: '#f4d8d0', nailsMetal: 0.05, earrings: 'hoop', shades: 1, // robe de Shaïna (ép. 7) + lunettes pour le gag du reflet
+  face: { lips: ['#e7a39c', '#c47c76', '#8a4a44'], freckles: 1, shadow: 'rgba(190,140,90,0.6)', shine: 'rgba(255,225,195,0.6)', blush: 'rgba(255,120,120,0.35)' },
+  hair: { style: 'curls', color: '#2e1a10', tones: ['#3a2214', '#5a3520', '#7a4a26', '#2a170c', '#9a6232'], seed: 44 }, outfit: satin('#f7f1e8', '#ffffff', { strassBelt: 1, bag: '#f3ece0', shoe: '#f2e6d4' }) };
+export const DARONNE = { skin: '#b98058', nailLen: 0.4, nails: '#5a1f4a', nailsMetal: 0.2, earrings: 'hoop', // ép. 8
+  face: { lips: ['#a8465a', '#7a2a3a', '#4a1420'], shadow: 'rgba(140,80,140,0.45)', shine: 'rgba(255,225,205,0.6)' },
+  hair: { style: 'bun', color: '#1c110b', seed: 47 }, outfit: satin('#5a1f4a', '#b0609a') };
+export const ROLANDE = { skin: '#e3b894', nailLen: 0.3, nails: '#0f6a4a', nailsMetal: 0.1, earrings: 'hoop', // robe de la daronne (ép. 7), cheveux gris
+  face: { lips: ['#b0506a', '#8a3a4a', '#4a2028'], shadow: 'rgba(60,140,110,0.45)', shine: 'rgba(255,240,240,0.5)' },
+  hair: { style: 'bun', color: '#b9b4b0', bun: '#8f8a86', strand: '#8f8a86', tones: ['#c9c4c0', '#b4aeaa', '#d8d4d0', '#a09a96'], seed: 72 }, outfit: satin('#0f6a4a', '#5ac8a0') };
+export const RYAN = { skin: '#8a5a3c', seed: 73, tipColor: '#1a1a1a', outfit: { jacket: '#cbbfae', jacketSheen: '#e8dcc8', shirt: '#dcd8d0', pants: '#16161a', pin: true, pearls: false, watch: true, shoes: 'chunky', shoeAccent: '#16161a' } }; // ép. 7
+export const ZEKO = { skin: '#7a4a30', seed: 58, tipColor: '#1a1a1a', outfit: { jacket: '#2a2a30', shirt: '#f2f2f2', pants: '#1c1c20', pearls: true, watch: true, shoes: 'chunky', shoeAccent: '#e8c27a' } }; // veste ép. 8
 export const LIGHT = { day: { hemi: 0.7, sun: 1.0, sunCol: '#fff0dc', exposure: 1.15, bloom: 0.45 }, palier: { hemi: 0.55, sun: 0.45, sunCol: '#ffe2c0', exposure: 1.12, bloom: 0.55 },
   fenetre: { night: true, bloom: 0.3, hemi: 0.75, sun: 0.8, sunCol: '#ffe0c8', exposure: 1.4 } };
 // place un perso dans un décor : put(A, g, 'nom', PERSO, x, z, ry, {boy, phone, scale})

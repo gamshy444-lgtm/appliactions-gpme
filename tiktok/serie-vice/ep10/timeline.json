@@ -808,7 +808,8 @@
      "color": "#ff2d55",
      "y": 250,
      "rot": -0.06,
-     "size": 120
+     "size": 120,
+     "until": "surgel"
     },
     {
      "type": "stamp",
@@ -991,7 +992,8 @@
      "color": "#7ad7ff",
      "y": 250,
      "rot": -0.05,
-     "size": 100
+     "size": 100,
+     "until": "salmito"
     },
     {
      "type": "stamp",

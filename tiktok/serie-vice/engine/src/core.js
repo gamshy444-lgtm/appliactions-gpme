@@ -5,7 +5,9 @@ const hemi = new THREE.HemisphereLight('#ffffff', '#6b5a70', 1.0); scene.add(hem
 const sun = new THREE.DirectionalLight('#ffffff', 2.0); sun.position.set(5, 12, 9); sun.castShadow = true; sun.shadow.mapSize.set(4096, 4096); sun.shadow.camera.left = -10; sun.shadow.camera.right = 10; sun.shadow.camera.top = 12; sun.shadow.camera.bottom = -4; sun.shadow.bias = -0.0008; sun.shadow.radius = 4; scene.add(sun);
 const rim = new THREE.DirectionalLight('#ffd1f0', 1.2); rim.position.set(-3, 6, -8); scene.add(rim);
 const composer = new EffectComposer(renderer, new THREE.WebGLRenderTarget(W, H, { samples: 4, type: THREE.HalfFloatType })); composer.addPass(new RenderPass(scene, camera));
-const bloom = new UnrealBloomPass(new THREE.Vector2(W / 2, H / 2), 0.55, 0.5, 0.82); composer.addPass(bloom); composer.addPass(new OutputPass());
+const bloom = new UnrealBloomPass(new THREE.Vector2(W / 2, H / 2), 0.55, 0.5, 0.82); composer.addPass(bloom);
+{ const m = bloom.materialHighPassFilter, a = 'texture2D( tDiffuse, vUv )'; if (!m.fragmentShader.includes(a)) throw new Error('bloom: shader inattendu'); m.fragmentShader = m.fragmentShader.replace(a, `clamp( ${a}, 0.0, 6.0 )`); m.needsUpdate = true; }   // un reflet métal trop fort (boucle, montre) ne fait plus de tache blanche
+composer.addPass(new OutputPass());
 const GRADE = new ShaderPass({ uniforms: { tDiffuse: { value: null }, vig: { value: 0.32 }, warm: { value: 0.0 } }, vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
   fragmentShader: `uniform sampler2D tDiffuse; uniform float vig; uniform float warm; varying vec2 vUv;
   void main(){ vec3 c = texture2D(tDiffuse, vUv).rgb; float l = dot(c, vec3(0.299, 0.587, 0.114));
@@ -74,7 +76,7 @@ function drawSubs(t, s) {
   if (t > g.e + 0.4 && !(nx && t >= nx.s - 0.05)) return;
   { const N = (x) => x.toUpperCase().normalize('NFD').replace(/[^A-Z0-9]/g, ''); const gw = N(g.ws.map((w) => w.w).join(''));   // pas de doublon sous-titre / stamp
     if (gw.length > 2) for (const it of (s.ui || [])) if (it.type === 'stamp' && t >= wt(s, it.at) - 0.05 && !(it.until && t > wt(s, it.until)) && N(it.text).includes(gw)) return; }
-  const size = 138, gap = 46, maxW = 800, lh = size * 0.98;
+  const size = 138, gap = 46, maxW = 800, lh = size * 1.1;
   ui.font = `${size}px A`;
   const items = g.ws.map(w => ({ w, txt: w.w.toUpperCase(), wd: ui.measureText(w.w.toUpperCase()).width }));
   const tot = items.reduce((a, b) => a + b.wd, 0) + gap * (items.length - 1);
@@ -83,7 +85,7 @@ function drawSubs(t, s) {
   const widest = Math.max(...rows.map((r) => r.reduce((a, b) => a + b.wd, 0) + gap * (r.length - 1)));
   const sc = Math.min(1, maxW / widest);
   const kin = back((t - g.s + 0.05) / 0.14), tilt = (g.i % 2 ? -1 : 1) * 0.02 * (1 - 0.5 * kin);
-  const baseY = (s.subY || 1400) - (rows.length - 1) * lh * sc / 2;
+  const baseY = (s.subY || 1400) - (rows.length - 1) * lh * sc;
   ui.save(); ui.translate(W / 2 - 20, baseY + (1 - kin) * 30); ui.rotate(tilt); ui.scale(sc * (0.6 + 0.4 * kin), sc * (0.6 + 0.4 * kin));
   let act = items[0]; for (const it of items) if (t >= it.w.s - 0.04) act = it;
   rows.forEach((row, ri) => {
@@ -119,7 +121,7 @@ function spaced(s, x, y, size, color, sp = 6, weight = 800, align = 'center') { 
 function goldText(s, x, y, size, col, font = 'A') { ui.font = `${size}px ${font}`; ui.textAlign = 'center'; ui.textBaseline = 'middle';
   const g = ui.createLinearGradient(0, y - size * 0.5, 0, y + size * 0.5); g.addColorStop(0, '#ffffff'); g.addColorStop(0.45, lighten(col, 0.45)); g.addColorStop(1, col);
   ui.save(); ui.shadowColor = col; ui.shadowBlur = size * 0.35; ui.fillStyle = g; ui.fillText(s, x, y); ui.restore(); ui.fillStyle = g; ui.fillText(s, x, y); }
-function stamp(it, k, t) { const sz = it.size || 110, col = it.color || '#ff2d55', e = t - (it._t0 || 0);
+function stamp(it, k, t) { ui.font = '100px A'; ui.letterSpacing = '4px'; const sz = Math.min(it.size || 110, 100 * (W - 170) / ui.measureText(it.text).width);  /* jamais plus large que l'écran */ const col = it.color || '#ff2d55', e = t - (it._t0 || 0);
   const z = 1 + 0.35 * (1 - ease(clamp(e / 0.28))), al = clamp(e / 0.12);
   ui.save(); ui.globalAlpha = al; ui.translate(it.x || W / 2, it._y || it.y || 420); ui.rotate((it.rot ?? -0.06) * 0.6); ui.scale(z, z);
   ui.font = `${sz}px A`; ui.letterSpacing = '4px'; const w = ui.measureText(it.text).width + 110, h = sz * 1.32;
@@ -139,13 +141,13 @@ function smsPanel(s, t, items) {
   ui.translate(960, 235); ui.beginPath(); ui.moveTo(-16, -22); ui.quadraticCurveTo(-26, -6, -10, 12); ui.quadraticCurveTo(6, 26, 22, 18); ui.lineWidth = 9; ui.stroke(); ui.restore();
   let y = 350;
   shown.forEach((it) => { const e = t - wt(s, it.at) + 0.05, typing = !it.me && e < 0.32, k = ease((e - (it.me ? 0 : 0.32)) / 0.25);
-    ui.font = '700 48px M'; const tw = Math.min(720, ui.measureText(it.text).width); const bw = typing ? 170 : tw + 76, bh = 100, x = it.me ? 1020 - bw : 60;
+    ui.font = '700 48px M'; let fs = 48; const tw0 = ui.measureText(it.text).width; if (tw0 > 860) fs = 48 * 860 / tw0; const tw = Math.min(860, tw0); const bw = typing ? 170 : tw + 76, bh = 100, x = it.me ? 1020 - bw : 60;
     ui.save(); ui.translate(x + (it.me ? bw : 0), y + bh); const sc = typing ? ease(e / 0.15) : 0.85 + 0.15 * k; ui.scale(sc, sc); ui.translate(-(it.me ? bw : 0), -bh); ui.globalAlpha = typing ? 1 : clamp(k * 1.5);
     let fill = 'rgba(44,44,48,0.94)'; if (it.me) { fill = ui.createLinearGradient(0, 0, bw, bh); fill.addColorStop(0, '#3a8dff'); fill.addColorStop(1, '#6a4dff'); }
     ui.save(); ui.shadowColor = 'rgba(0,0,0,0.35)'; ui.shadowBlur = 24; ui.shadowOffsetY = 8; rr(0, 0, bw, bh, 50, fill); ui.restore();
     ui.beginPath(); if (it.me) { ui.moveTo(bw - 30, bh - 2); ui.quadraticCurveTo(bw + 4, bh + 6, bw + 14, bh - 2); ui.quadraticCurveTo(bw - 2, bh - 12, bw - 4, bh - 36); } else { ui.moveTo(30, bh - 2); ui.quadraticCurveTo(-4, bh + 6, -14, bh - 2); ui.quadraticCurveTo(2, bh - 12, 4, bh - 36); } ui.fillStyle = it.me ? '#6a4dff' : 'rgba(44,44,48,0.94)'; ui.fill();
     if (typing) for (let d = 0; d < 3; d++) { const b = 0.5 + 0.5 * Math.sin(t * 14 - d * 0.9); ui.beginPath(); ui.arc(50 + d * 36, bh / 2 - b * 6, 11, 0, 7); ui.fillStyle = `rgba(255,255,255,${0.35 + 0.5 * b})`; ui.fill(); }
-    else txt(it.text, 38, bh / 2 + 2, 48, '#fff', 700);
+    else txt(it.text, 38, bh / 2 + 2, fs, '#fff', 700);
     ui.restore(); if (it.me && k > 0.9) txt('Lu ' + (it.time || '00:01'), 1020, y + bh + 26, 26, 'rgba(255,255,255,0.75)', 600, 'right');
     y += bh + 46; });
   ui.restore(); }
@@ -170,7 +172,7 @@ function subscribe(k, t, t0, y = 1020) { const e = t - t0, a = ease(e / 0.3), pu
   ui.letterSpacing = '3px'; ui.font = '78px A'; ui.textAlign = 'center'; ui.textBaseline = 'middle'; ui.fillStyle = '#fff'; ui.fillText('ABONNE-TOI', 40, 4); ui.letterSpacing = '0px';
   sheen(-330, -85, 660, 170, 85, (e % 1.4) / 1.0); ui.restore();
   const tap = (e * 1.2) % 1; ui.save(); ui.globalAlpha = (1 - tap) * a; ui.strokeStyle = '#fff'; ui.lineWidth = 6; ui.beginPath(); ui.arc(W / 2 + 230, 1060, 30 + 70 * ease(tap), 0, 7); ui.stroke(); ui.restore(); }
-function hookCard(it, t0, t) { const e = t - t0, a = ease(e / 0.25); const lines = it.lines || [it.text]; const sz = it.size || 92, lh = sz * 1.08;
+function hookCard(it, t0, t) { const e = t - t0, a = ease(e / 0.25); const lines = it.lines || [it.text]; ui.font = '100px A'; ui.letterSpacing = '2px'; const sz = Math.min(it.size || 92, 100 * 900 / Math.max(...lines.map((l) => ui.measureText(l.replace(/\*/g, '')).width))), lh = sz * 1.08;
   ui.save(); ui.globalAlpha = a; ui.translate(W / 2, (it.y || 300) + (1 - a) * -60); const z = 1 + 0.25 * (1 - ease(clamp(e / 0.3))); ui.scale(z, z);
   ui.font = `${sz}px A`; ui.letterSpacing = '2px'; const w = Math.min(1000, Math.max(...lines.map((l) => ui.measureText(l.replace(/\*/g, '')).width)) + 90), h = lines.length * lh + 70;
   glass(-w / 2, -h / 2, w, h, 40, { fill: 'rgba(10,6,14,0.66)', border: [[0, '#ffd6ec'], [0.5, '#ff2f92'], [1, '#ffd23f']], lw: 4 });
@@ -228,7 +230,7 @@ function drawUI(t, s) {
   for (const it of items) { const t0 = wt(s, it.at) + (it.d || 0); if (t < t0 || (it.until && t > wt(s, it.until))) continue; const k = back((t - t0) / (it.dur || 0.22));
     if (it.type === 'stamp') { it._t0 = t0; const cc = s.cam2 && t >= wt(s, s.cam2.at) - 0.05 ? s.cam2 : s.cam;   // gros plan visage : le stamp passe sous les sous-titres
       it._y = (cc && cc.on && cc.a && cc.a[2] <= 4.8 && !it.keepY) ? 1600 : null; stamp(it, k, t); }
-    else if (it.type === 'tag') nameTag(it.who, it.text, t0, t, it.sub);
+    else if (it.type === 'tag') { if (!sms.some((m) => t >= wt(s, m.at) - 0.05)) nameTag(it.who, it.text, t0, t, it.sub); }   // le nom est déjà dans la carte message
     else if (it.type === 'crown') { const p = it.who ? headScreen(it.who, 1.55) : [W / 2, it.y || 330]; if (p) crownIcon(p[0], Math.max(150, p[1] - 40) + Math.sin(t * 4) * 6, k, it.sc || 1); }
     else if (it.type === 'clock') clockCard(it, t0, t);
     else if (it.type === 'poll') poll(it, k, t, s);

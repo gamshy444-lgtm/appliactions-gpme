@@ -221,7 +221,7 @@ function makeGirl(o = {}) {
     for (let i = 0; i < 18; i++) { const x = -0.5 + i * (1.0 / 17); head.add(tube([new THREE.Vector3(x, 0.52, 0.5), new THREE.Vector3(x * 0.85, 0.66, 0.3), new THREE.Vector3(x * 0.55, 0.69, 0.0), new THREE.Vector3(x * 0.3, 0.75, -0.12)], 0.011, strandM, 16)); }
     const tie = new THREE.Mesh(new THREE.TorusGeometry(0.3, 0.06, 10, 28), hairM); tie.rotation.x = Math.PI / 2; tie.position.set(0, 0.7, -0.1); head.add(tie);
     const bun = new THREE.Group(); bun.position.set(0, 1.08, -0.1); head.add(bun);
-    bun.add(new THREE.Mesh(new THREE.SphereGeometry(0.42, 24, 18), mat('#1f120b', { roughness: 0.55 })));
+    bun.add(new THREE.Mesh(new THREE.SphereGeometry(0.42, 24, 18), mat(hr.bun || '#1f120b', { roughness: 0.55 })));
     for (let i = 0; i < 150; i++) { const az = rb() * Math.PI * 2, pol = Math.acos(1 - rb() * 1.75);
       const n = new THREE.Vector3(Math.sin(pol) * Math.sin(az), Math.cos(pol), Math.sin(pol) * Math.cos(az));
       bun.add(curlTube(n.clone().multiplyScalar(0.36), n.clone().add(new THREE.Vector3(0, -0.15, 0)).normalize(), 0.12 + rb() * 0.1, 0.045 + rb() * 0.02, 1.8 + rb(), rb() * 6, hc[i % hc.length])); }
@@ -230,7 +230,6 @@ function makeGirl(o = {}) {
   } else if (hr.style === 'curls') {   // longues boucles volumineuses (métisse), raie au milieu
     const mass = new THREE.Mesh(new THREE.SphereGeometry(0.72, 28, 20), mat(hcol, { roughness: 0.6 })); mass.scale.set(1.12, 1.35, 0.78); mass.position.set(0, -0.2, -0.42); head.add(mass);
     for (const s of [-1, 1]) { const side = new THREE.Mesh(new THREE.SphereGeometry(0.4, 20, 14), mat(hcol, { roughness: 0.6 })); side.scale.set(0.55, 1.6, 0.8); side.position.set(s * 0.66, -0.25, -0.05); head.add(side); }
-    const part = box(0.02, 0.05, 0.5, mat('#5a3a28'), 0.01); part.position.set(0, 0.67, 0.12); head.add(part);
     for (let i = 0; i < 230; i++) { const az = (rb() - 0.5) * Math.PI * 1.5 + Math.PI, y = 0.55 - rb() * 1.55;
       const rad = 0.62 + 0.18 * (1 - Math.abs(y + 0.2));
       const base = new THREE.Vector3(Math.sin(az) * rad * 1.05, y, Math.cos(az) * rad * 0.75 - 0.3);
@@ -361,7 +360,7 @@ function makeBoy(o = {}) {
   P.arms = [];
   const jk = out.jacket ? (out.jacketLeather ? new THREE.MeshPhysicalMaterial({ color: out.jacket, roughness: 0.28, clearcoat: 0.8, clearcoatRoughness: 0.25 }) : new THREE.MeshPhysicalMaterial({ color: out.jacket, roughness: 0.7, sheen: 0.6, sheenColor: new THREE.Color(out.jacketSheen || '#ffffff'), bumpMap: twill, bumpScale: 0.1 })) : null;
   if (jk) {
-    const jp = [[0.47, -0.18], [0.47, 0.1], [0.46, 0.4], [0.51, 0.7], [0.6, 0.95], [0.55, 1.08], [0.36, 1.16]];
+    const jp = [[0.56, -0.18], [0.55, 0.1], [0.5, 0.4], [0.52, 0.7], [0.6, 0.95], [0.55, 1.08], [0.36, 1.16]];
     const ga = out.jacketClosed ? 0.08 : 0.5;
     const jac = new THREE.Mesh(new THREE.LatheGeometry(lathePts(jp), 56, ga, Math.PI * 2 - ga * 2), jk); jac.scale.z = 0.74; jac.material.side = THREE.DoubleSide; trunk.add(jac);
     for (const s of [-1, 1]) { const lap = box(0.13, 0.5, 0.03, jk, 0.02); lap.position.set(s * 0.2, 0.92, 0.37); lap.rotation.set(-0.25, s * 0.35, s * 0.32); trunk.add(lap);
