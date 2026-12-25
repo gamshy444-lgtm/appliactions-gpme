@@ -20,3 +20,13 @@
 4. Séries numérotées « Partie 1/2/5 » → retour + binge.
 5. Humour + absurde (« BRAHH »), pas seulement drama.
 6. Montage rapide, sous-titres dynamiques, bruitages, musique.
+
+## Pourquoi ça marche (mécanique)
+- Premier lot TikTok (~300 pers.) jugé sur : % qui restent après 2 s, % qui finissent, partages, rewatch.
+- « Dans ma ville, tout le monde est X sauf moi » = question ouverte (« et alors ? ») → on reste pour la réponse.
+  Promesse d'un MONDE = 100 épisodes possibles → on s'abonne pour la suite.
+- Personnage égoïste et drôle (« BRAHH ») = on la déteste ET on rit → commentaires (« elle abuse 😭 ») + partages (« c'est toi »).
+- Twist tendre à la fin (ascenseur, elle se lie avec la voisine pauvre) → émotion inattendue → rewatch + partage.
+- Monde Roblox = public 10–17 ans, qui regarde des vidéos longues et binge les parties.
+- Notre version : anecdote vicieuse sans twist ni humour → on regarde, on like, mais on ne partage pas.
+Limites : vidéo non regardée (tiktok.com bloqué ici, 0 crédit vidIQ jusqu'au 04/01).
