@@ -9,12 +9,12 @@
 
 18:00 = meilleur créneau Metricool pour le compte (TikTok, 7 derniers jours de données).
 
-## Suivi Metricool (25/12)
+## Suivi Metricool (25/12) — rythme : UNE vidéo par jour, 18:00 (demande de Wilfried)
 | Ép. | Réseaux | Date (Paris) | État |
 |---|---|---|---|
-| 01 | TikTok | sam 26/12 12:37 | programmé (id 485225112) |
-| 02 | TikTok | dim 27/12 12:37 | programmé (id 485225219) |
-| 04 | TikTok | lun 28/12 12:37 | programmé (id 485227389) |
+| 01 | TikTok | mer 30/12 18:00 | programmé (id 485772284) |
+| 02 | TikTok | jeu 31/12 18:00 | programmé (id 485772341) |
+| 04 | TikTok | ven 01/01 18:00 | programmé (id 485772453) |
 | 09 | TikTok + YT | ven 25/12 18:00 | PUBLIÉ sur les deux |
 | 13 | TikTok + YT | sam 26/12 18:00 | programmé (id 485770660) |
 | 10 | TikTok + YT | dim 27/12 18:00 | programmé (id 485771533) |
