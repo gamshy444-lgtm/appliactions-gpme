@@ -1,0 +1,1390 @@
+{
+ "total": 37.4,
+ "fps": 30,
+ "shots": [
+  {
+   "id": "H1",
+   "set": "parking",
+   "do": {
+    "zekoP": {
+     "talk": true,
+     "hips": true,
+     "nod": 0.12
+    },
+    "reineP": {
+     "look": 0.4,
+     "hips": true
+    }
+   },
+   "cam": {
+    "pos": [
+     -1.0,
+     3.6,
+     11.0
+    ],
+    "pos2": [
+     -0.6,
+     3.4,
+     9.4
+    ],
+    "tgt": [
+     -0.6,
+     2.9,
+     1.0
+    ],
+    "fov": 44
+   },
+   "ui": [
+    {
+     "type": "hook",
+     "at": 0,
+     "lines": [
+      "DANS MA VILLE…",
+      "*ZEKO TOURNE UN CLIP.*"
+     ],
+     "y": 300,
+     "until": "underground"
+    },
+    {
+     "type": "tag",
+     "at": "zeko",
+     "who": "zekoP",
+     "text": "ZEKO"
+    },
+    {
+     "type": "stamp",
+     "at": "underground",
+     "text": "RAPPEUR UNDERGROUND 🎤",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "size": 90
+    },
+    {
+     "type": "rec",
+     "at": "clip"
+    }
+   ],
+   "sfx": [
+    [
+     "lux_hit",
+     "zeko",
+     -4,
+     1
+    ]
+   ],
+   "start": 0.0,
+   "end": 6.72,
+   "words": [
+    {
+     "w": "dans",
+     "s": 0.9,
+     "e": 1.04
+    },
+    {
+     "w": "ma",
+     "s": 1.04,
+     "e": 1.2
+    },
+    {
+     "w": "ville,",
+     "s": 1.2,
+     "e": 1.5
+    },
+    {
+     "w": "Zeko",
+     "s": 1.9,
+     "e": 2.2
+    },
+    {
+     "w": "du",
+     "s": 2.2,
+     "e": 2.34
+    },
+    {
+     "w": "bâtiment",
+     "s": 2.34,
+     "e": 2.68
+    },
+    {
+     "w": "C",
+     "s": 2.68,
+     "e": 3.0
+    },
+    {
+     "w": "tourne",
+     "s": 3.0,
+     "e": 3.3
+    },
+    {
+     "w": "un",
+     "s": 3.3,
+     "e": 3.44
+    },
+    {
+     "w": "clip",
+     "s": 3.44,
+     "e": 3.6
+    },
+    {
+     "w": "au",
+     "s": 3.6,
+     "e": 3.76
+    },
+    {
+     "w": "parking,",
+     "s": 3.76,
+     "e": 4.06
+    },
+    {
+     "w": "le",
+     "s": 4.52,
+     "e": 4.7
+    },
+    {
+     "w": "rappeur",
+     "s": 4.7,
+     "e": 5.14
+    },
+    {
+     "w": "underground",
+     "s": 5.14,
+     "e": 5.68
+    },
+    {
+     "w": "de",
+     "s": 5.68,
+     "e": 5.94
+    },
+    {
+     "w": "la",
+     "s": 5.94,
+     "e": 6.04
+    },
+    {
+     "w": "cité.",
+     "s": 6.04,
+     "e": 6.4
+    }
+   ],
+   "who": "reine",
+   "vend": 6.72
+  },
+  {
+   "id": "C1",
+   "set": "parking",
+   "do": {
+    "reineP": {
+     "talk": true,
+     "hips": true,
+     "raiseAt": "queen"
+    }
+   },
+   "cam": {
+    "on": "reineP",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.4
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.6
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "crown",
+     "at": "queen",
+     "who": "reineP"
+    },
+    {
+     "type": "stamp",
+     "at": "talon",
+     "text": "EN TALONS 👠",
+     "color": "#ff8ac0",
+     "y": 250,
+     "rot": 0.05,
+     "size": 110,
+     "until": "évidemment"
+    },
+    {
+     "type": "stamp",
+     "at": "meuf",
+     "text": "LA MEUF DU CLIP 💅",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": -0.05,
+     "size": 110
+    }
+   ],
+   "start": 6.72,
+   "end": 11.46,
+   "words": [
+    {
+     "w": "Moi,",
+     "s": 6.76,
+     "e": 7.04
+    },
+    {
+     "w": "la",
+     "s": 7.3,
+     "e": 7.44
+    },
+    {
+     "w": "queen,",
+     "s": 7.44,
+     "e": 7.72
+    },
+    {
+     "w": "je",
+     "s": 8.0,
+     "e": 8.1
+    },
+    {
+     "w": "descends",
+     "s": 8.1,
+     "e": 8.56
+    },
+    {
+     "w": "en",
+     "s": 8.56,
+     "e": 8.7
+    },
+    {
+     "w": "talon.",
+     "s": 8.7,
+     "e": 8.96
+    },
+    {
+     "w": "Évidemment,",
+     "s": 9.26,
+     "e": 9.78
+    },
+    {
+     "w": "c'est",
+     "s": 10.02,
+     "e": 10.14
+    },
+    {
+     "w": "moi",
+     "s": 10.14,
+     "e": 10.34
+    },
+    {
+     "w": "la",
+     "s": 10.34,
+     "e": 10.52
+    },
+    {
+     "w": "meuf",
+     "s": 10.52,
+     "e": 10.7
+    },
+    {
+     "w": "du",
+     "s": 10.7,
+     "e": 10.84
+    },
+    {
+     "w": "clip.",
+     "s": 10.84,
+     "e": 11.08
+    }
+   ],
+   "who": "reine",
+   "vend": 11.46
+  },
+  {
+   "id": "Z1",
+   "set": "parking",
+   "do": {
+    "zekoP": {
+     "talk": true,
+     "nod": 0.05
+    }
+   },
+   "cam": {
+    "on": "zekoP",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.6
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.8
+    ],
+    "dy": 0.6
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "derrière",
+     "text": "JUSTE DERRIÈRE 🙄",
+     "color": "#ffffff",
+     "y": 250,
+     "rot": -0.05,
+     "size": 100,
+     "until": "deux"
+    },
+    {
+     "type": "stamp",
+     "at": "deux",
+     "text": "2 SECONDES. ⏱️",
+     "color": "#7ad7ff",
+     "y": 250,
+     "rot": 0.05,
+     "size": 130
+    }
+   ],
+   "sfx": [
+    [
+     "record_scratch",
+     "deux",
+     -4,
+     0
+    ]
+   ],
+   "start": 11.46,
+   "end": 14.16,
+   "words": [
+    {
+     "w": "Non,",
+     "s": 11.5,
+     "e": 11.72
+    },
+    {
+     "w": "toi,",
+     "s": 12.08,
+     "e": 12.2
+    },
+    {
+     "w": "tu",
+     "s": 12.26,
+     "e": 12.34
+    },
+    {
+     "w": "passes",
+     "s": 12.34,
+     "e": 12.5
+    },
+    {
+     "w": "juste",
+     "s": 12.5,
+     "e": 12.7
+    },
+    {
+     "w": "derrière.",
+     "s": 12.7,
+     "e": 12.94
+    },
+    {
+     "w": "Deux",
+     "s": 13.52,
+     "e": 13.66
+    },
+    {
+     "w": "secondes.",
+     "s": 13.66,
+     "e": 13.9
+    }
+   ],
+   "who": "reine",
+   "vend": 14.16
+  },
+  {
+   "id": "C2",
+   "set": "parking",
+   "do": {
+    "reineP": {
+     "talk": true,
+     "bothAt": "rappeur",
+     "tilt": -0.12
+    }
+   },
+   "cam": {
+    "on": "reineP",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.2
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.4
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "deux",
+     "text": "DEUX SECONDES ?! 😤",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.06,
+     "size": 110,
+     "until": "rappeur"
+    },
+    {
+     "type": "stamp",
+     "at": "rappeur",
+     "text": "RAPPEUR DE PARKING 🚗",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": 0.05,
+     "size": 100
+    }
+   ],
+   "shake": true,
+   "start": 14.16,
+   "end": 17.92,
+   "words": [
+    {
+     "w": "Deux",
+     "s": 14.2,
+     "e": 14.52
+    },
+    {
+     "w": "secondes?",
+     "s": 14.52,
+     "e": 15.28
+    },
+    {
+     "w": "Je",
+     "s": 15.28,
+     "e": 15.46
+    },
+    {
+     "w": "suis",
+     "s": 15.46,
+     "e": 15.58
+    },
+    {
+     "w": "la",
+     "s": 15.58,
+     "e": 15.74
+    },
+    {
+     "w": "queen",
+     "s": 15.74,
+     "e": 16.06
+    },
+    {
+     "w": "espèce",
+     "s": 16.06,
+     "e": 16.36
+    },
+    {
+     "w": "de",
+     "s": 16.36,
+     "e": 16.5
+    },
+    {
+     "w": "rappeur",
+     "s": 16.5,
+     "e": 16.84
+    },
+    {
+     "w": "de",
+     "s": 16.84,
+     "e": 16.96
+    },
+    {
+     "w": "parking.",
+     "s": 16.96,
+     "e": 17.22
+    }
+   ],
+   "who": "reine",
+   "vend": 17.92
+  },
+  {
+   "id": "A1",
+   "set": "parking",
+   "do": {
+    "reineP": {
+     "walk": {
+      "from": [
+       -4.4,
+       1.0
+      ],
+      "to": [
+       -1.4,
+       1.6
+      ],
+      "dur": 2.4,
+      "ry": [
+       1.0,
+       0.4
+      ]
+     },
+     "hips": true
+    },
+    "zekoP": {
+     "hips": true,
+     "nod": 0.15
+    }
+   },
+   "cam": {
+    "pos": [
+     -1.6,
+     3.4,
+     10.5
+    ],
+    "pos2": [
+     -1.4,
+     3.2,
+     9.0
+    ],
+    "tgt": [
+     -1.4,
+     2.6,
+     1.2
+    ],
+    "fov": 44
+   },
+   "ui": [
+    {
+     "type": "rec",
+     "at": "action"
+    },
+    {
+     "type": "stamp",
+     "at": "action",
+     "text": "ACTION 🎬",
+     "color": "#ffffff",
+     "y": 250,
+     "rot": -0.04,
+     "size": 110,
+     "until": "casse"
+    },
+    {
+     "type": "flash",
+     "at": "casse"
+    },
+    {
+     "type": "hit",
+     "at": "casse"
+    },
+    {
+     "type": "stamp",
+     "at": "casse",
+     "text": "CRAC 👠💥",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.06,
+     "size": 140
+    }
+   ],
+   "shake": true,
+   "sfx": [
+    [
+     "clack",
+     "action",
+     -6,
+     0
+    ],
+    [
+     "slam",
+     "casse",
+     -2,
+     0
+    ]
+   ],
+   "start": 17.92,
+   "end": 21.4,
+   "words": [
+    {
+     "w": "Action!",
+     "s": 17.96,
+     "e": 18.92
+    },
+    {
+     "w": "Je",
+     "s": 18.92,
+     "e": 19.04
+    },
+    {
+     "w": "marche",
+     "s": 19.04,
+     "e": 19.48
+    },
+    {
+     "w": "et",
+     "s": 19.48,
+     "e": 20.08
+    },
+    {
+     "w": "mon",
+     "s": 20.08,
+     "e": 20.22
+    },
+    {
+     "w": "talon",
+     "s": 20.22,
+     "e": 20.48
+    },
+    {
+     "w": "se",
+     "s": 20.48,
+     "e": 20.66
+    },
+    {
+     "w": "casse.",
+     "s": 20.66,
+     "e": 21.08
+    }
+   ],
+   "who": "reine",
+   "vend": 21.4
+  },
+  {
+   "id": "K1",
+   "set": "parking",
+   "do": {
+    "kenzaP": {
+     "talk": true,
+     "hips": true,
+     "look": 0.3
+    }
+   },
+   "cam": {
+    "on": "kenzaP",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.6
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.8
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "tag",
+     "at": "sa",
+     "who": "kenzaP",
+     "text": "KENZA"
+    },
+    {
+     "type": "stamp",
+     "at": "caméra",
+     "text": "DANS LA CAMÉRA 🎥😭",
+     "color": "#ff8ac0",
+     "y": 250,
+     "rot": -0.05,
+     "size": 100
+    }
+   ],
+   "sfx": [
+    [
+     "laugh_crowd",
+     "chaussure",
+     -10,
+     0
+    ]
+   ],
+   "start": 21.4,
+   "end": 24.56,
+   "words": [
+    {
+     "w": "Ha",
+     "s": 21.44,
+     "e": 21.64
+    },
+    {
+     "w": "ha!",
+     "s": 21.64,
+     "e": 22.18
+    },
+    {
+     "w": "Sa",
+     "s": 22.18,
+     "e": 22.32
+    },
+    {
+     "w": "chaussure",
+     "s": 22.32,
+     "e": 22.68
+    },
+    {
+     "w": "a",
+     "s": 22.68,
+     "e": 22.86
+    },
+    {
+     "w": "volé",
+     "s": 22.86,
+     "e": 23.12
+    },
+    {
+     "w": "jusque",
+     "s": 23.12,
+     "e": 23.52
+    },
+    {
+     "w": "dans",
+     "s": 23.52,
+     "e": 23.66
+    },
+    {
+     "w": "la",
+     "s": 23.66,
+     "e": 23.78
+    },
+    {
+     "w": "caméra.",
+     "s": 23.78,
+     "e": 24.18
+    }
+   ],
+   "who": "reine",
+   "vend": 24.56
+  },
+  {
+   "id": "V1",
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "phone": 0.95,
+     "tilt": 0.12
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.2
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.4
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "vues",
+     "text": "500 000 VUES 🔥",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "size": 120,
+     "until": "zinzin"
+    },
+    {
+     "type": "flash",
+     "at": "zinzin"
+    },
+    {
+     "type": "hit",
+     "at": "zinzin"
+    },
+    {
+     "type": "stamp",
+     "at": "zinzin",
+     "text": "C'EST ZINZIN ! 🤯",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.06,
+     "size": 130
+    }
+   ],
+   "shake": true,
+   "sfx": [
+    [
+     "cash",
+     "vues",
+     -8,
+     0
+    ],
+    [
+     "lux_hit",
+     "zinzin",
+     -4,
+     1
+    ]
+   ],
+   "start": 24.56,
+   "end": 28.34,
+   "words": [
+    {
+     "w": "Le",
+     "s": 24.6,
+     "e": 24.8
+    },
+    {
+     "w": "clip",
+     "s": 24.8,
+     "e": 25.04
+    },
+    {
+     "w": "sort!",
+     "s": 25.04,
+     "e": 25.84
+    },
+    {
+     "w": "500",
+     "s": 25.84,
+     "e": 26.12
+    },
+    {
+     "w": "000",
+     "s": 26.12,
+     "e": 26.46
+    },
+    {
+     "w": "vues!",
+     "s": 26.46,
+     "e": 27.06
+    },
+    {
+     "w": "C'est",
+     "s": 27.06,
+     "e": 27.32
+    },
+    {
+     "w": "ZINZIN",
+     "s": 27.32,
+     "e": 27.68
+    }
+   ],
+   "who": "reine",
+   "vend": 28.34
+  },
+  {
+   "id": "Z2",
+   "set": "parking",
+   "do": {
+    "zekoP": {
+     "talk": true,
+     "hips": true,
+     "nod": 0.1
+    }
+   },
+   "cam": {
+    "on": "zekoP",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.6
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.8
+    ],
+    "dy": 0.6
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "chaussure",
+     "text": "QUE LA CHAUSSURE 👠",
+     "color": "#ffffff",
+     "y": 250,
+     "rot": -0.05,
+     "size": 100,
+     "until": "cookie"
+    },
+    {
+     "type": "stamp",
+     "at": "partie",
+     "text": "PARTIE 2 ? 🎬",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": 0.05,
+     "size": 120
+    }
+   ],
+   "start": 28.34,
+   "end": 32.1,
+   "words": [
+    {
+     "w": "Tout",
+     "s": 28.38,
+     "e": 28.64
+    },
+    {
+     "w": "le",
+     "s": 28.64,
+     "e": 28.72
+    },
+    {
+     "w": "monde",
+     "s": 28.72,
+     "e": 28.86
+    },
+    {
+     "w": "parle",
+     "s": 28.86,
+     "e": 29.08
+    },
+    {
+     "w": "que",
+     "s": 29.08,
+     "e": 29.28
+    },
+    {
+     "w": "de",
+     "s": 29.28,
+     "e": 29.36
+    },
+    {
+     "w": "la",
+     "s": 29.36,
+     "e": 29.5
+    },
+    {
+     "w": "chaussure.",
+     "s": 29.5,
+     "e": 29.92
+    },
+    {
+     "w": "Cookie,",
+     "s": 30.18,
+     "e": 30.54
+    },
+    {
+     "w": "tu",
+     "s": 30.9,
+     "e": 30.96
+    },
+    {
+     "w": "reviens",
+     "s": 30.96,
+     "e": 31.2
+    },
+    {
+     "w": "pour",
+     "s": 31.2,
+     "e": 31.3
+    },
+    {
+     "w": "la",
+     "s": 31.3,
+     "e": 31.42
+    },
+    {
+     "w": "partie",
+     "s": 31.42,
+     "e": 31.58
+    },
+    {
+     "w": "2?",
+     "s": 31.58,
+     "e": 32.1
+    }
+   ],
+   "who": "reine",
+   "vend": 32.1
+  },
+  {
+   "id": "E1",
+   "set": "parking",
+   "do": {
+    "reineP": {
+     "talk": true,
+     "hips": true,
+     "tilt": 0.14,
+     "raiseAt": "queen"
+    }
+   },
+   "cam": {
+    "on": "reineP",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.1
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.3
+    ],
+    "dy": 0.5
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "célèbre",
+     "text": "CÉLÈBRE AVEC UN TALON 👠",
+     "color": "#ff8ac0",
+     "y": 250,
+     "rot": -0.05,
+     "size": 90,
+     "until": "queen"
+    },
+    {
+     "type": "crown",
+     "at": "queen",
+     "who": "reineP"
+    },
+    {
+     "type": "stamp",
+     "at": "parlé",
+     "text": "LA QUEEN A PARLÉ. 👑",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": 0.04,
+     "size": 100
+    },
+    {
+     "type": "sub",
+     "at": "parlé",
+     "d": 0.6
+    }
+   ],
+   "start": 32.1,
+   "end": 36.9,
+   "words": [
+    {
+     "w": "Ha",
+     "s": 32.14,
+     "e": 32.36
+    },
+    {
+     "w": "ha!",
+     "s": 32.36,
+     "e": 32.76
+    },
+    {
+     "w": "Je",
+     "s": 32.76,
+     "e": 32.92
+    },
+    {
+     "w": "suis",
+     "s": 32.92,
+     "e": 33.04
+    },
+    {
+     "w": "devenue",
+     "s": 33.04,
+     "e": 33.34
+    },
+    {
+     "w": "célèbre",
+     "s": 33.34,
+     "e": 33.78
+    },
+    {
+     "w": "avec",
+     "s": 33.78,
+     "e": 33.92
+    },
+    {
+     "w": "un",
+     "s": 33.92,
+     "e": 34.1
+    },
+    {
+     "w": "talon.",
+     "s": 34.1,
+     "e": 34.54
+    },
+    {
+     "w": "La",
+     "s": 34.94,
+     "e": 35.2
+    },
+    {
+     "w": "queen",
+     "s": 35.2,
+     "e": 35.52
+    },
+    {
+     "w": "a",
+     "s": 35.52,
+     "e": 35.72
+    },
+    {
+     "w": "parlé.",
+     "s": 35.72,
+     "e": 36.0
+    }
+   ],
+   "who": "reine",
+   "vend": 37.4
+  }
+ ],
+ "cues": [
+  {
+   "sfx": "lux_whoosh",
+   "t": 1.25
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 2.5
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 3.75
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 5.0
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 6.25
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 0.3
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 0.05
+  },
+  {
+   "sfx": "lux_pop",
+   "t": 1.9
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 5.17
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 1.9
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 6.74
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 7.97
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 9.22
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 10.47
+  },
+  {
+   "sfx": "lux_shimmer",
+   "t": 7.44
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 8.73
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 10.55
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 11.48
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 12.71
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 12.73
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 13.55
+  },
+  {
+   "sfx": "record_scratch",
+   "t": 13.52
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 14.18
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 15.41
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 16.66
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 14.23
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 16.53
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 17.94
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 19.17
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 20.42
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 17.99
+  },
+  {
+   "sfx": "lux_flash",
+   "t": 20.66
+  },
+  {
+   "sfx": "clack",
+   "t": 20.61
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 20.91
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 20.69
+  },
+  {
+   "sfx": "clack",
+   "t": 17.96
+  },
+  {
+   "sfx": "slam",
+   "t": 20.66
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 21.42
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 22.65
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 23.9
+  },
+  {
+   "sfx": "lux_pop",
+   "t": 22.18
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 23.81
+  },
+  {
+   "sfx": "laugh_crowd",
+   "t": 22.32
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 24.58
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 25.81
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 27.06
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 26.49
+  },
+  {
+   "sfx": "lux_flash",
+   "t": 27.32
+  },
+  {
+   "sfx": "clack",
+   "t": 27.27
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 27.57
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 27.35
+  },
+  {
+   "sfx": "cash",
+   "t": 26.46
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 27.32
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 28.36
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 29.59
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 30.84
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 29.53
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 31.45
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 32.12
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 33.35
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 34.6
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 35.85
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 33.37
+  },
+  {
+   "sfx": "lux_shimmer",
+   "t": 35.2
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 35.75
+  },
+  {
+   "sfx": "lux_shimmer",
+   "t": 35.72
+  }
+ ]
+}
