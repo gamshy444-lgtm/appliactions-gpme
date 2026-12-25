@@ -1,8 +1,8 @@
 {
  "COOKIE": {
-  "wav": "cookie_A_vive.wav",
+  "wav": "cookie_B_vive.wav",
   "texte": "Connasse, moi ? Attends, c'est toi qui étais avec mon mec. Sur mon canapé !",
-  "description": "voix A (female, young adult, low pitch, graine 7), prise vive"
+  "description": "voix B (female, young adult, low pitch, graine 88), prise vive"
  },
  "SHAINA": {
   "wav": "shaina.wav",
