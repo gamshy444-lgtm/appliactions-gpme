@@ -148,7 +148,7 @@ function pose(ch, t, o = {}) {
   P.head.rotation.x = (o.talk ? Math.sin(t * 11 + ph) * 0.05 : 0) + (o.nod || 0) + (o.sad ? 0.25 : 0);
   P.head.rotation.z = Math.sin(t * 1.3 + ph) * 0.05 + (o.tilt || 0);
   P.head.rotation.y = o.look || 0;
-  P.face.material.emissiveMap = P.face.material.map = P.tex[o.talk ? 1 : (P.tex[2] && ((t + ph) % 3.7) < 0.13 ? 2 : 0)];
+  P.face.material.emissiveMap = P.face.material.map = P.tex[o.talk ? 1 : (P.tex[2] && t > 0.4 && ((t + ph) % 3.7) < 0.13 ? 2 : 0)];
   const [L, R] = P.arms;
   L.sh.rotation.set(0, 0, -0.12 + Math.sin(t * 2 + ph) * 0.03); R.sh.rotation.set(0, 0, 0.12 - Math.sin(t * 2 + ph) * 0.03);
   if (o.hips) { L.sh.rotation.set(0, 0, -0.65); R.sh.rotation.set(0, 0, 0.65); }
