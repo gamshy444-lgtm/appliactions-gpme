@@ -21,3 +21,15 @@ Taux de visionnage complet / temps moyen : **non remontés** (compte TikTok pers
 - Ép. 5 posté 2 fois le même jour → vues coupées en deux.
 - Descriptions collées avec la 1re lettre coupée (« lle se dit… », « 'organise… », « p. 5 ») et hashtags cassés sur l'ép. 6.
 - #danstaville absent sur plusieurs posts.
+
+## Relevé complet (25/12, Metricool)
+### YouTube (chaîne)
+Abonnés : 42 (3→15/12, plat) → 44 (19/12) → 49 (20) → 54 (21) → 66 (22) → 72 (23) → **89 (24/12)**. ×2 en 5 jours de série.
+Vues/jour : ~0–20 début déc. ; 2926 (19/12), 2199 (20/12), **4774 (21/12)** ; 22–24/12 pas encore remontées.
+### TikTok (compte)
+Abonnés : 1 (10/11) → 22 (21/11) → 67 (22/11, vidéo Bardella) → 107 (25/11) → 116–138 (déc., plat) → **175 (22/12, série)**.
+Meilleure vidéo de tous les temps : Bardella 3076 vues, 124 comm. Politique hors Bardella ≈ 200–860 vues.
+Série : 718–1529 vues, 5 % likes/vues, mais 0–6 commentaires (la politique déclenche plus de débat).
+### Facebook (reels)
+Un reel du 29/11 (sans description) : **23 585 vues, 2081 likes**. Autres : 200–1100.
+La série n'est pas encore sur Facebook (dernier reel 16/12).
