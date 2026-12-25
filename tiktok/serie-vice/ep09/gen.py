@@ -19,6 +19,7 @@ def at(word, n=0):
         if norm(w).startswith(norm(word)):
             if k == n: return s
             k += 1
+    if n == -1: return [s for w, s, e in words if norm(w).startswith(norm(word))][-1]
     raise SystemExit(f"mot introuvable : {word} #{n}")
 END = words[-1][2] + 0.9
 Q = lambda **o: {"talk": True, **o}
@@ -54,7 +55,7 @@ S = [  # id, set, début (mot, n°), do, cam, ui, extras
   [{"type": "flash", "at": "trois"}, {"type": "hit", "at": "trois"}, {"type": "stamp", "at": "trois", "text": "RÈGLE N°3 ???", "color": "#ff2d55", "y": 250, "rot": -0.06, "size": 110}], {"shake": True, "city": True, "sfx": [["riser", "personne", -10, 1]]}),
  ("S1", "fenetre", ("Et", 0), {"sabW": {"phone": 1, "look": 0.2, "nod": 0.08}}, {"on": "sabW", "a": [0.3, -0.15, 6.0], "b": [0.15, -0.15, 5.0], "dy": 0.5},
   [{"type": "tag", "at": "Sabrina", "who": "sabW", "text": "SABRINA"}, {"type": "stamp", "at": "cassée", "text": "ELLE L'A CASSÉE.", "color": "#ff2d55", "y": 250, "rot": 0.05, "size": 100}], {}),
- ("E1", "chambre", ("La", 6), {"reineCh": Q(tilt=-0.1, look=0.0)}, {"on": "reineCh", "a": [0.15, -0.15, 3.4], "b": [0.1, -0.15, 2.7], "dy": 0.5},
+ ("E1", "chambre", ("La", -1), {"reineCh": Q(tilt=-0.1, look=0.0)}, {"on": "reineCh", "a": [0.15, -0.15, 3.4], "b": [0.1, -0.15, 2.7], "dy": 0.5},
   [{"type": "stamp", "at": "c'est", "d": 0.5, "text": "PARTIE 2 ➜", "color": "#ffd23f", "y": 960, "rot": -0.04, "size": 140, "keepY": True}, {"type": "sub", "at": "c'est", "d": 0.9}], {"sfx": [["record_scratch", "c'est", -4, 0]]}),
 ]
 shots = []

@@ -1,15 +1,15 @@
-[confident] Dans ma ville, c'est moi la queen. C'est moi qui décide. C'est MES règles.
+[excited] Dans ma ville, c'est moi la queen. C'est moi qui décide. C'est MES règles.
 [sarcastic] Donc si t'es pas contente… va pleurer chez ta daronne.
-[confident] Règle numéro un : personne porte la même tenue que moi.
-Mais Kenza est venue en rose. En ROSE.
-[mischievously] Donc sa robe a pris du jus de raisin. Oups.
-[confident] Règle numéro deux : on like TOUTES mes photos.
-Mais Ryan a oublié.
-[mischievously] Donc j'ai posté sa photo de CM2 sur le groupe du bâtiment.
-[confident] Règle numéro quatre : on dit jamais non à la queen.
-Mais la voisine m'a dit non pour la place de parking.
+[excited] Règle numéro un : personne porte la même tenue que moi.
+[curious] Mais genre, Kenza elle débarque en rose. En ROSE, wesh.
+[mischievously] Donc sa robe a pris du jus de raisin. [laughs] Oups.
+[excited] Règle numéro deux : on like TOUTES mes photos.
+[sarcastic] Mais Ryan, il a oublié.
+[mischievously] Donc j'ai posté sa photo de CM2 sur le groupe du bâtiment. [laughs]
+[excited] Règle numéro quatre : on dit jamais non à la queen.
+[sarcastic] Mais la voisine, elle m'a dit non pour la place de parking.
 [mischievously] Donc sa voiture… elle est couverte de ballons licorne.
-[sweet] Franchement, je suis une reine juste. Généreuse, même.
-[serious] Mais y a une règle que personne connaît. La règle numéro trois.
+[sighs] Franchement, je suis une reine juste. Trop gentille, même.
+[curious] Mais y a une règle que personne connaît. La règle numéro trois.
 [whispers] Et hier… Sabrina l'a cassée.
-[serious] La règle numéro trois, c'est…
+[whispers] La règle numéro trois, c'est…
