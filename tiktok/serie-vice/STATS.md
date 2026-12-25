@@ -33,3 +33,7 @@ Série : 718–1529 vues, 5 % likes/vues, mais 0–6 commentaires (la politique 
 ### Facebook (reels)
 Un reel du 29/11 (sans description) : **23 585 vues, 2081 likes**. Autres : 200–1100.
 La série n'est pas encore sur Facebook (dernier reel 16/12).
+
+## Décision (25/12)
+Historia (politique) est terminé. On ne compte plus Facebook. On suit seulement la série sur TikTok et YouTube Shorts.
+Point de départ de la série : TikTok 138 abonnés (18/12), YouTube 44 abonnés (19/12).
