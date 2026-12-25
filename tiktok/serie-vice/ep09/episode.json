@@ -1,7 +1,15 @@
 {
  "titre": "Mes règles (Partie 1)",
  "hook": "claquement de doigts, la cité se tait + « DANS MA VILLE… C'EST MES RÈGLES. »",
- "fix": {},
+ "fix": {
+  "à@1.30": "",
+  "ouèche": "WESH",
+  "gentil": "gentille",
+  "1": "UN",
+  "2": "DEUX",
+  "3": "TROIS",
+  "4": "QUATRE"
+ },
  "beds": {
   "cite": [
    "city_people",
@@ -32,7 +40,7 @@
   {
    "id": "H1",
    "a": 0.0,
-   "b": 5.93,
+   "b": 4.28,
    "set": "cite",
    "do": {
     "reineCite": {
@@ -92,8 +100,8 @@
   },
   {
    "id": "H2",
-   "a": 5.93,
-   "b": 10.21,
+   "a": 4.28,
+   "b": 7.52,
    "set": "chambre",
    "do": {
     "reineCh": {
@@ -131,8 +139,8 @@
   },
   {
    "id": "K1",
-   "a": 10.21,
-   "b": 19.01,
+   "a": 7.52,
+   "b": 14.82,
    "set": "fete",
    "do": {
     "reineF": {
@@ -199,8 +207,8 @@
   },
   {
    "id": "K2",
-   "a": 19.01,
-   "b": 22.9,
+   "a": 14.82,
+   "b": 18.08,
    "set": "fete",
    "do": {
     "kenzaF": {
@@ -250,8 +258,8 @@
   },
   {
    "id": "R1",
-   "a": 22.9,
-   "b": 26.72,
+   "a": 18.08,
+   "b": 21.24,
    "set": "chambre",
    "do": {
     "reineCh": {
@@ -289,15 +297,16 @@
      "type": "emoji",
      "at": "TOUTES",
      "text": "❤️",
-     "y": 560,
-     "size": 150
+     "x": 860,
+     "y": 760,
+     "size": 130
     }
    ]
   },
   {
    "id": "R2",
-   "a": 26.72,
-   "b": 28.73,
+   "a": 21.24,
+   "b": 23.16,
    "set": "palier",
    "do": {
     "ryanP": {
@@ -339,8 +348,8 @@
   },
   {
    "id": "R3",
-   "a": 28.73,
-   "b": 33.2,
+   "a": 23.16,
+   "b": 27.1,
    "set": "chambre",
    "do": {
     "reineCh": {
@@ -372,15 +381,6 @@
      "avatar": "#2a5ab8",
      "status": "Cookie 👑 a envoyé une photo",
      "text": "📸 RYAN EN CM2 😭😭😭"
-    },
-    {
-     "type": "stamp",
-     "at": "bâtiment",
-     "text": "TOUT LE BÂTIMENT.",
-     "color": "#ff2d55",
-     "y": 1580,
-     "rot": 0.04,
-     "size": 72
     }
    ],
    "sfx": [
@@ -394,8 +394,8 @@
   },
   {
    "id": "P1",
-   "a": 33.2,
-   "b": 42.04,
+   "a": 27.1,
+   "b": 33.38,
    "set": "parking",
    "do": {
     "reineP": {
@@ -456,8 +456,8 @@
   },
   {
    "id": "P2",
-   "a": 42.04,
-   "b": 46.14,
+   "a": 33.38,
+   "b": 37.36,
    "set": "parking",
    "do": {
     "reineP": {
@@ -511,8 +511,8 @@
   },
   {
    "id": "J1",
-   "a": 46.14,
-   "b": 50.38,
+   "a": 37.36,
+   "b": 40.94,
    "set": "chambre",
    "do": {
     "reineCh": {
@@ -555,8 +555,8 @@
   },
   {
    "id": "N1",
-   "a": 50.38,
-   "b": 55.32,
+   "a": 40.94,
+   "b": 44.76,
    "set": "cite",
    "do": {
     "reineCite": {
@@ -610,8 +610,8 @@
   },
   {
    "id": "S1",
-   "a": 55.32,
-   "b": 57.81,
+   "a": 44.76,
+   "b": 47.16,
    "set": "fenetre",
    "do": {
     "sabW": {
@@ -654,8 +654,8 @@
   },
   {
    "id": "E1",
-   "a": 57.81,
-   "b": 60.63,
+   "a": 47.16,
+   "b": 50.12,
    "set": "chambre",
    "do": {
     "reineCh": {

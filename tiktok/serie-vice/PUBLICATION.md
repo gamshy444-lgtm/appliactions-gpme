@@ -39,3 +39,9 @@ YouTube : Short public, pas pour enfants, contenu IA déclaré. Vidéos = `epXX/
 
 **Ép. 8** — Ma petite sœur, 16 ans, dort « chez une copine » 3 fois par semaine. J'ai pris son téléphone… 📱 Bien fait ou poucave ? 👇
 #danstaville #vice #famille #roblox #storytime #drama #pourtoi #fyp
+
+## Ép. 9 — Mes règles (Partie 1)
+**TikTok** (à poster entre 18 h et 20 h, ou mercredi/samedi après-midi) :
+Dans ma ville c'est MES règles 👑 T'aurais tenu combien de temps ? Et toi, tu rajouterais quelle règle ? 👇 Identifie la meuf qui respecterait JAMAIS mes règles 👀 #danstaville #vice #queen #roblox #storytime #drama #partie1 #pourtoi
+**Commentaire à épingler** : Quelqu'un a vu la règle 3 ? 👀
+**YouTube Shorts** — titre : Dans ma ville, c'est MES règles 👑 (Partie 1) #shorts

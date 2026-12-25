@@ -39,11 +39,11 @@ S = [  # id, set, début (mot, n°), do, cam, ui, extras
  ("K2", "fete", ("Donc", 1), {"kenzaF": {"sad": 0.7, "look": -0.2}}, {"on": "kenzaF", "a": [0.4, -0.6, 5.6], "b": [0.25, -0.6, 4.6], "dy": 0.9},
   [{"type": "hit", "at": "raisin"}, {"type": "stamp", "at": "Oups", "text": "OUPS 🍇", "color": "#b04aff", "y": 250, "rot": -0.08, "size": 120}], {"stain": "raisin", "shake": True, "sfx": [["pop", "raisin", -2, 0]]}),
  ("R1", "chambre", ("Règle", 2), {"reineCh": Q(phone=0.9, look=-0.1, tilt=0.1)}, MID,
-  [{"type": "stamp", "at": "Règle", "text": "RÈGLE N°2", "color": "#ffd23f", "y": 250, "rot": 0.05, "size": 110}, {"type": "emoji", "at": "TOUTES", "text": "❤️", "y": 560, "size": 150}], {}),
+  [{"type": "stamp", "at": "Règle", "text": "RÈGLE N°2", "color": "#ffd23f", "y": 250, "rot": 0.05, "size": 110}, {"type": "emoji", "at": "TOUTES", "text": "❤️", "x": 860, "y": 760, "size": 130}], {}),
  ("R2", "palier", ("Mais", 1), {"ryanP": {"phone": 1, "look": 0.15}}, {"on": "ryanP", "a": [0.3, -0.3, 5.6], "b": [0.15, -0.3, 4.6], "dy": 0.7},
   [{"type": "tag", "at": "Ryan", "who": "ryanP", "text": "RYAN"}, {"type": "stamp", "at": "oublié", "text": "0 LIKE 💔", "color": "#7ad7ff", "y": 250, "rot": -0.05, "size": 110}], {}),
  ("R3", "chambre", ("Donc", 2), {"reineCh": Q(phone=0.9, look=-0.15, tilt=0.12)}, MID,
-  [{"type": "sms", "at": "posté", "fromName": "Groupe Bât. B 🏢 (48)", "avatar": "#2a5ab8", "status": "Cookie 👑 a envoyé une photo", "text": "📸 RYAN EN CM2 😭😭😭"}, {"type": "stamp", "at": "bâtiment", "text": "TOUT LE BÂTIMENT.", "color": "#ff2d55", "y": 1580, "rot": 0.04, "size": 72}], {"sfx": [["lux_notif", "posté", -4, 0]]}),
+  [{"type": "sms", "at": "posté", "fromName": "Groupe Bât. B 🏢 (48)", "avatar": "#2a5ab8", "status": "Cookie 👑 a envoyé une photo", "text": "📸 RYAN EN CM2 😭😭😭"}], {"sfx": [["lux_notif", "posté", -4, 0]]}),
  ("P1", "parking", ("Règle", 3), {"reineP": Q(hips=True, look=0.35), "voisineP": {"look": -0.3, "tilt": -0.06}}, {"pos": [-1.5, 3.5, 9.8], "pos2": [-1.5, 3.3, 8.6], "tgt": [-1.5, 2.9, 1.2], "fov": 42},
   [{"type": "stamp", "at": "Règle", "text": "RÈGLE N°4", "color": "#ffd23f", "y": 250, "rot": -0.05, "size": 110, "until": "voisine"}, {"type": "tag", "at": "voisine", "who": "voisineP", "text": "LA VOISINE"},
    {"type": "stamp", "at": "parking", "text": "ELLE A DIT NON. 😤", "color": "#ff2d55", "y": 250, "rot": 0.05, "size": 90}], {}),
@@ -64,7 +64,7 @@ for i, (sid, st, (w, n), do, cam, ui, ex) in enumerate(S):
     shots.append({"id": sid, "a": a, "set": st, "do": do, "cam": cam, "ui": ui, **ex})
 for i, s in enumerate(shots): s["b"] = shots[i + 1]["a"] if i + 1 < len(shots) else round(END, 2)
 ep = {"titre": "Mes règles (Partie 1)", "hook": "claquement de doigts, la cité se tait + « DANS MA VILLE… C'EST MES RÈGLES. »",
-      "fix": {}, "beds": {"cite": ["city_people", -3], "chambre": ["room_tone", -4], "fenetre": ["night_city", -5], "palier": ["room_tone", -6], "fete": ["city_people", -13], "parking": ["street", -6]},
+      "fix": {"à@1.30": "", "ouèche": "WESH", "gentil": "gentille", "1": "UN", "2": "DEUX", "3": "TROIS", "4": "QUATRE"}, "beds": {"cite": ["city_people", -3], "chambre": ["room_tone", -4], "fenetre": ["night_city", -5], "palier": ["room_tone", -6], "fete": ["city_people", -13], "parking": ["street", -6]},
       "shots": [{k: s[k] for k in ["id", "a", "b"]} | {k: v for k, v in s.items() if k not in ("id", "a", "b")} for s in shots]}
 json.dump(ep, open(os.path.join(D, "episode.json"), "w"), ensure_ascii=False, indent=1)
 print(len(shots), "plans,", round(END, 1), "s")
