@@ -15,7 +15,10 @@
 | 01 | TikTok | sam 26/12 12:37 | programmé (id 485225112) |
 | 02 | TikTok | dim 27/12 12:37 | programmé (id 485225219) |
 | 04 | TikTok | lun 28/12 12:37 | programmé (id 485227389) |
-| 09 | TikTok + YT | ven 25/12 18:00 | programmé (id 485226809) |
-| 13, 10, 11, 12 | TikTok + YT | 26 → 29/12 18:00 | à programmer dès la fin du rendu (design ép. 6-7-8) |
+| 09 | TikTok + YT | ven 25/12 18:00 | PUBLIÉ sur les deux |
+| 13 | TikTok + YT | sam 26/12 18:00 | programmé (id 485770660) |
+| 10 | TikTok + YT | dim 27/12 18:00 | programmé (id 485771533) |
+| 11 | TikTok + YT | lun 28/12 18:00 | programmé (id 485771660) |
+| 12 | TikTok + YT | mar 29/12 18:00 | programmé (id 485771755) |
 
 Déjà publiés : YT ép. 1 à 8 ; TikTok ép. 3, 5, 6, 7, 8. Ép. 4 absent de TikTok (confirmé par Wilfried).
