@@ -64,7 +64,7 @@ function furRing(R, r, sz, arc, n, color, seed) {
   const grp = new THREE.Group();
   const furM = new THREE.MeshStandardMaterial({ color, roughness: 1 });
   const ring = new THREE.Mesh(new THREE.TorusGeometry(R, r * 0.95, 14, 56, arc), furM); grp.add(ring);
-  const fiberG = new THREE.SphereGeometry(0.026, 7, 5); fiberG.scale(1, 1.7, 1); fiberG.translate(0, 0.03, 0);
+  n = Math.round(n * 1.8); const fiberG = new THREE.SphereGeometry(0.016, 6, 4); fiberG.scale(1, 1.7, 1); fiberG.translate(0, 0.03, 0);
   const I = new THREE.InstancedMesh(fiberG, new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: 0.95 }), n);
   const rf = rng(seed || 77), m4 = new THREE.Matrix4(), q4 = new THREE.Quaternion(), up = new THREE.Vector3(0, 1, 0), col = new THREE.Color(color), hsl = {}; col.getHSL(hsl);
   for (let i = 0; i < n; i++) { const u = rf() * arc, v = rf() * Math.PI * 2;

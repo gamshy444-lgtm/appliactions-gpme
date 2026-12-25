@@ -3,8 +3,8 @@
 function furShell(prof, y0, y1, phiS, phiL, n, color, seed, zsc = 1, len = 0.13) {
   const grp = new THREE.Group(); const c0 = new THREE.Color(color), hsl = {}; c0.getHSL(hsl);
   const base = new THREE.Mesh(new THREE.LatheGeometry(lathePts(prof), 40, phiS, phiL), new THREE.MeshStandardMaterial({ color, roughness: 1, side: THREE.DoubleSide })); base.scale.z = zsc; grp.add(base);
-  const fg = new THREE.SphereGeometry(0.026, 7, 5); fg.scale(1, len / 0.06, 1); fg.translate(0, len * 0.35, 0);
-  const I = new THREE.InstancedMesh(fg, new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: 0.95 }), n);
+  const fg = new THREE.SphereGeometry(0.016, 6, 4); fg.scale(1, len / 0.06, 1); fg.translate(0, len * 0.35, 0);
+  n = Math.round(n * 1.8); const I = new THREE.InstancedMesh(fg, new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: 0.95 }), n);
   const r = rng(seed || 3), m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), up = new THREE.Vector3(0, 1, 0);
   for (let i = 0; i < n; i++) { const y = y0 + (y1 - y0) * r(), ph = phiS + phiL * r(), rad = interp(prof, y);
     const pos = new THREE.Vector3(Math.sin(ph) * rad, y, Math.cos(ph) * rad * zsc);
@@ -45,7 +45,7 @@ function girlCorset(legs, trunk, skin, out, P) {
   const cor = new THREE.Mesh(new THREE.LatheGeometry(lathePts(cp), 56), dm); cor.scale.z = 0.74; trunk.add(cor);
   for (let k = 0; k < 8; k++) { const a = -1.05 + k * 0.3; const pts = [0.08, 0.32, 0.6, 0.84].map((y) => new THREE.Vector3(Math.sin(a) * (interp(cp, y) + 0.008), y, Math.cos(a) * (interp(cp, y) + 0.008) * 0.74)); trunk.add(tube(pts, 0.008, out.boneGold ? GOLD() : dark, 16)); }
   for (const s of [-1, 1]) { const cup = new THREE.Mesh(new THREE.SphereGeometry(0.19, 28, 18), dm); cup.position.set(s * 0.16, 0.77, 0.17); cup.scale.set(1.05, 0.82, 0.62); trunk.add(cup); }
-  const edge = tube([-1, -0.5, 0, 0.5, 1].map((u) => new THREE.Vector3(u * 0.36, 0.9 - Math.abs(u) * 0.02 - (Math.abs(u) < 0.2 ? 0.05 : 0), 0.28 + 0.05 * (1 - Math.abs(u)))), 0.014, out.pearlTrim ? new THREE.MeshPhysicalMaterial({ color: '#fffaf0', roughness: 0.15, clearcoat: 1 }) : dark, 24); trunk.add(edge);
+  const edge = new THREE.Mesh(new THREE.TorusGeometry(0.468, 0.013, 8, 72), out.pearlTrim ? new THREE.MeshPhysicalMaterial({ color: '#fffaf0', roughness: 0.15, clearcoat: 1 }) : dark); edge.rotation.x = Math.PI / 2; edge.scale.y = 0.74; edge.position.y = 0.895; trunk.add(edge);
   if (out.pearlTrim) { const n = 46, pm = new THREE.MeshPhysicalMaterial({ color: '#fffaf0', roughness: 0.12, clearcoat: 1, sheen: 1, sheenColor: new THREE.Color('#ffd6f0') }); const I = new THREE.InstancedMesh(new THREE.SphereGeometry(0.02, 10, 8), pm, n), m4 = new THREE.Matrix4();
     for (let k = 0; k < n; k++) { const a = -1.45 + 2.9 * k / (n - 1); const y = 0.06 + 0.02 * Math.sin(k); m4.makeTranslation(Math.sin(a) * (interp(cp, y) + 0.02), y, Math.cos(a) * (interp(cp, y) + 0.02) * 0.74); I.setMatrixAt(k, m4); } trunk.add(I); }
   for (let k = 0; k < 5; k++) { const ey = new THREE.Mesh(new THREE.TorusGeometry(0.012, 0.005, 4, 10), GOLD()); ey.position.set(0, 0.16 + k * 0.12, interp(cp, 0.16 + k * 0.12) * 0.74 + 0.005); trunk.add(ey); }
