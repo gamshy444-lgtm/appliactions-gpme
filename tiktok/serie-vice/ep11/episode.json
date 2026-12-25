@@ -1,0 +1,609 @@
+{
+ "titre": "Mes règles (Partie 2)",
+ "hook": "« C'est mes règles » + règle n°3 : personne touche à mon ex",
+ "fix": {
+  "coeur": "cœur",
+  "emmené": "emmenée",
+  "Cookie@0.00": ""
+ },
+ "beds": {
+  "cite": [
+   "city_people",
+   -3
+  ],
+  "chambre": [
+   "room_tone",
+   -4
+  ],
+  "fenetre": [
+   "night_city",
+   -5
+  ],
+  "grec": [
+   "city_people",
+   -12
+  ]
+ },
+ "shots": [
+  {
+   "id": "H1",
+   "a": 0.0,
+   "set": "cite",
+   "do": {
+    "reineCite": {
+     "talk": true,
+     "hips": true,
+     "raiseAt": "queen"
+    }
+   },
+   "cam": {
+    "on": "reineCite",
+    "a": [
+     0.6,
+     -0.1,
+     9.0
+    ],
+    "b": [
+     0.3,
+     -0.3,
+     4.0
+    ],
+    "dy": 0.45
+   },
+   "ui": [
+    {
+     "type": "hook",
+     "at": 0,
+     "lines": [
+      "DANS MA VILLE…",
+      "*C'EST MES RÈGLES.*"
+     ],
+     "y": 300,
+     "until": "règle"
+    },
+    {
+     "type": "crown",
+     "at": "queen",
+     "who": "reineCite"
+    },
+    {
+     "type": "stamp",
+     "at": "règle",
+     "text": "RÈGLE N°3 ☝️",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.06,
+     "size": 110,
+     "until": "personne"
+    },
+    {
+     "type": "stamp",
+     "at": "personne",
+     "text": "PERSONNE TOUCHE À MON EX 🚫",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.05,
+     "size": 80
+    }
+   ],
+   "city": true,
+   "sfx": [
+    [
+     "lux_hit",
+     "queen",
+     -4,
+     1
+    ]
+   ],
+   "b": 7.52
+  },
+  {
+   "id": "S1",
+   "a": 7.52,
+   "set": "fenetre",
+   "do": {
+    "sabW": {
+     "phone": 1,
+     "look": 0.2,
+     "nod": 0.08
+    }
+   },
+   "cam": {
+    "on": "sabW",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.4
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.6
+    ],
+    "dy": 0.45
+   },
+   "ui": [
+    {
+     "type": "tag",
+     "at": "sabrina",
+     "who": "sabW",
+     "text": "SABRINA"
+    },
+    {
+     "type": "sms",
+     "at": "story",
+     "fromName": "Sabrina 💜 (story)",
+     "avatar": "#b89ae8",
+     "status": "avec Ryan 🤍",
+     "text": "Mon cœur m'a emmenée au grec 🥙❤️"
+    }
+   ],
+   "sfx": [
+    [
+     "lux_notif",
+     "story",
+     -4,
+     0
+    ]
+   ],
+   "b": 12.3
+  },
+  {
+   "id": "C1",
+   "a": 12.3,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "tilt": -0.1,
+     "phone": 0.8
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.2
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.4
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "grec",
+     "text": "AU GREC ?! 🥙",
+     "color": "#ffb02e",
+     "y": 250,
+     "rot": 0.05,
+     "size": 120
+    },
+    {
+     "type": "stamp",
+     "at": "bouffonne",
+     "text": "LA BOUFFONNE 🤡",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.05,
+     "size": 110
+    }
+   ],
+   "shake": true,
+   "b": 16.3
+  },
+  {
+   "id": "G1",
+   "a": 16.3,
+   "set": "grec",
+   "do": {
+    "reineG": {
+     "talk": true,
+     "hips": true,
+     "walk": {
+      "from": [
+       -5.5,
+       3.0
+      ],
+      "to": [
+       -1.6,
+       0.9
+      ],
+      "dur": 2.2,
+      "ry": [
+       0.9,
+       0.5
+      ]
+     }
+    }
+   },
+   "cam": {
+    "pos": [
+     0.2,
+     4.4,
+     11.5
+    ],
+    "pos2": [
+     0.0,
+     4.0,
+     9.6
+    ],
+    "tgt": [
+     0,
+     3.0,
+     0.2
+    ],
+    "fov": 42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "cité",
+     "text": "TOUTE LA CITÉ 👀",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "size": 110
+    }
+   ],
+   "crowd": {
+    "look": "reineG",
+    "at": "débarqué"
+   },
+   "sfx": [
+    [
+     "slam",
+     "débarqué",
+     -6,
+     0
+    ]
+   ],
+   "b": 19.58
+  },
+  {
+   "id": "R1",
+   "a": 19.58,
+   "set": "grec",
+   "do": {
+    "rolandeG": {
+     "talk": true,
+     "hips": true,
+     "look": 0.2
+    }
+   },
+   "cam": {
+    "on": "rolandeG",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.6
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.8
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "tag",
+     "at": "gilet",
+     "who": "rolandeG",
+     "text": "MME ROLANDE"
+    },
+    {
+     "type": "stamp",
+     "at": "rate",
+     "text": "ELLE RATE PAS ÇA 🍿",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": 0.05,
+     "size": 100
+    }
+   ],
+   "crowd": {
+    "look": "reineG",
+    "at": 0
+   },
+   "b": 22.28
+  },
+  {
+   "id": "G2",
+   "a": 22.28,
+   "set": "grec",
+   "do": {
+    "reineG": {
+     "talk": true,
+     "bothAt": "pleurer",
+     "tilt": -0.1
+    }
+   },
+   "cam": {
+    "on": "reineG",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.4
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.6
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "cassé",
+     "text": "RÈGLE N°3 ❌",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.06,
+     "size": 120,
+     "until": "ryan"
+    },
+    {
+     "type": "stamp",
+     "at": "ex",
+     "text": "C'EST MON EX 💔",
+     "color": "#ff8ac0",
+     "y": 250,
+     "rot": 0.05,
+     "size": 110,
+     "until": "pleurer"
+    },
+    {
+     "type": "stamp",
+     "at": "pleurer",
+     "text": "VA PLEURER CHEZ TA DARONNE 😭",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.05,
+     "size": 70
+    }
+   ],
+   "shake": true,
+   "crowd": {
+    "look": "reineG",
+    "at": 0
+   },
+   "b": 27.56
+  },
+  {
+   "id": "Y1",
+   "a": 27.56,
+   "set": "grec",
+   "do": {
+    "ryanG": {
+     "talk": true,
+     "look": 0.1
+    }
+   },
+   "cam": {
+    "on": "ryanG",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.6
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.8
+    ],
+    "dy": 0.6
+   },
+   "ui": [
+    {
+     "type": "tag",
+     "at": "cookie",
+     "who": "ryanG",
+     "text": "RYAN"
+    },
+    {
+     "type": "stamp",
+     "at": "jamais",
+     "text": "JAMAIS SORTIS ENSEMBLE 💀",
+     "color": "#7ad7ff",
+     "y": 250,
+     "rot": -0.05,
+     "size": 90,
+     "until": "vent"
+    },
+    {
+     "type": "stamp",
+     "at": "vent",
+     "text": "UN VENT EN 4E 🌬️",
+     "color": "#ffffff",
+     "y": 250,
+     "rot": 0.05,
+     "size": 110
+    }
+   ],
+   "crowd": {
+    "look": "ryanG",
+    "at": 0
+   },
+   "sfx": [
+    [
+     "record_scratch",
+     "jamais",
+     -4,
+     0
+    ]
+   ],
+   "b": 32.48
+  },
+  {
+   "id": "K1",
+   "a": 32.48,
+   "set": "grec",
+   "do": {
+    "kenzaG": {
+     "talk": true,
+     "hips": true,
+     "look": -0.2
+    }
+   },
+   "cam": {
+    "on": "kenzaG",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.6
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.8
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "honte",
+     "text": "LA HONTE 😭😭",
+     "color": "#ff8ac0",
+     "y": 250,
+     "rot": -0.06,
+     "size": 130
+    }
+   ],
+   "crowd": {
+    "look": "reineG",
+    "at": 0
+   },
+   "sfx": [
+    [
+     "laugh_crowd",
+     "honte",
+     -8,
+     0
+    ]
+   ],
+   "b": 34.82
+  },
+  {
+   "id": "E1",
+   "a": 34.82,
+   "set": "grec",
+   "do": {
+    "reineG": {
+     "talk": true,
+     "hips": true,
+     "tilt": 0.12,
+     "raiseAt": "queen"
+    }
+   },
+   "cam": {
+    "on": "reineG",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.4
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.6
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "règle",
+     "text": "RÈGLE N°5 👑",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "size": 120,
+     "until": "ryan"
+    },
+    {
+     "type": "crown",
+     "at": "queen",
+     "who": "reineG"
+    },
+    {
+     "type": "stamp",
+     "at": "samedi",
+     "text": "T'ES LIBRE SAMEDI ? 😏",
+     "color": "#ff8ac0",
+     "y": 250,
+     "rot": 0.05,
+     "size": 100,
+     "until": "parlé"
+    }
+   ],
+   "crowd": {
+    "look": "reineG",
+    "at": 0
+   },
+   "b": 40.9
+  },
+  {
+   "id": "E2",
+   "a": 40.9,
+   "set": "cite",
+   "do": {
+    "reineCite": {
+     "talk": true,
+     "hips": true
+    }
+   },
+   "cam": {
+    "on": "reineCite",
+    "a": [
+     0.2,
+     -0.2,
+     3.6
+    ],
+    "b": [
+     0.1,
+     -0.2,
+     3.0
+    ],
+    "dy": 0.45
+   },
+   "ui": [
+    {
+     "type": "crown",
+     "at": "queen",
+     "who": "reineCite"
+    },
+    {
+     "type": "stamp",
+     "at": "parlé",
+     "text": "LA QUEEN A PARLÉ. 👑",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.04,
+     "size": 100
+    },
+    {
+     "type": "sub",
+     "at": "parlé",
+     "d": 0.6
+    }
+   ],
+   "city": true,
+   "sfx": [
+    [
+     "lux_hit",
+     "parlé",
+     -6,
+     1
+    ]
+   ],
+   "b": 42.7
+  }
+ ]
+}

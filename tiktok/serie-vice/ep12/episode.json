@@ -1,0 +1,562 @@
+{
+ "titre": "Snap Map",
+ "hook": "« J'ai menti à ma mère » + Snap Map → la mère débarque avec les samoussas",
+ "fix": {
+  "Zanzin": "ZINZIN",
+  "invité": "invitée",
+  "Griller": "Grillée",
+  "snap": "SNAP",
+  "map": "MAP",
+  "Cookie@0.00": "",
+  "Daron@18.32": ""
+ },
+ "beds": {
+  "cite": [
+   "city_people",
+   -3
+  ],
+  "fete": [
+   "city_people",
+   -12
+  ]
+ },
+ "shots": [
+  {
+   "id": "H1",
+   "a": 0.0,
+   "set": "cite",
+   "do": {
+    "reineCite": {
+     "talk": true,
+     "hips": true,
+     "look": -0.1
+    }
+   },
+   "cam": {
+    "on": "reineCite",
+    "a": [
+     0.6,
+     -0.1,
+     9.0
+    ],
+    "b": [
+     0.3,
+     -0.3,
+     4.0
+    ],
+    "dy": 0.45
+   },
+   "ui": [
+    {
+     "type": "hook",
+     "at": 0,
+     "lines": [
+      "DANS MA VILLE…",
+      "*J'AI MENTI À MA MÈRE.*"
+     ],
+     "y": 300,
+     "until": "kenza"
+    },
+    {
+     "type": "stamp",
+     "at": "kenza",
+     "text": "« JE DORS CHEZ KENZA » 🤥",
+     "color": "#7ad7ff",
+     "y": 250,
+     "rot": 0.05,
+     "size": 80
+    }
+   ],
+   "city": true,
+   "b": 3.58
+  },
+  {
+   "id": "F1",
+   "a": 3.58,
+   "set": "fete",
+   "do": {
+    "reineF": {
+     "talk": true,
+     "hips": true,
+     "raiseAt": "queen",
+     "at": [
+      -0.2,
+      0.6
+     ]
+    }
+   },
+   "cam": {
+    "pos": [
+     0.2,
+     4.4,
+     11.5
+    ],
+    "pos2": [
+     0.0,
+     4.0,
+     9.6
+    ],
+    "tgt": [
+     0,
+     3.0,
+     0.2
+    ],
+    "fov": 42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "soirée",
+     "text": "SOIRÉE DE L'ANNÉE 🪩",
+     "color": "#b04aff",
+     "y": 250,
+     "rot": -0.05,
+     "size": 100,
+     "until": "musique"
+    },
+    {
+     "type": "crown",
+     "at": "queen",
+     "who": "reineF"
+    },
+    {
+     "type": "stamp",
+     "at": "queen",
+     "text": "AU MILIEU 👑",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": 0.05,
+     "size": 110
+    }
+   ],
+   "show": [
+    "reineF",
+    "kenzaF"
+   ],
+   "sfx": [
+    [
+     "lux_shimmer",
+     "musique",
+     -6,
+     0
+    ]
+   ],
+   "b": 10.26
+  },
+  {
+   "id": "K1",
+   "a": 10.26,
+   "set": "fete",
+   "do": {
+    "kenzaF": {
+     "talk": true,
+     "phone": 1,
+     "both": false,
+     "look": -0.3
+    }
+   },
+   "cam": {
+    "on": "kenzaF",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.5
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.7
+    ],
+    "dy": 0.5
+   },
+   "ui": [
+    {
+     "type": "sms",
+     "at": "snap",
+     "fromName": "Snap Map 📍",
+     "avatar": "#ffd23f",
+     "status": "position en direct",
+     "text": "Cookie 👑 est à : SOIRÉE 🪩 (pas chez Kenza)"
+    },
+    {
+     "type": "stamp",
+     "at": "snap",
+     "text": "SNAP MAP ACTIVÉE 📍",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "size": 100
+    }
+   ],
+   "show": [
+    "reineF",
+    "kenzaF"
+   ],
+   "sfx": [
+    [
+     "lux_notif",
+     "snap",
+     -4,
+     0
+    ]
+   ],
+   "b": 12.96
+  },
+  {
+   "id": "C1",
+   "a": 12.96,
+   "set": "fete",
+   "do": {
+    "reineF": {
+     "talk": true,
+     "tilt": -0.12
+    }
+   },
+   "cam": {
+    "on": "reineF",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.3
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.5
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "catastrophe",
+     "text": "T'ES UNE CATASTROPHE 💀",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.05,
+     "size": 90
+    }
+   ],
+   "show": [
+    "reineF",
+    "kenzaF"
+   ],
+   "shake": true,
+   "b": 16.1
+  },
+  {
+   "id": "D0",
+   "a": 16.1,
+   "set": "fete",
+   "do": {
+    "mamanF": {
+     "walk": {
+      "from": [
+       9.0,
+       5.0
+      ],
+      "to": [
+       3.2,
+       2.6
+      ],
+      "dur": 2.6,
+      "ry": [
+       -1.2,
+       -0.7
+      ]
+     }
+    }
+   },
+   "cam": {
+    "pos": [
+     -1.0,
+     4.0,
+     10.5
+    ],
+    "pos2": [
+     -0.5,
+     3.8,
+     9.2
+    ],
+    "tgt": [
+     2.5,
+     3.0,
+     1.5
+    ],
+    "fov": 44
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "porte",
+     "text": "LA PORTE S'OUVRE… 🚪",
+     "color": "#ffffff",
+     "y": 250,
+     "rot": -0.04,
+     "size": 100
+    }
+   ],
+   "crowd": {
+    "look": "mamanF",
+    "at": "porte"
+   },
+   "sfx": [
+    [
+     "riser",
+     "porte",
+     -10,
+     1
+    ]
+   ],
+   "b": 19.12
+  },
+  {
+   "id": "D1",
+   "a": 19.12,
+   "set": "fete",
+   "do": {
+    "mamanF": {
+     "talk": true,
+     "hips": true,
+     "at": [
+      3.2,
+      2.6
+     ],
+     "ry": -0.3
+    }
+   },
+   "cam": {
+    "on": "mamanF",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.6
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.8
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "tag",
+     "at": "bonsoir",
+     "who": "mamanF",
+     "text": "MAMAN 😱"
+    },
+    {
+     "type": "stamp",
+     "at": "samoussas",
+     "text": "LES SAMOUSSAS 🥟",
+     "color": "#ffb02e",
+     "y": 250,
+     "rot": 0.05,
+     "size": 110
+    }
+   ],
+   "crowd": {
+    "look": "mamanF",
+    "at": 0
+   },
+   "b": 22.02
+  },
+  {
+   "id": "C2",
+   "a": 22.02,
+   "set": "fete",
+   "do": {
+    "reineF": {
+     "talk": true,
+     "tilt": 0.12
+    },
+    "mamanF": {
+     "at": [
+      3.2,
+      2.6
+     ],
+     "ry": -0.3
+    }
+   },
+   "cam": {
+    "on": "reineF",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.1
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.3
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "flash",
+     "at": "zinzin"
+    },
+    {
+     "type": "hit",
+     "at": "zinzin"
+    },
+    {
+     "type": "stamp",
+     "at": "maman",
+     "text": "MAMAN ?! 😱",
+     "color": "#ff8ac0",
+     "y": 250,
+     "rot": -0.05,
+     "size": 110,
+     "until": "zinzin"
+    },
+    {
+     "type": "stamp",
+     "at": "zinzin",
+     "text": "C'EST ZINZIN ! 🤯",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": 0.06,
+     "size": 130
+    }
+   ],
+   "shake": true,
+   "sfx": [
+    [
+     "record_scratch",
+     "zinzin",
+     -4,
+     0
+    ]
+   ],
+   "b": 25.54
+  },
+  {
+   "id": "D2",
+   "a": 25.54,
+   "set": "fete",
+   "do": {
+    "mamanF": {
+     "talk": true,
+     "at": [
+      3.2,
+      2.6
+     ],
+     "ry": -0.3,
+     "hips": true,
+     "tilt": 0.1
+    }
+   },
+   "cam": {
+    "on": "mamanF",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.6
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.8
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "collègue",
+     "text": "LA FÊTE DE SA COLLÈGUE 💃",
+     "color": "#b04aff",
+     "y": 250,
+     "rot": -0.05,
+     "size": 80,
+     "until": "toi"
+    },
+    {
+     "type": "stamp",
+     "at": "toi",
+     "text": "T'ES PAS CHEZ KENZA ? 🤨",
+     "color": "#7ad7ff",
+     "y": 250,
+     "rot": 0.05,
+     "size": 90
+    }
+   ],
+   "b": 30.12
+  },
+  {
+   "id": "E1",
+   "a": 30.12,
+   "set": "fete",
+   "do": {
+    "reineF": {
+     "talk": true,
+     "tilt": -0.1
+    },
+    "mamanF": {
+     "at": [
+      3.2,
+      2.6
+     ],
+     "ry": -0.3
+    }
+   },
+   "cam": {
+    "on": "reineF",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.0
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.2
+    ],
+    "dy": 0.5
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "grill",
+     "text": "GRILLÉE PAR UN SAMOUSSA 🥟",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.05,
+     "size": 80,
+     "until": "queen"
+    },
+    {
+     "type": "crown",
+     "at": "queen",
+     "who": "reineF"
+    },
+    {
+     "type": "stamp",
+     "at": "parlé",
+     "text": "LA QUEEN A PARLÉ. 👑",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": 0.04,
+     "size": 100
+    },
+    {
+     "type": "sub",
+     "at": "parlé",
+     "d": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "laugh_crowd",
+     "grill",
+     -10,
+     0
+    ]
+   ],
+   "b": 34.56
+  }
+ ]
+}
