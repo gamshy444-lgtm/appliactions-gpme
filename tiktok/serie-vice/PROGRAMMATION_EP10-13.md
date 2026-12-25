@@ -1,4 +1,4 @@
-# Programmation ep10 → ep13 (TikTok + YouTube Shorts + Facebook Reels, via Metricool)
+# Programmation ep10 → ep13 (TikTok + YouTube Shorts via Metricool ; Facebook retiré le 25/12)
 
 | Ép. | Date (Paris) | Titre | Légende |
 |---|---|---|---|
@@ -8,3 +8,13 @@
 | ep12 | mar 29/12 18:00 | J'ai menti à ma mère | Dans ma ville… j'ai menti à ma mère 😱 la Snap Map m'a grillée #dansmaville #cookie #roblox #baddies #storytime #humour #snapmap |
 
 18:00 = meilleur créneau Metricool pour le compte (TikTok, 7 derniers jours de données).
+
+## Suivi Metricool (25/12)
+| Ép. | Réseaux | Date (Paris) | État |
+|---|---|---|---|
+| 01 | TikTok | sam 26/12 12:37 | programmé (id 485225112) |
+| 02 | TikTok | dim 27/12 12:37 | programmé (id 485225219) |
+| 09 | TikTok + YT | ven 25/12 18:00 | programmé (id 485226809) |
+| 13, 10, 11, 12 | TikTok + YT | 26 → 29/12 18:00 | à programmer dès la fin du rendu (design ép. 6-7-8) |
+
+Déjà publiés : YT ép. 1 à 8 ; TikTok ép. 3, 5, 6, 7, 8. Ép. 4 TikTok : à confirmer (deux vidéos légendées « ép. 5 »).
