@@ -5,7 +5,7 @@
  },
  {
   "qui": "COOKIE",
-  "dit": "Partie deux ! La daronne de Shaïna, elle est par terre ! Et Shaïna, elle fonce sur moi !"
+  "dit": "Partie deux ! La daronne de Shaïna, elle est par terre. Et Shaïna ? Elle fonce sur moi !"
  },
  {
   "qui": "SHAINA",
@@ -13,7 +13,7 @@
  },
  {
   "qui": "COOKIE",
-  "dit": "Connasse, moi ? C'est toi qui étais avec mon mec ! Sur MON canapé !"
+  "dit": "Connasse, moi ? Attends, c'est toi qui étais avec mon mec ! Sur mon canapé !"
  },
  {
   "qui": "SHAINA",
@@ -24,7 +24,7 @@
  },
  {
   "qui": "COOKIE",
-  "dit": "Et là, Ryan prend le micro ! Je me dis, il va s'excuser, ce bâtard !",
+  "dit": "Et là, Ryan prend le micro. Moi je me dis : c'est bon, il va s'excuser, ce bâtard.",
   "pause": 0.35
  },
  {
@@ -38,7 +38,7 @@
  },
  {
   "qui": "COOKIE",
-  "dit": "Ryan, t'es qu'une merde ! Moi, je reprends pas les restes ! Suivant !",
+  "dit": "Ryan, t'es qu'une merde. Moi, je reprends pas les restes. Suivant !",
   "pause": 0.4
  },
  {
