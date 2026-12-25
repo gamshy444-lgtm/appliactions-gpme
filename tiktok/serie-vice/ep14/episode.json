@@ -416,8 +416,9 @@
      "color": "#b04aff",
      "y": 250,
      "rot": -0.05,
-     "size": 120,
-     "until": "petit"
+     "size": 110,
+     "until": "petit",
+     "keepY": true
     },
     {
      "type": "mini",
@@ -426,6 +427,7 @@
     }
    ],
    "nocut": true,
+   "subY": 1570,
    "sfx": [
     [
      "riser",
