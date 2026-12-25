@@ -1,9 +1,9 @@
 COOKIE: [excited] Dans ma ville, c'était moi la queen ! C'ÉTAIT, brah !
-COOKIE: [excited] Lundi, une meuf emménage au bâtiment B ! Nour ! Onze ans ! En SIXIÈME !
+COOKIE: [excited] Lundi, une meuf emménage au bâtiment B ! Nour ! Onze ans ! En SIXIÈME, brah !
 NOUR: [sarcastic] Bonjour. C'est toi, l'ancienne queen ?
-COOKIE: [shouting] L'ANCIENNE ?! T'es en sixième, toi, tu sais même pas faire une story !
-COOKIE: [sarcastic] Mardi, elle prend la meilleure place du parking ! Elle a même pas de voiture !
-COOKIE: [excited] Mercredi, Kenza s'habille en jaune ! La couleur de Nour !
+COOKIE: [shouting] L'ANCIENNE ?! T'es en sixième, toi, tu sais même pas faire une story ! Va jouer aux billes, gamine, brah !
+COOKIE: [sarcastic] Mardi, elle prend la meilleure place du parking ! Elle a même pas de voiture, brah !
+COOKIE: [excited] Mercredi, Kenza s'habille en jaune ! La couleur de Nour, brah !
 KENZA: [excited] Bah quoi, le jaune ça me va trop bien en vrai !
 COOKIE: [shouting] Jeudi, Mme Rolande lui fait un gâteau ! À moi, JAMAIS !
 ROLANDE: [sarcastic] Elle est polie, elle, au moins.

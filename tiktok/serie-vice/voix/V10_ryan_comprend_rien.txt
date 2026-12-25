@@ -1,10 +1,10 @@
 COOKIE: [excited] Dans ma ville, Ryan c'est le plus beau ! Mais brah… il comprend RIEN !
-COOKIE: [excited] Kenza lui écrit : « Tu fais quoi ce soir ? » avec trois cœurs !
+COOKIE: [excited] Kenza lui écrit : « Tu fais quoi ce soir ? » avec trois cœurs, brah !
 RYAN: [calm] Je mange des pâtes.
-KENZA: [shouting] Il a répondu « je mange des pâtes » !
-COOKIE: [laughs] Donc Kenza envoie une photo d'elle, maquillée, robe rose !
+KENZA: [shouting] Il a répondu « je mange des pâtes », ce bouffon !
+COOKIE: [laughs] Donc Kenza envoie une photo d'elle, maquillée, robe rose, brah !
 RYAN: [calm] Ah, t'es belle. Tu vas où ?
-COOKIE: [excited] Elle lui écrit : « Je t'aime » !
+COOKIE: [excited] Elle lui écrit : « Je t'aime », brah !
 COOKIE: [whispers] Il a mis trois heures à répondre.
 RYAN: [calm] Moi aussi j'aime bien ma mère.
 COOKIE: [laughs] Kenza l'a bloqué ! Brah, et lui il croit qu'il a plus de réseau !
