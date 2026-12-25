@@ -1,0 +1,1256 @@
+{
+ "total": 35.18,
+ "fps": 30,
+ "shots": [
+  {
+   "id": "H1",
+   "set": "cite",
+   "do": {
+    "reineCite": {
+     "talk": true,
+     "hips": true,
+     "look": -0.1
+    }
+   },
+   "cam": {
+    "on": "reineCite",
+    "a": [
+     0.6,
+     -0.1,
+     9.0
+    ],
+    "b": [
+     0.3,
+     -0.3,
+     4.0
+    ],
+    "dy": 0.45
+   },
+   "ui": [
+    {
+     "type": "hook",
+     "at": 0,
+     "lines": [
+      "DANS MA VILLE…",
+      "*J'AI MENTI À MA MÈRE.*"
+     ],
+     "y": 300,
+     "until": "kenza"
+    },
+    {
+     "type": "stamp",
+     "at": "kenza",
+     "text": "« JE DORS CHEZ KENZA » 🤥",
+     "color": "#7ad7ff",
+     "y": 250,
+     "rot": 0.05,
+     "size": 80
+    }
+   ],
+   "city": true,
+   "start": 0.0,
+   "end": 3.7,
+   "words": [
+    {
+     "w": "dans",
+     "s": 0.86,
+     "e": 1.04
+    },
+    {
+     "w": "ma",
+     "s": 1.04,
+     "e": 1.2
+    },
+    {
+     "w": "ville,",
+     "s": 1.2,
+     "e": 1.44
+    },
+    {
+     "w": "j'ai",
+     "s": 1.66,
+     "e": 1.88
+    },
+    {
+     "w": "dit",
+     "s": 1.88,
+     "e": 2.02
+    },
+    {
+     "w": "à",
+     "s": 2.02,
+     "e": 2.12
+    },
+    {
+     "w": "ma",
+     "s": 2.12,
+     "e": 2.22
+    },
+    {
+     "w": "mère",
+     "s": 2.22,
+     "e": 2.4
+    },
+    {
+     "w": "que",
+     "s": 2.4,
+     "e": 2.56
+    },
+    {
+     "w": "je",
+     "s": 2.56,
+     "e": 2.66
+    },
+    {
+     "w": "dormais",
+     "s": 2.66,
+     "e": 2.9
+    },
+    {
+     "w": "chez",
+     "s": 2.9,
+     "e": 3.06
+    },
+    {
+     "w": "Kenza.",
+     "s": 3.06,
+     "e": 3.44
+    }
+   ],
+   "who": "reine",
+   "vend": 3.7
+  },
+  {
+   "id": "F1",
+   "set": "fete",
+   "do": {
+    "reineF": {
+     "talk": true,
+     "hips": true,
+     "raiseAt": "queen",
+     "at": [
+      -0.2,
+      0.6
+     ]
+    }
+   },
+   "cam": {
+    "pos": [
+     0.2,
+     4.4,
+     11.5
+    ],
+    "pos2": [
+     0.0,
+     4.0,
+     9.6
+    ],
+    "tgt": [
+     0,
+     3.0,
+     0.2
+    ],
+    "fov": 42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "soirée",
+     "text": "SOIRÉE DE L'ANNÉE 🪩",
+     "color": "#b04aff",
+     "y": 250,
+     "rot": -0.05,
+     "size": 100,
+     "until": "musique"
+    },
+    {
+     "type": "crown",
+     "at": "queen",
+     "who": "reineF"
+    },
+    {
+     "type": "stamp",
+     "at": "queen",
+     "text": "AU MILIEU 👑",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": 0.05,
+     "size": 110
+    }
+   ],
+   "show": [
+    "reineF",
+    "kenzaF"
+   ],
+   "sfx": [
+    [
+     "lux_shimmer",
+     "musique",
+     -6,
+     0
+    ]
+   ],
+   "start": 3.7,
+   "end": 10.38,
+   "words": [
+    {
+     "w": "J'étais",
+     "s": 3.74,
+     "e": 4.08
+    },
+    {
+     "w": "à",
+     "s": 4.08,
+     "e": 4.2
+    },
+    {
+     "w": "la",
+     "s": 4.2,
+     "e": 4.3
+    },
+    {
+     "w": "soirée",
+     "s": 4.3,
+     "e": 4.66
+    },
+    {
+     "w": "de",
+     "s": 4.66,
+     "e": 4.74
+    },
+    {
+     "w": "l'année.",
+     "s": 4.74,
+     "e": 5.02
+    },
+    {
+     "w": "Musique",
+     "s": 6.16,
+     "e": 6.56
+    },
+    {
+     "w": "à",
+     "s": 6.56,
+     "e": 6.68
+    },
+    {
+     "w": "fond,",
+     "s": 6.68,
+     "e": 7.0
+    },
+    {
+     "w": "tout",
+     "s": 7.22,
+     "e": 7.32
+    },
+    {
+     "w": "le",
+     "s": 7.32,
+     "e": 7.42
+    },
+    {
+     "w": "monde",
+     "s": 7.42,
+     "e": 7.54
+    },
+    {
+     "w": "danse",
+     "s": 7.54,
+     "e": 8.08
+    },
+    {
+     "w": "et",
+     "s": 8.08,
+     "e": 8.28
+    },
+    {
+     "w": "moi",
+     "s": 8.28,
+     "e": 8.48
+    },
+    {
+     "w": "au",
+     "s": 8.48,
+     "e": 8.76
+    },
+    {
+     "w": "milieu,",
+     "s": 8.76,
+     "e": 9.04
+    },
+    {
+     "w": "la",
+     "s": 9.32,
+     "e": 9.44
+    },
+    {
+     "w": "queen!",
+     "s": 9.44,
+     "e": 10.38
+    }
+   ],
+   "who": "reine",
+   "vend": 10.38
+  },
+  {
+   "id": "K1",
+   "set": "fete",
+   "do": {
+    "kenzaF": {
+     "talk": true,
+     "phone": 1,
+     "both": false,
+     "look": -0.3
+    }
+   },
+   "cam": {
+    "on": "kenzaF",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.5
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.7
+    ],
+    "dy": 0.5
+   },
+   "ui": [
+    {
+     "type": "sms",
+     "at": "snap",
+     "fromName": "Snap Map 📍",
+     "avatar": "#ffd23f",
+     "status": "position en direct",
+     "text": "Cookie 👑 est à : SOIRÉE 🪩 (pas chez Kenza)"
+    },
+    {
+     "type": "stamp",
+     "at": "snap",
+     "text": "SNAP MAP ACTIVÉE 📍",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "size": 100
+    }
+   ],
+   "show": [
+    "reineF",
+    "kenzaF"
+   ],
+   "sfx": [
+    [
+     "lux_notif",
+     "snap",
+     -4,
+     0
+    ]
+   ],
+   "start": 10.38,
+   "end": 13.08,
+   "words": [
+    {
+     "w": "Cookie!",
+     "s": 10.42,
+     "e": 11.38
+    },
+    {
+     "w": "T'as",
+     "s": 11.38,
+     "e": 11.48
+    },
+    {
+     "w": "pas",
+     "s": 11.48,
+     "e": 11.64
+    },
+    {
+     "w": "coupé",
+     "s": 11.64,
+     "e": 11.92
+    },
+    {
+     "w": "ta",
+     "s": 11.92,
+     "e": 12.08
+    },
+    {
+     "w": "SNAP",
+     "s": 12.08,
+     "e": 12.28
+    },
+    {
+     "w": "MAP!",
+     "s": 12.28,
+     "e": 13.08
+    }
+   ],
+   "who": "reine",
+   "vend": 13.08
+  },
+  {
+   "id": "C1",
+   "set": "fete",
+   "do": {
+    "reineF": {
+     "talk": true,
+     "tilt": -0.12
+    }
+   },
+   "cam": {
+    "on": "reineF",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.3
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.5
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "catastrophe",
+     "text": "T'ES UNE CATASTROPHE 💀",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.05,
+     "size": 90
+    }
+   ],
+   "show": [
+    "reineF",
+    "kenzaF"
+   ],
+   "shake": true,
+   "start": 13.08,
+   "end": 16.22,
+   "words": [
+    {
+     "w": "Quoi?",
+     "s": 13.12,
+     "e": 13.96
+    },
+    {
+     "w": "Kenza,",
+     "s": 13.96,
+     "e": 14.52
+    },
+    {
+     "w": "t'es",
+     "s": 14.64,
+     "e": 14.72
+    },
+    {
+     "w": "une",
+     "s": 14.72,
+     "e": 14.86
+    },
+    {
+     "w": "catastrophe!",
+     "s": 14.86,
+     "e": 16.22
+    }
+   ],
+   "who": "reine",
+   "vend": 16.22
+  },
+  {
+   "id": "D0",
+   "set": "fete",
+   "do": {
+    "mamanF": {
+     "walk": {
+      "from": [
+       5.6,
+       4.2
+      ],
+      "to": [
+       3.2,
+       2.6
+      ],
+      "dur": 1.8,
+      "ry": [
+       -1.0,
+       -0.6
+      ]
+     }
+    }
+   },
+   "cam": {
+    "pos": [
+     -2.2,
+     4.4,
+     12.5
+    ],
+    "pos2": [
+     -1.8,
+     4.2,
+     11.2
+    ],
+    "tgt": [
+     3.0,
+     3.0,
+     1.8
+    ],
+    "fov": 40
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "porte",
+     "text": "LA PORTE S'OUVRE… 🚪",
+     "color": "#ffffff",
+     "y": 250,
+     "rot": -0.04,
+     "size": 100
+    }
+   ],
+   "crowd": {
+    "look": "mamanF",
+    "at": "porte"
+   },
+   "sfx": [
+    [
+     "riser",
+     "porte",
+     -10,
+     1
+    ]
+   ],
+   "start": 16.22,
+   "end": 19.24,
+   "words": [
+    {
+     "w": "Et",
+     "s": 16.26,
+     "e": 16.46
+    },
+    {
+     "w": "là,",
+     "s": 16.46,
+     "e": 16.62
+    },
+    {
+     "w": "la",
+     "s": 17.0,
+     "e": 17.22
+    },
+    {
+     "w": "porte",
+     "s": 17.22,
+     "e": 17.44
+    },
+    {
+     "w": "s'ouvre.",
+     "s": 17.44,
+     "e": 17.94
+    }
+   ],
+   "who": "reine",
+   "vend": 19.24
+  },
+  {
+   "id": "D1",
+   "set": "fete",
+   "do": {
+    "mamanF": {
+     "talk": true,
+     "hips": true,
+     "at": [
+      3.2,
+      2.6
+     ],
+     "ry": -0.3
+    }
+   },
+   "cam": {
+    "on": "mamanF",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.6
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.8
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "tag",
+     "at": "bonsoir",
+     "who": "mamanF",
+     "text": "MAMAN 😱"
+    },
+    {
+     "type": "stamp",
+     "at": "samoussas",
+     "text": "LES SAMOUSSAS 🥟",
+     "color": "#ffb02e",
+     "y": 250,
+     "rot": 0.05,
+     "size": 110
+    }
+   ],
+   "crowd": {
+    "look": "mamanF",
+    "at": 0
+   },
+   "start": 19.24,
+   "end": 22.14,
+   "words": [
+    {
+     "w": "Bonsoir",
+     "s": 19.28,
+     "e": 19.68
+    },
+    {
+     "w": "les",
+     "s": 19.68,
+     "e": 19.84
+    },
+    {
+     "w": "jeunes,",
+     "s": 19.84,
+     "e": 20.04
+    },
+    {
+     "w": "c'est",
+     "s": 20.46,
+     "e": 20.58
+    },
+    {
+     "w": "moi",
+     "s": 20.58,
+     "e": 20.76
+    },
+    {
+     "w": "qui",
+     "s": 20.76,
+     "e": 20.94
+    },
+    {
+     "w": "ai",
+     "s": 20.94,
+     "e": 21.0
+    },
+    {
+     "w": "fait",
+     "s": 21.0,
+     "e": 21.12
+    },
+    {
+     "w": "les",
+     "s": 21.12,
+     "e": 21.22
+    },
+    {
+     "w": "samoussas.",
+     "s": 21.22,
+     "e": 21.72
+    }
+   ],
+   "who": "reine",
+   "vend": 22.14
+  },
+  {
+   "id": "C2",
+   "set": "fete",
+   "do": {
+    "reineF": {
+     "talk": true,
+     "tilt": 0.12
+    },
+    "mamanF": {
+     "at": [
+      3.2,
+      2.6
+     ],
+     "ry": -0.3
+    }
+   },
+   "cam": {
+    "on": "reineF",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.1
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.3
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "flash",
+     "at": "zinzin"
+    },
+    {
+     "type": "hit",
+     "at": "zinzin"
+    },
+    {
+     "type": "stamp",
+     "at": "maman",
+     "text": "MAMAN ?! 😱",
+     "color": "#ff8ac0",
+     "y": 250,
+     "rot": -0.05,
+     "size": 110,
+     "until": "zinzin"
+    },
+    {
+     "type": "stamp",
+     "at": "zinzin",
+     "text": "C'EST ZINZIN ! 🤯",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": 0.06,
+     "size": 130
+    }
+   ],
+   "shake": true,
+   "sfx": [
+    [
+     "record_scratch",
+     "zinzin",
+     -4,
+     0
+    ]
+   ],
+   "start": 22.14,
+   "end": 25.66,
+   "words": [
+    {
+     "w": "Maman?",
+     "s": 22.18,
+     "e": 22.98
+    },
+    {
+     "w": "Mais",
+     "s": 22.98,
+     "e": 23.14
+    },
+    {
+     "w": "t'es",
+     "s": 23.14,
+     "e": 23.54
+    },
+    {
+     "w": "invitée?",
+     "s": 23.54,
+     "e": 24.38
+    },
+    {
+     "w": "C'est",
+     "s": 24.38,
+     "e": 24.62
+    },
+    {
+     "w": "ZINZIN!",
+     "s": 24.62,
+     "e": 25.66
+    }
+   ],
+   "who": "reine",
+   "vend": 25.66
+  },
+  {
+   "id": "D2",
+   "set": "fete",
+   "do": {
+    "mamanF": {
+     "talk": true,
+     "at": [
+      3.2,
+      2.6
+     ],
+     "ry": -0.3,
+     "hips": true,
+     "tilt": 0.1
+    }
+   },
+   "cam": {
+    "on": "mamanF",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.6
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.8
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "collègue",
+     "text": "LA FÊTE DE SA COLLÈGUE 💃",
+     "color": "#b04aff",
+     "y": 250,
+     "rot": -0.05,
+     "size": 80,
+     "until": "toi"
+    },
+    {
+     "type": "stamp",
+     "at": "toi",
+     "text": "T'ES PAS CHEZ KENZA ? 🤨",
+     "color": "#7ad7ff",
+     "y": 250,
+     "rot": 0.05,
+     "size": 90
+    }
+   ],
+   "start": 25.66,
+   "end": 30.24,
+   "words": [
+    {
+     "w": "C'est",
+     "s": 25.7,
+     "e": 26.66
+    },
+    {
+     "w": "la",
+     "s": 26.66,
+     "e": 26.78
+    },
+    {
+     "w": "fête",
+     "s": 26.78,
+     "e": 26.98
+    },
+    {
+     "w": "de",
+     "s": 26.98,
+     "e": 27.14
+    },
+    {
+     "w": "ma",
+     "s": 27.14,
+     "e": 27.26
+    },
+    {
+     "w": "collègue,",
+     "s": 27.26,
+     "e": 27.7
+    },
+    {
+     "w": "ma",
+     "s": 27.78,
+     "e": 27.9
+    },
+    {
+     "w": "fille.",
+     "s": 27.9,
+     "e": 28.1
+    },
+    {
+     "w": "Et",
+     "s": 28.1,
+     "e": 28.66
+    },
+    {
+     "w": "toi,",
+     "s": 28.66,
+     "e": 28.82
+    },
+    {
+     "w": "t'es",
+     "s": 29.12,
+     "e": 29.24
+    },
+    {
+     "w": "pas",
+     "s": 29.24,
+     "e": 29.38
+    },
+    {
+     "w": "chez",
+     "s": 29.38,
+     "e": 29.48
+    },
+    {
+     "w": "Kenza?",
+     "s": 29.48,
+     "e": 30.24
+    }
+   ],
+   "who": "reine",
+   "vend": 30.24
+  },
+  {
+   "id": "E1",
+   "set": "fete",
+   "do": {
+    "reineF": {
+     "talk": true,
+     "tilt": -0.1
+    },
+    "mamanF": {
+     "at": [
+      3.2,
+      2.6
+     ],
+     "ry": -0.3
+    }
+   },
+   "cam": {
+    "on": "reineF",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.0
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.2
+    ],
+    "dy": 0.5
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "grill",
+     "text": "GRILLÉE PAR UN SAMOUSSA 🥟",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.05,
+     "size": 80,
+     "until": "queen"
+    },
+    {
+     "type": "crown",
+     "at": "queen",
+     "who": "reineF"
+    },
+    {
+     "type": "stamp",
+     "at": "parlé",
+     "text": "LA QUEEN A PARLÉ. 👑",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": 0.04,
+     "size": 100
+    },
+    {
+     "type": "sub",
+     "at": "parlé",
+     "d": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "laugh_crowd",
+     "grill",
+     -10,
+     0
+    ]
+   ],
+   "start": 30.24,
+   "end": 34.68,
+   "words": [
+    {
+     "w": "Grillée",
+     "s": 30.28,
+     "e": 31.4
+    },
+    {
+     "w": "par",
+     "s": 31.4,
+     "e": 31.62
+    },
+    {
+     "w": "un",
+     "s": 31.62,
+     "e": 31.78
+    },
+    {
+     "w": "samoussa.",
+     "s": 31.78,
+     "e": 32.34
+    },
+    {
+     "w": "La",
+     "s": 32.86,
+     "e": 32.96
+    },
+    {
+     "w": "queen",
+     "s": 32.96,
+     "e": 33.28
+    },
+    {
+     "w": "a",
+     "s": 33.28,
+     "e": 33.46
+    },
+    {
+     "w": "parlé.",
+     "s": 33.46,
+     "e": 33.78
+    }
+   ],
+   "who": "reine",
+   "vend": 35.18
+  }
+ ],
+ "cues": [
+  {
+   "sfx": "reload",
+   "t": 0.55
+  },
+  {
+   "sfx": "whoosh_fast",
+   "t": 0.95
+  },
+  {
+   "sfx": "slam",
+   "t": 1.32
+  },
+  {
+   "sfx": "boom",
+   "t": 1.32
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 0.3
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 0.05
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 3.09
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 3.72
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 4.95
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 6.2
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 7.45
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 8.7
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 9.95
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 4.33
+  },
+  {
+   "sfx": "lux_shimmer",
+   "t": 9.44
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 9.47
+  },
+  {
+   "sfx": "lux_shimmer",
+   "t": 6.16
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 10.4
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 11.63
+  },
+  {
+   "sfx": "lux_notif",
+   "t": 12.08
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 12.11
+  },
+  {
+   "sfx": "lux_notif",
+   "t": 12.08
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 13.1
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 14.33
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 15.58
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 14.89
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 16.24
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 17.47
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 18.72
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 17.25
+  },
+  {
+   "sfx": "riser",
+   "t": 17.22
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 19.26
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 20.49
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 21.74
+  },
+  {
+   "sfx": "lux_pop",
+   "t": 19.28
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 21.25
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 22.16
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 23.39
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 24.64
+  },
+  {
+   "sfx": "lux_flash",
+   "t": 24.62
+  },
+  {
+   "sfx": "clack",
+   "t": 24.57
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 24.87
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 22.21
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 24.65
+  },
+  {
+   "sfx": "record_scratch",
+   "t": 24.62
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 25.68
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 26.91
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 28.16
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 29.41
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 27.29
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 28.69
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 30.26
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 31.49
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 32.74
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 33.99
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 30.31
+  },
+  {
+   "sfx": "lux_shimmer",
+   "t": 32.96
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 33.49
+  },
+  {
+   "sfx": "lux_shimmer",
+   "t": 33.46
+  },
+  {
+   "sfx": "laugh_crowd",
+   "t": 30.28
+  }
+ ]
+}

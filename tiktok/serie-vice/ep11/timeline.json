@@ -1,0 +1,1425 @@
+{
+ "total": 43.32,
+ "fps": 30,
+ "shots": [
+  {
+   "id": "H1",
+   "set": "cite",
+   "do": {
+    "reineCite": {
+     "talk": true,
+     "hips": true,
+     "raiseAt": "queen"
+    }
+   },
+   "cam": {
+    "on": "reineCite",
+    "a": [
+     0.6,
+     -0.1,
+     9.0
+    ],
+    "b": [
+     0.3,
+     -0.3,
+     4.0
+    ],
+    "dy": 0.45
+   },
+   "ui": [
+    {
+     "type": "hook",
+     "at": 0,
+     "lines": [
+      "DANS MA VILLE…",
+      "*C'EST MES RÈGLES.*"
+     ],
+     "y": 300,
+     "until": "règle"
+    },
+    {
+     "type": "crown",
+     "at": "queen",
+     "who": "reineCite"
+    },
+    {
+     "type": "stamp",
+     "at": "règle",
+     "text": "RÈGLE N°3 ☝️",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.06,
+     "size": 110,
+     "until": "personne"
+    },
+    {
+     "type": "stamp",
+     "at": "personne",
+     "text": "PERSONNE TOUCHE À MON EX 🚫",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.05,
+     "size": 80
+    }
+   ],
+   "city": true,
+   "sfx": [
+    [
+     "lux_hit",
+     "queen",
+     -4,
+     1
+    ]
+   ],
+   "start": 0.0,
+   "end": 7.64,
+   "words": [
+    {
+     "w": "dans",
+     "s": 0.92,
+     "e": 1.12
+    },
+    {
+     "w": "ma",
+     "s": 1.12,
+     "e": 1.3
+    },
+    {
+     "w": "ville,",
+     "s": 1.3,
+     "e": 1.6
+    },
+    {
+     "w": "c'est",
+     "s": 1.84,
+     "e": 2.0
+    },
+    {
+     "w": "moi",
+     "s": 2.0,
+     "e": 2.28
+    },
+    {
+     "w": "la",
+     "s": 2.28,
+     "e": 2.5
+    },
+    {
+     "w": "queen.",
+     "s": 2.5,
+     "e": 2.76
+    },
+    {
+     "w": "C'est",
+     "s": 3.02,
+     "e": 3.28
+    },
+    {
+     "w": "mes",
+     "s": 3.28,
+     "e": 3.5
+    },
+    {
+     "w": "règles.",
+     "s": 3.5,
+     "e": 3.88
+    },
+    {
+     "w": "Et",
+     "s": 4.3,
+     "e": 4.38
+    },
+    {
+     "w": "la",
+     "s": 4.38,
+     "e": 4.5
+    },
+    {
+     "w": "règle",
+     "s": 4.5,
+     "e": 4.7
+    },
+    {
+     "w": "numéro",
+     "s": 4.7,
+     "e": 4.92
+    },
+    {
+     "w": "3,",
+     "s": 4.92,
+     "e": 5.36
+    },
+    {
+     "w": "personne",
+     "s": 5.66,
+     "e": 6.1
+    },
+    {
+     "w": "touche",
+     "s": 6.1,
+     "e": 6.64
+    },
+    {
+     "w": "à",
+     "s": 6.64,
+     "e": 6.74
+    },
+    {
+     "w": "mon",
+     "s": 6.74,
+     "e": 6.88
+    },
+    {
+     "w": "ex.",
+     "s": 6.88,
+     "e": 7.06
+    }
+   ],
+   "who": "reine",
+   "vend": 7.64
+  },
+  {
+   "id": "S1",
+   "set": "fenetre",
+   "do": {
+    "sabW": {
+     "phone": 1,
+     "look": 0.2,
+     "nod": 0.08
+    }
+   },
+   "cam": {
+    "on": "sabW",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.4
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.6
+    ],
+    "dy": 0.45
+   },
+   "ui": [
+    {
+     "type": "tag",
+     "at": "sabrina",
+     "who": "sabW",
+     "text": "SABRINA"
+    },
+    {
+     "type": "sms",
+     "at": "story",
+     "fromName": "Sabrina 💜 (story)",
+     "avatar": "#b89ae8",
+     "status": "avec Ryan 🤍",
+     "text": "Mon cœur m'a emmenée au grec 🥙❤️"
+    }
+   ],
+   "sfx": [
+    [
+     "lux_notif",
+     "story",
+     -4,
+     0
+    ]
+   ],
+   "start": 7.64,
+   "end": 12.42,
+   "words": [
+    {
+     "w": "Et",
+     "s": 7.68,
+     "e": 7.86
+    },
+    {
+     "w": "hier,",
+     "s": 7.86,
+     "e": 8.16
+    },
+    {
+     "w": "Sabrina,",
+     "s": 8.5,
+     "e": 8.78
+    },
+    {
+     "w": "elle",
+     "s": 8.92,
+     "e": 9.02
+    },
+    {
+     "w": "poste",
+     "s": 9.02,
+     "e": 9.32
+    },
+    {
+     "w": "une",
+     "s": 9.32,
+     "e": 9.44
+    },
+    {
+     "w": "story",
+     "s": 9.44,
+     "e": 9.76
+    },
+    {
+     "w": "avec",
+     "s": 9.76,
+     "e": 10.32
+    },
+    {
+     "w": "Ryan.",
+     "s": 10.32,
+     "e": 10.8
+    },
+    {
+     "w": "Mon",
+     "s": 11.46,
+     "e": 11.68
+    },
+    {
+     "w": "cœur",
+     "s": 11.68,
+     "e": 11.98
+    },
+    {
+     "w": "m'a",
+     "s": 11.98,
+     "e": 12.2
+    },
+    {
+     "w": "emmenée",
+     "s": 12.2,
+     "e": 12.42
+    }
+   ],
+   "who": "reine",
+   "vend": 12.42
+  },
+  {
+   "id": "C1",
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "tilt": -0.1,
+     "phone": 0.8
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.2
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.4
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "grec",
+     "text": "AU GREC ?! 🥙",
+     "color": "#ffb02e",
+     "y": 250,
+     "rot": 0.05,
+     "size": 120
+    },
+    {
+     "type": "stamp",
+     "at": "bouffonne",
+     "text": "LA BOUFFONNE 🤡",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.05,
+     "size": 110
+    }
+   ],
+   "shake": true,
+   "start": 12.42,
+   "end": 16.42,
+   "words": [
+    {
+     "w": "au",
+     "s": 12.46,
+     "e": 12.6
+    },
+    {
+     "w": "Grec.",
+     "s": 12.6,
+     "e": 12.84
+    },
+    {
+     "w": "Au",
+     "s": 13.38,
+     "e": 13.54
+    },
+    {
+     "w": "Grec?",
+     "s": 13.54,
+     "e": 14.46
+    },
+    {
+     "w": "Elle",
+     "s": 14.46,
+     "e": 14.58
+    },
+    {
+     "w": "se",
+     "s": 14.58,
+     "e": 14.74
+    },
+    {
+     "w": "prend",
+     "s": 14.74,
+     "e": 14.9
+    },
+    {
+     "w": "pour",
+     "s": 14.9,
+     "e": 15.12
+    },
+    {
+     "w": "qui",
+     "s": 15.12,
+     "e": 15.34
+    },
+    {
+     "w": "cette",
+     "s": 15.34,
+     "e": 15.56
+    },
+    {
+     "w": "bouffonne?",
+     "s": 15.56,
+     "e": 16.42
+    }
+   ],
+   "who": "reine",
+   "vend": 16.42
+  },
+  {
+   "id": "G1",
+   "set": "grec",
+   "do": {
+    "reineG": {
+     "talk": true,
+     "hips": true,
+     "raiseAt": "cité"
+    }
+   },
+   "cam": {
+    "pos": [
+     -1.0,
+     3.8,
+     8.6
+    ],
+    "pos2": [
+     -1.3,
+     3.6,
+     7.2
+    ],
+    "tgt": [
+     -1.0,
+     3.0,
+     0.6
+    ],
+    "fov": 44
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "cité",
+     "text": "TOUTE LA CITÉ 👀",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "size": 110
+    }
+   ],
+   "crowd": {
+    "look": "reineG",
+    "at": "débarqué"
+   },
+   "sfx": [
+    [
+     "slam",
+     "débarqué",
+     -6,
+     0
+    ]
+   ],
+   "start": 16.42,
+   "end": 19.7,
+   "words": [
+    {
+     "w": "Donc",
+     "s": 16.46,
+     "e": 16.72
+    },
+    {
+     "w": "j'ai",
+     "s": 16.72,
+     "e": 17.1
+    },
+    {
+     "w": "débarqué",
+     "s": 17.1,
+     "e": 17.58
+    },
+    {
+     "w": "au",
+     "s": 17.58,
+     "e": 17.74
+    },
+    {
+     "w": "Grec,",
+     "s": 17.74,
+     "e": 17.94
+    },
+    {
+     "w": "avec",
+     "s": 18.22,
+     "e": 18.46
+    },
+    {
+     "w": "toute",
+     "s": 18.46,
+     "e": 18.84
+    },
+    {
+     "w": "la",
+     "s": 18.84,
+     "e": 19.06
+    },
+    {
+     "w": "cité.",
+     "s": 19.06,
+     "e": 19.38
+    }
+   ],
+   "who": "reine",
+   "vend": 19.7
+  },
+  {
+   "id": "R1",
+   "set": "grec",
+   "do": {
+    "rolandeG": {
+     "talk": true,
+     "hips": true,
+     "look": 0.2
+    }
+   },
+   "cam": {
+    "on": "rolandeG",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.6
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.8
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "tag",
+     "at": "gilet",
+     "who": "rolandeG",
+     "text": "MME ROLANDE"
+    },
+    {
+     "type": "stamp",
+     "at": "rate",
+     "text": "ELLE RATE PAS ÇA 🍿",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": 0.05,
+     "size": 100
+    }
+   ],
+   "crowd": {
+    "look": "reineG",
+    "at": 0
+   },
+   "start": 19.7,
+   "end": 22.4,
+   "words": [
+    {
+     "w": "J'ai",
+     "s": 19.74,
+     "e": 19.96
+    },
+    {
+     "w": "pris",
+     "s": 19.96,
+     "e": 20.12
+    },
+    {
+     "w": "mon",
+     "s": 20.12,
+     "e": 20.28
+    },
+    {
+     "w": "gilet,",
+     "s": 20.28,
+     "e": 20.58
+    },
+    {
+     "w": "ma",
+     "s": 20.66,
+     "e": 20.74
+    },
+    {
+     "w": "fille.",
+     "s": 20.74,
+     "e": 20.96
+    },
+    {
+     "w": "Je",
+     "s": 21.22,
+     "e": 21.32
+    },
+    {
+     "w": "rate",
+     "s": 21.32,
+     "e": 21.44
+    },
+    {
+     "w": "pas",
+     "s": 21.44,
+     "e": 21.72
+    },
+    {
+     "w": "ça.",
+     "s": 21.72,
+     "e": 21.96
+    }
+   ],
+   "who": "reine",
+   "vend": 22.4
+  },
+  {
+   "id": "G2",
+   "set": "grec",
+   "do": {
+    "reineG": {
+     "talk": true,
+     "bothAt": "pleurer",
+     "tilt": -0.1
+    }
+   },
+   "cam": {
+    "on": "reineG",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.4
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.6
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "cassé",
+     "text": "RÈGLE N°3 ❌",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.06,
+     "size": 120,
+     "until": "ryan"
+    },
+    {
+     "type": "stamp",
+     "at": "ex",
+     "text": "C'EST MON EX 💔",
+     "color": "#ff8ac0",
+     "y": 250,
+     "rot": 0.05,
+     "size": 110,
+     "until": "pleurer"
+    },
+    {
+     "type": "stamp",
+     "at": "pleurer",
+     "text": "VA PLEURER CHEZ TA DARONNE 😭",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.05,
+     "size": 70
+    }
+   ],
+   "shake": true,
+   "crowd": {
+    "look": "reineG",
+    "at": 0
+   },
+   "start": 22.4,
+   "end": 27.68,
+   "words": [
+    {
+     "w": "Sabrina,",
+     "s": 22.44,
+     "e": 22.86
+    },
+    {
+     "w": "t'as",
+     "s": 23.18,
+     "e": 23.28
+    },
+    {
+     "w": "cassé",
+     "s": 23.28,
+     "e": 23.66
+    },
+    {
+     "w": "la",
+     "s": 23.66,
+     "e": 23.8
+    },
+    {
+     "w": "règle",
+     "s": 23.8,
+     "e": 23.94
+    },
+    {
+     "w": "numéro",
+     "s": 23.94,
+     "e": 24.2
+    },
+    {
+     "w": "3.",
+     "s": 24.2,
+     "e": 24.62
+    },
+    {
+     "w": "Ryan,",
+     "s": 24.98,
+     "e": 25.34
+    },
+    {
+     "w": "c'est",
+     "s": 25.54,
+     "e": 25.76
+    },
+    {
+     "w": "mon",
+     "s": 25.76,
+     "e": 26.0
+    },
+    {
+     "w": "ex.",
+     "s": 26.0,
+     "e": 26.26
+    },
+    {
+     "w": "Va",
+     "s": 26.64,
+     "e": 26.72
+    },
+    {
+     "w": "pleurer",
+     "s": 26.72,
+     "e": 26.96
+    },
+    {
+     "w": "chez",
+     "s": 26.96,
+     "e": 27.14
+    },
+    {
+     "w": "ta",
+     "s": 27.14,
+     "e": 27.26
+    },
+    {
+     "w": "daronne.",
+     "s": 27.26,
+     "e": 27.68
+    }
+   ],
+   "who": "reine",
+   "vend": 27.68
+  },
+  {
+   "id": "Y1",
+   "set": "grec",
+   "do": {
+    "ryanG": {
+     "talk": true,
+     "look": 0.1
+    }
+   },
+   "cam": {
+    "on": "ryanG",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.6
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.8
+    ],
+    "dy": 0.6
+   },
+   "ui": [
+    {
+     "type": "tag",
+     "at": "cookie",
+     "who": "ryanG",
+     "text": "RYAN"
+    },
+    {
+     "type": "stamp",
+     "at": "jamais",
+     "text": "JAMAIS SORTIS ENSEMBLE 💀",
+     "color": "#7ad7ff",
+     "y": 250,
+     "rot": -0.05,
+     "size": 90,
+     "until": "vent"
+    },
+    {
+     "type": "stamp",
+     "at": "vent",
+     "text": "UN VENT EN 4E 🌬️",
+     "color": "#ffffff",
+     "y": 250,
+     "rot": 0.05,
+     "size": 110
+    }
+   ],
+   "crowd": {
+    "look": "ryanG",
+    "at": 0
+   },
+   "sfx": [
+    [
+     "record_scratch",
+     "jamais",
+     -4,
+     0
+    ]
+   ],
+   "start": 27.68,
+   "end": 32.6,
+   "words": [
+    {
+     "w": "Cookie,",
+     "s": 27.72,
+     "e": 28.4
+    },
+    {
+     "w": "on",
+     "s": 29.04,
+     "e": 29.16
+    },
+    {
+     "w": "n'est",
+     "s": 29.16,
+     "e": 29.26
+    },
+    {
+     "w": "jamais",
+     "s": 29.26,
+     "e": 29.48
+    },
+    {
+     "w": "sortis",
+     "s": 29.48,
+     "e": 29.9
+    },
+    {
+     "w": "ensemble.",
+     "s": 29.9,
+     "e": 30.2
+    },
+    {
+     "w": "Tu",
+     "s": 30.76,
+     "e": 30.86
+    },
+    {
+     "w": "m'as",
+     "s": 30.86,
+     "e": 31.0
+    },
+    {
+     "w": "mis",
+     "s": 31.0,
+     "e": 31.12
+    },
+    {
+     "w": "un",
+     "s": 31.12,
+     "e": 31.26
+    },
+    {
+     "w": "vent",
+     "s": 31.26,
+     "e": 31.5
+    },
+    {
+     "w": "en",
+     "s": 31.5,
+     "e": 31.6
+    },
+    {
+     "w": "quatrième.",
+     "s": 31.6,
+     "e": 32.22
+    }
+   ],
+   "who": "reine",
+   "vend": 32.6
+  },
+  {
+   "id": "K1",
+   "set": "grec",
+   "do": {
+    "kenzaG": {
+     "talk": true,
+     "hips": true,
+     "look": -0.2
+    }
+   },
+   "cam": {
+    "on": "kenzaG",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.6
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.8
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "honte",
+     "text": "LA HONTE 😭😭",
+     "color": "#ff8ac0",
+     "y": 250,
+     "rot": -0.06,
+     "size": 130
+    }
+   ],
+   "crowd": {
+    "look": "reineG",
+    "at": 0
+   },
+   "sfx": [
+    [
+     "laugh_crowd",
+     "honte",
+     -8,
+     0
+    ]
+   ],
+   "start": 32.6,
+   "end": 34.94,
+   "words": [
+    {
+     "w": "Mais",
+     "s": 32.64,
+     "e": 33.12
+    },
+    {
+     "w": "la",
+     "s": 33.12,
+     "e": 33.78
+    },
+    {
+     "w": "honte!",
+     "s": 33.78,
+     "e": 34.94
+    }
+   ],
+   "who": "reine",
+   "vend": 34.94
+  },
+  {
+   "id": "E1",
+   "set": "grec",
+   "do": {
+    "reineG": {
+     "talk": true,
+     "hips": true,
+     "tilt": 0.12,
+     "raiseAt": "queen"
+    }
+   },
+   "cam": {
+    "on": "reineG",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.4
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.6
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "règle",
+     "text": "RÈGLE N°5 👑",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "size": 120,
+     "until": "ryan"
+    },
+    {
+     "type": "crown",
+     "at": "queen",
+     "who": "reineG"
+    },
+    {
+     "type": "stamp",
+     "at": "samedi",
+     "text": "T'ES LIBRE SAMEDI ? 😏",
+     "color": "#ff8ac0",
+     "y": 250,
+     "rot": 0.05,
+     "size": 100,
+     "until": "parlé"
+    }
+   ],
+   "crowd": {
+    "look": "reineG",
+    "at": 0
+   },
+   "start": 34.94,
+   "end": 41.02,
+   "words": [
+    {
+     "w": "Règle",
+     "s": 34.98,
+     "e": 35.3
+    },
+    {
+     "w": "numéro",
+     "s": 35.3,
+     "e": 35.52
+    },
+    {
+     "w": "5,",
+     "s": 35.52,
+     "e": 36.04
+    },
+    {
+     "w": "la",
+     "s": 36.36,
+     "e": 36.5
+    },
+    {
+     "w": "queen",
+     "s": 36.5,
+     "e": 36.8
+    },
+    {
+     "w": "a",
+     "s": 36.8,
+     "e": 37.12
+    },
+    {
+     "w": "toujours",
+     "s": 37.12,
+     "e": 37.56
+    },
+    {
+     "w": "raison.",
+     "s": 37.56,
+     "e": 38.06
+    },
+    {
+     "w": "Ryan,",
+     "s": 38.5,
+     "e": 39.12
+    },
+    {
+     "w": "t'es",
+     "s": 39.68,
+     "e": 39.94
+    },
+    {
+     "w": "libre",
+     "s": 39.94,
+     "e": 40.12
+    },
+    {
+     "w": "samedi?",
+     "s": 40.12,
+     "e": 41.02
+    }
+   ],
+   "who": "reine",
+   "vend": 41.02
+  },
+  {
+   "id": "E2",
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "hips": true,
+     "tilt": 0.12
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.2
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.4
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "crown",
+     "at": "queen",
+     "who": "reineCh"
+    },
+    {
+     "type": "stamp",
+     "at": "parlé",
+     "text": "LA QUEEN A PARLÉ. 👑",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.04,
+     "size": 100
+    },
+    {
+     "type": "sub",
+     "at": "parlé",
+     "d": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "lux_hit",
+     "parlé",
+     -6,
+     1
+    ]
+   ],
+   "start": 41.02,
+   "end": 42.82,
+   "words": [
+    {
+     "w": "La",
+     "s": 41.06,
+     "e": 41.28
+    },
+    {
+     "w": "queen",
+     "s": 41.28,
+     "e": 41.52
+    },
+    {
+     "w": "a",
+     "s": 41.52,
+     "e": 41.66
+    },
+    {
+     "w": "parlé.",
+     "s": 41.66,
+     "e": 41.92
+    }
+   ],
+   "who": "reine",
+   "vend": 43.32
+  }
+ ],
+ "cues": [
+  {
+   "sfx": "reload",
+   "t": 0.55
+  },
+  {
+   "sfx": "whoosh_fast",
+   "t": 0.95
+  },
+  {
+   "sfx": "slam",
+   "t": 1.32
+  },
+  {
+   "sfx": "boom",
+   "t": 1.32
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 0.3
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 0.05
+  },
+  {
+   "sfx": "lux_shimmer",
+   "t": 2.5
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 3.53
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 5.69
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 2.5
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 7.66
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 8.89
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 10.14
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 11.39
+  },
+  {
+   "sfx": "lux_pop",
+   "t": 8.5
+  },
+  {
+   "sfx": "lux_notif",
+   "t": 9.44
+  },
+  {
+   "sfx": "lux_notif",
+   "t": 9.44
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 12.44
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 13.67
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 14.92
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 12.63
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 15.59
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 16.44
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 17.67
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 18.92
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 19.09
+  },
+  {
+   "sfx": "slam",
+   "t": 17.1
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 19.72
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 20.95
+  },
+  {
+   "sfx": "lux_pop",
+   "t": 20.28
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 21.35
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 22.42
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 23.65
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 24.9
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 26.15
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 23.31
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 26.03
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 26.75
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 27.7
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 28.93
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 30.18
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 31.43
+  },
+  {
+   "sfx": "lux_pop",
+   "t": 27.72
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 29.29
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 31.29
+  },
+  {
+   "sfx": "record_scratch",
+   "t": 29.26
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 32.62
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 33.85
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 33.81
+  },
+  {
+   "sfx": "laugh_crowd",
+   "t": 33.78
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 34.96
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 36.19
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 37.44
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 38.69
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 39.94
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 35.01
+  },
+  {
+   "sfx": "lux_shimmer",
+   "t": 36.5
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 40.15
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 41.04
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 42.27
+  },
+  {
+   "sfx": "lux_shimmer",
+   "t": 41.28
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 41.69
+  },
+  {
+   "sfx": "lux_shimmer",
+   "t": 41.66
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 41.66
+  }
+ ]
+}

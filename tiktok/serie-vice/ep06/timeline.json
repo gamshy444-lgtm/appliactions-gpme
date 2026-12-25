@@ -1,0 +1,1652 @@
+{
+ "total": 37.02,
+ "fps": 30,
+ "shots": [
+  {
+   "id": "H1",
+   "set": "fete",
+   "do": {
+    "reineF": {
+     "talk": true,
+     "hips": true,
+     "look": 0.3
+    },
+    "sabF": {
+     "look": -0.3,
+     "hips": true
+    }
+   },
+   "crowd": {
+    "look": "sabF",
+    "at": 0
+   },
+   "cam": {
+    "pos": [
+     0.4,
+     4.6,
+     12.0
+    ],
+    "pos2": [
+     0.2,
+     4.2,
+     9.4
+    ],
+    "tgt": [
+     0,
+     3.0,
+     0.5
+    ],
+    "fov": 40
+   },
+   "ui": [
+    {
+     "type": "hook",
+     "at": 0,
+     "lines": [
+      "800 € DE CAGNOTTE…",
+      "*ELLE AURA UN TICKET DE BUS.*"
+     ],
+     "y": 300,
+     "size": 80,
+     "until": 2.6
+    },
+    {
+     "type": "pot",
+     "at": 0.25,
+     "title": "Cagnotte · 20 ans de Sabrina 🎂",
+     "sub": "organisée par la queen 👑",
+     "amount": 800,
+     "y": 1080,
+     "until": 2.6
+    }
+   ],
+   "start": 0.0,
+   "end": 2.82,
+   "words": [
+    {
+     "w": "Dans",
+     "s": 0.12,
+     "e": 0.36
+    },
+    {
+     "w": "ma",
+     "s": 0.36,
+     "e": 0.56
+    },
+    {
+     "w": "ville,",
+     "s": 0.56,
+     "e": 1.0
+    },
+    {
+     "w": "quand",
+     "s": 1.34,
+     "e": 1.44
+    },
+    {
+     "w": "tu",
+     "s": 1.44,
+     "e": 1.58
+    },
+    {
+     "w": "fais",
+     "s": 1.58,
+     "e": 1.7
+    },
+    {
+     "w": "une",
+     "s": 1.7,
+     "e": 1.84
+    },
+    {
+     "w": "cagnotte",
+     "s": 1.84,
+     "e": 2.16
+    },
+    {
+     "w": "pour",
+     "s": 2.16,
+     "e": 2.28
+    },
+    {
+     "w": "une",
+     "s": 2.28,
+     "e": 2.4
+    },
+    {
+     "w": "copine,",
+     "s": 2.4,
+     "e": 2.8
+    }
+   ],
+   "who": "reine",
+   "vend": 2.82
+  },
+  {
+   "id": "H2",
+   "set": "cite",
+   "city": true,
+   "do": {
+    "reineCite": {
+     "talk": true,
+     "hips": true,
+     "raiseAt": "Clock"
+    }
+   },
+   "cam": {
+    "on": "reineCite",
+    "a": [
+     0.35,
+     -0.3,
+     4.4
+    ],
+    "b": [
+     0.2,
+     -0.3,
+     3.6
+    ],
+    "dy": 0.42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "compter",
+     "text": "FAUT SAVOIR COMPTER.",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "size": 90,
+     "until": "Clock"
+    },
+    {
+     "type": "stamp",
+     "at": "Clock",
+     "text": "CLOCK IT",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": -0.1
+    },
+    {
+     "type": "hit",
+     "at": "Clock"
+    }
+   ],
+   "start": 2.82,
+   "end": 5.22,
+   "words": [
+    {
+     "w": "faut",
+     "s": 3.0,
+     "e": 3.22
+    },
+    {
+     "w": "savoir",
+     "s": 3.22,
+     "e": 3.46
+    },
+    {
+     "w": "compter!",
+     "s": 3.46,
+     "e": 4.34
+    },
+    {
+     "w": "Clock",
+     "s": 4.34,
+     "e": 4.54
+    },
+    {
+     "w": "it!",
+     "s": 4.54,
+     "e": 5.22
+    }
+   ],
+   "who": "reine",
+   "vend": 5.22
+  },
+  {
+   "id": "Q1",
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "phone": 0.9,
+     "look": -0.1,
+     "tilt": 0.1
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.6,
+     -0.7,
+     7.4
+    ],
+    "b": [
+     0.4,
+     -0.7,
+     6.4
+    ],
+    "dy": 1.3
+   },
+   "ui": [
+    {
+     "type": "pot",
+     "at": "cagnotte",
+     "title": "Cagnotte · 20 ans de Sabrina 🎂",
+     "sub": "organisée par la queen 👑",
+     "amount": 800,
+     "y": 1030
+    },
+    {
+     "type": "stamp",
+     "at": "800",
+     "text": "800 € !",
+     "color": "#2fd06a",
+     "y": 250,
+     "rot": -0.06,
+     "size": 140
+    },
+    {
+     "type": "hit",
+     "at": "800"
+    }
+   ],
+   "start": 5.22,
+   "end": 9.47,
+   "words": [
+    {
+     "w": "Pour",
+     "s": 5.4,
+     "e": 5.52
+    },
+    {
+     "w": "les",
+     "s": 5.52,
+     "e": 5.66
+    },
+    {
+     "w": "20",
+     "s": 5.66,
+     "e": 5.88
+    },
+    {
+     "w": "ans",
+     "s": 5.88,
+     "e": 6.02
+    },
+    {
+     "w": "de",
+     "s": 6.02,
+     "e": 6.08
+    },
+    {
+     "w": "Sabrina,",
+     "s": 6.08,
+     "e": 6.34
+    },
+    {
+     "w": "j'organise",
+     "s": 6.72,
+     "e": 7.18
+    },
+    {
+     "w": "la",
+     "s": 7.18,
+     "e": 7.34
+    },
+    {
+     "w": "cagnotte.",
+     "s": 7.34,
+     "e": 7.8
+    },
+    {
+     "w": "800",
+     "s": 8.06,
+     "e": 8.42
+    },
+    {
+     "w": "euros!",
+     "s": 8.42,
+     "e": 9.47
+    }
+   ],
+   "who": "reine",
+   "vend": 9.47
+  },
+  {
+   "id": "S1",
+   "set": "fenetre",
+   "do": {
+    "sabW": {
+     "phone": 1,
+     "look": 0.15,
+     "talk": true
+    }
+   },
+   "cam": {
+    "on": "sabW",
+    "a": [
+     0.3,
+     -0.15,
+     6.0
+    ],
+    "b": [
+     0.15,
+     -0.15,
+     5.2
+    ],
+    "dy": 0.5
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "2",
+     "text": "2 JOURS AVANT…",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "size": 100,
+     "until": "connasse"
+    },
+    {
+     "type": "tag",
+     "at": "connasse",
+     "who": "sabW",
+     "text": "SABRINA",
+     "sub": "(au téléphone 📞)"
+    }
+   ],
+   "start": 9.47,
+   "end": 12.37,
+   "words": [
+    {
+     "w": "2",
+     "s": 9.62,
+     "e": 9.88
+    },
+    {
+     "w": "jours",
+     "s": 9.88,
+     "e": 10.02
+    },
+    {
+     "w": "avant,",
+     "s": 10.02,
+     "e": 10.32
+    },
+    {
+     "w": "j'entends",
+     "s": 10.56,
+     "e": 10.8
+    },
+    {
+     "w": "cette",
+     "s": 10.8,
+     "e": 11.02
+    },
+    {
+     "w": "connasse",
+     "s": 11.02,
+     "e": 11.48
+    },
+    {
+     "w": "au",
+     "s": 11.48,
+     "e": 11.6
+    },
+    {
+     "w": "téléphone.",
+     "s": 11.6,
+     "e": 11.98
+    }
+   ],
+   "who": "reine",
+   "vend": 12.37
+  },
+  {
+   "id": "S2",
+   "set": "fenetre",
+   "shake": true,
+   "do": {
+    "sabW": {
+     "phone": 1,
+     "talk": true,
+     "look": -0.1,
+     "nod": 0.1
+    }
+   },
+   "cam": {
+    "on": "sabW",
+    "a": [
+     -0.35,
+     -0.2,
+     6.0
+    ],
+    "b": [
+     -0.2,
+     -0.2,
+     5.2
+    ],
+    "dy": 0.5
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "crevarde",
+     "text": "« C'EST UNE CREVARDE »",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.04,
+     "size": 80,
+     "until": "garder"
+    },
+    {
+     "type": "stamp",
+     "at": "garder",
+     "text": "« ELLE VA TOUT GARDER »",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.04,
+     "size": 80
+    },
+    {
+     "type": "hit",
+     "at": "garder"
+    }
+   ],
+   "start": 12.37,
+   "end": 14.57,
+   "words": [
+    {
+     "w": "Elle,",
+     "s": 12.5,
+     "e": 12.64
+    },
+    {
+     "w": "c'est",
+     "s": 12.84,
+     "e": 12.88
+    },
+    {
+     "w": "une",
+     "s": 12.88,
+     "e": 13.0
+    },
+    {
+     "w": "crevarde.",
+     "s": 13.0,
+     "e": 13.48
+    },
+    {
+     "w": "Elle",
+     "s": 13.6,
+     "e": 13.68
+    },
+    {
+     "w": "va",
+     "s": 13.68,
+     "e": 13.8
+    },
+    {
+     "w": "tout",
+     "s": 13.8,
+     "e": 14.04
+    },
+    {
+     "w": "garder.",
+     "s": 14.04,
+     "e": 14.32
+    }
+   ],
+   "who": "reine",
+   "vend": 14.57
+  },
+  {
+   "id": "Q2",
+   "set": "chambre",
+   "shake": true,
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "bothAt": "vice",
+     "tilt": -0.1
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.3,
+     -0.2,
+     4.2
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.4
+    ],
+    "dy": 0.6
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "vice",
+     "text": "QUE DU VICE",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.08,
+     "until": "Period"
+    },
+    {
+     "type": "stamp",
+     "at": "Period",
+     "text": "PERIOD.",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": 0.07
+    },
+    {
+     "type": "hit",
+     "at": "Period"
+    }
+   ],
+   "start": 14.57,
+   "end": 16.67,
+   "words": [
+    {
+     "w": "Elle",
+     "s": 14.72,
+     "e": 14.84
+    },
+    {
+     "w": "a",
+     "s": 14.84,
+     "e": 14.96
+    },
+    {
+     "w": "que",
+     "s": 14.96,
+     "e": 15.16
+    },
+    {
+     "w": "du",
+     "s": 15.16,
+     "e": 15.34
+    },
+    {
+     "w": "vice.",
+     "s": 15.34,
+     "e": 15.6
+    },
+    {
+     "w": "Period!",
+     "s": 15.92,
+     "e": 16.67
+    }
+   ],
+   "who": "reine",
+   "vend": 16.67
+  },
+  {
+   "id": "Q3",
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "hips": true,
+     "tilt": 0.12,
+     "raiseAt": "Ah"
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     -0.4,
+     -0.3,
+     4.6
+    ],
+    "b": [
+     -0.2,
+     -0.3,
+     3.9
+    ],
+    "dy": 0.42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "crevarde",
+     "text": "MOI ? UNE CREVARDE ?",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "size": 90,
+     "until": "Ah"
+    },
+    {
+     "type": "stamp",
+     "at": "Ah",
+     "text": "AH NON, MA BELLE.",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": 0.05,
+     "size": 100
+    }
+   ],
+   "start": 16.67,
+   "end": 19.37,
+   "words": [
+    {
+     "w": "Moi,",
+     "s": 16.82,
+     "e": 17.18
+    },
+    {
+     "w": "une",
+     "s": 17.38,
+     "e": 17.5
+    },
+    {
+     "w": "crevarde?",
+     "s": 17.5,
+     "e": 18.38
+    },
+    {
+     "w": "Ah",
+     "s": 18.38,
+     "e": 18.6
+    },
+    {
+     "w": "non,",
+     "s": 18.6,
+     "e": 18.74
+    },
+    {
+     "w": "ma",
+     "s": 18.84,
+     "e": 18.94
+    },
+    {
+     "w": "belle!",
+     "s": 18.94,
+     "e": 19.37
+    }
+   ],
+   "who": "reine",
+   "vend": 19.37
+  },
+  {
+   "id": "F1",
+   "set": "fete",
+   "do": {
+    "reineF": {
+     "talk": true,
+     "hips": true,
+     "look": 0.3,
+     "raiseAt": "enveloppe"
+    },
+    "sabF": {
+     "look": -0.3,
+     "tilt": 0.06
+    }
+   },
+   "crowd": {
+    "look": "sabF",
+    "at": 0
+   },
+   "cam": {
+    "pos": [
+     -0.2,
+     4.0,
+     7.6
+    ],
+    "pos2": [
+     -0.1,
+     3.9,
+     6.4
+    ],
+    "tgt": [
+     0,
+     3.3,
+     0.5
+    ],
+    "fov": 42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "jour",
+     "text": "LE JOUR J 🎂",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "until": "enveloppe"
+    },
+    {
+     "type": "stamp",
+     "at": "enveloppe",
+     "text": "UNE ENVELOPPE ✉️",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": 0.05,
+     "until": "ticket"
+    },
+    {
+     "type": "stamp",
+     "at": "ticket",
+     "text": "1 TICKET DE BUS 🚌",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.06,
+     "size": 86
+    },
+    {
+     "type": "hit",
+     "at": "ticket"
+    }
+   ],
+   "start": 19.37,
+   "end": 23.62,
+   "words": [
+    {
+     "w": "Le",
+     "s": 19.52,
+     "e": 19.66
+    },
+    {
+     "w": "jour",
+     "s": 19.66,
+     "e": 19.86
+    },
+    {
+     "w": "J,",
+     "s": 19.86,
+     "e": 20.1
+    },
+    {
+     "w": "je",
+     "s": 20.24,
+     "e": 20.4
+    },
+    {
+     "w": "lui",
+     "s": 20.4,
+     "e": 20.54
+    },
+    {
+     "w": "donne",
+     "s": 20.54,
+     "e": 20.76
+    },
+    {
+     "w": "une",
+     "s": 20.76,
+     "e": 20.94
+    },
+    {
+     "w": "enveloppe.",
+     "s": 20.94,
+     "e": 21.38
+    },
+    {
+     "w": "Dedans,",
+     "s": 21.6,
+     "e": 21.94
+    },
+    {
+     "w": "un",
+     "s": 22.28,
+     "e": 22.4
+    },
+    {
+     "w": "ticket",
+     "s": 22.4,
+     "e": 22.56
+    },
+    {
+     "w": "de",
+     "s": 22.56,
+     "e": 22.78
+    },
+    {
+     "w": "bus",
+     "s": 22.78,
+     "e": 22.92
+    },
+    {
+     "w": "et",
+     "s": 22.92,
+     "e": 23.18
+    },
+    {
+     "w": "un",
+     "s": 23.18,
+     "e": 23.34
+    },
+    {
+     "w": "mot.",
+     "s": 23.34,
+     "e": 23.5
+    }
+   ],
+   "who": "reine",
+   "vend": 23.62
+  },
+  {
+   "id": "F2",
+   "set": "fete",
+   "do": {
+    "sabF": {
+     "sad": 0.6,
+     "look": -0.2
+    }
+   },
+   "cam": {
+    "on": "sabF",
+    "a": [
+     0.4,
+     -0.35,
+     4.8
+    ],
+    "b": [
+     0.25,
+     -0.35,
+     4.0
+    ],
+    "dy": 0.6
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "bouffonne",
+     "text": "« BOUFFONNE. »",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.07,
+     "size": 130
+    },
+    {
+     "type": "hit",
+     "at": "bouffonne"
+    }
+   ],
+   "start": 23.62,
+   "end": 25.72,
+   "words": [
+    {
+     "w": "Pour",
+     "s": 23.74,
+     "e": 23.84
+    },
+    {
+     "w": "que",
+     "s": 23.84,
+     "e": 23.98
+    },
+    {
+     "w": "tu",
+     "s": 23.98,
+     "e": 24.12
+    },
+    {
+     "w": "rentres",
+     "s": 24.12,
+     "e": 24.42
+    },
+    {
+     "w": "chez",
+     "s": 24.42,
+     "e": 24.64
+    },
+    {
+     "w": "toi,",
+     "s": 24.64,
+     "e": 24.88
+    },
+    {
+     "w": "bouffonne.",
+     "s": 25.06,
+     "e": 25.38
+    }
+   ],
+   "who": "reine",
+   "vend": 25.72
+  },
+  {
+   "id": "F3",
+   "set": "fete",
+   "do": {
+    "reineF": {
+     "talk": true,
+     "hips": true,
+     "look": 0.25,
+     "tilt": 0.1
+    },
+    "sabF": {
+     "sad": 0.6,
+     "look": -0.3
+    }
+   },
+   "crowd": {
+    "look": "reineF",
+    "at": 0
+   },
+   "cam": {
+    "pos": [
+     0.4,
+     4.6,
+     12.0
+    ],
+    "pos2": [
+     0.2,
+     4.2,
+     9.4
+    ],
+    "tgt": [
+     0,
+     3.0,
+     0.5
+    ],
+    "fov": 40
+   },
+   "ui": [
+    {
+     "type": "pot",
+     "at": "donnés",
+     "title": "Don · Secours populaire ❤️",
+     "sub": "de la part de la queen 👑",
+     "amount": 800,
+     "done": 1,
+     "status": "✓ Don effectué",
+     "y": 1080
+    },
+    {
+     "type": "stamp",
+     "at": "Devant",
+     "text": "DEVANT ELLE.",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.06,
+     "size": 120
+    },
+    {
+     "type": "hit",
+     "at": "Devant"
+    }
+   ],
+   "start": 25.72,
+   "end": 29.52,
+   "words": [
+    {
+     "w": "Et",
+     "s": 25.8,
+     "e": 25.94
+    },
+    {
+     "w": "les",
+     "s": 25.94,
+     "e": 26.04
+    },
+    {
+     "w": "800",
+     "s": 26.04,
+     "e": 26.36
+    },
+    {
+     "w": "euros,",
+     "s": 26.36,
+     "e": 26.68
+    },
+    {
+     "w": "je",
+     "s": 26.88,
+     "e": 27.0
+    },
+    {
+     "w": "les",
+     "s": 27.0,
+     "e": 27.08
+    },
+    {
+     "w": "ai",
+     "s": 27.08,
+     "e": 27.22
+    },
+    {
+     "w": "donnés",
+     "s": 27.22,
+     "e": 27.44
+    },
+    {
+     "w": "au",
+     "s": 27.44,
+     "e": 27.52
+    },
+    {
+     "w": "secours",
+     "s": 27.52,
+     "e": 27.88
+    },
+    {
+     "w": "populaire.",
+     "s": 27.88,
+     "e": 28.44
+    },
+    {
+     "w": "Devant",
+     "s": 28.44,
+     "e": 28.98
+    },
+    {
+     "w": "elle.",
+     "s": 28.98,
+     "e": 29.2
+    }
+   ],
+   "who": "reine",
+   "vend": 29.52
+  },
+  {
+   "id": "H3",
+   "set": "cite",
+   "do": {
+    "reineCite": {
+     "talk": true,
+     "hips": true,
+     "raiseAt": "Magoo"
+    }
+   },
+   "cam": {
+    "on": "reineCite",
+    "a": [
+     0.35,
+     -0.3,
+     4.4
+    ],
+    "b": [
+     0.2,
+     -0.3,
+     3.6
+    ],
+    "dy": 0.42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "Magoo",
+     "text": "MAGOOOO",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.06,
+     "size": 140,
+     "until": "Que"
+    },
+    {
+     "type": "hit",
+     "at": "Magoo"
+    },
+    {
+     "type": "stamp",
+     "at": "vice",
+     "text": "QUE DU VICE",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.06
+    }
+   ],
+   "start": 29.52,
+   "end": 32.07,
+   "words": [
+    {
+     "w": "Magoooo!",
+     "s": 30.08,
+     "e": 30.92
+    },
+    {
+     "w": "Que",
+     "s": 30.92,
+     "e": 31.3
+    },
+    {
+     "w": "du",
+     "s": 31.3,
+     "e": 31.52
+    },
+    {
+     "w": "vice!",
+     "s": 31.52,
+     "e": 32.07
+    }
+   ],
+   "who": "reine",
+   "vend": 32.07
+  },
+  {
+   "id": "P1",
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "hips": true,
+     "tilt": 0.1
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.6,
+     -0.7,
+     7.4
+    ],
+    "b": [
+     0.4,
+     -0.7,
+     6.4
+    ],
+    "dy": 1.3
+   },
+   "ui": [
+    {
+     "type": "poll",
+     "at": "En",
+     "q": "EN TORT OU PAS ?",
+     "a": "LA QUEEN A RAISON",
+     "b": "ELLE ABUSE",
+     "pa": 58,
+     "y": 1010
+    }
+   ],
+   "start": 32.07,
+   "end": 33.67,
+   "words": [
+    {
+     "w": "En",
+     "s": 32.22,
+     "e": 32.36
+    },
+    {
+     "w": "tort",
+     "s": 32.36,
+     "e": 32.54
+    },
+    {
+     "w": "ou",
+     "s": 32.54,
+     "e": 32.68
+    },
+    {
+     "w": "pas?",
+     "s": 32.68,
+     "e": 33.16
+    },
+    {
+     "w": "Dites-moi.",
+     "s": 33.16,
+     "e": 33.52
+    }
+   ],
+   "who": "reine",
+   "vend": 33.67
+  },
+  {
+   "id": "W1",
+   "set": "fenetre",
+   "do": {
+    "sabW": {
+     "phone": 1,
+     "look": 0.1
+    }
+   },
+   "cam": {
+    "on": "sabW",
+    "a": [
+     0.3,
+     -0.15,
+     6.0
+    ],
+    "b": [
+     0.15,
+     -0.15,
+     5.2
+    ],
+    "dy": 0.5
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "plainte",
+     "text": "ELLE A PORTÉ PLAINTE 🚨",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.05,
+     "size": 84,
+     "until": "Abonnez"
+    },
+    {
+     "type": "sub",
+     "at": "Abonnez"
+    }
+   ],
+   "start": 33.67,
+   "end": 36.52,
+   "words": [
+    {
+     "w": "Sabrina",
+     "s": 33.86,
+     "e": 34.22
+    },
+    {
+     "w": "a",
+     "s": 34.22,
+     "e": 34.38
+    },
+    {
+     "w": "porté",
+     "s": 34.38,
+     "e": 34.66
+    },
+    {
+     "w": "plainte.",
+     "s": 34.66,
+     "e": 35.02
+    },
+    {
+     "w": "Abonnez-vous!",
+     "s": 35.24,
+     "e": 36.02
+    }
+   ],
+   "who": "reine",
+   "vend": 37.02
+  }
+ ],
+ "cues": [
+  {
+   "sfx": "lux_whoosh",
+   "t": 1.25
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 2.5
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 0.3
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 0.05
+  },
+  {
+   "sfx": "lux_pop",
+   "t": 0.25
+  },
+  {
+   "sfx": "lux_tick",
+   "t": 0.45
+  },
+  {
+   "sfx": "lux_tick",
+   "t": 0.823
+  },
+  {
+   "sfx": "lux_tick",
+   "t": 1.016
+  },
+  {
+   "sfx": "lux_tick",
+   "t": 1.172
+  },
+  {
+   "sfx": "lux_tick",
+   "t": 1.308
+  },
+  {
+   "sfx": "lux_tick",
+   "t": 1.431
+  },
+  {
+   "sfx": "lux_tick",
+   "t": 1.544
+  },
+  {
+   "sfx": "lux_tick",
+   "t": 1.65
+  },
+  {
+   "sfx": "lux_tick",
+   "t": 1.75
+  },
+  {
+   "sfx": "lux_shimmer",
+   "t": 1.8
+  },
+  {
+   "sfx": "reload",
+   "t": 3.37
+  },
+  {
+   "sfx": "whoosh_fast",
+   "t": 3.77
+  },
+  {
+   "sfx": "slam",
+   "t": 4.14
+  },
+  {
+   "sfx": "boom",
+   "t": 4.14
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 3.49
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 4.37
+  },
+  {
+   "sfx": "clack",
+   "t": 4.29
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 4.59
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 5.24
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 6.47
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 7.72
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 8.97
+  },
+  {
+   "sfx": "lux_pop",
+   "t": 7.34
+  },
+  {
+   "sfx": "lux_tick",
+   "t": 7.54
+  },
+  {
+   "sfx": "lux_tick",
+   "t": 7.913
+  },
+  {
+   "sfx": "lux_tick",
+   "t": 8.106
+  },
+  {
+   "sfx": "lux_tick",
+   "t": 8.262
+  },
+  {
+   "sfx": "lux_tick",
+   "t": 8.398
+  },
+  {
+   "sfx": "lux_tick",
+   "t": 8.521
+  },
+  {
+   "sfx": "lux_tick",
+   "t": 8.634
+  },
+  {
+   "sfx": "lux_tick",
+   "t": 8.74
+  },
+  {
+   "sfx": "lux_tick",
+   "t": 8.84
+  },
+  {
+   "sfx": "lux_shimmer",
+   "t": 8.89
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 8.09
+  },
+  {
+   "sfx": "clack",
+   "t": 8.01
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 8.31
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 9.49
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 10.72
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 11.97
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 9.65
+  },
+  {
+   "sfx": "lux_pop",
+   "t": 11.02
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 12.39
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 13.62
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 13.03
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 14.07
+  },
+  {
+   "sfx": "clack",
+   "t": 13.99
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 14.29
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 14.59
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 15.82
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 15.37
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 15.95
+  },
+  {
+   "sfx": "clack",
+   "t": 15.87
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 16.17
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 16.69
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 17.92
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 17.53
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 18.41
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 19.39
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 20.62
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 21.87
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 23.12
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 19.69
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 20.97
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 22.43
+  },
+  {
+   "sfx": "clack",
+   "t": 22.35
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 22.65
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 23.64
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 24.87
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 25.09
+  },
+  {
+   "sfx": "clack",
+   "t": 25.01
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 25.31
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 25.74
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 26.97
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 28.22
+  },
+  {
+   "sfx": "lux_pop",
+   "t": 27.22
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 28.47
+  },
+  {
+   "sfx": "clack",
+   "t": 28.39
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 28.69
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 29.54
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 30.77
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 30.11
+  },
+  {
+   "sfx": "clack",
+   "t": 30.03
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 30.33
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 31.55
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 32.09
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 33.32
+  },
+  {
+   "sfx": "lux_poll",
+   "t": 32.57
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 33.69
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 34.92
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 36.17
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 34.69
+  },
+  {
+   "sfx": "lux_shimmer",
+   "t": 35.24
+  }
+ ]
+}

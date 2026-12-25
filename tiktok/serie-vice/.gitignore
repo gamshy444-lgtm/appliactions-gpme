@@ -1,0 +1,7 @@
+node_modules/
+ep*/mix.wav
+ep*/part*.log
+ep*/parts.txt
+ep*/part[0-9].mp4
+__pycache__/
+ep*/render.log

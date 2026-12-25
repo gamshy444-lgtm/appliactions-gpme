@@ -1,0 +1,704 @@
+{
+ "titre": "Dubaï… Leclerc",
+ "hook": "« Elle a posté Dubaï » + reflet Leclerc dans les lunettes",
+ "fix": {
+  "Lecler": "LECLERC",
+  "Oèche": "WESH",
+  "Salmito": "SALE MYTHO",
+  "surgelé": "surgelés",
+  "ces": "ses",
+  "Story": "STORY",
+  "à@0": "",
+  "Lina@12.40": "",
+  "Les@13.28": "Les",
+  "Kenza@19.80": "",
+  "Jure@20.52": "Jure",
+  "Lina@34.08": "",
+  "c'est@34.68": "C'est",
+  "Madame@41.74": "",
+  "Rolande@42.02": ""
+ },
+ "beds": {
+  "cite": [
+   "city_people",
+   -3
+  ],
+  "chambre": [
+   "room_tone",
+   -4
+  ],
+  "fenetre": [
+   "night_city",
+   -6
+  ],
+  "palier": [
+   "room_tone",
+   -6
+  ],
+  "fete": [
+   "room_tone",
+   -6
+  ]
+ },
+ "shots": [
+  {
+   "id": "H1",
+   "a": 0.0,
+   "set": "cite",
+   "do": {
+    "reineCite": {
+     "talk": true,
+     "hips": true,
+     "raiseAt": "dubaï"
+    }
+   },
+   "cam": {
+    "on": "reineCite",
+    "a": [
+     0.6,
+     -0.1,
+     9.0
+    ],
+    "b": [
+     0.3,
+     -0.3,
+     4.0
+    ],
+    "dy": 0.45
+   },
+   "ui": [
+    {
+     "type": "hook",
+     "at": 0,
+     "lines": [
+      "DANS MA VILLE…",
+      "*ELLE A POSTÉ « DUBAÏ » 🌴*"
+     ],
+     "y": 300,
+     "until": "jamais"
+    },
+    {
+     "type": "flash",
+     "at": "dubaï"
+    },
+    {
+     "type": "hit",
+     "at": "dubaï"
+    },
+    {
+     "type": "stamp",
+     "at": "jamais",
+     "text": "JAMAIS SORTIE DU 94 💀",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.05,
+     "size": 90
+    }
+   ],
+   "city": true,
+   "sfx": [
+    [
+     "lux_hit",
+     "dubaï",
+     -4,
+     1
+    ]
+   ],
+   "b": 6.0
+  },
+  {
+   "id": "L1",
+   "a": 6.0,
+   "set": "fenetre",
+   "do": {
+    "linaW": {
+     "phone": 1,
+     "look": 0.2,
+     "hips": true
+    }
+   },
+   "cam": {
+    "on": "linaW",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.4
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.6
+    ],
+    "dy": 0.45
+   },
+   "ui": [
+    {
+     "type": "tag",
+     "at": "lina",
+     "who": "linaW",
+     "text": "LINA"
+    },
+    {
+     "type": "sms",
+     "at": "story",
+     "fromName": "Lina ✈️ (story)",
+     "avatar": "#c8a040",
+     "status": "il y a 2 min",
+     "text": "Dubaï mon amour 🌴☀️ piscine 💙"
+    },
+    {
+     "type": "stamp",
+     "at": "piscine",
+     "text": "PISCINE BLEUE 💙",
+     "color": "#7ad7ff",
+     "y": 250,
+     "rot": 0.05,
+     "size": 100
+    }
+   ],
+   "sfx": [
+    [
+     "lux_notif",
+     "story",
+     -4,
+     0
+    ]
+   ],
+   "b": 13.24
+  },
+  {
+   "id": "L2",
+   "a": 13.24,
+   "set": "fenetre",
+   "do": {
+    "linaW": {
+     "talk": true,
+     "phone": 0.6,
+     "hips": true,
+     "tilt": 0.1
+    }
+   },
+   "cam": {
+    "on": "linaW",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.4
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.6
+    ],
+    "dy": 0.45
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "42",
+     "text": "42°C 🥵",
+     "color": "#ff8a3d",
+     "y": 250,
+     "rot": -0.06,
+     "size": 130
+    }
+   ],
+   "b": 16.16
+  },
+  {
+   "id": "C1",
+   "a": 16.16,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "tilt": -0.1
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.2
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.4
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "flash",
+     "at": "décembre"
+    },
+    {
+     "type": "stamp",
+     "at": "décembre",
+     "text": "EN DÉCEMBRE ?! 🥶",
+     "color": "#7ad7ff",
+     "y": 250,
+     "rot": 0.05,
+     "size": 110
+    }
+   ],
+   "shake": true,
+   "b": 19.76
+  },
+  {
+   "id": "K1",
+   "a": 19.76,
+   "set": "fete",
+   "do": {
+    "kenzaF": {
+     "talk": true,
+     "look": 0.1,
+     "hips": true
+    }
+   },
+   "cam": {
+    "on": "kenzaF",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.6
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.8
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "tag",
+     "at": "kenza",
+     "who": "kenzaF",
+     "text": "KENZA"
+    },
+    {
+     "type": "stamp",
+     "at": "cadeau",
+     "text": "MÊME PAS DE CADEAU 😤",
+     "color": "#ff8ac0",
+     "y": 250,
+     "rot": -0.05,
+     "size": 90
+    }
+   ],
+   "b": 23.8
+  },
+  {
+   "id": "Z1",
+   "a": 23.8,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "phone": 0.95,
+     "look": -0.1,
+     "tilt": 0.1
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.6,
+     -0.4,
+     5.6
+    ],
+    "b": [
+     0.4,
+     -0.4,
+     4.7
+    ],
+    "dy": 0.95
+   },
+   "ui": [
+    {
+     "type": "crown",
+     "at": "queen",
+     "who": "reineCh"
+    },
+    {
+     "type": "stamp",
+     "at": "zoomé",
+     "text": "ZOOM 🔍",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "size": 130
+    }
+   ],
+   "sfx": [
+    [
+     "swish_fast",
+     "zoomé",
+     -6,
+     0
+    ]
+   ],
+   "b": 28.18
+  },
+  {
+   "id": "Z2",
+   "a": 28.18,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "phone": 0.95,
+     "look": -0.05
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.15,
+     -0.15,
+     3.0
+    ],
+    "b": [
+     0.1,
+     -0.15,
+     2.4
+    ],
+    "dy": 0.5
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "reflet",
+     "text": "UN REFLET… 👀",
+     "color": "#ffffff",
+     "y": 250,
+     "rot": 0.04,
+     "size": 110
+    }
+   ],
+   "sfx": [
+    [
+     "riser",
+     "lunettes",
+     -10,
+     1
+    ]
+   ],
+   "b": 31.22
+  },
+  {
+   "id": "Z3",
+   "a": 31.22,
+   "set": "cite",
+   "do": {
+    "reineCite": {
+     "talk": true,
+     "tilt": -0.08,
+     "raiseAt": "logo"
+    }
+   },
+   "cam": {
+    "on": "reineCite",
+    "a": [
+     0.25,
+     -0.25,
+     3.6
+    ],
+    "b": [
+     0.15,
+     -0.25,
+     3.0
+    ],
+    "dy": 0.42
+   },
+   "ui": [
+    {
+     "type": "flash",
+     "at": "logo"
+    },
+    {
+     "type": "hit",
+     "at": "logo"
+    },
+    {
+     "type": "stamp",
+     "at": "logo",
+     "text": "LOGO LECLERC 🛒",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.06,
+     "size": 120,
+     "until": "surgel"
+    },
+    {
+     "type": "stamp",
+     "at": "surgel",
+     "text": "RAYON SURGELÉS 🧊",
+     "color": "#7ad7ff",
+     "y": 250,
+     "rot": 0.05,
+     "size": 100
+    }
+   ],
+   "shake": true,
+   "city": true,
+   "sfx": [
+    [
+     "record_scratch",
+     "logo",
+     -4,
+     0
+    ]
+   ],
+   "b": 34.04
+  },
+  {
+   "id": "L3",
+   "a": 34.04,
+   "set": "fenetre",
+   "do": {
+    "linaW": {
+     "talk": true,
+     "both": true,
+     "tilt": -0.1
+    }
+   },
+   "cam": {
+    "on": "linaW",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.4
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.6
+    ],
+    "dy": 0.45
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "lecl",
+     "text": "« Y EN A LÀ-BAS ! » 😭",
+     "color": "#c8a040",
+     "y": 250,
+     "rot": 0.05,
+     "size": 90
+    }
+   ],
+   "b": 37.48
+  },
+  {
+   "id": "C2",
+   "a": 37.48,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "hips": true,
+     "tilt": 0.14
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.2
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.4
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "glaçons",
+     "text": "LE BAC À GLAÇONS 🧊",
+     "color": "#7ad7ff",
+     "y": 250,
+     "rot": -0.05,
+     "size": 100,
+     "until": "salmito"
+    },
+    {
+     "type": "stamp",
+     "at": "salmito",
+     "text": "SALE MYTHO 🤥",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.06,
+     "size": 120
+    }
+   ],
+   "sfx": [
+    [
+     "laugh_crowd",
+     "glaçons",
+     -14,
+     0
+    ]
+   ],
+   "b": 41.7
+  },
+  {
+   "id": "R1",
+   "a": 41.7,
+   "set": "palier",
+   "do": {
+    "rolandeP": {
+     "talk": true,
+     "look": 0.15,
+     "hips": true
+    }
+   },
+   "cam": {
+    "on": "rolandeP",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.6
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.8
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "tag",
+     "at": "madame",
+     "who": "rolandeP",
+     "text": "MME ROLANDE"
+    },
+    {
+     "type": "stamp",
+     "at": "pain",
+     "text": "T'AS OUBLIÉ LE PAIN 🥖",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "size": 100
+    }
+   ],
+   "b": 46.4
+  },
+  {
+   "id": "E1",
+   "a": 46.4,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "hips": true,
+     "tilt": 0.12
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.6,
+     -0.4,
+     5.6
+    ],
+    "b": [
+     0.4,
+     -0.4,
+     4.7
+    ],
+    "dy": 0.95
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "fidélité",
+     "text": "CARTE DE FIDÉLITÉ 💳",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": 0.05,
+     "size": 100
+    }
+   ],
+   "sfx": [
+    [
+     "cash",
+     "fidélité",
+     -8,
+     0
+    ]
+   ],
+   "b": 49.32
+  },
+  {
+   "id": "E2",
+   "a": 49.32,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "tilt": -0.1
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.15,
+     -0.15,
+     3.4
+    ],
+    "b": [
+     0.1,
+     -0.15,
+     2.7
+    ],
+    "dy": 0.5
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "millionnaire",
+     "text": "MILLIONNAIRE ?! 💸",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.04,
+     "size": 110
+    },
+    {
+     "type": "stamp",
+     "at": "millionnaire",
+     "text": "PARTIE 2 ➜",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.04,
+     "size": 140,
+     "d": 1.0,
+     "keepY": true
+    },
+    {
+     "type": "sub",
+     "at": "millionnaire",
+     "d": 1.2
+    }
+   ],
+   "sfx": [
+    [
+     "riser",
+     "millionnaire",
+     -10,
+     1
+    ]
+   ],
+   "b": 53.48
+  }
+ ]
+}

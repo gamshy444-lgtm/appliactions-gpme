@@ -1,0 +1,74 @@
+{
+ "hook": [
+  "NE SORS PAS",
+  "AVEC EUX."
+ ],
+ "lines": [
+  {
+   "bot": [
+    "icons",
+    [
+     [
+      "people",
+      "WH"
+     ]
+    ],
+    "stand"
+   ]
+  },
+  {
+   "bot": [
+    "stand",
+    "shrug"
+   ]
+  },
+  {
+   "top": [
+    "years",
+    "MÊME ENDROIT"
+   ]
+  },
+  {
+   "bot": [
+    "stand",
+    "shock"
+   ]
+  },
+  {
+   "top": [
+    "icons",
+    [
+     [
+      "star",
+      "YE"
+     ]
+    ],
+    "point"
+   ],
+   "bot": [
+    "word",
+    "1 PERSONNE QUI T'ÉLÈVE",
+    "WH"
+   ]
+  },
+  {
+   "top": [
+    "gray",
+    "TROP TARD POUR MOI"
+   ],
+   "bot": [
+    "stand",
+    "shrug"
+   ]
+  },
+  {
+   "top": [
+    "win"
+   ],
+   "bot": [
+    "action",
+    "DEVIENS CETTE PERSONNE"
+   ]
+  }
+ ]
+}

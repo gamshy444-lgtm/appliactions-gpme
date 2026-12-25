@@ -1,0 +1,704 @@
+{
+ "titre": "La copieuse",
+ "hook": "« Elle copie TOUT ce que je poste » → elle recopie même le message caché",
+ "fix": {
+  "«": "",
+  "»": "",
+  "recopié": "recopiée",
+  "Mabel": "ma belle",
+  "000": "",
+  "3@20.16": "3000",
+  "000@20.36": "",
+  "midi@5.00": "midi",
+  "5@5.24": "cinq",
+  "1-1@19.00": "ZINZIN"
+ },
+ "beds": {
+  "parking": [
+   "street",
+   -8
+  ],
+  "clones": [
+   "street",
+   -8
+  ],
+  "chambre": [
+   "room_tone",
+   -4
+  ],
+  "chambreC": [
+   "room_tone",
+   -4
+  ]
+ },
+ "shots": [
+  {
+   "id": "H1",
+   "a": 0.0,
+   "set": "parking",
+   "do": {
+    "reineP": {
+     "talk": true,
+     "hips": true,
+     "tilt": 0.1,
+     "seed": 1,
+     "bothAt": "tout"
+    },
+    "copieP": {
+     "hips": true,
+     "tilt": 0.1,
+     "seed": 1,
+     "bothAt": "tout"
+    }
+   },
+   "cam": {
+    "pos": [
+     0.3,
+     3.9,
+     13.4
+    ],
+    "pos2": [
+     0.0,
+     3.7,
+     12.0
+    ],
+    "tgt": [
+     0,
+     3.2,
+     1.0
+    ],
+    "fov": 40
+   },
+   "ui": [
+    {
+     "type": "hook",
+     "at": 0,
+     "lines": [
+      "DANS MA VILLE…",
+      "*ELLE COPIE TOUT.*"
+     ],
+     "y": 300,
+     "until": "tout"
+    },
+    {
+     "type": "tag",
+     "at": "tout",
+     "who": "copieP",
+     "text": "LA COPIEUSE"
+    },
+    {
+     "type": "crown",
+     "at": "tout",
+     "who": "reineP"
+    }
+   ],
+   "nofade": true,
+   "sfx": [
+    [
+     "lux_flash",
+     "copie",
+     -6,
+     0
+    ]
+   ],
+   "b": 3.32
+  },
+  {
+   "id": "C1",
+   "a": 3.32,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "phone": 0.95,
+     "tilt": 0.12,
+     "seed": 1
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.7
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.9
+    ],
+    "dy": 0.2
+   },
+   "ui": [
+    {
+     "type": "post",
+     "at": 0,
+     "name": "cookie.la.queen",
+     "sub": "vient de poster",
+     "time": "12:00",
+     "col": "#ff5fb7"
+    }
+   ],
+   "nocut": true,
+   "sfx": [
+    [
+     "shutter",
+     "poste",
+     -6,
+     0
+    ]
+   ],
+   "b": 4.52
+  },
+  {
+   "id": "C2",
+   "a": 4.52,
+   "set": "chambreC",
+   "do": {
+    "copieCh": {
+     "phone": 0.95,
+     "tilt": 0.12,
+     "seed": 1
+    }
+   },
+   "cam": {
+    "on": "copieCh",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.7
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.9
+    ],
+    "dy": 0.2
+   },
+   "ui": [
+    {
+     "type": "teinte",
+     "at": 0,
+     "col": "rgba(255,120,170,0.13)"
+    },
+    {
+     "type": "post",
+     "at": 0,
+     "name": "la.copieuse",
+     "sub": "vient de poster",
+     "time": "12:05",
+     "col": "#7ad7ff"
+    }
+   ],
+   "nocut": true,
+   "sfx": [
+    [
+     "shutter",
+     "poste",
+     -6,
+     0
+    ]
+   ],
+   "b": 5.78
+  },
+  {
+   "id": "C3",
+   "a": 5.78,
+   "set": "chambreC",
+   "do": {
+    "copieCh": {
+     "phone": 0.95,
+     "tilt": -0.12,
+     "seed": 1
+    }
+   },
+   "cam": {
+    "on": "copieCh",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.0
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.2
+    ],
+    "dy": 0.5
+   },
+   "ui": [
+    {
+     "type": "filtre",
+     "at": 0
+    }
+   ],
+   "nocut": true,
+   "sfx": [
+    [
+     "lux_tick",
+     0.0,
+     0,
+     0
+    ],
+    [
+     "lux_tick",
+     0.42,
+     0,
+     0
+    ],
+    [
+     "lux_tick",
+     0.84,
+     0,
+     0
+    ]
+   ],
+   "b": 7.18
+  },
+  {
+   "id": "S1",
+   "a": 7.18,
+   "set": "parking",
+   "do": {
+    "reineP": {
+     "talk": true,
+     "tilt": -0.12,
+     "bothAt": "signature"
+    }
+   },
+   "cam": {
+    "on": "reineP",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.3
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.5
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "signature",
+     "text": "MA SIGNATURE ?! 😤",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.05,
+     "size": 110
+    }
+   ],
+   "show": [
+    "reineP"
+   ],
+   "shake": true,
+   "sfx": [
+    [
+     "record_scratch",
+     0.0,
+     -6,
+     0
+    ]
+   ],
+   "b": 9.12
+  },
+  {
+   "id": "S2",
+   "a": 9.12,
+   "set": "clones",
+   "do": {
+    "copie1": {
+     "hips": true,
+     "tilt": 0.1,
+     "seed": 1
+    },
+    "copie2": {
+     "hips": true,
+     "tilt": 0.1,
+     "seed": 1
+    },
+    "copie3": {
+     "hips": true,
+     "tilt": 0.1,
+     "seed": 1
+    },
+    "copie4": {
+     "hips": true,
+     "tilt": 0.1,
+     "seed": 1
+    }
+   },
+   "cam": {
+    "pos": [
+     0,
+     4.2,
+     16.5
+    ],
+    "pos2": [
+     0,
+     4.0,
+     15.0
+    ],
+    "tgt": [
+     0,
+     2.9,
+     1.0
+    ],
+    "fov": 42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "photocopieuse",
+     "text": "PHOTOCOPIEUSE 🖨️",
+     "color": "#7ad7ff",
+     "y": 250,
+     "rot": 0.04,
+     "size": 110
+    }
+   ],
+   "nocut": true,
+   "sfx": [
+    [
+     "paper",
+     "photocopieuse",
+     0,
+     0
+    ],
+    [
+     "lux_pop",
+     0.6,
+     0,
+     0
+    ],
+    [
+     "lux_pop",
+     0.8,
+     0,
+     0
+    ]
+   ],
+   "b": 10.82
+  },
+  {
+   "id": "P1",
+   "a": 10.82,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "tilt": 0.14,
+     "lean": 0.1
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.1
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.3
+    ],
+    "dy": 0.5
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "vidéo",
+     "text": "LE PIÈGE 🤫",
+     "color": "#b04aff",
+     "y": 250,
+     "rot": -0.05,
+     "size": 110,
+     "until": "petit",
+     "keepY": true
+    },
+    {
+     "type": "mini",
+     "at": "petit",
+     "zoom": "abonnez"
+    }
+   ],
+   "nocut": true,
+   "subY": 1570,
+   "sfx": [
+    [
+     "riser",
+     "écrit",
+     -12,
+     0
+    ],
+    [
+     "lux_shimmer",
+     "abonnez",
+     -6,
+     0
+    ]
+   ],
+   "b": 15.38
+  },
+  {
+   "id": "R1",
+   "a": 15.38,
+   "set": "chambreC",
+   "do": {
+    "copieCh": {
+     "phone": 0.95,
+     "tilt": 0.14,
+     "seed": 1,
+     "hips": true
+    }
+   },
+   "cam": {
+    "on": "copieCh",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.7
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.9
+    ],
+    "dy": 0.62
+   },
+   "ui": [
+    {
+     "type": "teinte",
+     "at": 0,
+     "col": "rgba(255,120,170,0.13)"
+    },
+    {
+     "type": "post",
+     "at": 0,
+     "name": "la.copieuse",
+     "sub": "vient de recopier",
+     "time": "12:05",
+     "col": "#7ad7ff"
+    },
+    {
+     "type": "mini",
+     "at": 0,
+     "zoom": "recopi"
+    }
+   ],
+   "nocut": true,
+   "sfx": [
+    [
+     "laugh_crowd",
+     0.0,
+     -10,
+     0
+    ]
+   ],
+   "b": 17.34
+  },
+  {
+   "id": "R2",
+   "a": 17.34,
+   "set": "parking",
+   "do": {
+    "reineP": {
+     "talk": true,
+     "tilt": 0.12,
+     "bothAt": "zinzin"
+    }
+   },
+   "cam": {
+    "on": "reineP",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.2
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.4
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "message",
+     "text": "AVEC MON MESSAGE 😭",
+     "color": "#ff8ac0",
+     "y": 250,
+     "rot": -0.05,
+     "size": 100,
+     "until": "zinzin"
+    },
+    {
+     "type": "flash",
+     "at": "zinzin"
+    },
+    {
+     "type": "hit",
+     "at": "zinzin"
+    },
+    {
+     "type": "stamp",
+     "at": "zinzin",
+     "text": "C'EST ZINZIN ! 🤯",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": 0.06,
+     "size": 130
+    }
+   ],
+   "show": [
+    "reineP"
+   ],
+   "shake": true,
+   "b": 20.12
+  },
+  {
+   "id": "N1",
+   "a": 20.12,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "phone": 0.95,
+     "tilt": -0.1
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.7
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.9
+    ],
+    "dy": 0.1
+   },
+   "ui": [
+    {
+     "type": "count",
+     "at": 0
+    }
+   ],
+   "nocut": true,
+   "sfx": [
+    [
+     "cash",
+     0.7,
+     -8,
+     0
+    ]
+   ],
+   "b": 21.52
+  },
+  {
+   "id": "N2",
+   "a": 21.52,
+   "set": "parking",
+   "do": {
+    "reineP": {
+     "talk": true,
+     "hips": true,
+     "raiseAt": "merci",
+     "ry": 0.5
+    },
+    "copieP": {
+     "sad": 1,
+     "look": -0.3,
+     "tilt": -0.15
+    }
+   },
+   "cam": {
+    "pos": [
+     0.2,
+     3.8,
+     12.6
+    ],
+    "pos2": [
+     0,
+     3.7,
+     11.6
+    ],
+    "tgt": [
+     0,
+     3.2,
+     1.0
+    ],
+    "fov": 40
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "merci",
+     "text": "MERCI MA BELLE 💋",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": -0.05,
+     "size": 110
+    }
+   ],
+   "nocut": true,
+   "b": 22.72
+  },
+  {
+   "id": "E1",
+   "a": 22.72,
+   "set": "parking",
+   "do": {
+    "reineP": {
+     "talk": true,
+     "hips": true,
+     "tilt": 0.12
+    }
+   },
+   "cam": {
+    "on": "reineP",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.3
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.5
+    ],
+    "dy": 0.5
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "queen",
+     "text": "LA QUEEN A PARLÉ. 👑",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": 0.03,
+     "size": 100,
+     "keepY": true
+    },
+    {
+     "type": "sub",
+     "at": "parlé",
+     "d": 0.35
+    }
+   ],
+   "show": [
+    "reineP"
+   ],
+   "nocut": true,
+   "b": 25.02
+  }
+ ]
+}

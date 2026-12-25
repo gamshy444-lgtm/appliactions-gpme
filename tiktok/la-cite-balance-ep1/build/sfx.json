@@ -1,0 +1,18 @@
+{"sounds":[
+ {"name":"impact","want":"a heavy cinematic impact hit, deep boom"},
+ {"name":"clack","want":"fingernails tapping on hard plastic, two quick taps","events":2},
+ {"name":"cash","want":"cash register cha-ching"},
+ {"name":"coins","want":"coins dropping on a table"},
+ {"name":"notif","want":"a phone notification ping"},
+ {"name":"shutter","want":"a camera shutter"},
+ {"name":"whoosh","want":"a fast whoosh for a transition"},
+ {"name":"beeps","want":"scanner beeps, electronic, three beeps","events":3},
+ {"name":"tick","want":"a clock ticking fast, 2 seconds"},
+ {"name":"rain","want":"steady rain on a street, 20 seconds"},
+ {"name":"street","want":"city street ambience, 20 seconds"},
+ {"name":"scratch","want":"a record scratch"},
+ {"name":"paper","want":"paper money rustling"},
+ {"name":"pop","want":"a soft rounded pop, something appearing"},
+ {"name":"riser","want":"a short riser, 1.5 seconds"},
+ {"name":"window","want":"a window sliding open"}
+]}

@@ -1,0 +1,78 @@
+{
+ "hook": [
+  "NE DIS PAS",
+  "« TROP TARD »."
+ ],
+ "lines": [
+  {
+   "bot": [
+    "couch"
+   ]
+  },
+  {
+   "bot": [
+    "icons",
+    [
+     [
+      "laptop",
+      "WH"
+     ]
+    ],
+    "shrug"
+   ]
+  },
+  {
+   "top": [
+    "word",
+    "30 ANS",
+    "OR",
+    "couch"
+   ]
+  },
+  {
+   "bot": [
+    "stand",
+    "shrug"
+   ]
+  },
+  {
+   "top": [
+    "gray",
+    "5 ANS PERDUS"
+   ]
+  },
+  {
+   "bot": [
+    "stand",
+    "shock"
+   ]
+  },
+  {
+   "bot": [
+    "action",
+    "30 MIN / JOUR"
+   ]
+  },
+  {
+   "bot": [
+    "icons",
+    [
+     [
+      "laptop",
+      "YE"
+     ]
+    ],
+    "stand",
+    "happy"
+   ]
+  },
+  {
+   "top": [
+    "win"
+   ],
+   "bot": [
+    "checks"
+   ]
+  }
+ ]
+}

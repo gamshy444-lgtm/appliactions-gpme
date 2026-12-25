@@ -1,0 +1,709 @@
+{
+ "titre": "Mes règles (Partie 1)",
+ "hook": "claquement de doigts, la cité se tait + « DANS MA VILLE… C'EST MES RÈGLES. »",
+ "fix": {
+  "à@1.30": "",
+  "ouèche": "WESH",
+  "gentil": "gentille",
+  "1": "UN",
+  "2": "DEUX",
+  "3": "TROIS",
+  "4": "QUATRE"
+ },
+ "beds": {
+  "cite": [
+   "city_people",
+   -3
+  ],
+  "chambre": [
+   "room_tone",
+   -4
+  ],
+  "fenetre": [
+   "night_city",
+   -5
+  ],
+  "palier": [
+   "room_tone",
+   -6
+  ],
+  "fete": [
+   "city_people",
+   -13
+  ],
+  "parking": [
+   "street",
+   -6
+  ]
+ },
+ "shots": [
+  {
+   "id": "H1",
+   "a": 0.0,
+   "b": 4.28,
+   "set": "cite",
+   "do": {
+    "reineCite": {
+     "talk": true,
+     "hips": true,
+     "raiseAt": "queen"
+    }
+   },
+   "cam": {
+    "on": "reineCite",
+    "a": [
+     0.6,
+     -0.1,
+     9.0
+    ],
+    "b": [
+     0.3,
+     -0.3,
+     4.0
+    ],
+    "dy": 0.45
+   },
+   "ui": [
+    {
+     "type": "hook",
+     "at": 0,
+     "lines": [
+      "DANS MA VILLE…",
+      "*C'EST MES RÈGLES.*"
+     ],
+     "y": 300,
+     "until": 5.7
+    },
+    {
+     "type": "flash",
+     "at": "queen"
+    },
+    {
+     "type": "hit",
+     "at": "queen"
+    },
+    {
+     "type": "crown",
+     "at": "queen",
+     "who": "reineCite"
+    }
+   ],
+   "city": true,
+   "sfx": [
+    [
+     "lux_hit",
+     "queen",
+     -4,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "H2",
+   "a": 4.28,
+   "b": 7.52,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "bothAt": "pleurer",
+     "tilt": -0.1
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.3,
+     -0.2,
+     4.2
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.4
+    ],
+    "dy": 0.6
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "pleurer",
+     "text": "VA PLEURER CHEZ TA DARONNE 😭",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.05,
+     "size": 70
+    }
+   ],
+   "shake": true
+  },
+  {
+   "id": "K1",
+   "a": 7.52,
+   "b": 14.82,
+   "set": "fete",
+   "do": {
+    "reineF": {
+     "talk": true,
+     "hips": true,
+     "look": 0.3
+    },
+    "kenzaF": {
+     "look": -0.3,
+     "hips": true
+    }
+   },
+   "cam": {
+    "pos": [
+     0.4,
+     4.6,
+     12.0
+    ],
+    "pos2": [
+     0.2,
+     4.2,
+     9.4
+    ],
+    "tgt": [
+     0,
+     3.0,
+     0.5
+    ],
+    "fov": 40
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "Règle",
+     "text": "RÈGLE N°1",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.06,
+     "size": 110,
+     "until": "Mais"
+    },
+    {
+     "type": "tag",
+     "at": "Kenza",
+     "who": "kenzaF",
+     "text": "KENZA",
+     "until": "ROSE"
+    },
+    {
+     "type": "stamp",
+     "at": "ROSE",
+     "d": 0.0,
+     "text": "EN ROSE ?! 💀",
+     "color": "#ff8ac0",
+     "y": 250,
+     "rot": 0.05,
+     "size": 100
+    }
+   ],
+   "crowd": {
+    "look": "kenzaF",
+    "at": "ROSE"
+   }
+  },
+  {
+   "id": "K2",
+   "a": 14.82,
+   "b": 18.08,
+   "set": "fete",
+   "do": {
+    "kenzaF": {
+     "sad": 0.7,
+     "look": -0.2
+    }
+   },
+   "cam": {
+    "on": "kenzaF",
+    "a": [
+     0.4,
+     -0.6,
+     5.6
+    ],
+    "b": [
+     0.25,
+     -0.6,
+     4.6
+    ],
+    "dy": 0.9
+   },
+   "ui": [
+    {
+     "type": "hit",
+     "at": "raisin"
+    },
+    {
+     "type": "stamp",
+     "at": "Oups",
+     "text": "OUPS 🍇",
+     "color": "#b04aff",
+     "y": 250,
+     "rot": -0.08,
+     "size": 120
+    }
+   ],
+   "stain": "raisin",
+   "shake": true,
+   "sfx": [
+    [
+     "pop",
+     "raisin",
+     -2,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "R1",
+   "a": 18.08,
+   "b": 21.24,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "phone": 0.9,
+     "look": -0.1,
+     "tilt": 0.1
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.6,
+     -0.4,
+     5.6
+    ],
+    "b": [
+     0.4,
+     -0.4,
+     4.7
+    ],
+    "dy": 0.95
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "Règle",
+     "text": "RÈGLE N°2",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": 0.05,
+     "size": 110
+    },
+    {
+     "type": "emoji",
+     "at": "TOUTES",
+     "text": "❤️",
+     "x": 860,
+     "y": 760,
+     "size": 130
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "a": 21.24,
+   "b": 23.16,
+   "set": "palier",
+   "do": {
+    "ryanP": {
+     "phone": 1,
+     "look": 0.15
+    }
+   },
+   "cam": {
+    "on": "ryanP",
+    "a": [
+     0.3,
+     -0.3,
+     5.6
+    ],
+    "b": [
+     0.15,
+     -0.3,
+     4.6
+    ],
+    "dy": 0.7
+   },
+   "ui": [
+    {
+     "type": "tag",
+     "at": "Ryan",
+     "who": "ryanP",
+     "text": "RYAN"
+    },
+    {
+     "type": "stamp",
+     "at": "oublié",
+     "text": "0 LIKE 💔",
+     "color": "#7ad7ff",
+     "y": 250,
+     "rot": -0.05,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "id": "R3",
+   "a": 23.16,
+   "b": 27.1,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "phone": 0.9,
+     "look": -0.15,
+     "tilt": 0.12
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.6,
+     -0.4,
+     5.6
+    ],
+    "b": [
+     0.4,
+     -0.4,
+     4.7
+    ],
+    "dy": 0.95
+   },
+   "ui": [
+    {
+     "type": "sms",
+     "at": "posté",
+     "fromName": "Groupe Bât. B 🏢 (48)",
+     "avatar": "#2a5ab8",
+     "status": "Cookie 👑 a envoyé une photo",
+     "text": "📸 RYAN EN CM2 😭😭😭"
+    }
+   ],
+   "sfx": [
+    [
+     "lux_notif",
+     "posté",
+     -4,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "P1",
+   "a": 27.1,
+   "b": 33.38,
+   "set": "parking",
+   "do": {
+    "reineP": {
+     "talk": true,
+     "hips": true,
+     "look": 0.35
+    },
+    "voisineP": {
+     "look": -0.3,
+     "tilt": -0.06
+    }
+   },
+   "cam": {
+    "pos": [
+     -1.5,
+     3.5,
+     9.8
+    ],
+    "pos2": [
+     -1.5,
+     3.3,
+     8.6
+    ],
+    "tgt": [
+     -1.5,
+     2.9,
+     1.2
+    ],
+    "fov": 42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "Règle",
+     "text": "RÈGLE N°4",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "size": 110,
+     "until": "voisine"
+    },
+    {
+     "type": "tag",
+     "at": "voisine",
+     "who": "voisineP",
+     "text": "LA VOISINE"
+    },
+    {
+     "type": "stamp",
+     "at": "parking",
+     "text": "ELLE A DIT NON. 😤",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.05,
+     "size": 90
+    }
+   ]
+  },
+  {
+   "id": "P2",
+   "a": 33.38,
+   "b": 37.36,
+   "set": "parking",
+   "do": {
+    "reineP": {
+     "talk": true,
+     "hips": true,
+     "look": 0.5,
+     "raiseAt": "licorne"
+    }
+   },
+   "cam": {
+    "pos": [
+     -0.2,
+     3.2,
+     14.5
+    ],
+    "pos2": [
+     0.8,
+     3.4,
+     12.8
+    ],
+    "tgt": [
+     3.0,
+     2.7,
+     2.4
+    ],
+    "fov": 48
+   },
+   "ui": [
+    {
+     "type": "hit",
+     "at": "couverte"
+    },
+    {
+     "type": "stamp",
+     "at": "licorne",
+     "text": "🦄 BALLONS LICORNE 🦄",
+     "color": "#ff8ac0",
+     "y": 250,
+     "rot": -0.04,
+     "size": 84
+    }
+   ],
+   "sfx": [
+    [
+     "lux_shimmer",
+     "couverte",
+     -6,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "J1",
+   "a": 37.36,
+   "b": 40.94,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "hips": true,
+     "tilt": 0.14,
+     "look": -0.05
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     -0.4,
+     -0.3,
+     4.6
+    ],
+    "b": [
+     -0.2,
+     -0.3,
+     3.9
+    ],
+    "dy": 0.42
+   },
+   "ui": [
+    {
+     "type": "crown",
+     "at": "juste",
+     "who": "reineCh"
+    },
+    {
+     "type": "stamp",
+     "at": "juste",
+     "text": "REINE JUSTE 😇",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": 0.05,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "id": "N1",
+   "a": 40.94,
+   "b": 44.76,
+   "set": "cite",
+   "do": {
+    "reineCite": {
+     "talk": true,
+     "tilt": -0.08
+    }
+   },
+   "cam": {
+    "on": "reineCite",
+    "a": [
+     0.25,
+     -0.25,
+     3.6
+    ],
+    "b": [
+     0.15,
+     -0.25,
+     3.0
+    ],
+    "dy": 0.42
+   },
+   "ui": [
+    {
+     "type": "flash",
+     "at": "trois"
+    },
+    {
+     "type": "hit",
+     "at": "trois"
+    },
+    {
+     "type": "stamp",
+     "at": "trois",
+     "text": "RÈGLE N°3 ???",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.06,
+     "size": 110
+    }
+   ],
+   "shake": true,
+   "city": true,
+   "sfx": [
+    [
+     "riser",
+     "personne",
+     -10,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "S1",
+   "a": 44.76,
+   "b": 47.16,
+   "set": "fenetre",
+   "do": {
+    "sabW": {
+     "phone": 1,
+     "look": 0.2,
+     "nod": 0.08
+    }
+   },
+   "cam": {
+    "on": "sabW",
+    "a": [
+     0.3,
+     -0.15,
+     6.0
+    ],
+    "b": [
+     0.15,
+     -0.15,
+     5.0
+    ],
+    "dy": 0.5
+   },
+   "ui": [
+    {
+     "type": "tag",
+     "at": "Sabrina",
+     "who": "sabW",
+     "text": "SABRINA"
+    },
+    {
+     "type": "stamp",
+     "at": "cassée",
+     "text": "ELLE L'A CASSÉE.",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.05,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "id": "E1",
+   "a": 47.16,
+   "b": 50.12,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "tilt": -0.1,
+     "look": 0.0
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.15,
+     -0.15,
+     3.4
+    ],
+    "b": [
+     0.1,
+     -0.15,
+     2.7
+    ],
+    "dy": 0.5
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "c'est",
+     "d": 0.5,
+     "text": "PARTIE 2 ➜",
+     "color": "#ffd23f",
+     "y": 960,
+     "rot": -0.04,
+     "size": 140,
+     "keepY": true
+    },
+    {
+     "type": "sub",
+     "at": "c'est",
+     "d": 0.9
+    }
+   ],
+   "sfx": [
+    [
+     "record_scratch",
+     "c'est",
+     -4,
+     0
+    ]
+   ]
+  }
+ ]
+}
