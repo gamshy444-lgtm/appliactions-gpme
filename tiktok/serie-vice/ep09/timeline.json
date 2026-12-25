@@ -1,0 +1,1791 @@
+{
+ "total": 59.29,
+ "fps": 30,
+ "shots": [
+  {
+   "id": "H1",
+   "set": "cite",
+   "do": {
+    "reineCite": {
+     "talk": true,
+     "hips": true,
+     "raiseAt": "queen"
+    }
+   },
+   "cam": {
+    "on": "reineCite",
+    "a": [
+     0.6,
+     -0.1,
+     9.0
+    ],
+    "b": [
+     0.3,
+     -0.3,
+     4.0
+    ],
+    "dy": 0.45
+   },
+   "ui": [
+    {
+     "type": "hook",
+     "at": 0,
+     "lines": [
+      "DANS MA VILLE…",
+      "*C'EST MES RÈGLES.*"
+     ],
+     "y": 300,
+     "until": 5.7
+    },
+    {
+     "type": "flash",
+     "at": "queen"
+    },
+    {
+     "type": "hit",
+     "at": "queen"
+    },
+    {
+     "type": "crown",
+     "at": "queen",
+     "who": "reineCite"
+    }
+   ],
+   "city": true,
+   "sfx": [
+    [
+     "lux_hit",
+     "queen",
+     -4,
+     1
+    ]
+   ],
+   "start": 0.0,
+   "end": 6.05,
+   "words": [
+    {
+     "w": "Dans",
+     "s": 0.12,
+     "e": 0.42
+    },
+    {
+     "w": "ma",
+     "s": 0.47,
+     "e": 0.7
+    },
+    {
+     "w": "ville,",
+     "s": 0.75,
+     "e": 1.12
+    },
+    {
+     "w": "c'est",
+     "s": 1.17,
+     "e": 1.51
+    },
+    {
+     "w": "moi",
+     "s": 1.56,
+     "e": 1.82
+    },
+    {
+     "w": "la",
+     "s": 1.87,
+     "e": 2.1
+    },
+    {
+     "w": "queen.",
+     "s": 2.15,
+     "e": 2.52
+    },
+    {
+     "w": "C'est",
+     "s": 2.87,
+     "e": 3.2
+    },
+    {
+     "w": "moi",
+     "s": 3.25,
+     "e": 3.52
+    },
+    {
+     "w": "qui",
+     "s": 3.57,
+     "e": 3.83
+    },
+    {
+     "w": "décide.",
+     "s": 3.88,
+     "e": 4.29
+    },
+    {
+     "w": "C'est",
+     "s": 4.64,
+     "e": 4.97
+    },
+    {
+     "w": "MES",
+     "s": 5.02,
+     "e": 5.29
+    },
+    {
+     "w": "règles.",
+     "s": 5.34,
+     "e": 5.74
+    }
+   ],
+   "who": "reine",
+   "vend": 6.05
+  },
+  {
+   "id": "H2",
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "bothAt": "pleurer",
+     "tilt": -0.1
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.3,
+     -0.2,
+     4.2
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.4
+    ],
+    "dy": 0.6
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "pleurer",
+     "text": "VA PLEURER CHEZ TA DARONNE 😭",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.05,
+     "size": 70
+    }
+   ],
+   "shake": true,
+   "start": 6.05,
+   "end": 10.33,
+   "words": [
+    {
+     "w": "Donc",
+     "s": 6.09,
+     "e": 6.39
+    },
+    {
+     "w": "si",
+     "s": 6.44,
+     "e": 6.67
+    },
+    {
+     "w": "t'es",
+     "s": 6.72,
+     "e": 7.02
+    },
+    {
+     "w": "pas",
+     "s": 7.07,
+     "e": 7.34
+    },
+    {
+     "w": "contente…",
+     "s": 7.39,
+     "e": 7.86
+    },
+    {
+     "w": "va",
+     "s": 8.22,
+     "e": 8.45
+    },
+    {
+     "w": "pleurer",
+     "s": 8.5,
+     "e": 8.9
+    },
+    {
+     "w": "chez",
+     "s": 8.95,
+     "e": 9.25
+    },
+    {
+     "w": "ta",
+     "s": 9.3,
+     "e": 9.53
+    },
+    {
+     "w": "daronne.",
+     "s": 9.58,
+     "e": 10.02
+    }
+   ],
+   "who": "reine",
+   "vend": 10.33
+  },
+  {
+   "id": "K1",
+   "set": "fete",
+   "do": {
+    "reineF": {
+     "talk": true,
+     "hips": true,
+     "look": 0.3
+    },
+    "kenzaF": {
+     "look": -0.3,
+     "hips": true
+    }
+   },
+   "cam": {
+    "pos": [
+     0.4,
+     4.6,
+     12.0
+    ],
+    "pos2": [
+     0.2,
+     4.2,
+     9.4
+    ],
+    "tgt": [
+     0,
+     3.0,
+     0.5
+    ],
+    "fov": 40
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "Règle",
+     "text": "RÈGLE N°1",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.06,
+     "size": 110,
+     "until": "Mais"
+    },
+    {
+     "type": "tag",
+     "at": "Kenza",
+     "who": "kenzaF",
+     "text": "KENZA",
+     "until": "ROSE"
+    },
+    {
+     "type": "stamp",
+     "at": "ROSE",
+     "d": 0.0,
+     "text": "EN ROSE ?! 💀",
+     "color": "#ff8ac0",
+     "y": 250,
+     "rot": 0.05,
+     "size": 100
+    }
+   ],
+   "crowd": {
+    "look": "kenzaF",
+    "at": "ROSE"
+   },
+   "start": 10.33,
+   "end": 18.18,
+   "words": [
+    {
+     "w": "Règle",
+     "s": 10.37,
+     "e": 10.71
+    },
+    {
+     "w": "numéro",
+     "s": 10.75,
+     "e": 11.12
+    },
+    {
+     "w": "un",
+     "s": 11.17,
+     "e": 11.41
+    },
+    {
+     "w": ":",
+     "s": 11.45,
+     "e": 11.65
+    },
+    {
+     "w": "personne",
+     "s": 12.0,
+     "e": 12.44
+    },
+    {
+     "w": "porte",
+     "s": 12.49,
+     "e": 12.83
+    },
+    {
+     "w": "la",
+     "s": 12.87,
+     "e": 13.1
+    },
+    {
+     "w": "même",
+     "s": 13.15,
+     "e": 13.45
+    },
+    {
+     "w": "tenue",
+     "s": 13.5,
+     "e": 13.84
+    },
+    {
+     "w": "que",
+     "s": 13.89,
+     "e": 14.15
+    },
+    {
+     "w": "moi.",
+     "s": 14.2,
+     "e": 14.5
+    },
+    {
+     "w": "Mais",
+     "s": 14.85,
+     "e": 15.15
+    },
+    {
+     "w": "Kenza",
+     "s": 15.2,
+     "e": 15.54
+    },
+    {
+     "w": "est",
+     "s": 15.59,
+     "e": 15.85
+    },
+    {
+     "w": "venue",
+     "s": 15.9,
+     "e": 16.24
+    },
+    {
+     "w": "en",
+     "s": 16.29,
+     "e": 16.52
+    },
+    {
+     "w": "rose.",
+     "s": 16.57,
+     "e": 16.91
+    },
+    {
+     "w": "En",
+     "s": 17.26,
+     "e": 17.49
+    },
+    {
+     "w": "ROSE.",
+     "s": 17.54,
+     "e": 17.87
+    }
+   ],
+   "who": "reine",
+   "vend": 18.18
+  },
+  {
+   "id": "K2",
+   "set": "fete",
+   "do": {
+    "kenzaF": {
+     "sad": 0.7,
+     "look": -0.2
+    }
+   },
+   "cam": {
+    "on": "kenzaF",
+    "a": [
+     0.4,
+     -0.6,
+     5.6
+    ],
+    "b": [
+     0.25,
+     -0.6,
+     4.6
+    ],
+    "dy": 0.9
+   },
+   "ui": [
+    {
+     "type": "hit",
+     "at": "raisin"
+    },
+    {
+     "type": "stamp",
+     "at": "Oups",
+     "text": "OUPS 🍇",
+     "color": "#b04aff",
+     "y": 250,
+     "rot": -0.08,
+     "size": 120
+    }
+   ],
+   "stain": "raisin",
+   "shake": true,
+   "sfx": [
+    [
+     "pop",
+     "raisin",
+     -2,
+     0
+    ]
+   ],
+   "start": 18.18,
+   "end": 22.07,
+   "words": [
+    {
+     "w": "Donc",
+     "s": 18.22,
+     "e": 18.52
+    },
+    {
+     "w": "sa",
+     "s": 18.57,
+     "e": 18.8
+    },
+    {
+     "w": "robe",
+     "s": 18.85,
+     "e": 19.15
+    },
+    {
+     "w": "a",
+     "s": 19.2,
+     "e": 19.4
+    },
+    {
+     "w": "pris",
+     "s": 19.45,
+     "e": 19.75
+    },
+    {
+     "w": "du",
+     "s": 19.8,
+     "e": 20.03
+    },
+    {
+     "w": "jus",
+     "s": 20.08,
+     "e": 20.34
+    },
+    {
+     "w": "de",
+     "s": 20.39,
+     "e": 20.62
+    },
+    {
+     "w": "raisin.",
+     "s": 20.67,
+     "e": 21.08
+    },
+    {
+     "w": "Oups.",
+     "s": 21.43,
+     "e": 21.76
+    }
+   ],
+   "who": "reine",
+   "vend": 22.07
+  },
+  {
+   "id": "R1",
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "phone": 0.9,
+     "look": -0.1,
+     "tilt": 0.1
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.6,
+     -0.4,
+     5.6
+    ],
+    "b": [
+     0.4,
+     -0.4,
+     4.7
+    ],
+    "dy": 0.95
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "Règle",
+     "text": "RÈGLE N°2",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": 0.05,
+     "size": 110
+    },
+    {
+     "type": "emoji",
+     "at": "TOUTES",
+     "text": "❤️",
+     "y": 560,
+     "size": 150
+    }
+   ],
+   "start": 22.07,
+   "end": 25.89,
+   "words": [
+    {
+     "w": "Règle",
+     "s": 22.11,
+     "e": 22.45
+    },
+    {
+     "w": "numéro",
+     "s": 22.5,
+     "e": 22.87
+    },
+    {
+     "w": "deux",
+     "s": 22.92,
+     "e": 23.22
+    },
+    {
+     "w": ":",
+     "s": 23.27,
+     "e": 23.46
+    },
+    {
+     "w": "on",
+     "s": 23.81,
+     "e": 24.04
+    },
+    {
+     "w": "like",
+     "s": 24.09,
+     "e": 24.39
+    },
+    {
+     "w": "TOUTES",
+     "s": 24.44,
+     "e": 24.81
+    },
+    {
+     "w": "mes",
+     "s": 24.86,
+     "e": 25.13
+    },
+    {
+     "w": "photos.",
+     "s": 25.18,
+     "e": 25.58
+    }
+   ],
+   "who": "reine",
+   "vend": 25.89
+  },
+  {
+   "id": "R2",
+   "set": "palier",
+   "do": {
+    "ryanP": {
+     "phone": 1,
+     "look": 0.15
+    }
+   },
+   "cam": {
+    "on": "ryanP",
+    "a": [
+     0.3,
+     -0.3,
+     5.6
+    ],
+    "b": [
+     0.15,
+     -0.3,
+     4.6
+    ],
+    "dy": 0.7
+   },
+   "ui": [
+    {
+     "type": "tag",
+     "at": "Ryan",
+     "who": "ryanP",
+     "text": "RYAN"
+    },
+    {
+     "type": "stamp",
+     "at": "oublié",
+     "text": "0 LIKE 💔",
+     "color": "#7ad7ff",
+     "y": 250,
+     "rot": -0.05,
+     "size": 110
+    }
+   ],
+   "start": 25.89,
+   "end": 27.59,
+   "words": [
+    {
+     "w": "Mais",
+     "s": 25.93,
+     "e": 26.23
+    },
+    {
+     "w": "Ryan",
+     "s": 26.28,
+     "e": 26.58
+    },
+    {
+     "w": "a",
+     "s": 26.63,
+     "e": 26.83
+    },
+    {
+     "w": "oublié.",
+     "s": 26.88,
+     "e": 27.28
+    }
+   ],
+   "who": "reine",
+   "vend": 27.59
+  },
+  {
+   "id": "R3",
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "phone": 0.9,
+     "look": -0.15,
+     "tilt": 0.12
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.6,
+     -0.4,
+     5.6
+    ],
+    "b": [
+     0.4,
+     -0.4,
+     4.7
+    ],
+    "dy": 0.95
+   },
+   "ui": [
+    {
+     "type": "sms",
+     "at": "posté",
+     "fromName": "Groupe Bât. B 🏢 (48)",
+     "avatar": "#2a5ab8",
+     "status": "Cookie 👑 a envoyé une photo",
+     "text": "📸 RYAN EN CM2 😭😭😭"
+    },
+    {
+     "type": "stamp",
+     "at": "bâtiment",
+     "text": "TOUT LE BÂTIMENT.",
+     "color": "#ff2d55",
+     "y": 1580,
+     "rot": 0.04,
+     "size": 72
+    }
+   ],
+   "sfx": [
+    [
+     "lux_notif",
+     "posté",
+     -4,
+     0
+    ]
+   ],
+   "start": 27.59,
+   "end": 32.06,
+   "words": [
+    {
+     "w": "Donc",
+     "s": 27.63,
+     "e": 27.93
+    },
+    {
+     "w": "j'ai",
+     "s": 27.98,
+     "e": 28.28
+    },
+    {
+     "w": "posté",
+     "s": 28.33,
+     "e": 28.67
+    },
+    {
+     "w": "sa",
+     "s": 28.72,
+     "e": 28.95
+    },
+    {
+     "w": "photo",
+     "s": 29.0,
+     "e": 29.33
+    },
+    {
+     "w": "de",
+     "s": 29.38,
+     "e": 29.61
+    },
+    {
+     "w": "CM2",
+     "s": 29.66,
+     "e": 29.93
+    },
+    {
+     "w": "sur",
+     "s": 29.98,
+     "e": 30.24
+    },
+    {
+     "w": "le",
+     "s": 30.29,
+     "e": 30.52
+    },
+    {
+     "w": "groupe",
+     "s": 30.57,
+     "e": 30.94
+    },
+    {
+     "w": "du",
+     "s": 30.99,
+     "e": 31.22
+    },
+    {
+     "w": "bâtiment.",
+     "s": 31.27,
+     "e": 31.75
+    }
+   ],
+   "who": "reine",
+   "vend": 32.06
+  },
+  {
+   "id": "P1",
+   "set": "parking",
+   "do": {
+    "reineP": {
+     "talk": true,
+     "hips": true,
+     "look": 0.35
+    },
+    "voisineP": {
+     "look": -0.3,
+     "tilt": -0.06
+    }
+   },
+   "cam": {
+    "pos": [
+     -1.5,
+     3.5,
+     9.8
+    ],
+    "pos2": [
+     -1.5,
+     3.3,
+     8.6
+    ],
+    "tgt": [
+     -1.5,
+     2.9,
+     1.2
+    ],
+    "fov": 42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "Règle",
+     "text": "RÈGLE N°4",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "size": 110,
+     "until": "voisine"
+    },
+    {
+     "type": "tag",
+     "at": "voisine",
+     "who": "voisineP",
+     "text": "LA VOISINE"
+    },
+    {
+     "type": "stamp",
+     "at": "parking",
+     "text": "ELLE A DIT NON. 😤",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.05,
+     "size": 90
+    }
+   ],
+   "start": 32.06,
+   "end": 40.52,
+   "words": [
+    {
+     "w": "Règle",
+     "s": 32.1,
+     "e": 32.43
+    },
+    {
+     "w": "numéro",
+     "s": 32.48,
+     "e": 32.85
+    },
+    {
+     "w": "quatre",
+     "s": 32.9,
+     "e": 33.27
+    },
+    {
+     "w": ":",
+     "s": 33.32,
+     "e": 33.52
+    },
+    {
+     "w": "on",
+     "s": 33.87,
+     "e": 34.1
+    },
+    {
+     "w": "dit",
+     "s": 34.15,
+     "e": 34.41
+    },
+    {
+     "w": "jamais",
+     "s": 34.46,
+     "e": 34.83
+    },
+    {
+     "w": "non",
+     "s": 34.88,
+     "e": 35.15
+    },
+    {
+     "w": "à",
+     "s": 35.2,
+     "e": 35.39
+    },
+    {
+     "w": "la",
+     "s": 35.44,
+     "e": 35.67
+    },
+    {
+     "w": "queen.",
+     "s": 35.72,
+     "e": 36.09
+    },
+    {
+     "w": "Mais",
+     "s": 36.44,
+     "e": 36.74
+    },
+    {
+     "w": "la",
+     "s": 36.79,
+     "e": 37.02
+    },
+    {
+     "w": "voisine",
+     "s": 37.07,
+     "e": 37.48
+    },
+    {
+     "w": "m'a",
+     "s": 37.53,
+     "e": 37.79
+    },
+    {
+     "w": "dit",
+     "s": 37.84,
+     "e": 38.11
+    },
+    {
+     "w": "non",
+     "s": 38.16,
+     "e": 38.42
+    },
+    {
+     "w": "pour",
+     "s": 38.47,
+     "e": 38.77
+    },
+    {
+     "w": "la",
+     "s": 38.82,
+     "e": 39.05
+    },
+    {
+     "w": "place",
+     "s": 39.1,
+     "e": 39.44
+    },
+    {
+     "w": "de",
+     "s": 39.49,
+     "e": 39.72
+    },
+    {
+     "w": "parking.",
+     "s": 39.77,
+     "e": 40.21
+    }
+   ],
+   "who": "reine",
+   "vend": 40.52
+  },
+  {
+   "id": "P2",
+   "set": "parking",
+   "do": {
+    "reineP": {
+     "talk": true,
+     "hips": true,
+     "look": 0.5,
+     "raiseAt": "licorne"
+    }
+   },
+   "cam": {
+    "pos": [
+     -0.2,
+     3.2,
+     14.5
+    ],
+    "pos2": [
+     0.8,
+     3.4,
+     12.8
+    ],
+    "tgt": [
+     3.0,
+     2.7,
+     2.4
+    ],
+    "fov": 48
+   },
+   "ui": [
+    {
+     "type": "hit",
+     "at": "couverte"
+    },
+    {
+     "type": "stamp",
+     "at": "licorne",
+     "text": "🦄 BALLONS LICORNE 🦄",
+     "color": "#ff8ac0",
+     "y": 250,
+     "rot": -0.04,
+     "size": 84
+    }
+   ],
+   "sfx": [
+    [
+     "lux_shimmer",
+     "couverte",
+     -6,
+     0
+    ]
+   ],
+   "start": 40.52,
+   "end": 44.62,
+   "words": [
+    {
+     "w": "Donc",
+     "s": 40.56,
+     "e": 40.86
+    },
+    {
+     "w": "sa",
+     "s": 40.91,
+     "e": 41.14
+    },
+    {
+     "w": "voiture…",
+     "s": 41.19,
+     "e": 41.63
+    },
+    {
+     "w": "elle",
+     "s": 41.98,
+     "e": 42.28
+    },
+    {
+     "w": "est",
+     "s": 42.33,
+     "e": 42.59
+    },
+    {
+     "w": "couverte",
+     "s": 42.64,
+     "e": 43.08
+    },
+    {
+     "w": "de",
+     "s": 43.13,
+     "e": 43.36
+    },
+    {
+     "w": "ballons",
+     "s": 43.41,
+     "e": 43.82
+    },
+    {
+     "w": "licorne.",
+     "s": 43.87,
+     "e": 44.31
+    }
+   ],
+   "who": "reine",
+   "vend": 44.62
+  },
+  {
+   "id": "J1",
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "hips": true,
+     "tilt": 0.14,
+     "look": -0.05
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     -0.4,
+     -0.3,
+     4.6
+    ],
+    "b": [
+     -0.2,
+     -0.3,
+     3.9
+    ],
+    "dy": 0.42
+   },
+   "ui": [
+    {
+     "type": "crown",
+     "at": "juste",
+     "who": "reineCh"
+    },
+    {
+     "type": "stamp",
+     "at": "juste",
+     "text": "REINE JUSTE 😇",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": 0.05,
+     "size": 100
+    }
+   ],
+   "start": 44.62,
+   "end": 48.54,
+   "words": [
+    {
+     "w": "Franchement,",
+     "s": 44.66,
+     "e": 45.24
+    },
+    {
+     "w": "je",
+     "s": 45.29,
+     "e": 45.52
+    },
+    {
+     "w": "suis",
+     "s": 45.57,
+     "e": 45.87
+    },
+    {
+     "w": "une",
+     "s": 45.92,
+     "e": 46.18
+    },
+    {
+     "w": "reine",
+     "s": 46.23,
+     "e": 46.57
+    },
+    {
+     "w": "juste.",
+     "s": 46.62,
+     "e": 46.99
+    },
+    {
+     "w": "Généreuse,",
+     "s": 47.34,
+     "e": 47.85
+    },
+    {
+     "w": "même.",
+     "s": 47.9,
+     "e": 48.23
+    }
+   ],
+   "who": "reine",
+   "vend": 48.54
+  },
+  {
+   "id": "N1",
+   "set": "cite",
+   "do": {
+    "reineCite": {
+     "talk": true,
+     "tilt": -0.08
+    }
+   },
+   "cam": {
+    "on": "reineCite",
+    "a": [
+     0.25,
+     -0.25,
+     3.6
+    ],
+    "b": [
+     0.15,
+     -0.25,
+     3.0
+    ],
+    "dy": 0.42
+   },
+   "ui": [
+    {
+     "type": "flash",
+     "at": "trois"
+    },
+    {
+     "type": "hit",
+     "at": "trois"
+    },
+    {
+     "type": "stamp",
+     "at": "trois",
+     "text": "RÈGLE N°3 ???",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.06,
+     "size": 110
+    }
+   ],
+   "shake": true,
+   "city": true,
+   "sfx": [
+    [
+     "riser",
+     "personne",
+     -10,
+     1
+    ]
+   ],
+   "start": 48.54,
+   "end": 53.48,
+   "words": [
+    {
+     "w": "Mais",
+     "s": 48.58,
+     "e": 48.88
+    },
+    {
+     "w": "y",
+     "s": 48.93,
+     "e": 49.13
+    },
+    {
+     "w": "a",
+     "s": 49.18,
+     "e": 49.37
+    },
+    {
+     "w": "une",
+     "s": 49.42,
+     "e": 49.69
+    },
+    {
+     "w": "règle",
+     "s": 49.74,
+     "e": 50.07
+    },
+    {
+     "w": "que",
+     "s": 50.12,
+     "e": 50.39
+    },
+    {
+     "w": "personne",
+     "s": 50.44,
+     "e": 50.88
+    },
+    {
+     "w": "connaît.",
+     "s": 50.93,
+     "e": 51.37
+    },
+    {
+     "w": "La",
+     "s": 51.72,
+     "e": 51.95
+    },
+    {
+     "w": "règle",
+     "s": 52.0,
+     "e": 52.33
+    },
+    {
+     "w": "numéro",
+     "s": 52.38,
+     "e": 52.75
+    },
+    {
+     "w": "trois.",
+     "s": 52.8,
+     "e": 53.17
+    }
+   ],
+   "who": "reine",
+   "vend": 53.48
+  },
+  {
+   "id": "S1",
+   "set": "fenetre",
+   "do": {
+    "sabW": {
+     "phone": 1,
+     "look": 0.2,
+     "nod": 0.08
+    }
+   },
+   "cam": {
+    "on": "sabW",
+    "a": [
+     0.3,
+     -0.15,
+     6.0
+    ],
+    "b": [
+     0.15,
+     -0.15,
+     5.0
+    ],
+    "dy": 0.5
+   },
+   "ui": [
+    {
+     "type": "tag",
+     "at": "Sabrina",
+     "who": "sabW",
+     "text": "SABRINA"
+    },
+    {
+     "type": "stamp",
+     "at": "cassée",
+     "text": "ELLE L'A CASSÉE.",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.05,
+     "size": 100
+    }
+   ],
+   "start": 53.48,
+   "end": 55.97,
+   "words": [
+    {
+     "w": "Et",
+     "s": 53.52,
+     "e": 53.75
+    },
+    {
+     "w": "hier…",
+     "s": 53.8,
+     "e": 54.14
+    },
+    {
+     "w": "Sabrina",
+     "s": 54.49,
+     "e": 54.89
+    },
+    {
+     "w": "l'a",
+     "s": 54.94,
+     "e": 55.21
+    },
+    {
+     "w": "cassée.",
+     "s": 55.26,
+     "e": 55.66
+    }
+   ],
+   "who": "reine",
+   "vend": 55.97
+  },
+  {
+   "id": "E1",
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "tilt": -0.1,
+     "look": 0.0
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.15,
+     -0.15,
+     3.4
+    ],
+    "b": [
+     0.1,
+     -0.15,
+     2.7
+    ],
+    "dy": 0.5
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "c'est",
+     "d": 0.5,
+     "text": "PARTIE 2 ➜",
+     "color": "#ffd23f",
+     "y": 960,
+     "rot": -0.04,
+     "size": 140,
+     "keepY": true
+    },
+    {
+     "type": "sub",
+     "at": "c'est",
+     "d": 0.9
+    }
+   ],
+   "sfx": [
+    [
+     "record_scratch",
+     "c'est",
+     -4,
+     0
+    ]
+   ],
+   "start": 55.97,
+   "end": 58.79,
+   "words": [
+    {
+     "w": "La",
+     "s": 56.01,
+     "e": 56.24
+    },
+    {
+     "w": "règle",
+     "s": 56.29,
+     "e": 56.63
+    },
+    {
+     "w": "numéro",
+     "s": 56.68,
+     "e": 57.05
+    },
+    {
+     "w": "trois,",
+     "s": 57.1,
+     "e": 57.47
+    },
+    {
+     "w": "c'est…",
+     "s": 57.52,
+     "e": 57.89
+    }
+   ],
+   "who": "reine",
+   "vend": 59.29
+  }
+ ],
+ "cues": [
+  {
+   "sfx": "reload",
+   "t": 0.55
+  },
+  {
+   "sfx": "whoosh_fast",
+   "t": 0.95
+  },
+  {
+   "sfx": "slam",
+   "t": 1.32
+  },
+  {
+   "sfx": "boom",
+   "t": 1.32
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 0.3
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 0.05
+  },
+  {
+   "sfx": "lux_flash",
+   "t": 2.15
+  },
+  {
+   "sfx": "clack",
+   "t": 2.1
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 2.4
+  },
+  {
+   "sfx": "lux_shimmer",
+   "t": 2.15
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 2.15
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 6.07
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 7.3
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 8.55
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 9.8
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 8.53
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 10.35
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 11.58
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 12.83
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 14.08
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 15.33
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 16.58
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 17.83
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 10.4
+  },
+  {
+   "sfx": "lux_pop",
+   "t": 15.2
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 16.6
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 18.2
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 19.43
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 20.68
+  },
+  {
+   "sfx": "clack",
+   "t": 20.62
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 20.92
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 21.46
+  },
+  {
+   "sfx": "pop",
+   "t": 20.67
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 22.09
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 23.32
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 24.57
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 22.14
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 25.91
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 27.14
+  },
+  {
+   "sfx": "lux_pop",
+   "t": 26.28
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 26.91
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 27.61
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 28.84
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 30.09
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 31.34
+  },
+  {
+   "sfx": "lux_notif",
+   "t": 28.33
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 31.3
+  },
+  {
+   "sfx": "lux_notif",
+   "t": 28.33
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 32.08
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 33.31
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 34.56
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 35.81
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 37.06
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 38.31
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 39.56
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 32.13
+  },
+  {
+   "sfx": "lux_pop",
+   "t": 37.07
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 39.8
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 40.54
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 41.77
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 43.02
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 44.27
+  },
+  {
+   "sfx": "clack",
+   "t": 42.59
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 42.89
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 43.9
+  },
+  {
+   "sfx": "lux_shimmer",
+   "t": 42.64
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 44.64
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 45.87
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 47.12
+  },
+  {
+   "sfx": "lux_shimmer",
+   "t": 46.62
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 46.65
+  },
+  {
+   "sfx": "reload",
+   "t": 49.09
+  },
+  {
+   "sfx": "whoosh_fast",
+   "t": 49.49
+  },
+  {
+   "sfx": "slam",
+   "t": 49.86
+  },
+  {
+   "sfx": "boom",
+   "t": 49.86
+  },
+  {
+   "sfx": "lux_flash",
+   "t": 52.8
+  },
+  {
+   "sfx": "clack",
+   "t": 52.75
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 53.05
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 52.83
+  },
+  {
+   "sfx": "riser",
+   "t": 50.44
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 53.5
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 54.73
+  },
+  {
+   "sfx": "lux_pop",
+   "t": 54.49
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 55.29
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 55.99
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 57.22
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 58.47
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 57.55
+  },
+  {
+   "sfx": "lux_shimmer",
+   "t": 57.52
+  },
+  {
+   "sfx": "record_scratch",
+   "t": 57.52
+  }
+ ]
+}
