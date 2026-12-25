@@ -594,26 +594,27 @@
   {
    "id": "E1",
    "a": 46.4,
-   "set": "cite",
+   "set": "chambre",
    "do": {
-    "reineCite": {
+    "reineCh": {
      "talk": true,
-     "hips": true
+     "hips": true,
+     "tilt": 0.12
     }
    },
    "cam": {
-    "on": "reineCite",
+    "on": "reineCh",
     "a": [
-     0.5,
-     -0.2,
-     5.0
+     0.6,
+     -0.4,
+     5.6
     ],
     "b": [
-     0.3,
-     -0.2,
-     4.0
+     0.4,
+     -0.4,
+     4.7
     ],
-    "dy": 0.5
+    "dy": 0.95
    },
    "ui": [
     {
@@ -626,7 +627,6 @@
      "size": 100
     }
    ],
-   "city": true,
    "sfx": [
     [
      "cash",

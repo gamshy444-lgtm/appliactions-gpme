@@ -113,6 +113,24 @@ function makeGirl(o = {}) {
     const legProf = [[0.2, 1.05], [0.2, 0.85], [0.16, 0.62], [0.158, 0.52], [0.125, 0.33], [0.085, 0.2], [0.08, 0.15]];
     for (const s of [-1, 1]) { const lg = new THREE.Group(); lg.position.x = s * 0.22; legs.add(lg); lg.add(new THREE.Mesh(new THREE.LatheGeometry(lathePts([[0, 1.06], ...legProf, [0, 0.14]]), 28), skin));
       const hl = new THREE.Group(); hl.scale.y = 1 / PR.L; hl.position.set(0, 0, 0.05); lg.add(hl); heel(hl, out.shoe || out.color); }
+  } else if (out.type === 'tee') {   // ère 2017 : jean skinny déchiré, ourlet roulé, baskets montantes
+    const den = new THREE.MeshStandardMaterial({ color: out.jeans || '#3d5f93', roughness: 0.82, map: denimTex, bumpMap: twill, bumpScale: 0.2 });
+    const denL = mat(out.jeansLight || '#7d9cc8', { roughness: 0.85 }), seamJ = mat('#c9933a', { roughness: 0.6 });
+    const hips = new THREE.Mesh(new THREE.LatheGeometry(lathePts([[0, 0.9], [0.38, 0.92], [0.43, 1.04], [0.428, 1.2], [0.415, 1.36], [0.415, 1.46], [0, 1.48]]), 48), den); hips.scale.z = 0.8; legs.add(hips);
+    const wb = new THREE.Mesh(new THREE.TorusGeometry(0.418, 0.022, 8, 48), den); wb.rotation.x = Math.PI / 2; wb.scale.y = 0.8; wb.position.y = 1.43; legs.add(wb);
+    for (const a of [-1.1, -0.45, 0.45, 1.1, Math.PI]) { const lp = box(0.04, 0.05, 0.03, den, 0.01); lp.position.set(Math.sin(a) * 0.425, 1.42, Math.cos(a) * 0.342); lp.scale.y = 1 / PR.L; legs.add(lp); }
+    const btn = new THREE.Mesh(new THREE.CylinderGeometry(0.022, 0.022, 0.012, 14), GOLD()); btn.rotation.x = Math.PI / 2; btn.position.set(0, 1.41, 0.345); btn.scale.y = 1 / PR.L; legs.add(btn);
+    const fly = tube([new THREE.Vector3(0.03, 1.39, 0.342), new THREE.Vector3(0.035, 1.25, 0.355), new THREE.Vector3(0, 1.15, 0.35)], 0.004, seamJ, 10); legs.add(fly);
+    const legProf = [[0.22, 1.12], [0.212, 0.92], [0.172, 0.64], [0.17, 0.56], [0.142, 0.44], [0.128, 0.3], [0.128, 0.2]];
+    for (const s of [-1, 1]) { const lg = new THREE.Group(); lg.position.x = s * 0.215; legs.add(lg);
+      lg.add(new THREE.Mesh(new THREE.LatheGeometry(lathePts([[0, 1.13], ...legProf, [0, 0.19]]), 36), den));
+      lg.add(tube([new THREE.Vector3(s * 0.218, 1.1, 0), new THREE.Vector3(s * 0.2, 0.8, 0), new THREE.Vector3(s * 0.168, 0.55, 0), new THREE.Vector3(s * 0.13, 0.24, 0)], 0.005, seamJ, 24));
+      // déchirures : peau visible + fils blancs (genou, cuisse)
+      for (const [y, r, w, dx] of (s < 0 ? [[0.565, 0.17, 0.07, 0.01], [0.84, 0.205, 0.05, -0.04]] : [[0.585, 0.169, 0.06, -0.012], [0.76, 0.19, 0.035, 0.05]])) { const ox = dx;
+        const hole = new THREE.Mesh(new THREE.CircleGeometry(w, 20), skin); hole.position.set(ox, y, Math.sqrt(Math.max(0, r * r - ox * ox)) + 0.004); hole.rotation.y = Math.asin(ox / r); hole.scale.set(1.25, 0.6 / PR.L, 1); lg.add(hole);
+        for (let k = 0; k < 3; k++) { const th = box(w * 2.0, 0.004, 0.004, mat('#f4f1ea', { roughness: 0.9 }), 0.002); th.position.set(ox, y - w * 0.2 / PR.L + k * (w * 0.2 / PR.L), hole.position.z + 0.003); th.rotation.y = hole.rotation.y; lg.add(th); } }
+      const cuff = new THREE.Mesh(new THREE.TorusGeometry(0.135, 0.028, 10, 32), denL); cuff.rotation.x = Math.PI / 2; cuff.position.y = 0.235; cuff.scale.z = 1 / PR.L * 1.6; lg.add(cuff);
+      const sn = new THREE.Group(); sn.position.set(0, 0, 0.08); sn.scale.y = 1 / PR.L; lg.add(sn); if (out.heels) { sn.position.z = 0.05; heel(sn, out.heels); } else highTop(sn, out.shoe || '#ffffff', out.shoeAccent || '#1b2440'); }
   } else {   // robe : jupe satinée (ou sequins) + jambes nues + talons
     const dm = out.sequin ? (P.seq = sequinMat(out.color, out.glow)) : satin(out.color, out.sheen);
     const hem = out.long ? 0.2 : 0.62;
@@ -166,8 +184,8 @@ function makeGirl(o = {}) {
     const dm = P.seq || satin(out.color, out.sheen);
     if (out.type === 'corset') girlCorset(legs, trunk, skin, out, P);
     const torso = new THREE.Mesh(new THREE.LatheGeometry(lathePts(torsoProf), 40), skin); torso.scale.z = 0.72; trunk.add(torso);
-    if (out.type !== 'corset') { const bod = new THREE.Mesh(new THREE.LatheGeometry(lathePts([[0, 0.04], [0.452, 0.08], [0.372, 0.35], [0.432, 0.62], [0.49, 0.82], [0.47, 0.9]]), 48), dm); bod.scale.z = 0.74; trunk.add(bod); }
-    if (out.type !== 'corset') for (const s of [-1, 1]) { const cup = new THREE.Mesh(new THREE.SphereGeometry(0.19, 28, 18), dm); cup.position.set(s * 0.16, 0.76, 0.17); cup.scale.set(1.05, 0.82, 0.62); trunk.add(cup);
+    if (out.type !== 'corset' && out.type !== 'tee') { const bod = new THREE.Mesh(new THREE.LatheGeometry(lathePts([[0, 0.04], [0.452, 0.08], [0.372, 0.35], [0.432, 0.62], [0.49, 0.82], [0.47, 0.9]]), 48), dm); bod.scale.z = 0.74; trunk.add(bod); }
+    if (out.type !== 'corset' && out.type !== 'tee') for (const s of [-1, 1]) { const cup = new THREE.Mesh(new THREE.SphereGeometry(0.19, 28, 18), dm); cup.position.set(s * 0.16, 0.76, 0.17); cup.scale.set(1.05, 0.82, 0.62); trunk.add(cup);
       if (out.straps !== false) trunk.add(tube([new THREE.Vector3(s * 0.2, 0.92, 0.27), new THREE.Vector3(s * 0.3, 1.1, 0.1), new THREE.Vector3(s * 0.28, 1.08, -0.2), new THREE.Vector3(s * 0.2, 0.86, -0.3)], 0.012, out.chainStraps ? GOLD() : dm, 16)); }
     for (const s of [-1, 1]) {
       const sh = new THREE.Group(); sh.position.set(s * 0.45, 0.97, 0); trunk.add(sh);
@@ -181,6 +199,7 @@ function makeGirl(o = {}) {
       const hand = girlHand(skin, nm, s, o.nailLen || 1); hand.position.y = -0.52; elbow.add(hand);
       P.arms.push({ sh, hand, s, elbow });
     }
+    if (out.type === 'tee') girlTee(trunk, P.arms, out);
     if (out.coat) girlFurCoat(trunk, P.arms, out);
     if (out.gloves) operaGloves(P.arms, out.gloves, skin, nm);
     if (out.halter) halterStrass(trunk);
@@ -197,6 +216,10 @@ function makeGirl(o = {}) {
   const fp = { ...(o.face || {}), hairCol: (o.hair || {}).color };
   const tex = [girlFace(fp, 0, o.cry), girlFace(fp, 1, o.cry), girlFace(fp, 2, o.cry)];
   const face = new THREE.Mesh(new THREE.PlaneGeometry(1.08, 1.12), new THREE.MeshStandardMaterial({ map: tex[0], emissiveMap: tex[0], emissive: '#ffffff', emissiveIntensity: 0.1, transparent: true, roughness: 0.45 })); face.position.z = 0.505; head.add(face);
+  if (o.noseRing) { const nr = new THREE.Mesh(new THREE.TorusGeometry(0.032, 0.008, 8, 20), GOLD()); nr.position.set(0.065, -0.17, 0.525); head.add(nr); }
+  if (o.shades) { const gm = new THREE.MeshPhysicalMaterial({ color: '#120a08', roughness: 0.04, metalness: 0.5, clearcoat: 1, transparent: true, opacity: 0.93 });
+    for (const s of [-1, 1]) { const l = box(0.42, 0.25, 0.05, gm, 0.08); l.position.set(s * 0.245, 0.07, 0.54); l.rotation.z = s * -0.08; head.add(l); }
+    const br = box(0.1, 0.035, 0.035, GOLD()); br.position.set(0, 0.13, 0.55); head.add(br); P.shades = true; }
   P.face = face; P.tex = tex;
   if (o.angryTex) P.texAngry = [girlFace({ ...fp, angry: 1 }, 0), girlFace({ ...fp, angry: 1 }, 1), girlFace({ ...fp, angry: 1 }, 2)];
   // boucles d'oreilles
@@ -224,6 +247,19 @@ function makeGirl(o = {}) {
       bun.add(curlTube(n.clone().multiplyScalar(0.36), n.clone().add(new THREE.Vector3(0, -0.15, 0)).normalize(), 0.12 + rb() * 0.1, 0.045 + rb() * 0.02, 1.8 + rb(), rb() * 6, hc[i % hc.length])); }
     bun.scale.set(1.15, 1.0, 1.1);
     for (const s of [-1, 1]) head.add(curlTube(new THREE.Vector3(s * 0.56, 0.32, 0.3), new THREE.Vector3(s * 0.1, -1, 0.05), 0.42, 0.04, 3.2, s * 3, hc[1]));
+  } else if (hr.style === 'straight') {   // longs cheveux lisses (2017), raie sur le côté, baby hairs
+    const sM = (i) => hc[i % hc.length], side = hr.part || 1;
+    const back = box(1.05, 2.6, 0.1, mat(hcol, { roughness: 0.4, metalness: 0.1 }), 0.05); back.position.set(0, -1.05, -0.78); back.rotation.x = -0.05; head.add(back);
+    for (let i = 0; i < 110; i++) { const a = -1.75 + (i / 109) * 3.5 + (rb() - 0.5) * 0.04, len = 2.45 + rb() * 0.35;
+      const b = new THREE.Vector3(Math.sin(a) * 0.62, 0.42, -Math.cos(a) * 0.52 + 0.02), m1 = new THREE.Vector3(Math.sin(a) * 0.7, -0.35, -Math.cos(a) * 0.62 - 0.12),
+        m2 = new THREE.Vector3(Math.sin(a) * 0.66, -1.2, -0.62 - Math.cos(a) * 0.14), e = new THREE.Vector3(Math.sin(a) * 0.6, 0.42 - len, -0.7 - Math.cos(a) * 0.1);
+      head.add(tube([b, m1, m2, e], 0.034 + rb() * 0.01, sM(i), 20)); }
+    for (const s of [-1, 1]) for (let k = 0; k < 9; k++) { const x0 = s * (0.5 + k * 0.02), dz = k * 0.035, len = (s === side ? 2.5 : 2.2) - k * 0.05;
+      head.add(tube([new THREE.Vector3(x0 * 0.9, 0.55, 0.36 - dz), new THREE.Vector3(x0 * 1.14, 0.05, 0.4 - dz), new THREE.Vector3(x0 * 1.2, -0.7, 0.46 - dz * 0.5), new THREE.Vector3(x0 * 1.16, -1.45, 0.55), new THREE.Vector3(x0 * 1.02, 0.55 - len, 0.6)], 0.036, sM(k + (s > 0 ? 2 : 0)), 28)); }
+    const px = side * 0.2; const part = box(0.02, 0.03, 0.55, mat('#6a4a38'), 0.01); part.position.set(px, 0.675, 0.1); head.add(part);
+    for (let k = 0; k < 16; k++) { const t = k / 15, x = px + (t - 0.5) * 0.04; const toSide = k < 10 ? -side : side;
+      head.add(tube([new THREE.Vector3(x, 0.68, 0.5 - t * 0.6), new THREE.Vector3(x + toSide * 0.35, 0.66, 0.46 - t * 0.55), new THREE.Vector3(toSide * 0.6, 0.45, 0.4 - t * 0.5)], 0.03, sM(k), 14)); }
+    const bh = mat(hcol, { roughness: 0.5 }); for (const s of [-1, 1]) for (let k = 0; k < 5; k++) head.add(tube([new THREE.Vector3(s * (0.3 + k * 0.05), 0.55, 0.505), new THREE.Vector3(s * (0.34 + k * 0.05), 0.49, 0.51), new THREE.Vector3(s * (0.3 + k * 0.05), 0.45, 0.512)], 0.006, bh, 8));
   } else if (hr.style === 'curls') {   // longues boucles volumineuses (métisse), raie au milieu
     const mass = new THREE.Mesh(new THREE.SphereGeometry(0.72, 28, 20), mat(hcol, { roughness: 0.6 })); mass.scale.set(1.12, 1.35, 0.78); mass.position.set(0, -0.2, -0.42); head.add(mass);
     for (const s of [-1, 1]) { const side = new THREE.Mesh(new THREE.SphereGeometry(0.4, 20, 14), mat(hcol, { roughness: 0.6 })); side.scale.set(0.55, 1.6, 0.8); side.position.set(s * 0.66, -0.25, -0.05); head.add(side); }
@@ -416,4 +452,43 @@ function makeBoy(o = {}) {
     const br = box(0.12, 0.03, 0.03, GOLD()); br.position.set(0, 0.15, 0.54); head.add(br); P.shades = true; }
   root.userData = P; root.userData.kind = 'boy';
   return root;
+}
+
+const denimTex = canvasTex(256, 256, (g, w, h) => { g.fillStyle = '#c8d4e6'; g.fillRect(0, 0, w, h); const r = rng(5); for (let i = 0; i < 900; i++) { g.fillStyle = `rgba(255,255,255,${r() * 0.25})`; g.fillRect(r() * w, r() * h, 1 + r() * 3, 1); }
+  g.strokeStyle = 'rgba(40,60,100,0.18)'; g.lineWidth = 1; for (let i = -h; i < w; i += 4) { g.beginPath(); g.moveTo(i, h); g.lineTo(i + h, 0); g.stroke(); } });
+function logoTex(text, col, bg) { return canvasTex(1024, 256, (g, w, h) => { if (bg) { g.fillStyle = bg; g.fillRect(0, 0, w, h); } g.fillStyle = col; g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.font = `italic 900 ${text.length > 7 ? 175 : 215}px Georgia, serif`; g.fillText(text, w / 2, h / 2 + 8); }); }
+// t-shirt court moulant (ou polo) : vraie coque avec épaisseur, col, manches, logo inventé
+function girlTee(trunk, arms, out) {
+  const tm = new THREE.MeshStandardMaterial({ color: out.color || '#ffffff', roughness: 0.78, map: rib, side: THREE.DoubleSide });
+  const polo = !!out.polo;
+  const prof = polo ? [[0.5, 0.36], [0.505, 0.5], [0.49, 0.66], [0.515, 0.86], [0.495, 0.99], [0.39, 1.1], [0.235, 1.165]]
+                    : [[0.448, 0.645], [0.47, 0.72], [0.51, 0.86], [0.49, 0.99], [0.385, 1.1], [0.235, 1.165]];
+  const sh = new THREE.Mesh(new THREE.LatheGeometry(lathePts(prof), 48), tm); sh.scale.z = 0.73; trunk.add(sh);
+  const hem = new THREE.Mesh(new THREE.TorusGeometry(prof[0][0], 0.014, 8, 48), tm); hem.rotation.x = Math.PI / 2; hem.scale.y = 0.73; hem.position.y = prof[0][1]; trunk.add(hem);
+  const neck = new THREE.Mesh(new THREE.TorusGeometry(0.235, 0.024, 10, 40), mat(out.collar || out.color || '#ffffff', { roughness: 0.8 })); neck.rotation.x = Math.PI / 2; neck.scale.y = 0.75; neck.position.y = 1.165; trunk.add(neck);
+  for (const s of [-1, 1]) { const cup = new THREE.Mesh(new THREE.SphereGeometry(0.18, 24, 16), tm); cup.position.set(s * 0.16, 0.8, 0.2); cup.scale.set(1.05, 0.8, 0.62); trunk.add(cup); }
+  if (polo) { const cm = mat(out.collar || out.color, { roughness: 0.7 });
+    for (const s of [-1, 1]) { const fl = new THREE.Mesh(new THREE.ShapeGeometry(new THREE.Shape([new THREE.Vector2(0, 0), new THREE.Vector2(s * 0.17, -0.02), new THREE.Vector2(s * 0.05, -0.15)])), new THREE.MeshStandardMaterial({ color: out.collar || out.color, roughness: 0.7, side: THREE.DoubleSide })); fl.position.set(s * 0.02, 1.15, 0.255); fl.rotation.x = -0.5; trunk.add(fl); }
+    const pl = box(0.075, 0.2, 0.02, cm, 0.01); pl.position.set(0, 1.03, 0.335); pl.rotation.x = -0.25; trunk.add(pl);
+    for (const y of [1.08, 1.0]) { const b = new THREE.Mesh(new THREE.CylinderGeometry(0.014, 0.014, 0.01, 12), mat('#f4f1ea')); b.rotation.x = Math.PI / 2 - 0.25; b.position.set(0, y, 0.35 - (1.1 - y) * 0.2); trunk.add(b); }
+    if (out.band) { const bd = new THREE.Mesh(new THREE.CylinderGeometry(0.522, 0.512, 0.15, 48, 1, true), new THREE.MeshStandardMaterial({ color: out.band, roughness: 0.7, side: THREE.DoubleSide })); bd.scale.z = 0.73; bd.position.y = 0.8; trunk.add(bd); } }
+  if (out.logo) { const y = polo ? 0.8 : 0.85, r = polo ? 0.527 : 0.517;
+    const lg = new THREE.Mesh(new THREE.CylinderGeometry(r, r, 0.17, 32, 1, true, -0.72, 1.44), new THREE.MeshBasicMaterial({ map: logoTex(out.logo, out.logoCol || '#1b2a6a'), transparent: true, side: THREE.DoubleSide, toneMapped: false })); lg.scale.z = 0.73; lg.position.y = y; trunk.add(lg); }
+  for (const a of arms) { const s = a.s;
+    const top = new THREE.Mesh(new THREE.SphereGeometry(0.235, 24, 14, 0, Math.PI * 2, 0, Math.PI / 2), tm); top.scale.set(1.2, 0.75, 0.85); top.position.set(-s * 0.11, -0.02, 0); a.sh.add(top);
+    const sl = new THREE.Mesh(new THREE.CylinderGeometry(0.17, 0.152, polo ? 0.36 : 0.3, 24, 1, true), tm); sl.position.set(-s * 0.005, polo ? -0.17 : -0.14, 0); sl.scale.z = 0.92; a.sh.add(sl);
+    const cf = new THREE.Mesh(new THREE.TorusGeometry(0.152, 0.014, 8, 28), mat(polo ? (out.band || out.collar || out.color) : (out.color || '#fff'), { roughness: 0.8 })); cf.rotation.x = Math.PI / 2; cf.scale.y = 0.92; cf.position.set(-s * 0.005, polo ? -0.35 : -0.29, 0); a.sh.add(cf); }
+  if (out.chain) { const ch = tube([new THREE.Vector3(-0.22, 1.17, 0.17), new THREE.Vector3(-0.13, 1.06, 0.33), new THREE.Vector3(0, 1.02, 0.37), new THREE.Vector3(0.13, 1.06, 0.33), new THREE.Vector3(0.22, 1.17, 0.17)], 0.006, GOLD(), 24); trunk.add(ch);
+    const pd = new THREE.Mesh(new THREE.OctahedronGeometry(0.03), DIAM()); pd.position.set(0, 0.99, 0.375); trunk.add(pd); }
+}
+function highTop(sn, base, accent) {
+  const pat = new THREE.MeshPhysicalMaterial({ color: accent, roughness: 0.08, clearcoat: 1, clearcoatRoughness: 0.03 });
+  const sole = box(0.34, 0.1, 0.72, mat('#f6f6f6', { roughness: 0.6 }), 0.05); sole.position.y = 0.05; sn.add(sole);
+  const upper = box(0.31, 0.22, 0.64, mat(base, { roughness: 0.5 }), 0.1); upper.position.set(0, 0.2, -0.01); sn.add(upper);
+  const toe = new THREE.Mesh(new THREE.SphereGeometry(0.16, 16, 12, 0, Math.PI * 2, 0, Math.PI / 2), mat(base, { roughness: 0.5 })); toe.scale.set(1, 0.7, 1.15); toe.position.set(0, 0.12, 0.17); sn.add(toe);
+  const mud = box(0.33, 0.1, 0.7, pat, 0.05); mud.position.set(0, 0.14, 0); sn.add(mud);
+  const col = new THREE.Mesh(new THREE.CylinderGeometry(0.15, 0.155, 0.26, 24), mat(base, { roughness: 0.5 })); col.position.set(0, 0.4, -0.1); sn.add(col);
+  const lip = new THREE.Mesh(new THREE.TorusGeometry(0.15, 0.02, 8, 24), pat); lip.rotation.x = Math.PI / 2; lip.position.set(0, 0.53, -0.1); sn.add(lip);
+  for (let i = 0; i < 5; i++) { const lace = new THREE.Mesh(new THREE.CylinderGeometry(0.011, 0.011, 0.2, 6), mat('#ffffff')); lace.rotation.z = Math.PI / 2; lace.position.set(0, 0.3 + i * 0.045, 0.13 - i * 0.035); sn.add(lace); }
 }

@@ -1,6 +1,6 @@
 // Épisode 13 — « Le clip au parking » (underground) : Zeko tourne son clip, Cookie « 2 secondes » derrière… son talon casse, la chaussure vole dans la caméra → 500 000 vues.
-import { K, REINE, KENZA, ZEKO, put, parking, LIGHT } from '../engine/cast.js';
-export { REINE };
+import { K, REINE as R0, KENZA, ZEKO, put, parking, LIGHT } from '../engine/cast.js';
+export const REINE = { ...R0, outfit: { ...R0.outfit, heels: '#e0408a' } };
 export const hiColor = K.stdHi(['ZEKO', 'KENZA', 'CLIP', 'UNDERGROUND', 'ZINZIN']);
 const X = { Q: { cite: 'reineCite', parking: 'reineP', chambre: 'reineCh' } };
 export function build(A) {

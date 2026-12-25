@@ -11,7 +11,7 @@ S = [
  ("K1", "fete", ("Cookie T'as", 0), {"kenzaF": Q(phone=1, both=False, look=-0.3)}, close("kenzaF", 3.7, 0.5),
   [{"type": "sms", "at": "snap", "fromName": "Snap Map 📍", "avatar": "#ffd23f", "status": "position en direct", "text": "Cookie 👑 est à : SOIRÉE 🪩 (pas chez Kenza)"}, stamp("snap", "SNAP MAP ACTIVÉE 📍", "#ffd23f", -0.05, 100)], {"show": ["reineF", "kenzaF"], "sfx": [["lux_notif", "snap", -4, 0]]}),
  ("C1", "fete", ("Quoi", 0), {"reineF": Q(tilt=-0.12)}, close("reineF", 3.5, 0.55), [stamp("catastrophe", "T'ES UNE CATASTROPHE 💀", "#ff2d55", 0.05, 90)], {"show": ["reineF", "kenzaF"], "shake": True}),
- ("D0", "fete", ("Et là", 0), {"mamanF": {"walk": {"from": [9.0, 5.0], "to": [3.2, 2.6], "dur": 2.6, "ry": [-1.2, -0.7]}}}, {"pos": [-1.0, 4.0, 10.5], "pos2": [-0.5, 3.8, 9.2], "tgt": [2.5, 3.0, 1.5], "fov": 44},
+ ("D0", "fete", ("Et là", 0), {"mamanF": {"walk": {"from": [5.6, 4.2], "to": [3.2, 2.6], "dur": 1.8, "ry": [-1.0, -0.6]}}}, {"pos": [-2.2, 4.4, 12.5], "pos2": [-1.8, 4.2, 11.2], "tgt": [3.0, 3.0, 1.8], "fov": 40},
   [stamp("porte", "LA PORTE S'OUVRE… 🚪", "#ffffff", -0.04, 100)], {"crowd": {"look": "mamanF", "at": "porte"}, "sfx": [["riser", "porte", -10, 1]]}),
  ("D1", "fete", ("Bonsoir", 0), {"mamanF": Q(hips=True, at=[3.2, 2.6], ry=-0.3)}, close("mamanF", 3.8, 0.55),
   [{"type": "tag", "at": "bonsoir", "who": "mamanF", "text": "MAMAN 😱"}, stamp("samoussas", "LES SAMOUSSAS 🥟", "#ffb02e", 0.05, 110)], {"crowd": {"look": "mamanF", "at": 0}}),

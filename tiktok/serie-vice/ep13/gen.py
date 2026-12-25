@@ -11,7 +11,7 @@ S = [
  ("Z1", "parking", ("Non toi", 0), {"zekoP": Q(nod=0.05)}, close("zekoP", 3.8, 0.6), [stamp("derrière", "JUSTE DERRIÈRE 🙄", "#ffffff", -0.05, 100, until="deux"), stamp("deux", "2 SECONDES. ⏱️", "#7ad7ff", 0.05, 130)], {"sfx": [["record_scratch", "deux", -4, 0]]}),
  ("C2", "parking", ("Deux secondes", 1), {"reineP": Q(bothAt="rappeur", tilt=-0.12)}, close("reineP", 3.4, 0.55),
   [stamp("deux", "DEUX SECONDES ?! 😤", "#ff2d55", -0.06, 110, until="rappeur"), stamp("rappeur", "RAPPEUR DE PARKING 🚗", "#ffd23f", 0.05, 100)], {"shake": True}),
- ("A1", "parking", ("Action", 0), {"reineP": {"walk": {"from": [-4.4, 1.0], "to": [-1.4, 1.6], "dur": 2.4, "ry": [1.0, 0.4]}, "hips": True}, "zekoP": {"hips": True, "nod": 0.15}}, {"pos": [-1.6, 3.4, 10.5], "pos2": [-1.4, 3.2, 9.0], "tgt": [-1.4, 2.6, 1.2], "fov": 44},
+ ("A1", "parking", ("Action", 0), {"reineP": {"walk": {"from": [-4.4, 1.0], "to": [-2.2, 1.6], "dur": 2.4, "ry": [1.0, 0.4]}, "hips": True}, "zekoP": {"hips": True, "nod": 0.15}}, {"pos": [-1.6, 3.4, 10.5], "pos2": [-1.4, 3.2, 9.0], "tgt": [-1.4, 2.6, 1.2], "fov": 44},
   [{"type": "rec", "at": "action"}, stamp("action", "ACTION 🎬", "#ffffff", -0.04, 110, until="casse"), {"type": "flash", "at": "casse"}, {"type": "hit", "at": "casse"}, stamp("casse", "CRAC 👠💥", "#ff2d55", 0.06, 140)],
   {"shake": True, "sfx": [["clack", "action", -6, 0], ["slam", "casse", -2, 0]]}),
  ("K1", "parking", ("Ha ha Sa", 0), {"kenzaP": Q(hips=True, look=0.3)}, close("kenzaP", 3.8, 0.55), [{"type": "tag", "at": "sa", "who": "kenzaP", "text": "KENZA"}, stamp("caméra", "DANS LA CAMÉRA 🎥😭", "#ff8ac0", -0.05, 100)], {"sfx": [["laugh_crowd", "chaussure", -10, 0]]}),

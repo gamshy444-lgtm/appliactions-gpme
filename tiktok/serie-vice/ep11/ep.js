@@ -10,7 +10,7 @@ export function build(A) {
   buildSet('fenetre', (g) => { g.add(A.windowScene(true)); g.add(A.sky('#1a0f2e')); const e = put(A, g, 'sabW', SABRINA, 0, -1.2, 0, { phone: 1 }); e.position.y = 1.03; }, LIGHT.fenetre);
   buildSet('grec', (g) => { A.salleFete(g, { neon: 'Le Grec 🥙', neonCol: '#ffb02e', curtain: '#f3e2c7', curtain2: '#e0c8a0', balloons: ['#ffb02e', '#ffffff', '#e8c27a'] });
     put(A, g, 'sabG', SABRINA, 1.7, -0.6, -0.3); put(A, g, 'ryanG', RYAN, 0.4, -0.9, 0.1, { boy: 1 });
-    put(A, g, 'reineG', REINE, -1.6, 0.9, 0.5); put(A, g, 'rolandeG', ROLANDE, -3.4, -0.4, 0.5); put(A, g, 'kenzaG', KENZA, -0.2, 1.6, 0.2); K.guests(A, g); }, K.STD_SETS.fete);
+    put(A, g, 'reineG', REINE, -1.6, 0.9, 0.5); put(A, g, 'rolandeG', ROLANDE, -3.4, -0.4, 0.5); put(A, g, 'kenzaG', KENZA, 3.0, 1.0, -0.35); K.guests(A, g); }, K.STD_SETS.fete);
 }
 export function frame(A, s, t, lt) { K.frame(A, s, t, lt, X); }
 export const cam = K.cam;
