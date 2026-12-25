@@ -171,7 +171,7 @@ function subscribe(k, t, t0, y = 1020) { const e = t - t0, a = ease(e / 0.3), pu
   ui.beginPath(); ui.arc(-230, 0, 52, 0, 7); ui.fillStyle = '#fff'; ui.fill(); ui.strokeStyle = '#ff2d55'; ui.lineWidth = 12; ui.beginPath(); ui.moveTo(-256, 0); ui.lineTo(-204, 0); ui.moveTo(-230, -26); ui.lineTo(-230, 26); ui.stroke();
   ui.letterSpacing = '3px'; ui.font = '78px A'; ui.textAlign = 'center'; ui.textBaseline = 'middle'; ui.fillStyle = '#fff'; ui.fillText('ABONNE-TOI', 40, 4); ui.letterSpacing = '0px';
   sheen(-330, -85, 660, 170, 85, (e % 1.4) / 1.0); ui.restore();
-  const tap = (e * 1.2) % 1; ui.save(); ui.globalAlpha = (1 - tap) * a; ui.strokeStyle = '#fff'; ui.lineWidth = 6; ui.beginPath(); ui.arc(W / 2 + 230, 1060, 30 + 70 * ease(tap), 0, 7); ui.stroke(); ui.restore(); }
+  const tap = (e * 1.2) % 1; ui.save(); ui.globalAlpha = (1 - tap) * a; ui.strokeStyle = '#fff'; ui.lineWidth = 6; ui.beginPath(); ui.arc(W / 2 + 230, y + 40, 30 + 70 * ease(tap), 0, 7); ui.stroke(); ui.restore(); }
 function hookCard(it, t0, t) { const e = t - t0, a = ease(e / 0.25); const lines = it.lines || [it.text]; ui.font = '100px A'; ui.letterSpacing = '2px'; const sz = Math.min(it.size || 92, 100 * 900 / Math.max(...lines.map((l) => ui.measureText(l.replace(/\*/g, '')).width))), lh = sz * 1.08;
   ui.save(); ui.globalAlpha = a; ui.translate(W / 2, (it.y || 300) + (1 - a) * -60); const z = 1 + 0.25 * (1 - ease(clamp(e / 0.3))); ui.scale(z, z);
   ui.font = `${sz}px A`; ui.letterSpacing = '2px'; const w = Math.min(1000, Math.max(...lines.map((l) => ui.measureText(l.replace(/\*/g, '')).width)) + 90), h = lines.length * lh + 70;
@@ -224,7 +224,7 @@ function nameTag(name, text, t0, t, sub) { const p = headScreen(name, 1.25); if 
   ui.beginPath(); ui.moveTo(-15, h / 2 - 1); ui.lineTo(0, h / 2 + 18); ui.lineTo(15, h / 2 - 1); ui.fillStyle = 'rgba(16,14,22,0.72)'; ui.fill(); ui.restore(); }
 function drawUI(t, s) {
   ui.clearRect(0, 0, W, H);
-  if (t < 0.2) { ui.fillStyle = `rgba(0,0,0,${1 - t / 0.2})`; ui.fillRect(0, 0, W, H); }
+  if (t < 0.2 && !s.nofade) { ui.fillStyle = `rgba(0,0,0,${1 - t / 0.2})`; ui.fillRect(0, 0, W, H); }
   const items = s.ui || [];
   const sms = items.filter((i) => i.type === 'sms'); if (sms.length) smsPanel(s, t, sms);
   for (const it of items) { const t0 = wt(s, it.at) + (it.d || 0); if (t < t0 || (it.until && t > wt(s, it.until))) continue; const k = back((t - t0) / (it.dur || 0.22));
@@ -277,7 +277,7 @@ function applyCam(s, t, lt, base) {
 function shotAt(t) { for (const s of TL.shots) if (t < s.vend) return s; return TL.shots[TL.shots.length - 1]; }
 function speaking(s, t) { return s.words.some(w => t >= w.s - 0.02 && t <= w.e + 0.02) && Math.sin(t * 26) > -0.35; }
 const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
-const API = { THREE, scene, camera, C, SETS, SETCFG, buildSet, mk, makeGirl, makeBoy, makeChar, pose, attachPhone, citeSet, animCite, salleFete, chambreReine, windowScene, bouquet, cameraProp, djBooth, toilettes, palier, memoryBox, salleManger, grandEcran, chatTex, facade, citeAround, sky, room, box, mat, satin, GOLD, DIAM, balloon, neonTex, canvasTex, rng, clamp, ease, back, wt, speaking, V3, ui, rr, txt, bold, crownIcon, headScreen, W, H, TL, sun, hemi, rim, fill, bloom, GRADE };
+const API = { THREE, scene, camera, C, SETS, SETCFG, buildSet, mk, makeGirl, makeBoy, makeChar, pose, attachPhone, citeSet, animCite, salleFete, chambreReine, windowScene, bouquet, cameraProp, djBooth, toilettes, palier, memoryBox, salleManger, grandEcran, chatTex, facade, citeAround, sky, room, box, mat, satin, GOLD, DIAM, balloon, neonTex, canvasTex, rng, clamp, ease, back, wt, speaking, V3, ui, rr, txt, bold, crownIcon, headScreen, glass, goldText, spaced, avatar, sheen, W, H, TL, sun, hemi, rim, fill, bloom, GRADE };
 await EP.build(API);
 scene.traverse((o) => { if (o.isMesh && !o.material.transparent) { o.castShadow = true; o.receiveShadow = true; } });
 

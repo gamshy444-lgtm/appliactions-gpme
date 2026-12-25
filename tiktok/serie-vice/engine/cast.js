@@ -9,6 +9,8 @@ export const REINE_NOIRE = queen('#f4efe8', 0.2, { lips: ['#b0203a', '#701020', 
   { long: 1, color: '#1a1a22', glow: '#c8d0ff', feathers: '#ffffff', gloves: '#f6f4f0', bag: '#d9dce4', shoe: '#d9dce4', boa: '#ffffff' });
 export const REINE_BLEUE = queen('#d9dce4', 0.8, { lips: ['#c8406a', '#8a1a40', '#4a0a20'], shadow: 'rgba(60,100,230,0.55)', shine: 'rgba(220,235,255,0.85)' }, // ép. 8
   { color: '#1f4fd8', glow: '#cfe0ff', feathers: '#a8c8ff', gloves: '#d9dce4', bag: '#d9dce4', shoe: '#1f4fd8', boa: '#a8c8ff' });
+export const REINE_ROUGE = queen('#f4efe8', 0.2, { lips: ['#c01838', '#7a1024', '#33040c'], shadow: 'rgba(200,60,80,0.45)', shine: 'rgba(255,225,225,0.8)' }, // ép. 14
+  { color: '#ee1238', glow: '#ff9aa8', feathers: '#ffffff', gloves: '#f6f4f0', bag: '#ffffff', shoe: '#ee1238', boa: '#ffffff' });
 const satin = (color, sheen, o = {}) => ({ type: 'dress', long: 1, color, sheen, bardot: color, necklace: 1, straps: false, shoe: color, ...o });
 export const KENZA = { skin: '#cf9a74', nailLen: 0.5, nails: '#f3a6c8', nailsMetal: 0.1, earrings: 'hoop', // robe d'Inaya (ép. 8)
   face: { iris: ['#6a4a2a', '#2a1a0a'], lips: ['#e0a0a0', '#c07a7a', '#7a4040'], freckles: 1, shadow: 'rgba(255,160,200,0.45)', shine: 'rgba(255,235,230,0.6)', blush: 'rgba(255,140,150,0.4)' },
