@@ -102,11 +102,11 @@ function makeGirl(o = {}) {
   if (out.type === 'puffer') {
     const pant = new THREE.MeshPhysicalMaterial({ color: out.pants || '#0d1120', roughness: 0.55, sheen: 0.45, sheenColor: new THREE.Color(out.pantsSheen || '#33406a'), sheenRoughness: 0.5, bumpMap: twill, bumpScale: 0.15 });
     const pSeam = mat('#05070f', { roughness: 0.5 });
-    const hips = new THREE.Mesh(new THREE.LatheGeometry(lathePts([[0, 0.88], [0.45, 0.9], [0.55, 1.05], [0.53, 1.2], [0.47, 1.36], [0.45, 1.46], [0, 1.48]]), 48), pant); hips.scale.z = 0.76; legs.add(hips);
+    const hips = new THREE.Mesh(new THREE.LatheGeometry(lathePts([[0, 1.08], [0.4, 1.1], [0.5, 1.2], [0.47, 1.36], [0.45, 1.46], [0, 1.48]]), 48), pant); hips.scale.z = 0.76; legs.add(hips);
     const wb = new THREE.Mesh(new THREE.TorusGeometry(0.455, 0.022, 8, 48), pSeam); wb.rotation.x = Math.PI / 2; wb.scale.y = 0.76; wb.position.y = 1.43; legs.add(wb);
-    const legProf = [[0.27, 1.12], [0.255, 0.92], [0.205, 0.64], [0.21, 0.57], [0.185, 0.44], [0.16, 0.26], [0.165, 0.17]];
+    const legProf = [[0.285, 1.4], [0.282, 1.2], [0.268, 1.02], [0.255, 0.92], [0.205, 0.64], [0.21, 0.57], [0.185, 0.44], [0.16, 0.26], [0.165, 0.17]];
     for (const s of [-1, 1]) { const lg = new THREE.Group(); lg.position.x = s * 0.25; legs.add(lg);
-      lg.add(new THREE.Mesh(new THREE.LatheGeometry(lathePts([[0, 1.13], ...legProf, [0, 0.16]]), 36), pant));
+      lg.add(new THREE.Mesh(thighZ(new THREE.LatheGeometry(lathePts([[0, 1.42], ...legProf, [0, 0.16]]), 36)), pant));
       lg.add(tube([new THREE.Vector3(s * 0.27, 1.1, 0), new THREE.Vector3(s * 0.235, 0.8, 0), new THREE.Vector3(s * 0.2, 0.55, 0), new THREE.Vector3(s * 0.166, 0.22, 0)], 0.006, pSeam, 24));
       const sn = new THREE.Group(); sn.position.set(0, 0, 0.08); sn.scale.y = 1 / PR.L; lg.add(sn); sneaker(sn, out.shoe || '#f3a6b8'); }
   } else if (out.type === 'corset') {
@@ -116,21 +116,31 @@ function makeGirl(o = {}) {
   } else if (out.type === 'tee') {   // ère 2017 : jean skinny déchiré, ourlet roulé, baskets montantes
     const den = new THREE.MeshStandardMaterial({ color: out.jeans || '#3d5f93', roughness: 0.82, map: denimTex, bumpMap: twill, bumpScale: 0.2 });
     const denL = mat(out.jeansLight || '#7d9cc8', { roughness: 0.85 }), seamJ = mat('#c9933a', { roughness: 0.6 });
-    const hips = new THREE.Mesh(new THREE.LatheGeometry(lathePts([[0, 0.9], [0.38, 0.92], [0.43, 1.04], [0.428, 1.2], [0.415, 1.36], [0.415, 1.46], [0, 1.48]]), 48), den); hips.scale.z = 0.8; legs.add(hips);
-    const wb = new THREE.Mesh(new THREE.TorusGeometry(0.418, 0.022, 8, 48), den); wb.rotation.x = Math.PI / 2; wb.scale.y = 0.8; wb.position.y = 1.43; legs.add(wb);
-    for (const a of [-1.1, -0.45, 0.45, 1.1, Math.PI]) { const lp = box(0.04, 0.05, 0.03, den, 0.01); lp.position.set(Math.sin(a) * 0.425, 1.42, Math.cos(a) * 0.342); lp.scale.y = 1 / PR.L; legs.add(lp); }
-    const btn = new THREE.Mesh(new THREE.CylinderGeometry(0.022, 0.022, 0.012, 14), GOLD()); btn.rotation.x = Math.PI / 2; btn.position.set(0, 1.41, 0.345); btn.scale.y = 1 / PR.L; legs.add(btn);
-    const fly = tube([new THREE.Vector3(0.03, 1.39, 0.342), new THREE.Vector3(0.035, 1.25, 0.355), new THREE.Vector3(0, 1.15, 0.35)], 0.004, seamJ, 10); legs.add(fly);
-    const legProf = [[0.22, 1.12], [0.212, 0.92], [0.172, 0.64], [0.17, 0.56], [0.142, 0.44], [0.128, 0.3], [0.128, 0.2]];
-    for (const s of [-1, 1]) { const lg = new THREE.Group(); lg.position.x = s * 0.215; legs.add(lg);
-      lg.add(new THREE.Mesh(new THREE.LatheGeometry(lathePts([[0, 1.13], ...legProf, [0, 0.19]]), 36), den));
+    const hips = new THREE.Mesh(new THREE.LatheGeometry(lathePts([[0, 1.21], [0.28, 1.22], [0.37, 1.28], [0.405, 1.36], [0.41, 1.46], [0, 1.48]]), 48), den); hips.scale.z = 0.66; legs.add(hips);
+    const wb = new THREE.Mesh(new THREE.TorusGeometry(0.418, 0.022, 8, 48), den); wb.rotation.x = Math.PI / 2; wb.scale.y = 0.66; wb.position.y = 1.43; legs.add(wb);
+    for (const a of [-1.1, -0.45, 0.45, 1.1, Math.PI]) { const lp = box(0.04, 0.05, 0.03, den, 0.01); lp.position.set(Math.sin(a) * 0.425, 1.42, Math.cos(a) * 0.282); lp.scale.y = 1 / PR.L; legs.add(lp); }
+    const btn = new THREE.Mesh(new THREE.CylinderGeometry(0.022, 0.022, 0.012, 14), GOLD()); btn.rotation.x = Math.PI / 2; btn.position.set(0, 1.41, 0.285); btn.scale.y = 1 / PR.L; legs.add(btn);
+    const fly = tube([new THREE.Vector3(0.03, 1.39, 0.282), new THREE.Vector3(0.035, 1.28, 0.284), new THREE.Vector3(0, 1.17, 0.27)], 0.004, seamJ, 10); legs.add(fly);
+    const fz = (x, r) => 0.66 * Math.sqrt(Math.max(0, r * r - x * x)) + 0.006;
+    for (const s of [-1, 1]) {   // poches avant en J + poche à monnaie + couture d'empiècement
+      const pk = [[0.13, 1.44], [0.16, 1.35], [0.24, 1.29], [0.34, 1.3], [0.4, 1.36]].map(([x, y]) => new THREE.Vector3(s * x, y, fz(x, 0.414)));
+      legs.add(tube(pk, 0.0045, seamJ, 24));
+      const cp = [[0.2, 1.42], [0.21, 1.37], [0.29, 1.355], [0.3, 1.41]].map(([x, y]) => new THREE.Vector3(s * x, y, fz(x, 0.414)));
+      legs.add(tube(cp, 0.0035, seamJ, 16));
+      const yk = [[0.02, 1.25], [0.15, 1.262], [0.28, 1.282], [0.385, 1.3]].map(([x, y]) => new THREE.Vector3(s * x, y, fz(x, 0.39)));
+      legs.add(tube(yk, 0.004, seamJ, 16)); }
+    const legProf = [[0.25, 1.42], [0.252, 1.3], [0.245, 1.2], [0.215, 1.0], [0.192, 0.8], [0.176, 0.64], [0.168, 0.56], [0.142, 0.44], [0.13, 0.3], [0.13, 0.2]];
+    for (const s of [-1, 1]) { const lg = new THREE.Group(); lg.position.x = s * 0.21; lg.rotation.z = s * 0.034; legs.add(lg);
+      lg.add(new THREE.Mesh(thighZ(new THREE.LatheGeometry(lathePts([[0, 1.44], ...legProf, [0, 0.19]]), 36)), den));
       lg.add(tube([new THREE.Vector3(s * 0.218, 1.1, 0), new THREE.Vector3(s * 0.2, 0.8, 0), new THREE.Vector3(s * 0.168, 0.55, 0), new THREE.Vector3(s * 0.13, 0.24, 0)], 0.005, seamJ, 24));
       // déchirures : peau visible + fils blancs (genou, cuisse)
-      for (const [y, r, w, dx] of (s < 0 ? [[0.565, 0.17, 0.07, 0.01], [0.84, 0.205, 0.05, -0.04]] : [[0.585, 0.169, 0.06, -0.012], [0.76, 0.19, 0.035, 0.05]])) { const ox = dx;
-        const hole = new THREE.Mesh(new THREE.CircleGeometry(w, 20), skin); hole.position.set(ox, y, Math.sqrt(Math.max(0, r * r - ox * ox)) + 0.004); hole.rotation.y = Math.asin(ox / r); hole.scale.set(1.25, 0.6 / PR.L, 1); lg.add(hole);
-        for (let k = 0; k < 3; k++) { const th = box(w * 2.0, 0.004, 0.004, mat('#f4f1ea', { roughness: 0.9 }), 0.002); th.position.set(ox, y - w * 0.2 / PR.L + k * (w * 0.2 / PR.L), hole.position.z + 0.003); th.rotation.y = hole.rotation.y; lg.add(th); } }
-      const cuff = new THREE.Mesh(new THREE.TorusGeometry(0.135, 0.028, 10, 32), denL); cuff.rotation.x = Math.PI / 2; cuff.position.y = 0.235; cuff.scale.z = 1 / PR.L * 1.6; lg.add(cuff);
-      const sn = new THREE.Group(); sn.position.set(0, 0, 0.08); sn.scale.y = 1 / PR.L; lg.add(sn); if (out.heels) { sn.position.z = 0.05; heel(sn, out.heels); } else highTop(sn, out.shoe || '#ffffff', out.shoeAccent || '#1b2440'); }
+      for (const [y, r, w, dx] of (s < 0 ? [[0.56, 0.172, 0.068, 0.01], [0.9, 0.215, 0.045, -0.03]] : [[0.585, 0.17, 0.058, -0.012], [0.8, 0.2, 0.035, 0.05], [1.05, 0.228, 0.03, 0.02]])) { const ox = dx;
+        const hole = new THREE.Mesh(new THREE.CircleGeometry(w * 1.25, 24), skin); hole.position.set(ox, y, Math.sqrt(Math.max(0, r * r - ox * ox)) * thighF(y) + 0.004); hole.rotation.y = Math.asin(ox / r); hole.scale.set(1.45, 0.5 / PR.L, 1); lg.add(hole);
+        const wht = mat('#f4f1ea', { roughness: 0.95 }), hh = w * 1.25 * 0.5 / PR.L;
+        for (let k = 0; k < 3; k++) { const th = box(w * (2.7 - (k % 2) * 0.5), 0.004, 0.004, wht, 0.002); th.position.set(ox + (k % 2 ? 0.006 : -0.004), y - hh * 0.45 + k * hh * 0.45, hole.position.z + 0.003); th.rotation.set(0, hole.rotation.y, (k - 1.5) * 0.05); lg.add(th); }
+        for (const e of [1]) { const fr = box(w * 2.9, 0.006, 0.006, wht, 0.003); fr.position.set(ox, y + e * hh * 1.0, hole.position.z + 0.001); fr.rotation.set(0, hole.rotation.y, e * 0.04); lg.add(fr); } }
+      const cuff = new THREE.Mesh(new THREE.TorusGeometry(0.133, 0.017, 10, 32), new THREE.MeshStandardMaterial({ color: new THREE.Color(out.jeans || '#3d5f93').lerp(new THREE.Color('#ffffff'), 0.18), roughness: 0.85, map: denimTex })); cuff.rotation.x = Math.PI / 2; cuff.position.y = 0.235; cuff.scale.z = 1 / PR.L * 1.6; lg.add(cuff);
+      const sn = new THREE.Group(); sn.position.set(0, 0, 0.08); sn.scale.set(0.98, 1.08 / PR.L, 1.12); lg.add(sn); if (out.heels) { sn.position.z = 0.05; heel(sn, out.heels); } else highTop(sn, out.shoe || '#ffffff', out.shoeAccent || '#1b2440'); }
   } else {   // robe : jupe satinée (ou sequins) + jambes nues + talons
     const dm = out.sequin ? (P.seq = sequinMat(out.color, out.glow)) : satin(out.color, out.sheen);
     const hem = out.long ? 0.2 : 0.62;
@@ -152,7 +162,7 @@ function makeGirl(o = {}) {
   // ---------------- buste ----------------
   const body = new THREE.Group(); body.position.y = PR.by; root.add(body); P.body = body; P.baseY = PR.by;
   const trunk = new THREE.Group(); trunk.scale.set(1, PR.ty, 1); body.add(trunk); P.trunk = trunk;
-  const torsoProf = [[0, 0.05], [0.44, 0.08], [0.36, 0.35], [0.42, 0.62], [0.48, 0.86], [0.45, 0.99], [0.34, 1.1], [0.2, 1.17], [0, 1.18]];
+  const torsoProf = (out.type === 'tee' ? [[0, 0.5], [0.39, 0.51]] : [[0, 0.05], [0.44, 0.08], [0.36, 0.35]]).concat([[0.42, 0.62], [0.48, 0.86], [0.45, 0.99], [0.34, 1.1], [0.2, 1.17], [0, 1.18]]);
   const neck = new THREE.Mesh(new THREE.CylinderGeometry(0.19 * (o.toon ? 1 : 0.72), 0.22 * (o.toon ? 1 : 0.78), o.toon ? 0.34 : 0.44, 18), skin); neck.position.y = o.toon ? 1.25 : 1.3; trunk.add(neck);
   P.arms = [];
   if (out.type === 'puffer') {
@@ -482,13 +492,20 @@ function girlTee(trunk, arms, out) {
   if (out.chain) { const ch = tube([new THREE.Vector3(-0.22, 1.17, 0.17), new THREE.Vector3(-0.13, 1.06, 0.33), new THREE.Vector3(0, 1.02, 0.37), new THREE.Vector3(0.13, 1.06, 0.33), new THREE.Vector3(0.22, 1.17, 0.17)], 0.006, GOLD(), 24); trunk.add(ch);
     const pd = new THREE.Mesh(new THREE.OctahedronGeometry(0.03), DIAM()); pd.position.set(0, 0.99, 0.375); trunk.add(pd); }
 }
-function highTop(sn, base, accent) {
-  const pat = new THREE.MeshPhysicalMaterial({ color: accent, roughness: 0.08, clearcoat: 1, clearcoatRoughness: 0.03 });
-  const sole = box(0.34, 0.1, 0.72, mat('#f6f6f6', { roughness: 0.6 }), 0.05); sole.position.y = 0.05; sn.add(sole);
-  const upper = box(0.31, 0.22, 0.64, mat(base, { roughness: 0.5 }), 0.1); upper.position.set(0, 0.2, -0.01); sn.add(upper);
-  const toe = new THREE.Mesh(new THREE.SphereGeometry(0.16, 16, 12, 0, Math.PI * 2, 0, Math.PI / 2), mat(base, { roughness: 0.5 })); toe.scale.set(1, 0.7, 1.15); toe.position.set(0, 0.12, 0.17); sn.add(toe);
-  const mud = box(0.33, 0.1, 0.7, pat, 0.05); mud.position.set(0, 0.14, 0); sn.add(mud);
-  const col = new THREE.Mesh(new THREE.CylinderGeometry(0.15, 0.155, 0.26, 24), mat(base, { roughness: 0.5 })); col.position.set(0, 0.4, -0.1); sn.add(col);
-  const lip = new THREE.Mesh(new THREE.TorusGeometry(0.15, 0.02, 8, 24), pat); lip.rotation.x = Math.PI / 2; lip.position.set(0, 0.53, -0.1); sn.add(lip);
-  for (let i = 0; i < 5; i++) { const lace = new THREE.Mesh(new THREE.CylinderGeometry(0.011, 0.011, 0.2, 6), mat('#ffffff')); lace.rotation.z = Math.PI / 2; lace.position.set(0, 0.3 + i * 0.045, 0.13 - i * 0.035); sn.add(lace); }
+function highTop(sn, base, accent) {   // montante type « b-ball » 2017, colour-block, sans logo
+  const pat = new THREE.MeshPhysicalMaterial({ color: accent, roughness: 0.12, clearcoat: 1, clearcoatRoughness: 0.05 }), bm = mat(base, { roughness: 0.5 });
+  const sole = box(0.3, 0.085, 0.78, mat('#f6f6f6', { roughness: 0.6 }), 0.04); sole.position.y = 0.05; sn.add(sole);
+  const out = box(0.305, 0.025, 0.785, pat, 0.012); out.position.y = 0.012; sn.add(out);
+  const upper = box(0.27, 0.2, 0.7, bm, 0.09); upper.position.set(0, 0.18, -0.01); sn.add(upper);
+  const toe = new THREE.Mesh(new THREE.SphereGeometry(0.135, 16, 12, 0, Math.PI * 2, 0, Math.PI / 2), bm); toe.scale.set(1, 0.62, 1.25); toe.position.set(0, 0.1, 0.2); sn.add(toe);
+  const mud = box(0.282, 0.075, 0.74, pat, 0.035); mud.position.set(0, 0.125, 0); sn.add(mud);
+  const col = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.138, 0.27, 24), bm); col.position.set(0, 0.4, -0.12); sn.add(col);
+  const wing = box(0.285, 0.15, 0.2, pat, 0.05); wing.position.set(0, 0.42, -0.16); sn.add(wing);
+  const lip = new THREE.Mesh(new THREE.TorusGeometry(0.12, 0.016, 8, 24), pat); lip.rotation.x = Math.PI / 2; lip.position.set(0, 0.535, -0.12); sn.add(lip);
+  const tongue = box(0.1, 0.17, 0.03, bm, 0.012); tongue.position.set(0, 0.48, 0.0); tongue.rotation.x = -0.22; sn.add(tongue);
+  for (let i = 0; i < 5; i++) { const lace = new THREE.Mesh(new THREE.CylinderGeometry(0.01, 0.01, 0.16, 6), mat('#ffffff')); lace.rotation.z = Math.PI / 2; lace.position.set(0, 0.27 + i * 0.045, 0.14 - i * 0.035); sn.add(lace); }
 }
+
+// cuisse : plus épaisse d'avant en arrière en haut (raccord avec le bassin)
+function thighF(y) { return 1 + 0.46 * Math.min(1, Math.max(0, (y - 0.7) / 0.6)); }
+function thighZ(g) { const p = g.attributes.position; for (let i = 0; i < p.count; i++) p.setZ(i, p.getZ(i) * thighF(p.getY(i))); g.computeVertexNormals(); return g; }

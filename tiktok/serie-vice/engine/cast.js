@@ -4,19 +4,19 @@ export { K };
 export const REINE = { skin: '#b98258', nailLen: 1.0, nails: '#ff5fb7', nailsMetal: 0.85, earrings: 'hoop',
   face: { iris: ['#6a4220', '#2a1608'], lips: ['#c0707a', '#8a3a4a', '#3a1018'], freckles: 1, shadow: 'rgba(230,90,170,0.5)', shine: 'rgba(255,225,240,0.9)', blush: 'rgba(255,120,150,0.35)', glitter: 1 },
   hair: { style: 'curls', color: '#1c0f08', tones: ['#2a170c', '#4a2a14', '#6a3e1c', '#1c0f08', '#8a5426'], seed: 77 },
-  outfit: { type: 'tee', color: '#ffffff', logo: 'Cookie', logoCol: '#e0408a', chain: 1, jeans: '#34558a', shoe: '#ffffff', shoeAccent: '#e0408a' } };
+  outfit: { type: 'tee', color: '#ffffff', logo: 'Cookie', logoCol: '#e0408a', chain: 1, jeans: '#7396c6', jeansLight: '#a9c2e2', shoe: '#ffffff', shoeAccent: '#e0408a' } };
 export const KENZA = { skin: '#b9825c', nailLen: 0.7, nails: '#ff9ec8', nailsMetal: 0.2, earrings: 'hoop',
   face: { iris: ['#6a4a2a', '#2a1a0a'], lips: ['#e08aa8', '#b85a7a', '#6a2a40'], shadow: 'rgba(255,140,200,0.5)', shine: 'rgba(255,235,245,0.7)', blush: 'rgba(255,140,170,0.35)' },
   hair: { style: 'straight', color: '#24140a', tones: ['#24140a', '#2e1a0f', '#3a2213', '#1c110b'], seed: 33, part: 1 }, noseRing: 1,
-  outfit: { type: 'tee', polo: 1, color: '#1f4fd8', collar: '#1b2440', band: '#1b2440', logo: 'QUEEN', logoCol: '#e8c27a', chain: 1, jeans: '#4a6fa8', shoe: '#ffffff', shoeAccent: '#ffffff' } };
+  outfit: { type: 'tee', polo: 1, color: '#1f4fd8', collar: '#1b2440', band: '#1b2440', logo: 'QUEEN', logoCol: '#e8c27a', chain: 1, jeans: '#ebe7de', jeansLight: '#ffffff', shoe: '#ffffff', shoeAccent: '#1f4fd8' } };
 export const SABRINA = { skin: '#cf9a74', nailLen: 0.8, nails: '#c9a7e8', nailsMetal: 0.2, earrings: 'drop', stone: '#c9a7e8',
   face: { iris: ['#7a5a3a', '#2a1a0a'], lips: ['#d98a9a', '#b0607a', '#6a3044'], shadow: 'rgba(180,140,230,0.55)', shine: 'rgba(255,235,250,0.7)', blush: 'rgba(255,140,160,0.35)' },
   hair: { style: 'bun', color: '#24140a', seed: 38 },
-  outfit: { type: 'tee', color: '#c9b3f0', logo: 'Angel', logoCol: '#5a3a8a', chain: 1, jeans: '#5a7cb0', shoe: '#ffffff', shoeAccent: '#b89ae8' } };
+  outfit: { type: 'tee', color: '#c9b3f0', logo: 'Angel', logoCol: '#5a3a8a', chain: 1, jeans: '#3d5f93', shoe: '#ffffff', shoeAccent: '#b89ae8' } };
 export const LINA = { skin: '#c98e64', nailLen: 0.9, nails: '#ffd23f', nailsMetal: 0.9, earrings: 'hoop', shades: 1,
   face: { lips: ['#d98a7a', '#a85a4a', '#5a2a20'], shadow: 'rgba(255,200,120,0.5)', shine: 'rgba(255,240,220,0.8)', blush: 'rgba(255,150,120,0.3)', glitter: 1 },
   hair: { style: 'straight', color: '#2a170c', tones: ['#3a200c', '#4a2a14', '#6a3e1c', '#2a170c'], seed: 51, part: -1 }, noseRing: 1,
-  outfit: { type: 'tee', color: '#f4e9d8', logo: 'Dubaï', logoCol: '#c8a040', chain: 1, jeans: '#2c3f66', shoe: '#ffffff', shoeAccent: '#c8a040' } };
+  outfit: { type: 'tee', color: '#f4e9d8', logo: 'Dubaï', logoCol: '#c8a040', chain: 1, jeans: '#25252c', jeansLight: '#40404a', shoe: '#ffffff', shoeAccent: '#c8a040' } };
 export const DARONNE = { skin: '#8a5a3a', nailLen: 0.3, nails: '#c0504a', nailsMetal: 0.1, earrings: 'hoop', stone: '#e8c27a',
   face: { lips: ['#a8504a', '#7a3a34', '#3a1a18'], shadow: 'rgba(200,150,90,0.35)', shine: 'rgba(255,240,220,0.5)' },
   hair: { style: 'bun', color: '#140a06', seed: 61 },
