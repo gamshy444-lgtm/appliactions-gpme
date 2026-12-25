@@ -2,6 +2,7 @@
 // Hook : la reine claque des doigts, toute la cité se tait. « Dans ma ville, c'est moi la queen… va pleurer chez ta daronne. »
 // Règle 1 : Kenza en ROSE à la fête → jus de raisin sur la robe. Règle 2 : Ryan n'a pas liké → photo de CM2 sur le groupe du bâtiment.
 // Règle 4 (la 3 est sautée exprès) : la voisine refuse la place de parking → voiture couverte de ballons licorne. Fin : Sabrina a cassé la règle n°3.
+// Kenza : ensemble corset rose bébé + mini assortie, perles. Sabrina : corset lilas + jupe longue satin. Voisine : doudoune noire col fourrure, cargo beige. Ryan : varsity noir/crème, cargo, chunky.
 // Reine (Cookie) baddie métisse : peau caramel, longues boucles volumineuses, taches de rousseur ; ensemble corset satin fuchsia baleines dorées + mini-jupe froncée assortie, long manteau fausse fourrure crème, créoles or, ongles chromés XXL.
 import * as K from '../engine/epkit.js';
 export const REINE = { skin: '#b98258', nailLen: 1.0, nails: '#ff5fb7', nailsMetal: 0.85, earrings: 'hoop',
@@ -11,16 +12,16 @@ export const REINE = { skin: '#b98258', nailLen: 1.0, nails: '#ff5fb7', nailsMet
 const KENZA = { skin: '#b9825c', nailLen: 0.7, nails: '#ff9ec8', nailsMetal: 0.2, earrings: 'hoop',
   face: { iris: ['#6a4a2a', '#2a1a0a'], lips: ['#e08aa8', '#b85a7a', '#6a2a40'], shadow: 'rgba(255,140,200,0.5)', shine: 'rgba(255,235,245,0.7)', blush: 'rgba(255,140,170,0.35)' },
   hair: { style: 'curls', color: '#24140a', seed: 33 },
-  outfit: { type: 'dress', color: '#ff8ac0', sheen: '#ffe0f0', bardot: '#ff8ac0', necklace: 1, straps: false, shoe: '#ff8ac0' } };
+  outfit: { type: 'corset', color: '#ff9ec8', sheen: '#ffe6f2', bone: '#c0507a', boneGold: 1, pearlTrim: 1, ruchedLines: 1, necklace: 1, bag: '#ffffff', shoe: '#ff9ec8' } };
 const SABRINA = { skin: '#cf9a74', nailLen: 0.8, nails: '#c9a7e8', nailsMetal: 0.2, earrings: 'drop', stone: '#c9a7e8',
   face: { iris: ['#7a5a3a', '#2a1a0a'], lips: ['#d98a9a', '#b0607a', '#6a3044'], shadow: 'rgba(180,140,230,0.55)', shine: 'rgba(255,235,250,0.7)', blush: 'rgba(255,140,160,0.35)' },
   hair: { style: 'bun', color: '#24140a', seed: 38 },
-  outfit: { type: 'dress', long: 1, color: '#c9a7e8', sheen: '#f3e8ff', bardot: '#c9a7e8', strassBelt: 1, necklace: 1, straps: false, shoe: '#c9a7e8' } };
+  outfit: { type: 'corset', color: '#b89ae8', sheen: '#efe4ff', bone: '#5a3a8a', boneGold: 1, pearlTrim: 1, skirt: 'long', skirtColor: '#b89ae8', necklace: 1, shoe: '#b89ae8' } };
 const VOISINE = { skin: '#d9a47c', nailLen: 0.4, nails: '#9fd2c8', nailsMetal: 0.1, earrings: 'hoop',
   face: { lips: ['#c46a7a', '#9a4a5a', '#5a2a30'], shadow: 'rgba(120,200,190,0.45)', shine: 'rgba(255,240,230,0.6)' },
   hair: { style: 'bun', color: '#2a170c', seed: 12 },
-  outfit: { type: 'dress', color: '#9fd2c8', sheen: '#e6fff8', bardot: '#9fd2c8', straps: false, shoe: '#9fd2c8' } };
-const RYAN = { skin: '#9a6440', seed: 19, hair: 'cornrows', outfit: { jacket: '#1b2a4a', jacketSheen: '#4a6aa0', shirt: '#f4f4f2', pants: '#141416', pearls: false, watch: true } };
+  outfit: { type: 'puffer', color: '#16161a', sheen: '#6a6a7a', top: '#9fd2c8', fur: '#f5efe6', pants: '#2a3550', pantsSheen: '#5a6a90', shoe: '#ffffff' } };
+const RYAN = { skin: '#9a6440', seed: 19, hair: 'cornrows', outfit: { varsity: 1, vBody: '#121214', vSleeve: '#e9dcc0', vStripe: '#1f4fd8', vPatch: '#1f4fd8', letter: 'R', shirt: '#f4f4f2', pants: '#18181a', pantsSheen: '#3a3a3a', wide: 1, cargo: 1, shoes: 'chunky', shoeAccent: '#1f4fd8', pearls: false, watch: true } };
 export const hiColor = K.stdHi(['KENZA', 'RYAN', 'SABRINA', 'RÈGLE', 'ROSE']);
 const X = { Q: { cite: 'reineCite', chambre: 'reineCh', fete: 'reineF', parking: 'reineP' }, frame: fx };
 
