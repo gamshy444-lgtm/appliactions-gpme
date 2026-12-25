@@ -2,11 +2,12 @@
 // Hook : la reine claque des doigts, toute la cité se tait. « Dans ma ville, c'est moi la queen… va pleurer chez ta daronne. »
 // Règle 1 : Kenza en ROSE à la fête → jus de raisin sur la robe. Règle 2 : Ryan n'a pas liké → photo de CM2 sur le groupe du bâtiment.
 // Règle 4 (la 3 est sautée exprès) : la voisine refuse la place de parking → voiture couverte de ballons licorne. Fin : Sabrina a cassé la règle n°3.
-// Reine (Cookie) : mini-robe sequins fuchsia, boa blanc, gants opéra blancs, collier diamants, talons fuchsia (couleur « queen » de la série).
+// Reine (Cookie) baddie métisse : peau caramel, longues boucles volumineuses, taches de rousseur ; ensemble corset satin fuchsia baleines dorées + mini-jupe froncée assortie, long manteau fausse fourrure crème, créoles or, ongles chromés XXL.
 import * as K from '../engine/epkit.js';
-export const REINE = { skin: '#c68a5a', nails: '#ffffff', nailsMetal: 0.3, earrings: 'diamond',
-  face: { lips: ['#c8406a', '#8a1a40', '#4a0a20'], shadow: 'rgba(230,60,160,0.5)', shine: 'rgba(255,225,245,0.85)', glitter: 1 },
-  outfit: { type: 'dress', sequin: 1, color: '#d81b7a', glow: '#ffd0ec', feathers: '#ffffff', gloves: '#f6f4f0', necklace: 1, bag: '#ffffff', straps: false, shoe: '#d81b7a', boa: '#ffffff' } };
+export const REINE = { skin: '#b98258', nailLen: 1.0, nails: '#ff5fb7', nailsMetal: 0.85, earrings: 'hoop',
+  face: { iris: ['#6a4220', '#2a1608'], lips: ['#c0707a', '#8a3a4a', '#3a1018'], freckles: 1, shadow: 'rgba(230,90,170,0.5)', shine: 'rgba(255,225,240,0.9)', blush: 'rgba(255,120,150,0.35)', glitter: 1 },
+  hair: { style: 'curls', color: '#1c0f08', tones: ['#2a170c', '#4a2a14', '#6a3e1c', '#1c0f08', '#8a5426'], seed: 77 },
+  outfit: { type: 'corset', color: '#e0408a', sheen: '#ffc0e0', bone: '#7a1040', boneGold: 1, ruchedLines: 1, coat: '#f6efe6', coatDense: 22000, necklace: 1, bag: '#ffffff', shoe: '#e0408a' } };
 const KENZA = { skin: '#b9825c', nailLen: 0.7, nails: '#ff9ec8', nailsMetal: 0.2, earrings: 'hoop',
   face: { iris: ['#6a4a2a', '#2a1a0a'], lips: ['#e08aa8', '#b85a7a', '#6a2a40'], shadow: 'rgba(255,140,200,0.5)', shine: 'rgba(255,235,245,0.7)', blush: 'rgba(255,140,170,0.35)' },
   hair: { style: 'curls', color: '#24140a', seed: 33 },
