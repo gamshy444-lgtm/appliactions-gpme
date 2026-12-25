@@ -59,3 +59,4 @@ Personnages à taille réelle : environ 6,5 têtes de haut, cou fin, jambes long
 - **ep01 v3** (2026-12-19) : nouvelle tenue de la reine, UI et sons premium. 11 analyses (moyenne 7,2 → 8,2). Corrigés en route : jupe invisible devant, ongles qui dépassaient des gants, ligne à la taille, sondage qui cachait le visage, étiquette coupée au bord, icônes grises. Les épaules en boule ne sont pas réglées en géométrie : elles sont cachées par l'étole.
 - Voix : pas de [curious] ni [mischievously] ; Cookie dynamique, beaucoup d'énergie (25/12).
 - Textes : plus de « brah » (25/12). Gimmick de Cookie : « C'est ZINZIN ! » sur le twist + signature finale « La queen a parlé. » ; 1-2 insultes TikTok-safe.
+- 25/12 : photos réelles + prompt « Baddies 2017 » reçus → visages et logos réels refusés ; à faire APRÈS les rendus ep10-13 : tenues 2017 (crop tee, skinny déchiré, polo, baskets montantes, cheveux longs lisses, piercing nez) sur persos inventés.
