@@ -4,7 +4,11 @@
  "fix": {
   "coeur": "cœur",
   "emmené": "emmenée",
-  "Cookie@0.00": ""
+  "Cookie@0.00": "",
+  "La@40.94": "",
+  "queen@41.16": "",
+  "a@41.40": "",
+  "parlé@41.54": ""
  },
  "beds": {
   "cite": [
@@ -541,7 +545,6 @@
    "set": "chambre",
    "do": {
     "reineCh": {
-     "talk": true,
      "hips": true,
      "tilt": 0.12
     }
@@ -562,32 +565,19 @@
    },
    "ui": [
     {
-     "type": "crown",
-     "at": "queen",
-     "who": "reineCh"
-    },
-    {
      "type": "stamp",
-     "at": "parlé",
-     "text": "LA QUEEN A PARLÉ. 👑",
+     "at": 0.1,
+     "text": "COOKIE ABUSE OU PAS ? 👇",
      "color": "#ffd23f",
      "y": 250,
      "rot": -0.04,
-     "size": 100
+     "size": 90,
+     "keepY": true
     },
     {
      "type": "sub",
-     "at": "parlé",
-     "d": 0.6
+     "at": 0.5
     }
-   ],
-   "sfx": [
-    [
-     "lux_hit",
-     "parlé",
-     -6,
-     1
-    ]
    ],
    "b": 42.7
   }

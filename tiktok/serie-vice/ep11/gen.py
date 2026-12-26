@@ -19,9 +19,9 @@ S = [
  ("K1", "grec", ("Mais la honte", 0), {"kenzaG": Q(hips=True, look=-0.2)}, close("kenzaG", 3.8, 0.55), [stamp("honte", "LA HONTE 😭😭", "#ff8ac0", -0.06, 130)], {"crowd": {"look": "reineG", "at": 0}, "sfx": [["laugh_crowd", "honte", -8, 0]]}),
  ("E1", "grec", ("Règle numéro 5", 0), {"reineG": Q(hips=True, tilt=0.12, raiseAt="queen")}, close("reineG", 3.6, 0.55),
   [stamp("règle", "RÈGLE N°5 👑", "#ffd23f", -0.05, 120, until="ryan"), {"type": "crown", "at": "queen", "who": "reineG"}, stamp("samedi", "T'ES LIBRE SAMEDI ? 😏", "#ff8ac0", 0.05, 100, until="parlé")], {"crowd": {"look": "reineG", "at": 0}}),
- ("E2", "chambre", ("La queen a parlé", 0), {"reineCh": Q(hips=True, tilt=0.12)}, close("reineCh", 3.4, 0.55),
-  [{"type": "crown", "at": "queen", "who": "reineCh"}, stamp("parlé", "LA QUEEN A PARLÉ. 👑", "#ffd23f", -0.04, 100), {"type": "sub", "at": "parlé", "d": 0.6}], {"sfx": [["lux_hit", "parlé", -6, 1]]}),
+ ("E2", "chambre", ("La queen a parlé", 0), {"reineCh": {"hips": True, "tilt": 0.12}}, close("reineCh", 3.4, 0.55),
+  [stamp(0.1, "COOKIE ABUSE OU PAS ? 👇", "#ffd23f", -0.04, 90, keepY=True), {"type": "sub", "at": 0.5}], {}),
 ]
 make(D, S, "Mes règles (Partie 2)", "« C'est mes règles » + règle n°3 : personne touche à mon ex",
      {"cite": ["city_people", -3], "chambre": ["room_tone", -4], "fenetre": ["night_city", -5], "grec": ["city_people", -12]},
-     fix={"coeur": "cœur", "emmené": "emmenée"}, fixp=[("Cookie dans", 0, [""])])
+     fix={"coeur": "cœur", "emmené": "emmenée"}, fixp=[("Cookie dans", 0, [""]), ("La queen a parlé", 0, ["", "", "", ""])])

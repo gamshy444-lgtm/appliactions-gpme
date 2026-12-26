@@ -785,7 +785,7 @@
     "reineP": {
      "talk": true,
      "tilt": 0.12,
-     "bothAt": "zinzin"
+     "bothAt": 1.4
     }
    },
    "cam": {
@@ -811,20 +811,20 @@
      "y": 250,
      "rot": -0.05,
      "size": 100,
-     "until": "zinzin"
+     "until": 1.4
     },
     {
      "type": "flash",
-     "at": "zinzin"
+     "at": 1.4
     },
     {
      "type": "hit",
-     "at": "zinzin"
+     "at": 1.4
     },
     {
      "type": "stamp",
-     "at": "zinzin",
-     "text": "C'EST ZINZIN ! 🤯",
+     "at": 1.4,
+     "text": "CHEH ! 😂",
      "color": "#ffd23f",
      "y": 250,
      "rot": 0.06,
@@ -852,16 +852,6 @@
      "w": "message,",
      "s": 18.04,
      "e": 18.56
-    },
-    {
-     "w": "c'est",
-     "s": 18.9,
-     "e": 19.12
-    },
-    {
-     "w": "ZINZIN!",
-     "s": 19.12,
-     "e": 20.24
     }
    ],
    "who": "reine",
@@ -1001,7 +991,6 @@
    "set": "parking",
    "do": {
     "reineP": {
-     "talk": true,
      "hips": true,
      "tilt": 0.12
     }
@@ -1023,18 +1012,17 @@
    "ui": [
     {
      "type": "stamp",
-     "at": "queen",
-     "text": "LA QUEEN A PARLÉ. 👑",
+     "at": 0.1,
+     "text": "C'EST QUI LA COPIEUSE ? 👇",
      "color": "#ffd23f",
      "y": 250,
      "rot": 0.03,
-     "size": 100,
+     "size": 90,
      "keepY": true
     },
     {
      "type": "sub",
-     "at": "parlé",
-     "d": 0.35
+     "at": 0.5
     }
    ],
    "show": [
@@ -1043,28 +1031,7 @@
    "nocut": true,
    "start": 22.84,
    "end": 25.14,
-   "words": [
-    {
-     "w": "La",
-     "s": 22.88,
-     "e": 23.04
-    },
-    {
-     "w": "Queen",
-     "s": 23.04,
-     "e": 23.38
-    },
-    {
-     "w": "a",
-     "s": 23.38,
-     "e": 23.56
-    },
-    {
-     "w": "parlé.",
-     "s": 23.56,
-     "e": 23.84
-    }
-   ],
+   "words": [],
    "who": "reine",
    "vend": 25.64
   }
@@ -1204,19 +1171,19 @@
   },
   {
    "sfx": "lux_flash",
-   "t": 19.12
+   "t": 18.86
   },
   {
    "sfx": "clack",
-   "t": 19.07
+   "t": 18.81
   },
   {
    "sfx": "lux_hit",
-   "t": 19.37
+   "t": 19.11
   },
   {
    "sfx": "lux_hit",
-   "t": 19.15
+   "t": 18.89
   },
   {
    "sfx": "lux_whoosh",
@@ -1240,11 +1207,11 @@
   },
   {
    "sfx": "lux_hit",
-   "t": 23.07
+   "t": 22.97
   },
   {
    "sfx": "lux_shimmer",
-   "t": 23.56
+   "t": 23.34
   }
  ]
 }

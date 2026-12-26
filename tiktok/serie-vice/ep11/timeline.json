@@ -1088,7 +1088,6 @@
    "set": "chambre",
    "do": {
     "reineCh": {
-     "talk": true,
      "hips": true,
      "tilt": 0.12
     }
@@ -1109,57 +1108,23 @@
    },
    "ui": [
     {
-     "type": "crown",
-     "at": "queen",
-     "who": "reineCh"
-    },
-    {
      "type": "stamp",
-     "at": "parlé",
-     "text": "LA QUEEN A PARLÉ. 👑",
+     "at": 0.1,
+     "text": "COOKIE ABUSE OU PAS ? 👇",
      "color": "#ffd23f",
      "y": 250,
      "rot": -0.04,
-     "size": 100
+     "size": 90,
+     "keepY": true
     },
     {
      "type": "sub",
-     "at": "parlé",
-     "d": 0.6
+     "at": 0.5
     }
-   ],
-   "sfx": [
-    [
-     "lux_hit",
-     "parlé",
-     -6,
-     1
-    ]
    ],
    "start": 41.02,
    "end": 42.82,
-   "words": [
-    {
-     "w": "La",
-     "s": 41.06,
-     "e": 41.28
-    },
-    {
-     "w": "queen",
-     "s": 41.28,
-     "e": 41.52
-    },
-    {
-     "w": "a",
-     "s": 41.52,
-     "e": 41.66
-    },
-    {
-     "w": "parlé.",
-     "s": 41.66,
-     "e": 41.92
-    }
-   ],
+   "words": [],
    "who": "reine",
    "vend": 43.32
   }
@@ -1406,20 +1371,12 @@
    "t": 42.27
   },
   {
-   "sfx": "lux_shimmer",
-   "t": 41.28
-  },
-  {
    "sfx": "lux_hit",
-   "t": 41.69
+   "t": 41.15
   },
   {
    "sfx": "lux_shimmer",
-   "t": 41.66
-  },
-  {
-   "sfx": "lux_hit",
-   "t": 41.66
+   "t": 41.52
   }
  ]
 }

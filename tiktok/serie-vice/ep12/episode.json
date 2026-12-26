@@ -2,13 +2,18 @@
  "titre": "Snap Map",
  "hook": "« J'ai menti à ma mère » + Snap Map → la mère débarque avec les samoussas",
  "fix": {
-  "Zanzin": "ZINZIN",
   "invité": "invitée",
   "Griller": "Grillée",
   "snap": "SNAP",
   "map": "MAP",
   "Cookie@0.00": "",
-  "Daron@18.32": ""
+  "Daron@18.32": "",
+  "C'est@24.26": "",
+  "Zanzin@24.50": "",
+  "La@32.74": "",
+  "queen@32.84": "",
+  "a@33.16": "",
+  "parlé@33.34": ""
  },
  "beds": {
   "cite": [
@@ -396,11 +401,11 @@
    "ui": [
     {
      "type": "flash",
-     "at": "zinzin"
+     "at": 2.2
     },
     {
      "type": "hit",
-     "at": "zinzin"
+     "at": 2.2
     },
     {
      "type": "stamp",
@@ -410,12 +415,12 @@
      "y": 250,
      "rot": -0.05,
      "size": 110,
-     "until": "zinzin"
+     "until": 2.2
     },
     {
      "type": "stamp",
-     "at": "zinzin",
-     "text": "C'EST ZINZIN ! 🤯",
+     "at": 2.2,
+     "text": "AU SECOURS ! 💀",
      "color": "#ffd23f",
      "y": 250,
      "rot": 0.06,
@@ -426,7 +431,7 @@
    "sfx": [
     [
      "record_scratch",
-     "zinzin",
+     2.2,
      -4,
      0
     ]
@@ -526,26 +531,21 @@
      "y": 250,
      "rot": -0.05,
      "size": 80,
-     "until": "queen"
-    },
-    {
-     "type": "crown",
-     "at": "queen",
-     "who": "reineF"
+     "until": 2.5
     },
     {
      "type": "stamp",
-     "at": "parlé",
-     "text": "LA QUEEN A PARLÉ. 👑",
+     "at": 2.5,
+     "text": "T'AS DÉJÀ ÉTÉ GRILLÉE ? 👇",
      "color": "#ffd23f",
      "y": 250,
      "rot": 0.04,
-     "size": 100
+     "size": 90,
+     "keepY": true
     },
     {
      "type": "sub",
-     "at": "parlé",
-     "d": 0.6
+     "at": 2.9
     }
    ],
    "sfx": [

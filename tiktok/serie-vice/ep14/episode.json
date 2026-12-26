@@ -11,7 +11,12 @@
   "000@20.36": "",
   "midi@5.00": "midi",
   "5@5.24": "cinq",
-  "1-1@19.00": "ZINZIN"
+  "c'est@18.78": "",
+  "1-1@19.00": "",
+  "La@22.76": "",
+  "Queen@22.92": "",
+  "a@23.26": "",
+  "parlé@23.44": ""
  },
  "beds": {
   "parking": [
@@ -509,7 +514,7 @@
     "reineP": {
      "talk": true,
      "tilt": 0.12,
-     "bothAt": "zinzin"
+     "bothAt": 1.4
     }
    },
    "cam": {
@@ -535,20 +540,20 @@
      "y": 250,
      "rot": -0.05,
      "size": 100,
-     "until": "zinzin"
+     "until": 1.4
     },
     {
      "type": "flash",
-     "at": "zinzin"
+     "at": 1.4
     },
     {
      "type": "hit",
-     "at": "zinzin"
+     "at": 1.4
     },
     {
      "type": "stamp",
-     "at": "zinzin",
-     "text": "C'EST ZINZIN ! 🤯",
+     "at": 1.4,
+     "text": "CHEH ! 😂",
      "color": "#ffd23f",
      "y": 250,
      "rot": 0.06,
@@ -658,7 +663,6 @@
    "set": "parking",
    "do": {
     "reineP": {
-     "talk": true,
      "hips": true,
      "tilt": 0.12
     }
@@ -680,18 +684,17 @@
    "ui": [
     {
      "type": "stamp",
-     "at": "queen",
-     "text": "LA QUEEN A PARLÉ. 👑",
+     "at": 0.1,
+     "text": "C'EST QUI LA COPIEUSE ? 👇",
      "color": "#ffd23f",
      "y": 250,
      "rot": 0.03,
-     "size": 100,
+     "size": 90,
      "keepY": true
     },
     {
      "type": "sub",
-     "at": "parlé",
-     "d": 0.35
+     "at": 0.5
     }
    ],
    "show": [

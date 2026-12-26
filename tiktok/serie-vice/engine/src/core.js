@@ -156,11 +156,11 @@ function poll(it, k, t, s) { const e = t - wt(s, it.at), a0 = ease(e / 0.3); ui.
   spaced('SONDAGE', 0, -195, 30, '#ff5fb7', 10, 800); goldText(it.q || 'TU VOTES QUOI ?', 0, -128, 66, '#ffffff');
   const p = ease((e - 0.35) / 1.3), pa = Math.round((it.pa || 50) * p), pb = Math.round((100 - (it.pa || 50)) * p), win = (it.pa || 50) >= 50 ? 0 : 1;
   [[it.a, pa, ['#ff7ab8', '#ff2d55'], -20], [it.b, pb, ['#7ad7ff', '#4f5bff'], 105]].forEach(([lab, pc, cs, y], i) => {
-    rr(-430, y - 48, 860, 96, 48, 'rgba(255,255,255,0.09)'); const fw = Math.max(96, 860 * pc / 100), g = ui.createLinearGradient(-430, 0, -430 + fw, 0); g.addColorStop(0, cs[0]); g.addColorStop(1, cs[1]);
+    rr(-430, y - 48, 860, 96, 48, 'rgba(255,255,255,0.09)'); const fw = Math.max(96, 860 * p), g = ui.createLinearGradient(-430, 0, -430 + fw, 0); g.addColorStop(0, cs[0]); g.addColorStop(1, cs[1]);
     ui.save(); ui.shadowColor = cs[1]; ui.shadowBlur = 26; rr(-430, y - 48, fw, 96, 48, g); ui.restore(); sheen(-430, y - 48, fw, 96, 48, ((t * 0.6) % 1.6));
-    txt(lab, -395, y + 2, 40, '#fff', 800); txt(pc + '%', 400, y + 2, 46, '#fff', 900, 'right');
-    if (i === win && p > 0.98) { ui.beginPath(); ui.arc(455, y - 40, 24, 0, 7); ui.fillStyle = '#30d158'; ui.fill(); ui.strokeStyle = '#fff'; ui.lineWidth = 6; ui.beginPath(); ui.moveTo(443, y - 40); ui.lineTo(452, y - 31); ui.lineTo(467, y - 50); ui.stroke(); } });
-  txt(Math.round(12.4 * p * 10) / 10 + ' k votes  ·  vote en commentaire', 0, 205, 28, 'rgba(255,255,255,0.65)', 600, 'center');
+    txt(lab, -395, y + 2, 40, '#fff', 800); txt(i ? 'B' : 'A', 400, y + 2, 46, '#fff', 900, 'right');
+    if (false) { ui.beginPath(); ui.arc(455, y - 40, 24, 0, 7); ui.fillStyle = '#30d158'; ui.fill(); ui.strokeStyle = '#fff'; ui.lineWidth = 6; ui.beginPath(); ui.moveTo(443, y - 40); ui.lineTo(452, y - 31); ui.lineTo(467, y - 50); ui.stroke(); } });
+  txt('Réponds A ou B en commentaire', 0, 205, 28, 'rgba(255,255,255,0.65)', 600, 'center');
   ui.restore(); }
 function clockCard(it, t0, t) { const e = t - t0, a = ease(e / 0.3); ui.save(); ui.globalAlpha = a; ui.translate(W / 2, it.y || 360); ui.scale(0.9 + 0.1 * a, 0.9 + 0.1 * a);
   glass(-260, -120, 520, 240, 44); spaced(it.label || 'MINUIT', 0, -70, 28, 'rgba(255,255,255,0.7)', 10, 700);

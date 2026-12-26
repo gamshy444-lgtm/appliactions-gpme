@@ -695,11 +695,11 @@
    "ui": [
     {
      "type": "flash",
-     "at": "zinzin"
+     "at": 2.2
     },
     {
      "type": "hit",
-     "at": "zinzin"
+     "at": 2.2
     },
     {
      "type": "stamp",
@@ -709,12 +709,12 @@
      "y": 250,
      "rot": -0.05,
      "size": 110,
-     "until": "zinzin"
+     "until": 2.2
     },
     {
      "type": "stamp",
-     "at": "zinzin",
-     "text": "C'EST ZINZIN ! 🤯",
+     "at": 2.2,
+     "text": "AU SECOURS ! 💀",
      "color": "#ffd23f",
      "y": 250,
      "rot": 0.06,
@@ -725,7 +725,7 @@
    "sfx": [
     [
      "record_scratch",
-     "zinzin",
+     2.2,
      -4,
      0
     ]
@@ -752,16 +752,6 @@
      "w": "invitée?",
      "s": 23.54,
      "e": 24.38
-    },
-    {
-     "w": "C'est",
-     "s": 24.38,
-     "e": 24.62
-    },
-    {
-     "w": "ZINZIN!",
-     "s": 24.62,
-     "e": 25.66
     }
    ],
    "who": "reine",
@@ -933,26 +923,21 @@
      "y": 250,
      "rot": -0.05,
      "size": 80,
-     "until": "queen"
-    },
-    {
-     "type": "crown",
-     "at": "queen",
-     "who": "reineF"
+     "until": 2.5
     },
     {
      "type": "stamp",
-     "at": "parlé",
-     "text": "LA QUEEN A PARLÉ. 👑",
+     "at": 2.5,
+     "text": "T'AS DÉJÀ ÉTÉ GRILLÉE ? 👇",
      "color": "#ffd23f",
      "y": 250,
      "rot": 0.04,
-     "size": 100
+     "size": 90,
+     "keepY": true
     },
     {
      "type": "sub",
-     "at": "parlé",
-     "d": 0.6
+     "at": 2.9
     }
    ],
    "sfx": [
@@ -985,26 +970,6 @@
      "w": "samoussa.",
      "s": 31.78,
      "e": 32.34
-    },
-    {
-     "w": "La",
-     "s": 32.86,
-     "e": 32.96
-    },
-    {
-     "w": "queen",
-     "s": 32.96,
-     "e": 33.28
-    },
-    {
-     "w": "a",
-     "s": 33.28,
-     "e": 33.46
-    },
-    {
-     "w": "parlé.",
-     "s": 33.46,
-     "e": 33.78
     }
    ],
    "who": "reine",
@@ -1170,15 +1135,15 @@
   },
   {
    "sfx": "lux_flash",
-   "t": 24.62
+   "t": 24.34
   },
   {
    "sfx": "clack",
-   "t": 24.57
+   "t": 24.29
   },
   {
    "sfx": "lux_hit",
-   "t": 24.87
+   "t": 24.59
   },
   {
    "sfx": "lux_hit",
@@ -1186,11 +1151,11 @@
   },
   {
    "sfx": "lux_hit",
-   "t": 24.65
+   "t": 24.37
   },
   {
    "sfx": "record_scratch",
-   "t": 24.62
+   "t": 24.34
   },
   {
    "sfx": "lux_whoosh",
@@ -1237,16 +1202,12 @@
    "t": 30.31
   },
   {
-   "sfx": "lux_shimmer",
-   "t": 32.96
-  },
-  {
    "sfx": "lux_hit",
-   "t": 33.49
+   "t": 32.77
   },
   {
    "sfx": "lux_shimmer",
-   "t": 33.46
+   "t": 33.14
   },
   {
    "sfx": "laugh_crowd",

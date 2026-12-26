@@ -16,12 +16,12 @@ S = [
  ("D1", "fete", ("Bonsoir", 0), {"mamanF": Q(hips=True, at=[3.2, 2.6], ry=-0.3)}, close("mamanF", 3.8, 0.55),
   [{"type": "tag", "at": "bonsoir", "who": "mamanF", "text": "MAMAN 😱"}, stamp("samoussas", "LES SAMOUSSAS 🥟", "#ffb02e", 0.05, 110)], {"crowd": {"look": "mamanF", "at": 0}}),
  ("C2", "fete", ("Maman", 0), {"reineF": Q(tilt=0.12), "mamanF": {"at": [3.2, 2.6], "ry": -0.3}}, close("reineF", 3.3, 0.55),
-  [{"type": "flash", "at": "zinzin"}, {"type": "hit", "at": "zinzin"}, stamp("maman", "MAMAN ?! 😱", "#ff8ac0", -0.05, 110, until="zinzin"), stamp("zinzin", "C'EST ZINZIN ! 🤯", "#ffd23f", 0.06, 130)], {"shake": True, "sfx": [["record_scratch", "zinzin", -4, 0]]}),
+  [{"type": "flash", "at": 2.2}, {"type": "hit", "at": 2.2}, stamp("maman", "MAMAN ?! 😱", "#ff8ac0", -0.05, 110, until=2.2), stamp(2.2, "AU SECOURS ! 💀", "#ffd23f", 0.06, 130)], {"shake": True, "sfx": [["record_scratch", 2.2, -4, 0]]}),
  ("D2", "fete", ("C'est la fête", 0), {"mamanF": Q(at=[3.2, 2.6], ry=-0.3, hips=True, tilt=0.1)}, close("mamanF", 3.8, 0.55), [stamp("collègue", "LA FÊTE DE SA COLLÈGUE 💃", "#b04aff", -0.05, 80, until="toi"), stamp("toi", "T'ES PAS CHEZ KENZA ? 🤨", "#7ad7ff", 0.05, 90)], {}),
  ("E1", "fete", ("Griller", 0), {"reineF": Q(tilt=-0.1), "mamanF": {"at": [3.2, 2.6], "ry": -0.3}}, close("reineF", 3.2, 0.5),
-  [stamp("grill", "GRILLÉE PAR UN SAMOUSSA 🥟", "#ff2d55", -0.05, 80, until="queen"), {"type": "crown", "at": "queen", "who": "reineF"}, stamp("parlé", "LA QUEEN A PARLÉ. 👑", "#ffd23f", 0.04, 100), {"type": "sub", "at": "parlé", "d": 0.6}],
+  [stamp("grill", "GRILLÉE PAR UN SAMOUSSA 🥟", "#ff2d55", -0.05, 80, until=2.5), stamp(2.5, "T'AS DÉJÀ ÉTÉ GRILLÉE ? 👇", "#ffd23f", 0.04, 90, keepY=True), {"type": "sub", "at": 2.9}],
   {"sfx": [["laugh_crowd", "grill", -10, 0]]}),
 ]
 make(D, S, "Snap Map", "« J'ai menti à ma mère » + Snap Map → la mère débarque avec les samoussas",
      {"cite": ["city_people", -3], "fete": ["city_people", -12]},
-     fix={"Zanzin": "ZINZIN", "invité": "invitée", "Griller": "Grillée", "snap": "SNAP", "map": "MAP"}, fixp=[("Cookie dans", 0, [""]), ("Daron", 0, [""])])
+     fix={"invité": "invitée", "Griller": "Grillée", "snap": "SNAP", "map": "MAP"}, fixp=[("Cookie dans", 0, [""]), ("Daron", 0, [""]), ("C'est Zanzin", 0, ["", ""]), ("La queen a parlé", 0, ["", "", "", ""])])
