@@ -10,3 +10,18 @@
 | Abonnés TikTok | 175 (22/12) | 400 |
 | Vues par vidéo TikTok | ~1 030 | 2 000 en moyenne, une à 5 000 |
 | Commentaires par vidéo | 0 à 6 | 15 |
+
+## Analyse complète : pourquoi ça ne perce pas (27/12)
+| Série (TikTok) | Vidéos | Médiane vues | Likes /1000 | Comm. /1000 | Partages /1000 |
+|---|---|---|---|---|---|
+| Politique sans Bardella | 20 | 726 | 48,6 | 4,0 | 3,4 |
+| Cookie | 7 | 919 | 49,1 | **2,6** | **1,9** |
+| Bardella (seule > 2000) | 1 | 3076 | 72,2 | **40,3** | 8,8 |
+
+- Plafond : 26 vidéos sur 28 sous 1 530 vues (exceptions : Bardella 3076, député 1813).
+- Cookie : plus de vues, mais MOINS de commentaires et de partages que la politique.
+- Ép. 1 à 8 : même squelette (« Dans ma ville… Clock it… elle a que du vice… Period… Magoooo… en tort ou pas »).
+- Niche > 700 k : règle absurde dès la 1re phrase, action choc à l'image 1, 64 à 172 s, parties numérotées, humour.
+- Mouvement dans les 3 premières secondes : mesuré, aucun lien visible avec les vues (n = 5, trop peu).
+- Non mesurable : rétention, temps moyen, part du « Pour toi » (vides côté Metricool), YouTube par vidéo (0 ligne).
+- Cause probable, pas prouvée. À tester : une seule variable par vidéo.
