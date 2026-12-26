@@ -37,3 +37,9 @@ La série n'est pas encore sur Facebook (dernier reel 16/12).
 ## Décision (25/12)
 Historia (politique) est terminé. On ne compte plus Facebook. On suit seulement la série sur TikTok et YouTube Shorts.
 Point de départ de la série : TikTok 138 abonnés (18/12), YouTube 44 abonnés (19/12).
+
+## Classement du 27/12/2026 (envoyé à Wilfried, dossier `classement/`)
+Réel (TikTok) : ép. 7 (1529), 3 (1192), 8 (1187), 6 (843), 5 (835 + 718 en double). Ép. 9 et 13 publiés, stats pas encore remontées.
+Pronostic (avis, pas une mesure) : 15, 2, 1, 4, 14, 12, 10, 11, 9, 13.
+YouTube : 107 abonnés le 26/12 (44 le 18/12) ; vues/jour 4774 (21/12), 3718 (22/12), 4872 (23/12). Détail par vidéo non remonté.
+Constat : les 5 vidéos mesurées ouvrent sur un FAIT (« J'ai tout mis sur le grand écran… »). Les ép. 9 à 13 ouvrent presque tous sur « Dans ma ville… » avec le même décor : trop semblables. À faire : garder la phrase en voix, mettre le fait choc à l'écran.
