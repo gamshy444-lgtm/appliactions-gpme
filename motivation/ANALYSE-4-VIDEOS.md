@@ -42,3 +42,9 @@ Durées hors écran de fin TikTok (4 s ajoutées par le téléchargement).
 5. Sous-titres relus dans l'ordre, volume vers -14 LUFS.
 6. Une vraie chute qui répond à la première phrase.
 7. Pas d'extraits de films, de matchs ou de podcasts repris à d'autres.
+
+## Le son
+- Écoute de l'utilisateur : les bruits suivent les images et l'action (par exemple un but avec les commentateurs).
+- Reconnaissance automatique (tranches de 2 s) : musique et voix présentes ensemble presque tout du long dans les 4 vidéos. Vidéo 3 : début surtout parlé, puis piano vers 2-4 s, final presque sans voix. Le logiciel n'a pas repéré les commentateurs ni la foule, masqués par la voix et la musique : l'écoute humaine reste nécessaire.
+- Mesures : vidéo 3, le volume monte au final et les images tombent sur les chocs sonores ; vidéo 4, le volume baisse à partir de 13 s ; vidéo 2, début trop faible.
+- Règle à tester : 3 couches (voix devant, musique dessous, un bruit lié à l'image sur les moments forts).
