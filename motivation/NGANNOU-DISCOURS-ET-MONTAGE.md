@@ -1,5 +1,15 @@
 # Discours de Francis Ngannou + montage « One life » (27/12/2026)
 
+> **Changement demandé par l'utilisateur :** partir d'un **podcast brut**, pas d'une vidéo de motivation déjà montée. Le discours de 2021 devient le plan B. Le plan de montage plus bas sera refait avec les vrais mots du podcast.
+>
+> Choix : **Diary of a CEO**, août 2024, https://www.youtube.com/watch?v=4mmLOoloH3E
+> - 12:52-14:39 « My Dream of Becoming a Professional Boxer » (priorité ; prendre 12:00 à 15:00)
+> - 2:13-6:17 enfance pauvre
+> - 25:10-32:27 voyage vers l'Europe et Sahara
+>
+> Minutes données par uListen ; Apple Podcasts affiche environ 1 minute de moins. Passages non écoutés.
+> Plan B podcast : Joe Rogan MMA Show 99, vers 19:55 (enfance et rêve) ; extrait https://www.youtube.com/watch?v=-cTZfT6AdRU
+
 ## Ce qui rend un discours partageable
 - Une étude sur les articles du New York Times (Berger et Milkman) : ce qui provoque une émotion forte (admiration, colère, peur) se partage plus que ce qui rend triste. Étude sur des articles, pas sur TikTok : à prendre comme une piste.
 - On partage aussi ce qui donne une bonne image de soi.
