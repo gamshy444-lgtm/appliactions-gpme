@@ -58,11 +58,11 @@ def build(v):
     def noburst(): mk["burst"]=mk["bend"]=T; mk["hits"]=[]
     if v==1: seg("A",.12);noburst();seg("B");seg("C")
     else: seg("B",.05);burst();seg("A",.12);seg("C")
-    seg("D",.10);seg("E")
+    seg("D",.10);seg("E",7/30)
     mk["black"]=T; shots.append((T,T+1.0,"black",None)); T+=1.0; mk["ret"]=T
     seg("G",.5); mk["end"]=T
     b=60/96
-    shots.append((T,T+1.5*b,"face",("c",53.05,.55))); shots.append((T+1.5*b,T+2.5*b,"img",("../ng/oc5.jpg",(.47,.27),0))); shots.append((T+2.5*b,T+7.4*b,"face",("cc",51.6,.45)))
+    shots.append((T,T+1.5*b,"face",("c",53.05,.55))); shots.append((T+1.5*b,T+2.5*b,"img",("../ng/oc5.jpg",(.47,.27),0))); shots.append((T+2.5*b,T+3.75*b,"face",("cc",51.6,.45))); shots.append((T+3.75*b,T+5.5*b,"img",("../ng/douala2.jpg",(.5,.5),0))); shots.append((T+5.5*b,T+7.4*b,"face",("cc",51.6+3*b*.45+.15,.32)))
     texts+=[(T,T+1.5*b,"F",[(T,"l'enfant","s"),(T+.22*b,"sans","s"),(T+.5*b,"stylo","B")]),(T+1.5*b,T+2.5*b,"F",[(T+1.5*b,"est","s"),(T+1.8*b,"devenu","s")]),(T+2.5*b,T+7.4*b,"F",[(T+2.5*b,"champion","O"),(T+3.5*b,"du","s"),(T+3.75*b,"monde.","s")])]
     mk["champ"]=T+2.5*b; T+=7.4*b; mk["T"]=T
     return shots,texts,voice,mk

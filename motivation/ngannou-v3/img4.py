@@ -145,7 +145,7 @@ def word(tx,sz,tr):
         g=Image.new("L",a.size,0); ImageDraw.Draw(g).text((12+px,int(sz*1.02)),ch,font=F,fill=255,anchor="ls"); a=Image.fromarray(np.maximum(np.asarray(a),np.asarray(g)))
     TC[k]=np.asarray(a,np.float32)/255; return TC[k]
 def layout(pos,its):
-    B=next((x for x in its if x[2] in "BO"),None); out=[]; P_=pos if isinstance(pos,tuple) else None; pos="C" if P_ else pos; mw=dict(L=575,C=820,F=780)[pos]
+    B=next((x for x in its if x[2] in "BO"),None); out=[]; P_=pos if isinstance(pos,tuple) else None; pos="C" if P_ else pos; mw=dict(L=492,C=820,F=780)[pos]
     if B:
         sz=dict(L=330,C=290,F=290)[pos]
         while word(B[1],sz,-.065).shape[1]>mw: sz-=6

@@ -1,4 +1,4 @@
-# Vidéo Ngannou, version 3 (en cours, 27/12/2026)
+# Vidéo Ngannou, version 3 (27/12/2026)
 
 ## Ce que l'utilisateur a dit de la version 2
 - « de 4 à 8 secondes, je comprends pas pourquoi il y a ça » : pile de photos supprimée.
@@ -13,9 +13,12 @@
 4. « ça me dérange » était coupé au bord ; pont trop blanc ; stade remplacé par l'octogone UFC ; grondement et aigus corrigés.
 5. Mots importants agrandis après comparaison avec les modèles.
 
+6. Photo de lui à Douala sur « champion du monde », assombrie pour l'or ; retour sur son regard, yeux ouverts.
+7. « l'enfant » n'est plus caché par sa tête ; « essayé » reste plus longtemps ; aigus remontés. Mesures de la version piano toutes dans les cibles.
+
 ## Reste à faire
-- Monter les photos de lui (avec Mike Tyson ; conférence à Douala), refaire le rendu et les contrôles.
+- Photo avec Mike Tyson (CC BY 3.0) : téléchargement limité par Wikimedia, pas encore reçue.
 
 ## Limites
-- Son contrôlé par mesures, jamais à l'oreille. Aigus de la version « espoir » encore un peu bas.
+- Son contrôlé par mesures, jamais à l'oreille. Voix : la reconnaissance hésite encore sur « pas d'amis » et « aujourd'hui, ça me dérange pas d'être seul ».
 - Aucune photo libre de lui en combat trouvée. Droits de l'interview RMC non acquis.

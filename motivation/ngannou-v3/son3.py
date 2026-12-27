@@ -46,7 +46,7 @@ for a0,a1,pos,its in texts:
         if w=="stylo" and tb<bk: s("writing-pencil-write",tb-.1,.20)
 fx=fx[:N]
 du=G[:,None]; lev=10**(-1.5/20) if K!="sans" else 0; mu=mu*(1-.42*du)*(lev or 1); mu-=.42*du*bp(mu,250,3800); fx=fx*(1-.45*du); fx-=.4*du*bp(fx,250,3800)
-mu=sg.sosfilt(sg.butter(2,58,"hp",fs=SR,output="sos"),mu,axis=0); fx=sg.sosfilt(sg.butter(2,45,"hp",fs=SR,output="sos"),fx,axis=0); air=sg.sosfilt(sg.butter(2,6500,"hp",fs=SR,output="sos"),mu+fx,axis=0); mix=np.tanh((mu+vo[:,None]+fx+1.9*air)*1.1)/1.1; fo=int(.5*SR); mix[-fo:]*=(np.linspace(1,0,fo)**1.2)[:,None]
+mu=sg.sosfilt(sg.butter(2,58,"hp",fs=SR,output="sos"),mu,axis=0); fx=sg.sosfilt(sg.butter(2,45,"hp",fs=SR,output="sos"),fx,axis=0); air=sg.sosfilt(sg.butter(2,6500,"hp",fs=SR,output="sos"),mu+fx,axis=0); mix=np.tanh((mu+vo[:,None]+fx+(3.6 if K=="espoir" else 1.9)*air)*1.1)/1.1; fo=int(.5*SR); mix[-fo:]*=(np.linspace(1,0,fo)**1.2)[:,None]
 sf.write(f"mix_{K}.wav",mix,SR,subtype="FLOAT"); q=av&(t<bk); db=lambda x:round(float(20*np.log10(x+1e-9)),1); print(K,"voix",db(rm(vo,q)),"fond",db(rm((mu+fx).mean(1),q)),"final",db(rm((mu+fx).mean(1),t>=ch)))
 # volume : gain fixe + limiteur (pas de pompage)
 I=float(__import__("re").findall(r"I:\s+(-?[\d.]+)",subprocess.run(f"ffmpeg -hide_banner -i mix_{K}.wav -af ebur128 -f null -",shell=True,capture_output=True,text=True).stderr[-600:])[-1]); subprocess.run(f"ffmpeg -loglevel error -y -i mix_{K}.wav -af 'volume={-14-I}dB,alimiter=limit=0.84:level=false:attack=3:release=60,aresample=44100' -c:a pcm_s16le fin_{K}.wav",shell=True,check=True)
