@@ -23,3 +23,14 @@
 | 12 | TikTok + YT | mar 29/12 18:00 | programmé (id 485771755) |
 
 Déjà publiés : YT ép. 1 à 8 ; TikTok ép. 3, 5, 6, 7, 8. Ép. 4 absent de TikTok (confirmé par Wilfried).
+
+## 27/12, 01h : 6 vidéos corrigées et remplacées sur Metricool (dates et textes inchangés)
+| Ép. | Correction | Nouvel id |
+|---|---|---|
+| 11 (28/12) | fin « La queen a parlé » → « Cookie abuse ou pas ? » à l'écran | 487497289 |
+| 12 (29/12) | sans « zinzin » (→ « Au secours ! ») ; fin « T'as déjà été grillée ? » | 487497451 |
+| 14 (30/12) | sans « zinzin » (→ « Cheh ! ») ; fin « C'est qui la copieuse ? » | 487497579 |
+| 2 (31/12), 4 (01/01), 1 (02/01) | sondage A/B sans faux pourcentages ni faux votes | 487497737, 487497919, 487498234 |
+
+Les versions déjà sur YouTube des ép. 1, 2 et 4 gardent l'ancien sondage.
+Fusion du commit bbfb637 (autre session) : suppression des contenus Historia ; récupérables dans l'historique git.
