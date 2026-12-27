@@ -83,7 +83,7 @@ Paroles relevées sur les sous-titres à 0,4 s près. Attaques : G grave, M méd
 | 1-2 | (pas de parole) | -22 | non séparable | 1 | voix chantées découpées, très larges, sans aucun grave | 1.27, 1.43, 1.67, 1.93 | - |
 | 2-3 | (pas de parole) | -22 | non séparable | 9 | voix chantées découpées, très larges, sans aucun grave | 2.23, 2.53, 2.67, 2.97 | - |
 | 3-4 | (pas de parole) | -22 | non séparable | 0 | voix chantées découpées, très larges, sans aucun grave | 3.30, 3.77, 3.93 | - |
-| 4-5 | (pas de parole) | -22 | non séparable | 7 | voix chantées découpées, très larges, sans aucun grave | 4.23, 4.47 | - |
+| 4-5 | (pas de parole) | -22 | non séparable | 7 | voix chantées découpées, très larges, sans aucun grave | 4.23, 4.47, 4.77 | - |
 | 5-6 | Just | -19 | non séparable | 10 | voix chantées découpées, très larges, sans aucun grave (jusqu'à 5.80); voix chantées qui s'effacent sous la parole (dès 5.80) | 5.03, 5.23, 5.50, 5.80 | - |
 | 6-7 | one. Why aren't we | -16 | non séparable | 16 | voix chantées qui s'effacent sous la parole; souffle grave léger ~60 Hz (dès 6.30) | 6.63 | - |
 | 7-8 | running | -15 | non séparable | 29 | voix chantées qui s'effacent sous la parole; souffle grave léger ~60 Hz | 7.70 | - |
@@ -101,8 +101,8 @@ Paroles relevées sur les sous-titres à 0,4 s près. Attaques : G grave, M méd
 | 19-20 | I got one shot | -14 | -26 | 1 | boucle de piano; notes graves du piano ~100-140 Hz | 19.37 | 19.13 G, 19.45 G, 19.65 G, 19.96 G |
 | 20-21 | at this life. I'd rather | -14 | -26 | 6 | boucle de piano; notes graves du piano ~100-140 Hz; petites percussions aiguës (dès 20.90) | 20.70 | 20.18 A, 20.27 G, 20.73 G |
 | 21-22 | you... call me | -14 | -24 | 3 | boucle de piano; notes graves du piano ~100-140 Hz; petites percussions aiguës | - | 21.00 AM, 21.32 AG, 21.57 G, 21.68 G, 21.94 AG |
-| 22-23 | crazy, and a | -15 | -27 | 19 | boucle de piano; notes graves du piano ~100-140 Hz; petites percussions aiguës | - | 22.19 G, 22.51 G, 22.57 A, 22.80 G |
-| 23-24 | dreamer, than a | -15 | -26 | 9 | boucle de piano; notes graves du piano ~100-140 Hz; petites percussions aiguës | - | 23.17 AG |
+| 22-23 | crazy, and a | -15 | -27 | 19 | boucle de piano; notes graves du piano ~100-140 Hz; petites percussions aiguës | 22.00, 22.83 | 22.19 G, 22.51 G, 22.57 A, 22.80 G |
+| 23-24 | dreamer, than a | -15 | -26 | 9 | boucle de piano; notes graves du piano ~100-140 Hz; petites percussions aiguës | 23.63 | 23.17 AG |
 | 24-25 | settler. You're made to | -16 | -27 | 21 | boucle de piano; notes graves du piano ~100-140 Hz; petites percussions aiguës | 24.73 | 24.03 G, 24.17 G, 24.44 A, 24.70 G |
 | 25-26 | stand out | -22 | -31 | 29 | boucle de piano (jusqu'à 25.70); notes graves du piano ~100-140 Hz (jusqu'à 25.60); petites percussions aiguës (jusqu'à 25.60); extinction (dès 25.70) | - | 25.00 G, 25.06 A, 25.30 G, 25.40 A, 25.73 AM |
 | 26-27.5 | - | - | - | - | **Jingle de l'écran de fin TikTok**, puis extinction | 26 | 26 |
