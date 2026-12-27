@@ -12,7 +12,7 @@ Durées hors écran de fin TikTok (4 s ajoutées par le téléchargement).
 | Format | horizontal | horizontal | carré dans du vertical | horizontal |
 | 1re coupe | 2,9 s | 0,6 s | 2,5 s | 10,1 s |
 | Rythme | ~2 s par plan | ~2 s, mais ~10 s fixes (23-33 s) | rafales ~0,3 s au début et à la fin | 5 coupes, le texte porte le rythme |
-| Volume | -13,5 LUFS | -18,7 LUFS (faible) | -13,1 LUFS | -14,1 LUFS |
+| Volume | -13,8 LUFS | -19,6 LUFS (faible) | -13,4 LUFS | -14,7 LUFS |
 | Couleurs | interview couleur, archives N&B, violet/vert | orange sombre, rouge | texte blanc inversé | N&B, rouge |
 
 ## Transitions (25 ou 30 images/s)

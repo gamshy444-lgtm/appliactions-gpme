@@ -9,7 +9,7 @@ Méthode : 20 contrôles différents par vidéo. Coupes repérées automatiqueme
 2. Première image [+] : visage expressif et geste de la main.
 3. Entrée [+] : zoom arrière rapide de 127 % à 100 % en ~0,8 s.
 4. Rythme [+] : 23 segments, ~1,7 s en moyenne.
-5. Coupes [+] : franches, souvent sur un choc sonore (2,9 / 12,9 / 22,1 / 24,9 s).
+5. Coupes [+] : franches, calées sur la parole. (Corrigé : pas de synchro prouvée avec le son.)
 6. Zoom sur les images d'illustration [+] : même zoom arrière à 15,8 s (116 % à 100 %).
 7. Couleur [+] : interview en couleur chaude, archives en noir et blanc. On sait toujours où on est.
 8. Fond blanc [+] : à 22,1 s, après des images sombres, il réveille l'oeil.
@@ -22,7 +22,7 @@ Méthode : 20 contrôles différents par vidéo. Coupes repérées automatiqueme
 15. Mots cachés [-] : le visage coupe « Ronaldinho », « MAGIE » et le dernier mot.
 16. Bords [-] : « je marque » touche le bord droit (11 s).
 17. Logo [-] : noir sur fond sombre, invisible la moitié du temps.
-18. Volume [+] : régulier, -13,5 LUFS.
+18. Volume [+] : régulier, -13,8 LUFS.
 19. Format [-] : horizontal, ~32 % d'un écran vertical.
 20. Droits [-] : interview et images de match reprises.
 
@@ -44,7 +44,7 @@ Méthode : 20 contrôles différents par vidéo. Coupes repérées automatiqueme
 15. Texte en retard [-] : la question reste affichée sur la réponse (40,8 s).
 16. Texte qui saute [-] : « évidemment » disparaît puis revient (43,6 s).
 17. Couleur [+] : orange sombre constant, très reconnaissable.
-18. Volume [-] : -18,7 LUFS, faible, surtout au début.
+18. Volume [-] : -19,6 LUFS, faible ; la basse n'arrive qu'à 31,9 s.
 19. Fin [+] : une blague (« sur le papier ») et un rire. Humain.
 20. Format et longueur [-] : horizontal, et la plus longue des quatre.
 
@@ -57,7 +57,7 @@ Méthode : 20 contrôles différents par vidéo. Coupes repérées automatiqueme
 6. Final [+] : 16 plans en 5 s, sans texte.
 7. Flash [+] : 8 plans du final démarrent surexposés et flous, normaux après 2 à 4 images.
 8. Dosage [+] : le flash n'est pas sur toutes les coupes, il surprend encore.
-9. Calage son [+] : coupes du final à ~0,05 s des chocs.
+9. Calage son [+] : 56 % des coupes sur une attaque musicale, contre 21 % au hasard.
 10. Volume [+] : monte au final.
 11. Boucle [+] : même question au début et à la fin.
 12. Images = mots [+] : un plan par mot important.
