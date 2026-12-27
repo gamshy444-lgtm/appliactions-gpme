@@ -21,7 +21,7 @@ S = [
  ("R1", "palier", ("Madame", 0), {"rolandeP": Q(look=0.15, hips=True)}, close("rolandeP", 3.8, 0.55), [{"type": "tag", "at": "madame", "who": "rolandeP", "text": "MME ROLANDE"}, stamp("pain", "T'AS OUBLIÉ LE PAIN 🥖", "#ffd23f", -0.05, 100)], {}),
  ("E1", "chambre", ("Dubaï oui", 0), {"reineCh": Q(hips=True, tilt=0.12)}, mid("reineCh"), [stamp("fidélité", "CARTE DE FIDÉLITÉ 💳", "#ffd23f", 0.05, 100)], { "sfx": [["cash", "fidélité", -8, 0]]}),
  ("E2", "chambre", ("Et la semaine", 0), {"reineCh": Q(tilt=-0.1)}, {"on": "reineCh", "a": [0.15, -0.15, 3.4], "b": [0.1, -0.15, 2.7], "dy": 0.5},
-  [stamp("millionnaire", "MILLIONNAIRE ?! 💸", "#ffd23f", -0.04, 110), stamp("millionnaire", "PARTIE 2 ➜", "#ffd23f", -0.04, 140, d=1.0, keepY=True), {"type": "sub", "at": "millionnaire", "d": 1.2}], {"sfx": [["riser", "millionnaire", -10, 1]]}),
+  [stamp("millionnaire", "MILLIONNAIRE ?! 💸", "#ffd23f", -0.04, 110, until=3.1), stamp("millionnaire", "C'EST QUI LA MYTHO ? 👇", "#ffd23f", -0.04, 90, keepY=True), {"type": "sub", "at": "millionnaire", "d": 1.2}], {"sfx": [["riser", "millionnaire", -10, 1]]}),
 ]
 make(D, S, "Dubaï… Leclerc", "« Elle a posté Dubaï » + reflet Leclerc dans les lunettes",
      {"cite": ["city_people", -3], "chambre": ["room_tone", -4], "fenetre": ["night_city", -6], "palier": ["room_tone", -6], "fete": ["room_tone", -6]},

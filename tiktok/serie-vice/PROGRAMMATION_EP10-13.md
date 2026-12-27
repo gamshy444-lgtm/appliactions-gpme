@@ -34,3 +34,5 @@ Déjà publiés : YT ép. 1 à 8 ; TikTok ép. 3, 5, 6, 7, 8. Ép. 4 absent de T
 
 Les versions déjà sur YouTube des ép. 1, 2 et 4 gardent l'ancien sondage.
 Fusion du commit bbfb637 (autre session) : suppression des contenus Historia ; récupérables dans l'historique git.
+
+27/12 : ép. 10 aussi remplacé avant sa sortie de 18h : fin « PARTIE 2 » → « C'est qui la mytho ? 👇 » (la partie 2 n'existe pas) ; « Millionnaire ?! » ne passe plus sous le bouton Abonne-toi. Priorité de Wilfried : les vidéos jamais postées (10, 11, 12, 14).

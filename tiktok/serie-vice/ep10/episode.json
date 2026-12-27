@@ -671,17 +671,17 @@
      "color": "#ffd23f",
      "y": 250,
      "rot": -0.04,
-     "size": 110
+     "size": 110,
+     "until": 3.1
     },
     {
      "type": "stamp",
      "at": "millionnaire",
-     "text": "PARTIE 2 ➜",
+     "text": "C'EST QUI LA MYTHO ? 👇",
      "color": "#ffd23f",
      "y": 250,
      "rot": -0.04,
-     "size": 140,
-     "d": 1.0,
+     "size": 90,
      "keepY": true
     },
     {
