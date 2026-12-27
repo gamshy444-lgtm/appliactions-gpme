@@ -1,0 +1,75 @@
+{
+ "hook": [
+  "N'ALLUME PAS",
+  "CETTE CIGARETTE."
+ ],
+ "lines": [
+  {
+   "bot": [
+    "icons",
+    [
+     [
+      "cig",
+      "WH"
+     ]
+    ],
+    "stand"
+   ]
+  },
+  {
+   "bot": [
+    "stand",
+    "shrug"
+   ]
+  },
+  {
+   "top": [
+    "count",
+    2000,
+    " FOIS"
+   ]
+  },
+  {
+   "bot": [
+    "stand",
+    "shock"
+   ]
+  },
+  {
+   "top": [
+    "cross",
+    "lungs"
+   ]
+  },
+  {
+   "bot": [
+    "stand",
+    "shock"
+   ]
+  },
+  {
+   "bot": [
+    "action",
+    "ÉCRASE-LA."
+   ]
+  },
+  {
+   "top": [
+    "gray",
+    "TROP TARD POUR MOI"
+   ],
+   "bot": [
+    "checks"
+   ]
+  },
+  {
+   "top": [
+    "gray",
+    "MOINS DUR QUE MA VIE"
+   ],
+   "bot": [
+    "run"
+   ]
+  }
+ ]
+}

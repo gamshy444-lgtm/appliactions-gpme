@@ -1,0 +1,1163 @@
+{
+ "total": 43.82,
+ "fps": 30,
+ "shots": [
+  {
+   "id": "H1",
+   "set": "mariage",
+   "ui": [
+    {
+     "type": "hook",
+     "at": 0,
+     "lines": [
+      "JE SUIS VENUE *EN BLANC*",
+      "AU MARIAGE DE MA COUSINE"
+     ],
+     "y": 300,
+     "until": 2.8
+    },
+    {
+     "type": "flash",
+     "at": "plus"
+    },
+    {
+     "type": "flash",
+     "at": "belle"
+    }
+   ],
+   "start": 0.0,
+   "end": 3.0,
+   "words": [
+    {
+     "w": "Dans",
+     "s": 0.12,
+     "e": 0.38
+    },
+    {
+     "w": "ma",
+     "s": 0.38,
+     "e": 0.56
+    },
+    {
+     "w": "ville,",
+     "s": 0.56,
+     "e": 0.9
+    },
+    {
+     "w": "je",
+     "s": 1.1,
+     "e": 1.32
+    },
+    {
+     "w": "suis",
+     "s": 1.32,
+     "e": 1.56
+    },
+    {
+     "w": "la",
+     "s": 1.56,
+     "e": 1.72
+    },
+    {
+     "w": "plus",
+     "s": 1.72,
+     "e": 2.04
+    },
+    {
+     "w": "belle!",
+     "s": 2.04,
+     "e": 3.0
+    }
+   ],
+   "who": "reine",
+   "vend": 3.0
+  },
+  {
+   "id": "H2",
+   "set": "cite",
+   "city": true,
+   "ui": [
+    {
+     "type": "crown",
+     "at": "reine",
+     "who": "reineCite"
+    },
+    {
+     "type": "stamp",
+     "at": "Clock",
+     "text": "CLOCK IT",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": -0.1
+    },
+    {
+     "type": "hit",
+     "at": "Clock"
+    }
+   ],
+   "start": 3.0,
+   "end": 6.96,
+   "words": [
+    {
+     "w": "Une",
+     "s": 3.0,
+     "e": 3.16
+    },
+    {
+     "w": "reine,",
+     "s": 3.16,
+     "e": 3.52
+    },
+    {
+     "w": "ça",
+     "s": 3.62,
+     "e": 3.82
+    },
+    {
+     "w": "se",
+     "s": 3.82,
+     "e": 4.0
+    },
+    {
+     "w": "cache",
+     "s": 4.0,
+     "e": 4.18
+    },
+    {
+     "w": "pour",
+     "s": 4.18,
+     "e": 4.42
+    },
+    {
+     "w": "personne.",
+     "s": 4.42,
+     "e": 4.96
+    },
+    {
+     "w": "Clock",
+     "s": 5.3,
+     "e": 5.54
+    },
+    {
+     "w": "it!",
+     "s": 5.54,
+     "e": 6.08
+    }
+   ],
+   "who": "reine",
+   "vend": 6.96
+  },
+  {
+   "id": "C1",
+   "set": "mariage",
+   "ui": [
+    {
+     "type": "tag",
+     "at": "Cyrine",
+     "who": "cyrine",
+     "text": "CYRINE",
+     "sub": "(ma cousine, la mariée)"
+    }
+   ],
+   "start": 6.96,
+   "end": 10.22,
+   "words": [
+    {
+     "w": "Ma",
+     "s": 6.96,
+     "e": 7.18
+    },
+    {
+     "w": "cousine",
+     "s": 7.18,
+     "e": 7.5
+    },
+    {
+     "w": "Cyrine,",
+     "s": 7.5,
+     "e": 7.92
+    },
+    {
+     "w": "elle",
+     "s": 8.08,
+     "e": 8.3
+    },
+    {
+     "w": "me",
+     "s": 8.3,
+     "e": 8.42
+    },
+    {
+     "w": "prend",
+     "s": 8.42,
+     "e": 8.6
+    },
+    {
+     "w": "pas",
+     "s": 8.6,
+     "e": 8.84
+    },
+    {
+     "w": "comme",
+     "s": 8.84,
+     "e": 9.02
+    },
+    {
+     "w": "demoiselle",
+     "s": 9.14,
+     "e": 9.42
+    },
+    {
+     "w": "d'honneur.",
+     "s": 9.42,
+     "e": 9.84
+    }
+   ],
+   "who": "reine",
+   "vend": 10.22
+  },
+  {
+   "id": "Q1",
+   "set": "chambre",
+   "shake": true,
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "vice",
+     "text": "QUE DU VICE",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.08
+    },
+    {
+     "type": "hit",
+     "at": "vice"
+    }
+   ],
+   "start": 10.22,
+   "end": 12.58,
+   "words": [
+    {
+     "w": "Oh!",
+     "s": 10.22,
+     "e": 10.46
+    },
+    {
+     "w": "elle",
+     "s": 11.14,
+     "e": 11.32
+    },
+    {
+     "w": "a",
+     "s": 11.32,
+     "e": 11.46
+    },
+    {
+     "w": "que",
+     "s": 11.46,
+     "e": 11.64
+    },
+    {
+     "w": "du",
+     "s": 11.64,
+     "e": 11.82
+    },
+    {
+     "w": "vice.",
+     "s": 11.82,
+     "e": 12.14
+    }
+   ],
+   "who": "reine",
+   "vend": 12.58
+  },
+  {
+   "id": "C2",
+   "set": "mariage",
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "vedette",
+     "text": "LA VEDETTE ?",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": 0.06,
+     "size": 100
+    }
+   ],
+   "start": 12.58,
+   "end": 14.58,
+   "words": [
+    {
+     "w": "Elle",
+     "s": 12.58,
+     "e": 12.7
+    },
+    {
+     "w": "a",
+     "s": 12.7,
+     "e": 12.82
+    },
+    {
+     "w": "peur",
+     "s": 12.82,
+     "e": 13.02
+    },
+    {
+     "w": "que",
+     "s": 13.02,
+     "e": 13.18
+    },
+    {
+     "w": "je",
+     "s": 13.18,
+     "e": 13.26
+    },
+    {
+     "w": "lui",
+     "s": 13.26,
+     "e": 13.36
+    },
+    {
+     "w": "vole",
+     "s": 13.36,
+     "e": 13.54
+    },
+    {
+     "w": "la",
+     "s": 13.54,
+     "e": 13.7
+    },
+    {
+     "w": "vedette.",
+     "s": 13.7,
+     "e": 14.06
+    }
+   ],
+   "who": "reine",
+   "vend": 14.58
+  },
+  {
+   "id": "Q2",
+   "set": "chambre",
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "Period",
+     "text": "PERIOD.",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": 0.07
+    }
+   ],
+   "start": 14.58,
+   "end": 16.82,
+   "words": [
+    {
+     "w": "Bah",
+     "s": 14.58,
+     "e": 14.96
+    },
+    {
+     "w": "oui",
+     "s": 14.96,
+     "e": 15.14
+    },
+    {
+     "w": "ma",
+     "s": 15.14,
+     "e": 15.32
+    },
+    {
+     "w": "belle!",
+     "s": 15.32,
+     "e": 15.86
+    },
+    {
+     "w": "Period!",
+     "s": 15.86,
+     "e": 16.82
+    }
+   ],
+   "who": "reine",
+   "vend": 16.82
+  },
+  {
+   "id": "M1",
+   "set": "mariage",
+   "nocut": true,
+   "ui": [
+    {
+     "type": "flash",
+     "at": "robe"
+    },
+    {
+     "type": "stamp",
+     "at": "voile",
+     "text": "EN BLANC.",
+     "color": "#ffffff",
+     "y": 250,
+     "rot": -0.06
+    }
+   ],
+   "start": 16.82,
+   "end": 21.32,
+   "words": [
+    {
+     "w": "Alors",
+     "s": 16.82,
+     "e": 16.98
+    },
+    {
+     "w": "je",
+     "s": 16.98,
+     "e": 17.14
+    },
+    {
+     "w": "suis",
+     "s": 17.14,
+     "e": 17.3
+    },
+    {
+     "w": "venue",
+     "s": 17.3,
+     "e": 17.54
+    },
+    {
+     "w": "au",
+     "s": 17.54,
+     "e": 17.68
+    },
+    {
+     "w": "mariage,",
+     "s": 17.68,
+     "e": 18.2
+    },
+    {
+     "w": "en",
+     "s": 18.38,
+     "e": 18.56
+    },
+    {
+     "w": "robe",
+     "s": 18.56,
+     "e": 18.92
+    },
+    {
+     "w": "blanche,",
+     "s": 18.92,
+     "e": 19.38
+    },
+    {
+     "w": "avec",
+     "s": 19.56,
+     "e": 19.78
+    },
+    {
+     "w": "un",
+     "s": 19.78,
+     "e": 19.98
+    },
+    {
+     "w": "voile.",
+     "s": 19.98,
+     "e": 20.36
+    }
+   ],
+   "who": "reine",
+   "vend": 21.32
+  },
+  {
+   "id": "M2",
+   "set": "mariage",
+   "ui": [
+    {
+     "type": "tag",
+     "at": "photographe",
+     "who": "photo",
+     "text": "LE PHOTOGRAPHE"
+    },
+    {
+     "type": "flash",
+     "at": "suivi"
+    },
+    {
+     "type": "flash",
+     "at": "soirée"
+    }
+   ],
+   "start": 21.32,
+   "end": 24.66,
+   "words": [
+    {
+     "w": "Le",
+     "s": 21.32,
+     "e": 21.76
+    },
+    {
+     "w": "photographe,",
+     "s": 21.76,
+     "e": 22.2
+    },
+    {
+     "w": "il",
+     "s": 22.2,
+     "e": 22.44
+    },
+    {
+     "w": "m'a",
+     "s": 22.44,
+     "e": 22.58
+    },
+    {
+     "w": "suivie",
+     "s": 22.58,
+     "e": 22.9
+    },
+    {
+     "w": "toute",
+     "s": 22.9,
+     "e": 23.16
+    },
+    {
+     "w": "la",
+     "s": 23.16,
+     "e": 23.36
+    },
+    {
+     "w": "soirée.",
+     "s": 23.36,
+     "e": 23.74
+    }
+   ],
+   "who": "reine",
+   "vend": 24.66
+  },
+  {
+   "id": "M3",
+   "set": "mariage",
+   "ui": [
+    {
+     "type": "tag",
+     "at": "DJ",
+     "who": "dj",
+     "text": "LE DJ",
+     "until": "tout"
+    },
+    {
+     "type": "stamp",
+     "at": "applaudissez",
+     "text": "« APPLAUDISSEZ LA MARIÉE »",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": 0.04,
+     "size": 70,
+     "until": "tout"
+    },
+    {
+     "type": "stamp",
+     "at": "tourné",
+     "text": "VERS MOI.",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": -0.07
+    },
+    {
+     "type": "hit",
+     "at": "tourné"
+    }
+   ],
+   "start": 24.66,
+   "end": 29.96,
+   "words": [
+    {
+     "w": "Et",
+     "s": 24.66,
+     "e": 25.1
+    },
+    {
+     "w": "quand",
+     "s": 25.1,
+     "e": 25.54
+    },
+    {
+     "w": "le",
+     "s": 25.54,
+     "e": 25.7
+    },
+    {
+     "w": "DJ",
+     "s": 25.7,
+     "e": 25.98
+    },
+    {
+     "w": "a",
+     "s": 25.98,
+     "e": 26.26
+    },
+    {
+     "w": "dit,",
+     "s": 26.26,
+     "e": 26.4
+    },
+    {
+     "w": "applaudissez",
+     "s": 26.62,
+     "e": 27.08
+    },
+    {
+     "w": "la",
+     "s": 27.08,
+     "e": 27.28
+    },
+    {
+     "w": "mariée,",
+     "s": 27.28,
+     "e": 27.68
+    },
+    {
+     "w": "tout",
+     "s": 27.96,
+     "e": 28.14
+    },
+    {
+     "w": "le",
+     "s": 28.14,
+     "e": 28.26
+    },
+    {
+     "w": "monde",
+     "s": 28.26,
+     "e": 28.42
+    },
+    {
+     "w": "s'est",
+     "s": 28.42,
+     "e": 28.6
+    },
+    {
+     "w": "tourné",
+     "s": 28.6,
+     "e": 28.86
+    },
+    {
+     "w": "vers",
+     "s": 28.86,
+     "e": 29.04
+    },
+    {
+     "w": "moi.",
+     "s": 29.04,
+     "e": 29.24
+    }
+   ],
+   "who": "reine",
+   "vend": 29.96
+  },
+  {
+   "id": "T1",
+   "set": "toilettes",
+   "ui": [
+    {
+     "type": "tag",
+     "at": "Cyrine",
+     "who": "cyrineT",
+     "text": "CYRINE",
+     "sub": "(dans les toilettes)"
+    }
+   ],
+   "start": 29.96,
+   "end": 32.6,
+   "words": [
+    {
+     "w": "Cyrine,",
+     "s": 29.96,
+     "e": 30.4
+    },
+    {
+     "w": "elle",
+     "s": 30.54,
+     "e": 30.76
+    },
+    {
+     "w": "a",
+     "s": 30.76,
+     "e": 30.84
+    },
+    {
+     "w": "pleuré",
+     "s": 30.84,
+     "e": 31.3
+    },
+    {
+     "w": "dans",
+     "s": 31.3,
+     "e": 31.4
+    },
+    {
+     "w": "les",
+     "s": 31.4,
+     "e": 31.5
+    },
+    {
+     "w": "toilettes.",
+     "s": 31.5,
+     "e": 31.96
+    }
+   ],
+   "who": "reine",
+   "vend": 32.6
+  },
+  {
+   "id": "Q3",
+   "set": "chambre",
+   "ui": [
+    {
+     "type": "crown",
+     "at": "reine",
+     "who": "reineCh"
+    }
+   ],
+   "start": 32.6,
+   "end": 35.2,
+   "words": [
+    {
+     "w": "Une",
+     "s": 32.6,
+     "e": 33.04
+    },
+    {
+     "w": "reine,",
+     "s": 33.04,
+     "e": 33.44
+    },
+    {
+     "w": "ça",
+     "s": 33.6,
+     "e": 33.82
+    },
+    {
+     "w": "s'excuse",
+     "s": 33.82,
+     "e": 34.26
+    },
+    {
+     "w": "pas.",
+     "s": 34.26,
+     "e": 34.52
+    }
+   ],
+   "who": "reine",
+   "vend": 35.2
+  },
+  {
+   "id": "H3",
+   "set": "cite",
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "Magoooo",
+     "text": "MAGOOOO",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.06,
+     "size": 140,
+     "until": "Que"
+    },
+    {
+     "type": "hit",
+     "at": "Magoooo"
+    },
+    {
+     "type": "stamp",
+     "at": "vice",
+     "text": "QUE DU VICE",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.06
+    }
+   ],
+   "start": 35.2,
+   "end": 37.34,
+   "words": [
+    {
+     "w": "Magoooo!",
+     "s": 35.2,
+     "e": 36.08
+    },
+    {
+     "w": "Que",
+     "s": 36.08,
+     "e": 36.32
+    },
+    {
+     "w": "du",
+     "s": 36.32,
+     "e": 36.54
+    },
+    {
+     "w": "vice!",
+     "s": 36.54,
+     "e": 37.34
+    }
+   ],
+   "who": "reine",
+   "vend": 37.34
+  },
+  {
+   "id": "P1",
+   "set": "chambre",
+   "ui": [
+    {
+     "type": "poll",
+     "at": "connasse",
+     "q": "EN TORT OU PAS ?",
+     "a": "LA REINE A RAISON",
+     "b": "PAS DU TOUT",
+     "pa": 57,
+     "y": 1010
+    }
+   ],
+   "start": 37.34,
+   "end": 39.42,
+   "words": [
+    {
+     "w": "Je",
+     "s": 37.34,
+     "e": 37.44
+    },
+    {
+     "w": "suis",
+     "s": 37.44,
+     "e": 37.52
+    },
+    {
+     "w": "une",
+     "s": 37.52,
+     "e": 37.66
+    },
+    {
+     "w": "connasse",
+     "s": 37.66,
+     "e": 38.08
+    },
+    {
+     "w": "ou",
+     "s": 38.08,
+     "e": 38.2
+    },
+    {
+     "w": "elle",
+     "s": 38.2,
+     "e": 38.34
+    },
+    {
+     "w": "avait",
+     "s": 38.34,
+     "e": 38.48
+    },
+    {
+     "w": "qu'à",
+     "s": 38.48,
+     "e": 38.62
+    },
+    {
+     "w": "me",
+     "s": 38.62,
+     "e": 38.68
+    },
+    {
+     "w": "prendre.",
+     "s": 38.68,
+     "e": 38.98
+    }
+   ],
+   "who": "reine",
+   "vend": 39.42
+  },
+  {
+   "id": "W1",
+   "set": "mariage",
+   "ui": [
+    {
+     "type": "tag",
+     "at": "son",
+     "who": "daron",
+     "text": "SON DARON 😳",
+     "until": "Abonnez"
+    },
+    {
+     "type": "stamp",
+     "at": "sortie",
+     "text": "LA SUITE ?",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.07,
+     "until": "Abonnez"
+    },
+    {
+     "type": "sub",
+     "at": "Abonnez"
+    }
+   ],
+   "start": 39.42,
+   "end": 43.32,
+   "words": [
+    {
+     "w": "Dites-moi,",
+     "s": 39.42,
+     "e": 39.8
+    },
+    {
+     "w": "ce",
+     "s": 40.4,
+     "e": 40.52
+    },
+    {
+     "w": "que",
+     "s": 40.52,
+     "e": 40.56
+    },
+    {
+     "w": "son daron",
+     "s": 40.7,
+     "e": 41.06
+    },
+    {
+     "w": "m'a",
+     "s": 41.06,
+     "e": 41.3
+    },
+    {
+     "w": "fait",
+     "s": 41.3,
+     "e": 41.44
+    },
+    {
+     "w": "à",
+     "s": 41.44,
+     "e": 41.54
+    },
+    {
+     "w": "la",
+     "s": 41.54,
+     "e": 41.56
+    },
+    {
+     "w": "sortie?",
+     "s": 41.56,
+     "e": 42.48
+    },
+    {
+     "w": "Abonnez-vous!",
+     "s": 42.48,
+     "e": 43.32
+    }
+   ],
+   "who": "reine",
+   "vend": 43.82
+  }
+ ],
+ "cues": [
+  {
+   "sfx": "lux_hit",
+   "t": 0.3
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 0.05
+  },
+  {
+   "sfx": "lux_flash",
+   "t": 1.72
+  },
+  {
+   "sfx": "lux_flash",
+   "t": 2.04
+  },
+  {
+   "sfx": "reload",
+   "t": 3.55
+  },
+  {
+   "sfx": "whoosh_fast",
+   "t": 3.95
+  },
+  {
+   "sfx": "slam",
+   "t": 4.32
+  },
+  {
+   "sfx": "boom",
+   "t": 4.32
+  },
+  {
+   "sfx": "lux_shimmer",
+   "t": 3.16
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 5.33
+  },
+  {
+   "sfx": "clack",
+   "t": 5.25
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 5.55
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 6.98
+  },
+  {
+   "sfx": "lux_pop",
+   "t": 7.5
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 10.24
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 11.85
+  },
+  {
+   "sfx": "clack",
+   "t": 11.77
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 12.07
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 12.6
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 13.73
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 14.6
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 15.89
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 16.84
+  },
+  {
+   "sfx": "lux_flash",
+   "t": 18.56
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 20.01
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 21.34
+  },
+  {
+   "sfx": "lux_pop",
+   "t": 21.76
+  },
+  {
+   "sfx": "lux_flash",
+   "t": 22.58
+  },
+  {
+   "sfx": "lux_flash",
+   "t": 23.36
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 24.68
+  },
+  {
+   "sfx": "lux_pop",
+   "t": 25.7
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 26.65
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 28.63
+  },
+  {
+   "sfx": "clack",
+   "t": 28.55
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 28.85
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 29.98
+  },
+  {
+   "sfx": "lux_pop",
+   "t": 29.96
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 32.62
+  },
+  {
+   "sfx": "lux_shimmer",
+   "t": 33.04
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 35.22
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 35.23
+  },
+  {
+   "sfx": "clack",
+   "t": 35.15
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 35.45
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 36.57
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 37.36
+  },
+  {
+   "sfx": "lux_poll",
+   "t": 38.01
+  },
+  {
+   "sfx": "lux_whoosh",
+   "t": 39.44
+  },
+  {
+   "sfx": "lux_pop",
+   "t": 40.7
+  },
+  {
+   "sfx": "lux_hit",
+   "t": 41.59
+  },
+  {
+   "sfx": "lux_shimmer",
+   "t": 42.48
+  }
+ ]
+}

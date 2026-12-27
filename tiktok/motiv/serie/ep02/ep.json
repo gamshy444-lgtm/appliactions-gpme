@@ -1,0 +1,76 @@
+{
+ "hook": [
+  "NE MONTE PAS",
+  "DANS L'ASCENSEUR."
+ ],
+ "lines": [
+  {
+   "bot": [
+    "icons",
+    [
+     [
+      "lift",
+      "WH"
+     ]
+    ],
+    "stand"
+   ]
+  },
+  {
+   "bot": [
+    "stand",
+    "shrug"
+   ]
+  },
+  {
+   "top": [
+    "word",
+    "3 ÉTAGES",
+    "OR",
+    "couch"
+   ]
+  },
+  {
+   "bot": [
+    "stand",
+    "stand",
+    "cool"
+   ]
+  },
+  {
+   "top": [
+    "years",
+    "« ÇA VA »"
+   ]
+  },
+  {
+   "bot": [
+    "stand",
+    "shock"
+   ]
+  },
+  {
+   "bot": [
+    "action",
+    "20 POMPES"
+   ]
+  },
+  {
+   "top": [
+    "gray",
+    "TROP TARD POUR MOI"
+   ],
+   "bot": [
+    "pushup"
+   ]
+  },
+  {
+   "top": [
+    "win"
+   ],
+   "bot": [
+    "run"
+   ]
+  }
+ ]
+}

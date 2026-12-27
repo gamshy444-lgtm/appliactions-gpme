@@ -1,0 +1,8 @@
+# Master prompt (Wilfried) — studio Roblox 3D, amélioration continue
+Référence permanente de la série. Résumé opérationnel (texte intégral fourni par Wilfried dans la conversation) :
+- 10 catégories contrôlées à chaque vidéo : A modélisation persos · B VÊTEMENTS (priorité max : traversées, flottants, manches, jambes, accessoires mal attachés, changements entre plans) · C animations (pas robotique, pas de glisse, pas de téléportation) · D dynamisme (1-3 premières s, rythme, plans, zooms, transitions, surprise) · E caméra/cadrage (rien de coupé) · F rendu (textures, ombres, lumière, artefacts) · G affichage 9:16 (résolution, FPS, textes coupés, lisibilité smartphone) · H storytelling/rétention · I audio/synchro · J cohérence globale.
+- 10 cycles minimum, typés : 1 inspection générale · 2 personnages · 3 vêtements · 4 animations · 5 caméra · 6 dynamisme · 7 qualité graphique · 8 storytelling · 9 contrôle technique · 10 inspection finale (sur le rendu final). Chaque cycle = défauts trouvés + corrections réelles + nouveau rendu + vérification.
+- Note /100 après chaque cycle : modélisation 15 · vêtements 15 · animations 15 · dynamisme+caméra 15 · graphisme 10 · storytelling 15 · technique 10 · audio 5. Objectif ≥ 95. Notes honnêtes, jamais gonflées.
+- Ne jamais valider parce que c'est fini : inspection → correction → rendu → vérification. Ne pas dégrader ce qui était bon. Garder les meilleures versions.
+- Rapport final par vidéo : nb de cycles, défauts trouvés / corrigés / restants, améliorations, note avant/après, problèmes techniques, pistes pour la suivante.
+- Objectif : 100k+ vues (objectif, pas garantie).

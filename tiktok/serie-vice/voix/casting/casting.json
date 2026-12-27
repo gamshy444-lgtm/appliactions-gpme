@@ -1,0 +1,17 @@
+{
+ "COOKIE": {
+  "wav": "cookie_B_vive.wav",
+  "texte": "Connasse, moi ? Attends, c'est toi qui étais avec mon mec. Sur mon canapé !",
+  "description": "voix B (female, young adult, low pitch, graine 88), prise vive"
+ },
+ "SHAINA": {
+  "wav": "shaina.wav",
+  "texte": "T'as gâché mon mariage, espèce de connasse !",
+  "description": "female, young adult, high pitch, graine 3"
+ },
+ "RYAN": {
+  "wav": "ryan.wav",
+  "texte": "Cookie, c'est toi que j'aime. Depuis le début.",
+  "description": "male, young adult, low pitch, graine 21"
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "hook": [
+  "NE RACCROCHE",
+  "SURTOUT PAS."
+ ],
+ "lines": [
+  {
+   "bot": [
+    "couch"
+   ]
+  },
+  {
+   "bot": [
+    "stand",
+    "shock"
+   ]
+  },
+  {
+   "top": [
+    "word",
+    "APPEL MANQUÉ",
+    "OR",
+    "couch"
+   ]
+  },
+  {
+   "bot": [
+    "stand",
+    "shrug"
+   ]
+  },
+  {
+   "top": [
+    "gray",
+    "SA VOIX ME MANQUE"
+   ]
+  },
+  {
+   "bot": [
+    "stand",
+    "shock"
+   ]
+  },
+  {
+   "bot": [
+    "action",
+    "APPELLE-LA."
+   ]
+  },
+  {
+   "bot": [
+    "icons",
+    [
+     [
+      "heart",
+      "YE"
+     ]
+    ],
+    "stand"
+   ]
+  },
+  {
+   "top": [
+    "win"
+   ],
+   "bot": [
+    "icons",
+    [
+     [
+      "heart",
+      "YE"
+     ]
+    ],
+    "up"
+   ]
+  }
+ ]
+}

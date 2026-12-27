@@ -1,0 +1,577 @@
+{
+ "titre": "Le clip au parking",
+ "hook": "« Zeko tourne un clip » underground → talon cassé, 500 000 vues",
+ "fix": {
+  "Evidemment": "Évidemment",
+  "devenu": "devenue",
+  "talon.@0": "",
+  "Cookie@0.00": "",
+  "zin@27.20": "ZINZIN",
+  "zin@27.56": ""
+ },
+ "beds": {
+  "parking": [
+   "street",
+   -6
+  ],
+  "chambre": [
+   "room_tone",
+   -4
+  ]
+ },
+ "shots": [
+  {
+   "id": "H1",
+   "a": 0.0,
+   "set": "parking",
+   "do": {
+    "zekoP": {
+     "talk": true,
+     "hips": true,
+     "nod": 0.12
+    },
+    "reineP": {
+     "look": 0.4,
+     "hips": true
+    }
+   },
+   "cam": {
+    "pos": [
+     -1.1,
+     3.8,
+     15.5
+    ],
+    "pos2": [
+     -0.9,
+     3.6,
+     13.6
+    ],
+    "tgt": [
+     -0.9,
+     3.0,
+     1.0
+    ],
+    "fov": 44
+   },
+   "ui": [
+    {
+     "type": "hook",
+     "at": 0,
+     "lines": [
+      "DANS MA VILLE…",
+      "*ZEKO TOURNE UN CLIP.*"
+     ],
+     "y": 300,
+     "until": "underground"
+    },
+    {
+     "type": "tag",
+     "at": "underground",
+     "who": "zekoP",
+     "text": "ZEKO"
+    },
+    {
+     "type": "stamp",
+     "at": "underground",
+     "text": "RAPPEUR UNDERGROUND 🎤",
+     "color": "#ffd23f",
+     "y": 1600,
+     "rot": -0.05,
+     "size": 90
+    }
+   ],
+   "sfx": [
+    [
+     "lux_hit",
+     "zeko",
+     -4,
+     1
+    ]
+   ],
+   "b": 6.6
+  },
+  {
+   "id": "C1",
+   "a": 6.6,
+   "set": "parking",
+   "do": {
+    "reineP": {
+     "talk": true,
+     "hips": true,
+     "raiseAt": "queen"
+    }
+   },
+   "cam": {
+    "on": "reineP",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.4
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.6
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "crown",
+     "at": "queen",
+     "who": "reineP"
+    },
+    {
+     "type": "stamp",
+     "at": "talon",
+     "text": "EN TALONS 👠",
+     "color": "#ff8ac0",
+     "y": 250,
+     "rot": 0.05,
+     "size": 110,
+     "until": "évidemment"
+    },
+    {
+     "type": "stamp",
+     "at": "meuf",
+     "text": "LA MEUF DU CLIP 💅",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": -0.05,
+     "size": 110
+    }
+   ],
+   "b": 11.34
+  },
+  {
+   "id": "Z1",
+   "a": 11.34,
+   "set": "parking",
+   "do": {
+    "zekoP": {
+     "talk": true,
+     "nod": 0.05
+    }
+   },
+   "cam": {
+    "on": "zekoP",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.6
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.8
+    ],
+    "dy": 0.6
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "derrière",
+     "text": "JUSTE DERRIÈRE 🙄",
+     "color": "#ffffff",
+     "y": 250,
+     "rot": -0.05,
+     "size": 100,
+     "until": "deux"
+    },
+    {
+     "type": "stamp",
+     "at": "deux",
+     "text": "2 SECONDES. ⏱️",
+     "color": "#7ad7ff",
+     "y": 250,
+     "rot": 0.05,
+     "size": 130
+    }
+   ],
+   "sfx": [
+    [
+     "record_scratch",
+     "deux",
+     -4,
+     0
+    ]
+   ],
+   "b": 14.04
+  },
+  {
+   "id": "C2",
+   "a": 14.04,
+   "set": "parking",
+   "do": {
+    "reineP": {
+     "talk": true,
+     "bothAt": "rappeur",
+     "tilt": -0.12
+    }
+   },
+   "cam": {
+    "on": "reineP",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.2
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.4
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "deux",
+     "text": "DEUX SECONDES ?! 😤",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.06,
+     "size": 110,
+     "until": "rappeur"
+    },
+    {
+     "type": "stamp",
+     "at": "rappeur",
+     "text": "RAPPEUR DE PARKING 🚗",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": 0.05,
+     "size": 100
+    }
+   ],
+   "shake": true,
+   "b": 17.8
+  },
+  {
+   "id": "A1",
+   "a": 17.8,
+   "set": "parking",
+   "do": {
+    "reineP": {
+     "walk": {
+      "from": [
+       -4.4,
+       1.0
+      ],
+      "to": [
+       -2.2,
+       1.6
+      ],
+      "dur": 2.4,
+      "ry": [
+       1.0,
+       0.4
+      ]
+     },
+     "hips": true
+    },
+    "zekoP": {
+     "hips": true,
+     "nod": 0.15
+    }
+   },
+   "cam": {
+    "pos": [
+     -1.2,
+     3.6,
+     15.0
+    ],
+    "pos2": [
+     -1.0,
+     3.4,
+     12.8
+    ],
+    "tgt": [
+     -1.0,
+     2.8,
+     1.2
+    ],
+    "fov": 44
+   },
+   "ui": [
+    {
+     "type": "rec",
+     "at": "action"
+    },
+    {
+     "type": "stamp",
+     "at": "action",
+     "text": "ACTION 🎬",
+     "color": "#ffffff",
+     "y": 250,
+     "rot": -0.04,
+     "size": 110,
+     "until": "casse"
+    },
+    {
+     "type": "flash",
+     "at": "casse"
+    },
+    {
+     "type": "hit",
+     "at": "casse"
+    },
+    {
+     "type": "stamp",
+     "at": "casse",
+     "text": "CRAC 👠💥",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.06,
+     "size": 140
+    }
+   ],
+   "shake": true,
+   "sfx": [
+    [
+     "clack",
+     "action",
+     -6,
+     0
+    ],
+    [
+     "slam",
+     "casse",
+     -2,
+     0
+    ]
+   ],
+   "b": 21.28
+  },
+  {
+   "id": "K1",
+   "a": 21.28,
+   "set": "parking",
+   "do": {
+    "kenzaP": {
+     "talk": true,
+     "hips": true,
+     "look": 0.3
+    }
+   },
+   "cam": {
+    "on": "kenzaP",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.6
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.8
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "tag",
+     "at": "sa",
+     "who": "kenzaP",
+     "text": "KENZA"
+    },
+    {
+     "type": "stamp",
+     "at": "caméra",
+     "text": "DANS LA CAMÉRA 🎥😭",
+     "color": "#ff8ac0",
+     "y": 250,
+     "rot": -0.05,
+     "size": 100
+    }
+   ],
+   "sfx": [
+    [
+     "laugh_crowd",
+     "chaussure",
+     -10,
+     0
+    ]
+   ],
+   "b": 24.44
+  },
+  {
+   "id": "V1",
+   "a": 24.44,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "phone": 0.95,
+     "tilt": 0.12
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.2
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.4
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "vues",
+     "text": "500 000 VUES 🔥",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "size": 120,
+     "until": "zinzin"
+    },
+    {
+     "type": "flash",
+     "at": "zinzin"
+    },
+    {
+     "type": "hit",
+     "at": "zinzin"
+    },
+    {
+     "type": "stamp",
+     "at": "zinzin",
+     "text": "C'EST ZINZIN ! 🤯",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.06,
+     "size": 130
+    }
+   ],
+   "shake": true,
+   "sfx": [
+    [
+     "cash",
+     "vues",
+     -8,
+     0
+    ],
+    [
+     "lux_hit",
+     "zinzin",
+     -4,
+     1
+    ]
+   ],
+   "b": 28.22
+  },
+  {
+   "id": "Z2",
+   "a": 28.22,
+   "set": "parking",
+   "do": {
+    "zekoP": {
+     "talk": true,
+     "hips": true,
+     "nod": 0.1
+    }
+   },
+   "cam": {
+    "on": "zekoP",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.6
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.8
+    ],
+    "dy": 0.6
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "chaussure",
+     "text": "QUE LA CHAUSSURE 👠",
+     "color": "#ffffff",
+     "y": 250,
+     "rot": -0.05,
+     "size": 100,
+     "until": "cookie"
+    },
+    {
+     "type": "stamp",
+     "at": "partie",
+     "text": "PARTIE 2 ? 🎬",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": 0.05,
+     "size": 120
+    }
+   ],
+   "b": 31.98
+  },
+  {
+   "id": "E1",
+   "a": 31.98,
+   "set": "parking",
+   "do": {
+    "reineP": {
+     "talk": true,
+     "hips": true,
+     "tilt": 0.14,
+     "raiseAt": "queen"
+    }
+   },
+   "cam": {
+    "on": "reineP",
+    "a": [
+     0.32999999999999996,
+     -0.2,
+     4.1
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.3
+    ],
+    "dy": 0.5
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "célèbre",
+     "text": "CÉLÈBRE AVEC UN TALON 👠",
+     "color": "#ff8ac0",
+     "y": 250,
+     "rot": -0.05,
+     "size": 90,
+     "until": "queen"
+    },
+    {
+     "type": "crown",
+     "at": "queen",
+     "who": "reineP"
+    },
+    {
+     "type": "stamp",
+     "at": "parlé",
+     "text": "LA QUEEN A PARLÉ. 👑",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": 0.04,
+     "size": 100
+    },
+    {
+     "type": "sub",
+     "at": "parlé",
+     "d": 0.6
+    }
+   ],
+   "b": 36.78
+  }
+ ]
+}

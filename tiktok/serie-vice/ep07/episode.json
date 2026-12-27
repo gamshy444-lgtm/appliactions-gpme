@@ -1,0 +1,799 @@
+{
+ "titre": "Ma meilleure amie a volé mon mec, j'ai volé son mariage",
+ "hook": "grand écran du mariage (leurs messages) + titre « J'AI MIS ÇA SUR LE GRAND ÉCRAN… », puis la ville",
+ "fix": {
+  "anime": "amie",
+  "Il@10.58": "Ils",
+  "voyait": "voyaient",
+  "message": "messages",
+  "Magoo": "Magoooo",
+  "Shaina": "Shaïna",
+  "leur": "leurs"
+ },
+ "beds": {
+  "cite": [
+   "city_people",
+   -3
+  ],
+  "chambre": [
+   "room_tone",
+   -4
+  ],
+  "mariage": [
+   "city_people",
+   -13
+  ]
+ },
+ "shots": [
+  {
+   "id": "H1",
+   "a": 0.0,
+   "b": 2.9,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "phone": 0.9,
+     "look": -0.12,
+     "tilt": 0.08
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.9,
+     -0.2,
+     12.0
+    ],
+    "b": [
+     0.4,
+     -0.5,
+     6.6
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "hook",
+     "at": 0,
+     "lines": [
+      "J'AI TOUT MIS",
+      "*SUR LE GRAND ÉCRAN…*"
+     ],
+     "y": 300,
+     "until": 2.8
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "a": 2.9,
+   "b": 6.4,
+   "set": "cite",
+   "city": true,
+   "do": {
+    "reineCite": {
+     "talk": true,
+     "hips": true,
+     "raiseAt": "Clock"
+    }
+   },
+   "cam": {
+    "on": "reineCite",
+    "a": [
+     0.35,
+     -0.3,
+     4.4
+    ],
+    "b": [
+     0.2,
+     -0.3,
+     3.6
+    ],
+    "dy": 0.42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "volé",
+     "text": "J'AI VOLÉ SON MARIAGE.",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "size": 84,
+     "until": "Clock"
+    },
+    {
+     "type": "stamp",
+     "at": "Clock",
+     "text": "CLOCK IT",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": -0.1
+    },
+    {
+     "type": "hit",
+     "at": "Clock"
+    }
+   ]
+  },
+  {
+   "id": "M1",
+   "a": 6.4,
+   "b": 9.0,
+   "set": "mariage",
+   "do": {
+    "shaina": {
+     "hips": true,
+     "tilt": 0.08,
+     "look": 0.1
+    }
+   },
+   "cam": {
+    "on": "shaina",
+    "a": [
+     0.4,
+     -0.35,
+     4.8
+    ],
+    "b": [
+     0.25,
+     -0.35,
+     4.0
+    ],
+    "dy": 0.6
+   },
+   "ui": [
+    {
+     "type": "tag",
+     "at": "Sha",
+     "who": "shaina",
+     "text": "SHAÏNA",
+     "sub": "(ma sœur depuis la maternelle)"
+    }
+   ]
+  },
+  {
+   "id": "M2",
+   "a": 9.0,
+   "b": 10.45,
+   "set": "mariage",
+   "do": {
+    "ryan": {
+     "look": -0.1,
+     "nod": 0.05
+    }
+   },
+   "cam": {
+    "on": "ryan",
+    "a": [
+     -0.4,
+     -0.35,
+     4.8
+    ],
+    "b": [
+     -0.25,
+     -0.35,
+     4.0
+    ],
+    "dy": 0.6
+   },
+   "ui": [
+    {
+     "type": "tag",
+     "at": "Ryan",
+     "who": "ryan",
+     "text": "RYAN",
+     "sub": "(mon mec… 💔)"
+    }
+   ]
+  },
+  {
+   "id": "Q1",
+   "a": 10.45,
+   "b": 14.95,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "hips": true,
+     "tilt": -0.08,
+     "bothAt": "Vice"
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     -0.4,
+     -0.3,
+     4.6
+    ],
+    "b": [
+     -0.2,
+     -0.3,
+     3.9
+    ],
+    "dy": 0.42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "dos",
+     "text": "DANS MON DOS.",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "until": "canapé"
+    },
+    {
+     "type": "stamp",
+     "at": "canapé",
+     "text": "SUR MON CANAPÉ. 🛋️",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": 0.05,
+     "size": 100,
+     "until": "Vice"
+    },
+    {
+     "type": "stamp",
+     "at": "Vice",
+     "text": "VICE.",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.08,
+     "size": 150
+    },
+    {
+     "type": "hit",
+     "at": "Vice"
+    }
+   ]
+  },
+  {
+   "id": "M3",
+   "a": 14.95,
+   "b": 18.25,
+   "set": "mariage",
+   "do": {
+    "shaina": {
+     "look": 0.35,
+     "hips": true
+    },
+    "ryan": {
+     "look": -0.35
+    }
+   },
+   "cam": {
+    "pos": [
+     0.0,
+     4.4,
+     6.6
+    ],
+    "pos2": [
+     0.0,
+     4.3,
+     5.4
+    ],
+    "tgt": [
+     0,
+     3.6,
+     -2.0
+    ],
+    "fov": 42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "Un",
+     "text": "1 AN APRÈS…",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "until": "marie"
+    },
+    {
+     "type": "stamp",
+     "at": "marie",
+     "text": "ELLE SE MARIE AVEC LUI 💍",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.04,
+     "size": 84
+    }
+   ]
+  },
+  {
+   "id": "Q2",
+   "a": 18.25,
+   "b": 21.25,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "phone": 0.9,
+     "look": -0.1,
+     "tilt": 0.1
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.6,
+     -0.4,
+     5.6
+    ],
+    "b": [
+     0.4,
+     -0.4,
+     4.7
+    ],
+    "dy": 0.95
+   },
+   "ui": [
+    {
+     "type": "sms",
+     "at": "demande",
+     "fromName": "Shaïna 💍",
+     "avatar": "#f2b8c6",
+     "status": "en ligne",
+     "text": "tu veux être mon témoin ? 🥹"
+    },
+    {
+     "type": "stamp",
+     "at": "Period",
+     "text": "PERIOD.",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": 0.07
+    },
+    {
+     "type": "hit",
+     "at": "Period"
+    }
+   ]
+  },
+  {
+   "id": "Q3",
+   "a": 21.25,
+   "b": 23.65,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "hips": true,
+     "tilt": 0.12
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.3,
+     -0.2,
+     4.2
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.4
+    ],
+    "dy": 0.6
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "oui",
+     "text": "OUI… 😊",
+     "color": "#7ad7ff",
+     "y": 250,
+     "rot": -0.05,
+     "size": 130
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "a": 23.65,
+   "b": 27.35,
+   "set": "cite",
+   "do": {
+    "reineCite": {
+     "talk": true,
+     "hips": true,
+     "raiseAt": "Clock"
+    }
+   },
+   "cam": {
+    "on": "reineCite",
+    "a": [
+     -0.35,
+     -0.3,
+     4.6
+    ],
+    "b": [
+     -0.2,
+     -0.3,
+     3.8
+    ],
+    "dy": 0.42
+   },
+   "ui": [
+    {
+     "type": "crown",
+     "at": "queen",
+     "who": "reineCite",
+     "until": "soi"
+    },
+    {
+     "type": "stamp",
+     "at": "soi",
+     "text": "SOI-DISANT.",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.06,
+     "until": "Clock"
+    },
+    {
+     "type": "stamp",
+     "at": "Clock",
+     "text": "CLOCK IT",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": 0.08
+    },
+    {
+     "type": "hit",
+     "at": "Clock"
+    }
+   ]
+  },
+  {
+   "id": "M4",
+   "a": 27.35,
+   "b": 30.05,
+   "set": "mariage",
+   "do": {
+    "reineM": {
+     "talk": true,
+     "hips": true,
+     "at": [
+      0,
+      1.2
+     ],
+     "ry": 0,
+     "raiseAt": "micro"
+    },
+    "shaina": {
+     "look": 0.3
+    },
+    "ryan": {
+     "look": -0.2
+    }
+   },
+   "crowd": {
+    "look": "reineM",
+    "at": 0
+   },
+   "cam": {
+    "on": "reineM",
+    "a": [
+     0.5,
+     -0.5,
+     6.0
+    ],
+    "b": [
+     0.3,
+     -0.5,
+     5.0
+    ],
+    "dy": 0.9
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "micro",
+     "text": "ON ME DONNE LE MICRO 🎤",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.04,
+     "size": 84
+    }
+   ]
+  },
+  {
+   "id": "M5",
+   "a": 30.05,
+   "b": 34.2,
+   "set": "mariage",
+   "do": {
+    "reineM": {
+     "at": [
+      2.4,
+      0.6
+     ],
+     "ry": -0.5,
+     "look": -0.3
+    },
+    "shaina": {
+     "look": 0.0,
+     "ry": 2.6
+    },
+    "ryan": {
+     "look": 0.0,
+     "ry": -2.6
+    }
+   },
+   "cam": {
+    "pos": [
+     0.0,
+     4.6,
+     9.0
+    ],
+    "pos2": [
+     0.0,
+     5.0,
+     4.6
+    ],
+    "tgt": [
+     0,
+     5.0,
+     -5.7
+    ],
+    "fov": 42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "écran",
+     "text": "LE GRAND ÉCRAN 📺",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "until": "mis"
+    },
+    {
+     "type": "flash",
+     "at": "mis"
+    },
+    {
+     "type": "stamp",
+     "at": "mis",
+     "text": "LEURS MESSAGES.",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.05,
+     "size": 110
+    },
+    {
+     "type": "hit",
+     "at": "mis"
+    }
+   ]
+  },
+  {
+   "id": "M6",
+   "a": 34.2,
+   "b": 37.45,
+   "set": "mariage",
+   "do": {
+    "shaina": {
+     "sad": 0.7,
+     "look": 0.3
+    },
+    "ryan": {
+     "sad": 0.5,
+     "look": -0.3
+    },
+    "reineM": {
+     "at": [
+      2.4,
+      0.6
+     ],
+     "ry": -0.5,
+     "hips": true,
+     "tilt": 0.1
+    }
+   },
+   "crowd": {
+    "look": "shaina",
+    "at": 0
+   },
+   "cam": {
+    "pos": [
+     0.6,
+     4.8,
+     11.5
+    ],
+    "pos2": [
+     0.3,
+     4.4,
+     9.2
+    ],
+    "tgt": [
+     0,
+     3.2,
+     -1.5
+    ],
+    "fov": 42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "trompaient",
+     "text": "QUAND ILS ME TROMPAIENT…",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.04,
+     "size": 68,
+     "until": "devant"
+    },
+    {
+     "type": "stamp",
+     "at": "devant",
+     "text": "DEVANT TOUTE LA FAMILLE.",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.04,
+     "size": 84
+    },
+    {
+     "type": "hit",
+     "at": "devant"
+    }
+   ]
+  },
+  {
+   "id": "M7",
+   "a": 37.45,
+   "b": 40.9,
+   "set": "mariage",
+   "faint": 39.27,
+   "do": {
+    "daronne": {
+     "look": 0.2
+    }
+   },
+   "crowd": {
+    "look": "daronne",
+    "at": "évanouie"
+   },
+   "cam": {
+    "pos": [
+     0.3,
+     3.4,
+     10.6
+    ],
+    "pos2": [
+     0.3,
+     3.0,
+     9.6
+    ],
+    "tgt": [
+     0.3,
+     2.2,
+     1.3
+    ],
+    "fov": 50
+   },
+   "ui": [
+    {
+     "type": "tag",
+     "at": "daronne",
+     "who": "daronne",
+     "text": "SA DARONNE",
+     "sub": "",
+     "until": "évanouie"
+    },
+    {
+     "type": "stamp",
+     "at": "évanouie",
+     "text": "ÉVANOUIE. 😵",
+     "color": "#ff2d55",
+     "y": 1580,
+     "rot": -0.07,
+     "size": 120
+    },
+    {
+     "type": "hit",
+     "at": "évanouie"
+    }
+   ],
+   "cutLen": 9,
+   "show": []
+  },
+  {
+   "id": "H3",
+   "a": 40.9,
+   "b": 42.7,
+   "set": "cite",
+   "do": {
+    "reineCite": {
+     "talk": true,
+     "hips": true,
+     "raiseAt": "Magoo"
+    }
+   },
+   "cam": {
+    "on": "reineCite",
+    "a": [
+     0.35,
+     -0.3,
+     4.4
+    ],
+    "b": [
+     0.2,
+     -0.3,
+     3.6
+    ],
+    "dy": 0.42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "Magoo",
+     "text": "MAGOOOO",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.06,
+     "size": 140,
+     "until": "Vice"
+    },
+    {
+     "type": "hit",
+     "at": "Magoo"
+    },
+    {
+     "type": "stamp",
+     "at": "Vice",
+     "text": "VICE.",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.06,
+     "size": 150
+    }
+   ]
+  },
+  {
+   "id": "P1",
+   "a": 42.7,
+   "b": 47.4,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "hips": true,
+     "tilt": 0.1
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.6,
+     -0.7,
+     7.4
+    ],
+    "b": [
+     0.4,
+     -0.7,
+     6.4
+    ],
+    "dy": 1.3
+   },
+   "ui": [
+    {
+     "type": "poll",
+     "at": "tort",
+     "q": "EN TORT OU PAS ?",
+     "a": "LA QUEEN A RAISON",
+     "b": "ELLE ABUSE",
+     "pa": 66,
+     "y": 1010
+    },
+    {
+     "type": "sub",
+     "at": "commentaire"
+    }
+   ]
+  }
+ ]
+}

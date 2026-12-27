@@ -1,0 +1,94 @@
+{
+ "hook": [
+  "ME RACCROCHE",
+  "PAS."
+ ],
+ "lines": [
+  {
+   "bot": [
+    "couch"
+   ]
+  },
+  {
+   "bot": [
+    "stand",
+    "shock"
+   ]
+  },
+  {
+   "top": [
+    "icons",
+    [
+     [
+      "ball",
+      "YE"
+     ],
+     [
+      "rocket",
+      "YE"
+     ],
+     [
+      "cash",
+      "YE"
+     ]
+    ],
+    "up"
+   ]
+  },
+  {
+   "bot": [
+    "icons",
+    [
+     [
+      "laptop",
+      "WH"
+     ]
+    ],
+    "stand",
+    "sad"
+   ]
+  },
+  {
+   "top": [
+    "word",
+    "T'ES HEUREUSE ?",
+    "OR",
+    "stand"
+   ]
+  },
+  {
+   "bot": [
+    "couch",
+    "sad"
+   ]
+  },
+  {
+   "bot": [
+    "action",
+    "1 SEUL RÊVE"
+   ]
+  },
+  {
+   "bot": [
+    "stand",
+    "shrug"
+   ]
+  },
+  {
+   "top": [
+    "win"
+   ],
+   "bot": [
+    "stand",
+    "up"
+   ]
+  }
+ ],
+ "year": "8 ANS",
+ "tag": "— TOI, À 8 ANS",
+ "end": [
+  "IL T'ATTEND",
+  "DEPUIS 20 ANS.",
+  "TU RÉALISES LEQUEL ?"
+ ]
+}

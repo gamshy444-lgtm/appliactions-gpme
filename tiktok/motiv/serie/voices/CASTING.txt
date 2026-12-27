@@ -1,0 +1,5 @@
+P (toi aujourd hui) : OmniVoice "female, young adult, moderate pitch" seed 57 — UTMOS 3.37, 286 Hz
+Texte : Attends… treize mille euros ?! Je fais quoi, moi ?
+F (toi dans 5 ans) : OmniVoice "female, young adult, low pitch" seed 57 — UTMOS 3.99 (1re/13), 238 Hz
+Texte : Ce soir, vire dix euros sur un compte à part. Chaque semaine. Sans y toucher.
+Ep. 15 : F = enfant, "female, child" conçue dans l épisode.

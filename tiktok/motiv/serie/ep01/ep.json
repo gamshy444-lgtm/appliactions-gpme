@@ -1,0 +1,10 @@
+{"hook":["NE VALIDE PAS","CE PANIER."],"lines":[
+ {"bot":["icons",[["cart","WH"]],"phone"]},
+ {"bot":["word","50 €","WH","shock"]},
+ {"top":["count",13000," €"],"punch":true},
+ {"bot":["stand","shock"]},
+ {"top":["cross","house"]},
+ {"bot":["stand","shrug"]},
+ {"bot":["action","10 € / SEMAINE"]},
+ {"top":["gray","TROP TARD POUR MOI"],"bot":["checks"]},
+ {"top":["win"],"bot":["checks"]}]}

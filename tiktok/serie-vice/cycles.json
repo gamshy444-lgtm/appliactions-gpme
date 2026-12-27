@@ -1,0 +1,138 @@
+{
+ "ep03": [
+  {
+   "cycle": 1,
+   "trouve": "Eva: col fourrure hérisson, mains qui flottent sous la doudoune, palier trop sombre",
+   "corrige": "col matelassé, poignets, palier crème + appliques",
+   "tenues": 6.0,
+   "decor": 6.0,
+   "dyn": 7.0,
+   "hook": 8.0,
+   "ui": 8.0,
+   "bugs": 5.0
+  },
+  {
+   "cycle": 2,
+   "trouve": "doudoune = pneus empilés (pas premium), fenêtre trop serrée (visage coupé)",
+   "corrige": "Eva en mini-robe satin lilas + Bardot, cadrage élargi",
+   "tenues": 8.0,
+   "decor": 6.5,
+   "dyn": 7.5,
+   "hook": 8.0,
+   "ui": 8.0,
+   "bugs": 7.5
+  },
+  {
+   "cycle": 3,
+   "trouve": "rebord de fenêtre noir mange la moitié de l'image",
+   "corrige": "recadrage fenêtre (tous les épisodes)",
+   "tenues": 8.0,
+   "decor": 7.0,
+   "dyn": 8.0,
+   "hook": 8.0,
+   "ui": 8.0,
+   "bugs": 8.0
+  },
+  {
+   "cycle": 4,
+   "trouve": "reflet d'applique dans le visage d'Eva au palier",
+   "corrige": "appliques écartées + moins fortes",
+   "tenues": 8.0,
+   "decor": 7.5,
+   "dyn": 8.0,
+   "hook": 8.0,
+   "ui": 8.0,
+   "bugs": 8.5
+  },
+  {
+   "cycle": 5,
+   "trouve": "épaules bosselées de la reine (pas de boa), stamp sur les yeux en plan serré",
+   "corrige": "boa plumes rose sur toutes les reines ép.3-8, visée relevée sur recadrages, plantes au palier",
+   "tenues": 8.5,
+   "decor": 8.0,
+   "dyn": 8.0,
+   "hook": 8.0,
+   "ui": 7.5,
+   "bugs": 8.5
+  },
+  {
+   "cycle": 6,
+   "trouve": "stamp encore sur les yeux au rouge 'QUE DU VICE' (punch + gros plan)",
+   "corrige": "placement auto des stamps sous les sous-titres en gros plan (tous épisodes)",
+   "tenues": 8.5,
+   "decor": 8.0,
+   "dyn": 8.5,
+   "hook": 8.0,
+   "ui": 8.5,
+   "bugs": 8.5
+  },
+  {
+   "cycle": 7,
+   "trouve": "fête vide (invités hors champ)",
+   "corrige": "invités rapprochés autour de la reine (kit commun)",
+   "tenues": 8.5,
+   "decor": 8.0,
+   "dyn": 8.5,
+   "hook": 8.0,
+   "ui": 8.5,
+   "bugs": 8.5
+  },
+  {
+   "cycle": 8,
+   "trouve": "fête vivante ; invitées épaules nues un peu bosselées",
+   "corrige": "col Bardot + collier sur toutes les invitées",
+   "tenues": 8.5,
+   "decor": 8.5,
+   "dyn": 8.5,
+   "hook": 8.0,
+   "ui": 8.5,
+   "bugs": 8.5
+  }
+ ],
+ "ep04": [
+  {
+   "cycle": 1,
+   "trouve": "hook trop près (feuille blanche illisible), table trop haute (coupe à la poitrine)",
+   "corrige": "table abaissée, feuille réduite, cadrage hook",
+   "tenues": 8.0,
+   "decor": 6.0,
+   "dyn": 7.5,
+   "hook": 6.0,
+   "ui": 8.0,
+   "bugs": 8.0
+  },
+  {
+   "cycle": 2,
+   "trouve": "assiette blanche invisible sur nappe blanche",
+   "corrige": "assiettes de présentation noires bord doré",
+   "tenues": 8.0,
+   "decor": 7.0,
+   "dyn": 8.0,
+   "hook": 7.0,
+   "ui": 8.0,
+   "bugs": 8.0
+  },
+  {
+   "cycle": 3,
+   "trouve": "feuille surexposée (lueur + bloom)",
+   "corrige": "lueur réduite",
+   "tenues": 8.0,
+   "decor": 7.5,
+   "dyn": 8.0,
+   "hook": 7.0,
+   "ui": 8.0,
+   "bugs": 8.5
+  },
+  {
+   "cycle": 4,
+   "trouve": "hook lisible : capture dans l'assiette dorée à côté du couscous",
+   "corrige": "—",
+   "tenues": 8.0,
+   "decor": 8.0,
+   "dyn": 8.0,
+   "hook": 8.5,
+   "ui": 8.0,
+   "bugs": 8.5
+  }
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "theme": null,
+ "format": "wav",
+ "formats": [
+  "wav"
+ ],
+ "sounds": [
+  {
+   "name": "impact",
+   "file": "impact.wav",
+   "files": [
+    "impact.wav"
+   ],
+   "sound": "boom/deep",
+   "dur_s": 0.367,
+   "lufs_max": -22.7,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 2,
+    "recording": "recording 1 of 2"
+   }
+  },
+  {
+   "name": "clack",
+   "file": "clack.wav",
+   "files": [
+    "clack.wav"
+   ],
+   "sound": "keyboard/mechanical",
+   "dur_s": 0.578,
+   "lufs_max": -15.9,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 2,
+    "of": 2,
+    "recording": "recording 2 of 2"
+   }
+  },
+  {
+   "name": "cash",
+   "file": "cash.wav",
+   "files": [
+    "cash.wav"
+   ],
+   "sound": "cash_register/open",
+   "dur_s": 2.89,
+   "lufs_max": -15.2,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 2,
+    "of": 2,
+    "recording": "recording 2 of 2"
+   }
+  },
+  {
+   "name": "coins",
+   "file": "coins.wav",
+   "files": [
+    "coins.wav"
+   ],
+   "sound": "coins/floor",
+   "dur_s": 1.949,
+   "lufs_max": -15.8,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 2,
+    "of": 3,
+    "recording": "recording 2 of 3"
+   }
+  },
+  {
+   "name": "notif",
+   "file": "notif.wav",
+   "files": [
+    "notif.wav"
+   ],
+   "sound": "notify/knock",
+   "dur_s": 0.401,
+   "lufs_max": -19.2,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "shutter",
+   "file": "shutter.wav",
+   "files": [
+    "shutter.wav"
+   ],
+   "sound": "camera/shutter",
+   "dur_s": 0.394,
+   "lufs_max": -14.7,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 3,
+    "of": 5,
+    "recording": "recording 3 of 5"
+   }
+  },
+  {
+   "name": "whoosh",
+   "file": "whoosh.wav",
+   "files": [
+    "whoosh.wav"
+   ],
+   "sound": "whoosh/fast",
+   "dur_s": 0.305,
+   "lufs_max": -23.0,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 3,
+    "recording": "recording 1 of 3"
+   }
+  },
+  {
+   "name": "beeps",
+   "file": "beeps.wav",
+   "files": [
+    "beeps.wav"
+   ],
+   "sound": "countdown/beep",
+   "dur_s": 1.042,
+   "lufs_max": -16.5,
+   "loop": false,
+   "ok": true,
+   "pitch": "A5"
+  },
+  {
+   "name": "tick",
+   "file": "tick.wav",
+   "files": [
+    "tick.wav"
+   ],
+   "sound": "clock/mechanical",
+   "dur_s": 0.712,
+   "lufs_max": -17.7,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 1,
+    "recording": "recording 1 of 1"
+   }
+  },
+  {
+   "name": "rain",
+   "file": "rain.wav",
+   "files": [
+    "rain.wav"
+   ],
+   "sound": "rain/street",
+   "dur_s": 20.0,
+   "lufs_max": -30.0,
+   "loop": true,
+   "ok": true
+  },
+  {
+   "name": "street",
+   "file": "street.wav",
+   "files": [
+    "street.wav"
+   ],
+   "sound": "city/street",
+   "dur_s": 20.0,
+   "lufs_max": -30.0,
+   "loop": true,
+   "ok": true
+  },
+  {
+   "name": "scratch",
+   "file": "scratch.wav",
+   "files": [
+    "scratch.wav"
+   ],
+   "sound": "record/scratch",
+   "dur_s": 1.046,
+   "lufs_max": -18.1,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 2,
+    "of": 2,
+    "recording": "recording 2 of 2"
+   }
+  },
+  {
+   "name": "paper",
+   "file": "paper.wav",
+   "files": [
+    "paper.wav"
+   ],
+   "sound": "paper/ball",
+   "dur_s": 1.89,
+   "lufs_max": -16.0,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 1,
+    "recording": "recording 1 of 1"
+   }
+  },
+  {
+   "name": "pop",
+   "file": "pop.wav",
+   "files": [
+    "pop.wav"
+   ],
+   "sound": "thump/appear",
+   "dur_s": 0.057,
+   "lufs_max": -24.7,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 3,
+    "of": 8,
+    "recording": "recording 3 of 8"
+   }
+  },
+  {
+   "name": "riser",
+   "file": "riser.wav",
+   "files": [
+    "riser.wav"
+   ],
+   "sound": "rise/reverse",
+   "dur_s": 1.381,
+   "lufs_max": -14.0,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 4,
+    "recording": "recording 1 of 4"
+   }
+  },
+  {
+   "name": "window",
+   "file": "window.wav",
+   "files": [
+    "window.wav"
+   ],
+   "sound": "window/open",
+   "dur_s": 4.01,
+   "lufs_max": -15.8,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 2,
+    "of": 2,
+    "recording": "recording 2 of 2"
+   }
+  }
+ ]
+}

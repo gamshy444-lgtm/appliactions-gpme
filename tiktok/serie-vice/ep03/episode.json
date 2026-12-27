@@ -1,0 +1,617 @@
+{
+ "titre": "Ma meilleure amie jalouse et la boîte de photos",
+ "hook": "objet mystère : la boîte rose devant la porte + titre, puis la ville",
+ "fix": {
+  "meilleurs": "meilleures",
+  "amis": "amies",
+  "briques": "brilles",
+  "laissé": "laissée",
+  "jalouse": "jalouses",
+  "-ce": "ce",
+  "elle@15.52": "« t'as",
+  "a@15.54": "",
+  "changé": "changé »"
+ },
+ "beds": {
+  "cite": [
+   "city_people",
+   -3
+  ],
+  "palier": [
+   "room_tone",
+   -6
+  ],
+  "chambre": [
+   "room_tone",
+   -4
+  ],
+  "fenetre": [
+   "night_city",
+   -5
+  ],
+  "fete": [
+   "city_people",
+   -13
+  ]
+ },
+ "shots": [
+  {
+   "id": "H1",
+   "a": 0.0,
+   "b": 2.26,
+   "set": "chambre",
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.9,
+     -0.2,
+     12.0
+    ],
+    "b": [
+     0.4,
+     -0.5,
+     6.6
+    ],
+    "dy": 0.55
+   },
+   "ui": [
+    {
+     "type": "hook",
+     "at": 0,
+     "lines": [
+      "ELLE A LAISSÉ UNE BOÎTE",
+      "*DEVANT MA PORTE…*"
+     ],
+     "y": 300,
+     "until": 2.2
+    }
+   ],
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "phone": 0.9,
+     "look": -0.12,
+     "tilt": 0.08
+    }
+   }
+  },
+  {
+   "id": "H2",
+   "a": 2.26,
+   "b": 6.16,
+   "set": "cite",
+   "city": true,
+   "do": {
+    "reineCite": {
+     "talk": true,
+     "hips": true,
+     "raiseAt": "Clock"
+    }
+   },
+   "cam": {
+    "on": "reineCite",
+    "a": [
+     0.35,
+     -0.3,
+     4.4
+    ],
+    "b": [
+     0.2,
+     -0.3,
+     3.6
+    ],
+    "dy": 0.42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "Clock",
+     "text": "CLOCK IT",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": -0.1
+    },
+    {
+     "type": "hit",
+     "at": "Clock"
+    }
+   ]
+  },
+  {
+   "id": "E1",
+   "a": 6.16,
+   "b": 9.62,
+   "set": "fenetre",
+   "do": {
+    "evaW": {
+     "phone": 1,
+     "look": 0.15,
+     "nod": 0.08
+    }
+   },
+   "cam": {
+    "on": "evaW",
+    "a": [
+     0.3,
+     -0.15,
+     6.0
+    ],
+    "b": [
+     0.15,
+     -0.15,
+     5.2
+    ],
+    "dy": 0.5
+   },
+   "ui": [
+    {
+     "type": "tag",
+     "at": "Eva",
+     "who": "evaW",
+     "text": "EVA",
+     "sub": "(ma meilleure amie depuis 10 ans)"
+    }
+   ]
+  },
+  {
+   "id": "Q1",
+   "a": 9.62,
+   "b": 13.18,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "phone": 0.9,
+     "look": -0.1,
+     "tilt": 0.1
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.6,
+     -0.4,
+     5.6
+    ],
+    "b": [
+     0.4,
+     -0.4,
+     4.7
+    ],
+    "dy": 0.95
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "contrat",
+     "text": "1ER CONTRAT ✍️",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "size": 96
+    }
+   ]
+  },
+  {
+   "id": "Q2",
+   "a": 13.18,
+   "b": 14.46,
+   "set": "chambre",
+   "shake": true,
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "bothAt": "vice",
+     "tilt": -0.1
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.3,
+     -0.2,
+     4.2
+    ],
+    "b": [
+     0.18,
+     -0.2,
+     3.4
+    ],
+    "dy": 0.6
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "vice",
+     "text": "QUE DU VICE",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.08
+    },
+    {
+     "type": "hit",
+     "at": "vice"
+    }
+   ]
+  },
+  {
+   "id": "E2",
+   "a": 14.46,
+   "b": 18.66,
+   "set": "fenetre",
+   "do": {
+    "evaW": {
+     "phone": 1,
+     "look": 0.1,
+     "nod": 0.06
+    }
+   },
+   "cam": {
+    "on": "evaW",
+    "a": [
+     -0.35,
+     -0.2,
+     6.0
+    ],
+    "b": [
+     -0.2,
+     -0.2,
+     5.2
+    ],
+    "dy": 0.5
+   },
+   "ui": [
+    {
+     "type": "sms",
+     "at": "commenté",
+     "fromName": "eva.off 💬",
+     "avatar": "#c9a7e8",
+     "status": "a commenté ta vidéo",
+     "text": "t'as changé… 🙄"
+    }
+   ]
+  },
+  {
+   "id": "Q3",
+   "a": 18.66,
+   "b": 19.76,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "hips": true,
+     "raiseAt": "Period",
+     "tilt": 0.12
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     -0.35,
+     -0.25,
+     4.4
+    ],
+    "b": [
+     -0.2,
+     -0.25,
+     3.6
+    ],
+    "dy": 0.6
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "Period",
+     "text": "PERIOD.",
+     "color": "#ff5fb7",
+     "y": 250,
+     "rot": 0.07
+    }
+   ]
+  },
+  {
+   "id": "F1",
+   "a": 19.76,
+   "b": 23.2,
+   "set": "fete",
+   "do": {
+    "reineF": {
+     "talk": true,
+     "hips": true,
+     "tilt": 0.08,
+     "at": [
+      0,
+      0.6
+     ],
+     "ry": 0
+    }
+   },
+   "crowd": {
+    "look": "reineF",
+    "at": "toute"
+   },
+   "cam": {
+    "pos": [
+     0.6,
+     4.2,
+     12.5
+    ],
+    "pos2": [
+     0.3,
+     3.9,
+     9.6
+    ],
+    "tgt": [
+     0,
+     3.2,
+     0.6
+    ],
+    "fov": 40
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "toute",
+     "text": "TOUTE LA VILLE",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "until": "Sauf"
+    },
+    {
+     "type": "stamp",
+     "at": "Sauf",
+     "text": "SAUF ELLE.",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.06
+    },
+    {
+     "type": "hit",
+     "at": "Sauf"
+    }
+   ]
+  },
+  {
+   "id": "P2",
+   "a": 23.2,
+   "b": 28.66,
+   "set": "palier",
+   "do": {
+    "evaP": {
+     "at": [
+      -1.2,
+      -0.6
+     ],
+     "ry": 0.3,
+     "look": 0.2,
+     "sad": 0.4
+    }
+   },
+   "cam": {
+    "on": "evaP",
+    "a": [
+     0.6,
+     -0.4,
+     7.0
+    ],
+    "b": [
+     0.4,
+     -0.4,
+     6.0
+    ],
+    "dy": 0.95
+   },
+   "cam2": {
+    "at": "laissé",
+    "pos": [
+     1.6,
+     2.4,
+     2.6
+    ],
+    "pos2": [
+     1.2,
+     1.8,
+     1.4
+    ],
+    "tgt": [
+     0.3,
+     0.7,
+     -1.9
+    ],
+    "fov": 40
+   },
+   "ui": [
+    {
+     "type": "tag",
+     "at": "crevarde",
+     "who": "evaP",
+     "text": "EVA",
+     "sub": "(pas invitée)",
+     "until": "boîte"
+    },
+    {
+     "type": "stamp",
+     "at": "photos",
+     "text": "NOS PHOTOS 📸",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.05,
+     "size": 96
+    },
+    {
+     "type": "stamp",
+     "at": "porte",
+     "text": "DEVANT LA PORTE.",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.05,
+     "size": 96
+    }
+   ]
+  },
+  {
+   "id": "Q4",
+   "a": 28.66,
+   "b": 31.98,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "hips": true,
+     "tilt": -0.08
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     -0.4,
+     -0.3,
+     4.6
+    ],
+    "b": [
+     -0.2,
+     -0.3,
+     3.9
+    ],
+    "dy": 0.42
+   },
+   "ui": [
+    {
+     "type": "crown",
+     "at": "queen",
+     "who": "reineCh"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "a": 31.98,
+   "b": 33.86,
+   "set": "cite",
+   "do": {
+    "reineCite": {
+     "talk": true,
+     "hips": true,
+     "raiseAt": "Magoooo"
+    }
+   },
+   "cam": {
+    "on": "reineCite",
+    "a": [
+     0.35,
+     -0.3,
+     4.4
+    ],
+    "b": [
+     0.2,
+     -0.3,
+     3.6
+    ],
+    "dy": 0.42
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "Magoooo",
+     "text": "MAGOOOO",
+     "color": "#ffd23f",
+     "y": 250,
+     "rot": -0.06,
+     "size": 140,
+     "until": "Que"
+    },
+    {
+     "type": "hit",
+     "at": "Magoooo"
+    },
+    {
+     "type": "stamp",
+     "at": "vice",
+     "text": "QUE DU VICE",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": 0.06
+    }
+   ]
+  },
+  {
+   "id": "P1",
+   "a": 33.86,
+   "b": 35.42,
+   "set": "chambre",
+   "do": {
+    "reineCh": {
+     "talk": true,
+     "hips": true,
+     "tilt": 0.1
+    }
+   },
+   "cam": {
+    "on": "reineCh",
+    "a": [
+     0.6,
+     -0.7,
+     7.4
+    ],
+    "b": [
+     0.4,
+     -0.7,
+     6.4
+    ],
+    "dy": 1.3
+   },
+   "ui": [
+    {
+     "type": "poll",
+     "at": "En",
+     "q": "EN TORT OU PAS ?",
+     "a": "LA QUEEN A RAISON",
+     "b": "ELLE ABUSE",
+     "pa": 63,
+     "y": 1010
+    }
+   ]
+  },
+  {
+   "id": "W1",
+   "a": 35.42,
+   "b": 37.9,
+   "set": "palier",
+   "show": [],
+   "cam": {
+    "pos": [
+     0.9,
+     1.9,
+     1.9
+    ],
+    "pos2": [
+     0.6,
+     1.5,
+     1.0
+    ],
+    "tgt": [
+     0.45,
+     0.72,
+     -1.75
+    ],
+    "fov": 38
+   },
+   "ui": [
+    {
+     "type": "stamp",
+     "at": "lettre",
+     "text": "LA LETTRE ? ✉️",
+     "color": "#ff2d55",
+     "y": 250,
+     "rot": -0.07,
+     "until": "Abonnez"
+    },
+    {
+     "type": "sub",
+     "at": "Abonnez"
+    }
+   ]
+  }
+ ]
+}

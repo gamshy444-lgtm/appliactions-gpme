@@ -1,0 +1,77 @@
+{
+ "hook": [
+  "POSE CE",
+  "TÉLÉPHONE."
+ ],
+ "lines": [
+  {
+   "bot": [
+    "icons",
+    [
+     [
+      "phone",
+      "WH"
+     ]
+    ],
+    "phone"
+   ]
+  },
+  {
+   "bot": [
+    "couch"
+   ]
+  },
+  {
+   "top": [
+    "years",
+    "4 H / JOUR"
+   ]
+  },
+  {
+   "bot": [
+    "stand",
+    "shrug"
+   ]
+  },
+  {
+   "top": [
+    "count",
+    7300,
+    " H"
+   ]
+  },
+  {
+   "bot": [
+    "stand",
+    "shock"
+   ]
+  },
+  {
+   "top": [
+    "word",
+    "EN SCROLL.",
+    "OR",
+    "couch"
+   ]
+  },
+  {
+   "top": [
+    "gray",
+    "TROP TARD POUR MOI"
+   ],
+   "bot": [
+    "stand",
+    "shrug"
+   ]
+  },
+  {
+   "top": [
+    "win"
+   ],
+   "bot": [
+    "action",
+    "1 H SANS ÉCRAN"
+   ]
+  }
+ ]
+}
